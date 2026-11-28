@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CR16004")
+- name: H3C-CR16004
+  rule:
+    - regexps:
+        header:
+            - cr16004

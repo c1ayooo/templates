@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="设备WEB配置</FONT")
+- name: Telecommunications equipment web configuration system
+  rule:
+    - regexps:
+        body:
+            - 设备web配置</font

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="- Royalties Admin Application" && body="Landmark") || body="href=\"/Landmark.Admin.Web_deploy/")
+- name: Landmark-DUS
+  rule:
+    - regexps:
+        body:
+            - href="/landmark.admin.web_deploy/

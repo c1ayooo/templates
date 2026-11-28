@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AscenVision (AscenLink)" || banner="AscenVision AscenLink")
+- name: Fortinet-AscenLink
+  rule:
+    - regexps:
+        header:
+            - ascenvision (ascenlink)
+    - regexps:
+        header:
+            - ascenvision ascenlink

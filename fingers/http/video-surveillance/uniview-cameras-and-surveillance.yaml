@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(to=\"href_version_div\">版本<|<a href=\"#\" onclick=\"pophelp(varhelpancvalue);\">|classid=\"clsid:0796c71f-aa80-4921-b6d1-aa4252d097ae\" id=\"recordmanager_activex|<meta http-equiv=\"refresh\" content=\"0; url=cgi-bin/main.cgi?webid=1\" />|recordmanager_activex|pophelp(varhelpancvalue);|<label for='autologin' class=\"login_autologinlabel\">|text.videomanagesystem|wanlanswitch|gjs_prod…
+- name: Uniview-Cameras-and-Surveillance
+  rule:
+    - regexps:
+        regexp:
+            - (to="href_version_div">版本<|<a href="#" onclick="pophelp(varhelpancvalue);">|classid="clsid:0796c71f-aa80-4921-b6d1-aa4252d097ae" id="recordmanager_activex|<meta http-equiv="refresh" content="0; url=cgi-bin/main.cgi?webid=1" />|recordmanager_activex|pophelp(varhelpancvalue);|<label for='autologin' class="login_autologinlabel">|text.videomanagesystem|wanlanswitch|gjs_producttype|uniview|宇视)

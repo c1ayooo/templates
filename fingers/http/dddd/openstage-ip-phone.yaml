@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Openstage IP Phone" || body="name='WEBM_main_banner'")
+- name: OpenStage-IP-Phone
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Openstage IP Phone
+    - regexps:
+        body:
+            - name='webm_main_banner'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/shophome/ajaxgetcompetemessagelist.action|/shopfront/shoppingcar/gotoshoppingcartajax.action)"
+- name: yonyou-Shop
+  rule:
+    - regexps:
+        regexp:
+            - (/shophome/ajaxgetcompetemessagelist.action|/shopfront/shoppingcar/gotoshoppingcartajax.action)

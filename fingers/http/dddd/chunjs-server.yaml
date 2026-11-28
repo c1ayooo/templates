@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: Chunjs/Server" || banner="server: Chunjs/Server")
+- name: Chunjs-server
+  rule:
+    - regexps:
+        header:
+            - 'server: chunjs/server'

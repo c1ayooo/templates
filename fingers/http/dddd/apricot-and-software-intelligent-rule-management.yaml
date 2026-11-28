@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="杏和智能规则管理")
+- name: Apricot and Software - Intelligent Rule Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*杏和智能规则管理

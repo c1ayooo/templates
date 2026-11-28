@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var modelname= '(VMG8324-B10A)'" || body="var modelname= 'VMG8324-B10A'")
+- name: ZyXEL-VMG8324-B10A
+  rule:
+    - regexps:
+        body:
+            - var modelname= '(vmg8324-b10a)'
+    - regexps:
+        body:
+            - var modelname= 'vmg8324-b10a'

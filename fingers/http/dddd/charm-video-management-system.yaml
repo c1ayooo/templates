@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="$('.sign-btn').addClass(\"Completion\");" || body="static/js/meisicms.js" || body="content=\"魅思CMS")
+- name: Charm - video management system
+  rule:
+    - regexps:
+        body:
+            - $('.sign-btn').addclass("completion");
+    - regexps:
+        body:
+            - static/js/meisicms.js
+    - regexps:
+        body:
+            - content="魅思cms

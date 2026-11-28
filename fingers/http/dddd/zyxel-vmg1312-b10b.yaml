@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZyXEL VMG1312-B10B" || body="var modelname= '(VMG1312-B10B)';" || title="Welcome toVMG1312-B10B" || title="Welcome to VMG1312-B10B")
+- name: ZyXEL-VMG1312-B10B
+  rule:
+    - regexps:
+        header:
+            - zyxel vmg1312-b10b
+    - regexps:
+        body:
+            - var modelname= '(vmg1312-b10b)';
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome toVMG1312-B10B
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to VMG1312-B10B

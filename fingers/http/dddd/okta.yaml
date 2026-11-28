@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Okta")
+- name: Okta
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Okta

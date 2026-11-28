@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"HLK-RM04" || banner="realm=\"HLK-RM04")
+- name: HLK-RM04
+  rule:
+    - regexps:
+        header:
+            - realm="hlk-rm04

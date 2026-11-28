@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<span>h3c secpath 运维审计系统</span></div>)"
+- name: H3C-SecPath-Operation-and-maintenance-audit-system
+  rule:
+    - regexps:
+        regexp:
+            - (<span>h3c secpath 运维审计系统</span></div>)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="移动应用" && body="<a href=\"fulingmobile.apk\">") || body="plist/flmobile.plist")
+- name: Mobile Applications
+  rule:
+    - regexps:
+        body:
+            - plist/flmobile.plist

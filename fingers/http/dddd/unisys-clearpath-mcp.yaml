@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner=" ClearPath MCP" || header=" ClearPath MCP")
+- name: UNiSYS-ClearPath-MCP
+  rule:
+    - regexps:
+        header:
+            - clearpath mcp

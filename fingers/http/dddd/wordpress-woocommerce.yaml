@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver") || (title="WordPress WooCommerce")
+- name: wordpress-woocommerce
+  rule:
+    - regexps:
+        body:
+            - wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WordPress WooCommerce

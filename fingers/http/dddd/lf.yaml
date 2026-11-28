@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/lfradius/")
+- name: LF-凌风认证计费系统
+  rule:
+    - regexps:
+        body:
+            - /lfradius/

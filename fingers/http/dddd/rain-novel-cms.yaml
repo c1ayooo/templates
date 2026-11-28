@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="goodbook-tabcont" || (body="<script src=\"/public/static/layer/layer.js\">" && body="href=\"/template/home/default_web/css/style.css\""))
+- name: Rain novel CMS
+  rule:
+    - regexps:
+        body:
+            - goodbook-tabcont

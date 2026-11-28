@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/assets/css/ui-dialog.css" && body="/form/formUserLogin" && body!="Hardware Model") || banner="MP1800X-50")
+- name: MAiPU-MP1800X-50
+  rule:
+    - regexps:
+        header:
+            - mp1800x-50

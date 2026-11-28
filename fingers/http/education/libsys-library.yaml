@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<div class=\"header_opac_logo\">)"
+- name: libsys-Library
+  rule:
+    - regexps:
+        regexp:
+            - (<div class="header_opac_logo">)

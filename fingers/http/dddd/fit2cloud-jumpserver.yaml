@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/ui/assets/css" && body="chunk-elementUI") || (title="Jumpserver" || (body="<a href=\"/users/password/forgot/\">" && body="csrfmiddlewaretoken" && body="<input type=\"password\" class=\"form-control\" name=\"password\" placeholder=\"密码\" required=\"\">"))
+- name: FIT2CLOUD-JUMPSERVER-堡垒机
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Jumpserver

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MeterSphere") || (icon_hash="1023469568") || (header="ms_session_id")
+- name: FIT2CLOUD-MeterSphere
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MeterSphere
+    - regexps:
+        header:
+            - ms_session_id

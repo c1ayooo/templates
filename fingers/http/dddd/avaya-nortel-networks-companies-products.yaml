@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nortel Networks")
+- name: Avaya-Nortel-Networks companies products
+  rule:
+    - regexps:
+        header:
+            - nortel networks

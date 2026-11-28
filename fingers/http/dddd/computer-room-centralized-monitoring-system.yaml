@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="机房集中监控系统—WEB浏览")
+- name: Computer room centralized monitoring system
+  rule:
+    - regexps:
+        body:
+            - 机房集中监控系统—web浏览

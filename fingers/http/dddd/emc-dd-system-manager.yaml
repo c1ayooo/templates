@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="emc-favicon.ico" && body="DD System Manager") || body="DataDomain Enterprise Manager" || (header="/ddem" && title="301 Moved Permanently") || header="/ddem/login/")
+- name: EMC-DD-System-Manager
+  rule:
+    - regexps:
+        body:
+            - datadomain enterprise manager
+    - regexps:
+        header:
+            - /ddem/login/

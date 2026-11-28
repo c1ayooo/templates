@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RTL867x")
+- name: Kasda-RTL867x
+  rule:
+    - regexps:
+        header:
+            - rtl867x

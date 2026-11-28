@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TD-8840T" || header="realm=\"TP-LINK ADSL2+ Modem Router TD-8840T" || header="ADSL2+ Modem Router TD-8840T/" || banner="0.8.0 1.1 v0007.0 Build 130621 Rel.36846n" || banner="0.8.0 2.4 v0007.0 Build 141022 Rel.38384n" || banner="realm=\"TD-8840T" || banner="realm=\"TP-LINK ADSL2+ Modem Router TD-8840T" || banner="ADSL2+ Modem Router TD-8840T/")
+- name: TP-LINK-TD-8840T
+  rule:
+    - regexps:
+        header:
+            - realm="td-8840t
+    - regexps:
+        regexp:
+            - realm="tp-link adsl2\+ modem router td-8840t
+    - regexps:
+        header:
+            - adsl2+ modem router td-8840t/
+    - regexps:
+        header:
+            - 0.8.0 1.1 v0007.0 build 130621 rel.36846n
+    - regexps:
+        header:
+            - 0.8.0 2.4 v0007.0 build 141022 rel.38384n

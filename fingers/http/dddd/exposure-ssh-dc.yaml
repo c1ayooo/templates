@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="-----BEGIN EC PRIVATE KEY-----")
+- name: Exposure-SSH-DC-私钥
+  rule:
+    - regexps:
+        body:
+            - '-----begin ec private key-----'

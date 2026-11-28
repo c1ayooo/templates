@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco VEN401" || banner="Cisco VEN401")
+- name: Cisco-VEN401
+  rule:
+    - regexps:
+        header:
+            - cisco ven401

@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Avocent DSView " || body="src=\"/dsview/images/avocent-logo.png" || body="href=\"/dsview/themes/" || header="Server: Avocent DSView" || banner="Server: Avocent DSView" || body="/dsview/images/favicon.ico" || body="/dsview/protected/login.do")
+- name: VERTIV-DSView
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Avocent DSView '
+    - regexps:
+        body:
+            - src="/dsview/images/avocent-logo.png
+    - regexps:
+        body:
+            - href="/dsview/themes/
+    - regexps:
+        regexp:
+            - 'server: avocent dsview'
+    - regexps:
+        body:
+            - /dsview/images/favicon.ico
+    - regexps:
+        body:
+            - /dsview/protected/login.do

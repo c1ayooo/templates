@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(网康)"
+- name: NETENTSEC-Log-analysis
+  rule:
+    - regexps:
+        regexp:
+            - (网康)

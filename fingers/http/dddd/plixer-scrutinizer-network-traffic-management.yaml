@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id='testAlertHdrMsg'>For the best Scrutinizer experience possible, please address the issues below:" || title="Scrutinizer")
+- name: Plixer-Scrutinizer-Network Traffic Management
+  rule:
+    - regexps:
+        body:
+            - '<div id=''testalerthdrmsg''>for the best scrutinizer experience possible, please address the issues below:'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Scrutinizer

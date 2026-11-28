@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<A href=\"http://www.clanavl.com/vsp/\">vsp</A> v" || body="<BODY>error: cannot establish database connection or database database_name does not exist" || body="&nbsp;theme:bismarck by <A href=\"#\" title=\"myrddin8 <AT> gmail <DOT> com\">myrddin</A>&nbsp;")
+- name: VSP-Stats-Processor
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.clanavl.com/vsp/">vsp</a> v
+    - regexps:
+        body:
+            - '<body>error: cannot establish database connection or database database_name does not exist'
+    - regexps:
+        body:
+            - '&nbsp;theme:bismarck by <a href="#" title="myrddin8 <at> gmail <dot> com">myrddin</a>&nbsp;'

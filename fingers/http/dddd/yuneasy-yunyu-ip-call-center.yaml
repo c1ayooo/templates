@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="云翌IP呼叫中心</span>")
+- name: Yuneasy- Yunyu IP Call Center
+  rule:
+    - regexps:
+        body:
+            - 云翌ip呼叫中心</span>

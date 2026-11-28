@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="GEE Server")
+- name: Google-Earth-Enterprise
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GEE Server

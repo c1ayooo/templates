@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Powered by EmpireCMS")
+- name: Empire Software - Empirecms
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by EmpireCMS

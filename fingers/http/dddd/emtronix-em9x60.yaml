@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EM9X60 login")
+- name: Emtronix-EM9X60
+  rule:
+    - regexps:
+        header:
+            - em9x60 login

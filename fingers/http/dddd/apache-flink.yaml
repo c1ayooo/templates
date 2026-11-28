@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Apache Flink Web Dashboard" || body="<img alt=\"Apache Flink Dashboard\" src=\"images/flink-logo.png")
+- name: Apache-Flink
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Apache Flink Web Dashboard
+    - regexps:
+        regexp:
+            - <img alt="apache flink dashboard" src="images/flink-logo\.png

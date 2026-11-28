@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: VISEC" || banner="Server: VISEC")
+- name: Visec-video surveillance
+  rule:
+    - regexps:
+        header:
+            - 'server: visec'

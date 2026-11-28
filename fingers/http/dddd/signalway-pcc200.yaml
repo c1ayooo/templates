@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<SPAN class=\"BannerTextCompany\">PCC200</SPAN>" || title="PCC200B管理")
+- name: Signalway-PCC200
+  rule:
+    - regexps:
+        body:
+            - <span class="bannertextcompany">pcc200</span>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PCC200B管理

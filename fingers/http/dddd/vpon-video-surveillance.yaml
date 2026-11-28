@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/ctrl_ver.js" || header="Server: VPON Server" || (banner="Server: VPON Server" && banner!="X-Generator: Drupal" && banner!="CouchDB"))
+- name: VPON-video surveillance
+  rule:
+    - regexps:
+        body:
+            - /ctrl_ver.js
+    - regexps:
+        header:
+            - 'server: vpon server'

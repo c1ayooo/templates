@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Ruby on Rails") || (body="alt=\"Ruby on Rails\" border=\"0\"")
+- name: Ruby-on-Rails
+  rule:
+    - regexps:
+        regexp:
+            - alt="ruby on rails" border="0"

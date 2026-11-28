@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MPU108E 资源管理器" || title="MPU108E Explorer")
+- name: VERTIV-MPU108E-Explorer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MPU108E 资源管理器
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MPU108E Explorer

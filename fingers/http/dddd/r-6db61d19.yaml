@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="巡风" || body="<a href=\"/filter\" class=\"logo\"><span>巡风</span></a>")
+- name: 巡风-内网漏洞扫描系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*巡风
+    - regexps:
+        body:
+            - <a href="/filter" class="logo"><span>巡风</span></a>

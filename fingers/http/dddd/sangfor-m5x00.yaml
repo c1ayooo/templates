@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="M5X00-Sinfor--SG")
+- name: SANGFOR-M5X00
+  rule:
+    - regexps:
+        body:
+            - m5x00-sinfor--sg

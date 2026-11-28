@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="POWEREDGE-T630" || cert="POWEREDGE-T630")
+- name: DELL-POWEREDGE-T630
+  rule:
+    - regexps:
+        header:
+            - poweredge-t630

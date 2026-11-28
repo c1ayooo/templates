@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SentinelKeysServer" || banner="Server: SentinelKeysServer")
+- name: THALES-SentinelKeysServer
+  rule:
+    - regexps:
+        header:
+            - 'server: sentinelkeysserver'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: tksock" || banner="Server: tksock")
+- name: Agfeo-TK-Suite-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: tksock'

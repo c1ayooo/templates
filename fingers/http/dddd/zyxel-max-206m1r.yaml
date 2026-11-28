@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MAX-206M1R")
+- name: ZyXEL-MAX-206M1R
+  rule:
+    - regexps:
+        header:
+            - max-206m1r

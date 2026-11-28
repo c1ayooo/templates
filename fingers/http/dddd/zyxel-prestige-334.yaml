@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Prestige 334" || title="ZyXEL Prestige 334")
+- name: ZyXEL-Prestige-334
+  rule:
+    - regexps:
+        header:
+            - prestige 334
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL Prestige 334

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="FrontView Http Server" || (body="content=\"FrontView" && body="warningText") || banner="FrontView Http Server")
+- name: FrontView-Http-Server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: frontview http server'
+    - regexps:
+        header:
+            - frontview http server

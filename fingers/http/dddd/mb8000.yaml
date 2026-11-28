@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MB8000")
+- name: MB8000
+  rule:
+    - regexps:
+        header:
+            - mb8000

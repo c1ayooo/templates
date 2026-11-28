@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UR-315BN")
+- name: upvel-UR-315BN
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UR-315BN

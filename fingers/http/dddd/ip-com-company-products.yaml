@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IP-COM | LOGIN")
+- name: IP_COM-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IP-COM \| LOGIN

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="GE-Security" || body="<FRAME src=\"/servlets/Top\" name=\"upper\" marginheight=\"2\"")
+- name: GE-Security
+  rule:
+    - regexps:
+        body:
+            - <frame src="/servlets/top" name="upper" marginheight="2"

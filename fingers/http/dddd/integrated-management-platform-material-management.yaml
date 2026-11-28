@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"SmartClient.application\"")
+- name: Integrated Management Platform - Material Management
+  rule:
+    - regexps:
+        body:
+            - href="smartclient.application"

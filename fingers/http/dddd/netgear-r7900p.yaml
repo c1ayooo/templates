@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR R7900P" || title="NETGEAR Router R7900P")
+- name: NETGEAR-R7900P
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear r7900p
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router R7900P

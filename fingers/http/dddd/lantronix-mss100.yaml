@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Lantronix MSS100")
+- name: LANTRONIX-MSS100
+  rule:
+    - regexps:
+        regexp:
+            - lantronix mss100

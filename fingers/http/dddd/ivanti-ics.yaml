@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="welcome.cgi?p=logo")
+- name: Ivanti-ICS
+  rule:
+    - regexps:
+        body:
+            - welcome.cgi?p=logo

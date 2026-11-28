@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="pintsize.min.css" || body="pintsize.css")
+- name: pintsize.css
+  rule:
+    - regexps:
+        body:
+            - pintsize.min.css
+    - regexps:
+        body:
+            - pintsize.css

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Fortigate 100D" || banner="Fortigate100D")
+- name: FORTINET-Fortigate-100D
+  rule:
+    - regexps:
+        header:
+            - fortigate 100d
+    - regexps:
+        header:
+            - fortigate100d

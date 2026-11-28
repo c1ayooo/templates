@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<iframe frameborder=\"0\" id=\"OperateArea\" name=\"OperateArea\"" || title="Heimdall DLP数据泄漏防护系统")
+- name: HONGAN-HEIMDALL-DLP Data Leakage Protection System
+  rule:
+    - regexps:
+        body:
+            - <iframe frameborder="0" id="operatearea" name="operatearea"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Heimdall DLP数据泄漏防护系统

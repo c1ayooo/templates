@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SmarterTools" || banner="Server: SmarterTools")
+- name: SmarterTools
+  rule:
+    - regexps:
+        header:
+            - 'server: smartertools'

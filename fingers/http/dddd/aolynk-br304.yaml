@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Aolynk BR304")
+- name: Aolynk BR304
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Aolynk BR304

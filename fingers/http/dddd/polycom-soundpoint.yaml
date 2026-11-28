@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Polycom SoundPoint IP Telephone HTTPd" || banner="Server: Polycom SoundPoint IP Telephone HTTPd" || title="SoundPoint IP Configuration Utility")
+- name: Polycom-SoundPoint
+  rule:
+    - regexps:
+        header:
+            - 'server: polycom soundpoint ip telephone httpd'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SoundPoint IP Configuration Utility

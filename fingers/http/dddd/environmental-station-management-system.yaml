@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="环企优站素材网管理系统" || body="action=\"/usezan/login/getlogin\"")
+- name: Environmental station - management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*环企优站素材网管理系统
+    - regexps:
+        body:
+            - action="/usezan/login/getlogin"

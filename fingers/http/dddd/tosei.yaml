@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="tosei_login_check.php")
+- name: Tosei-自助洗衣机
+  rule:
+    - regexps:
+        body:
+            - tosei_login_check.php

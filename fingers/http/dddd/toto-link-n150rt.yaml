@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src =\"/images/login_back_zn150rt.gif" || header="realm=\"TOTOLINK N150RT" || banner="realm=\"TOTOLINK N150RT")
+- name: TOTO_LINK-N150RT
+  rule:
+    - regexps:
+        body:
+            - src ="/images/login_back_zn150rt.gif
+    - regexps:
+        header:
+            - realm="totolink n150rt

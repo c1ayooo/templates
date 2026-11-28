@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var granttype=\"authorization_code")
+- name: Shen Duyun Service-SGC8000-Large Rotating Machinery Online Status Monitoring and Analysis System
+  rule:
+    - regexps:
+        body:
+            - var granttype="authorization_code

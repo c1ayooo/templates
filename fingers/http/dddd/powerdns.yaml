@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"PowerDNS" || (protocol="dns" && banner="PowerDNS"))
+- name: PowerDNS
+  rule:
+    - regexps:
+        header:
+            - basic realm="powerdns

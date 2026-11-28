@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IOS (tm) C2900XL")
+- name: CISCO-C2900XL
+  rule:
+    - regexps:
+        header:
+            - ios (tm) c2900xl

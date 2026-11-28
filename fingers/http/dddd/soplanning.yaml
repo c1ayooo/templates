@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: soplanning") || (body="content=\"support@soplanning.org")
+- name: SOPlanning
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: soplanning'
+    - regexps:
+        body:
+            - content="support@soplanning.org

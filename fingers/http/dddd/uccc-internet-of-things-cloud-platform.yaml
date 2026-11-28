@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="hidden-xs\">物联网云平台")
+- name: UCCC Internet of Things Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - hidden-xs">物联网云平台

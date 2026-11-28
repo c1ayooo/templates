@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(hillstone|images/login_bg.gif|'hillstone networks', 'hillstone-logo.gif')"
+- name: Hillstone-Traffic-Management
+  rule:
+    - regexps:
+        regexp:
+            - (hillstone|images/login_bg.gif|'hillstone networks', 'hillstone-logo.gif')

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(欢迎使用leadsec网御ssl vpn|/ssl/down/usbkey.exe|content=\"ssl,vpn,sslvpn|/ssl/down/images_pc/)"
+- name: Leadsec-SSL-VPN
+  rule:
+    - regexps:
+        regexp:
+            - (欢迎使用leadsec网御ssl vpn|/ssl/down/usbkey.exe|content="ssl,vpn,sslvpn|/ssl/down/images_pc/)

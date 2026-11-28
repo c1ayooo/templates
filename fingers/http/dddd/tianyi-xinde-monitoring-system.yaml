@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Login.ashx?mode=Valid")
+- name: Tianyi Xinde - Monitoring System
+  rule:
+    - regexps:
+        body:
+            - login.ashx?mode=valid

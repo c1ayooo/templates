@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZXHN H118N" || banner="ZXHN H118N")
+- name: ZTE-ZXHN-H118N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZXHN H118N
+    - regexps:
+        header:
+            - zxhn h118n

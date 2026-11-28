@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="LANCOM WLC-4006" || header="Server: LANCOM WLC-4006" || body="src=\"/images/prodimg.jpeg\" alt=\" LANCOM WLC-4006" || title="LANCOM WLC-4006")
+- name: LANCOM-WLC-4006
+  rule:
+    - regexps:
+        header:
+            - lancom wlc-4006
+    - regexps:
+        regexp:
+            - 'server: lancom wlc-4006'
+    - regexps:
+        regexp:
+            - src="/images/prodimg\.jpeg" alt=" lancom wlc-4006
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LANCOM WLC-4006

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<label for=\"controllerAddress\">Gradle Enterprise server</label>" || body="<div id=\"kc-header-wrapper\" class=\"\">Gradle Enterprise</div>")
+- name: Gradle_Enterprise-Server
+  rule:
+    - regexps:
+        body:
+            - <label for="controlleraddress">gradle enterprise server</label>
+    - regexps:
+        body:
+            - <div id="kc-header-wrapper" class="">gradle enterprise</div>

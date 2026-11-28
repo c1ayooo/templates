@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/yungou/css/Comm.css" || title="YunGouCMS")
+- name: tao-long-YunGouCMS
+  rule:
+    - regexps:
+        body:
+            - /yungou/css/comm.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*YunGouCMS

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ZyWALL 110" || banner="ZyWALL 110")
+- name: ZyXEL-ZyWALL-110
+  rule:
+    - regexps:
+        header:
+            - zywall 110

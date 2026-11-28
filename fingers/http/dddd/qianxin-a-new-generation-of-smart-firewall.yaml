@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360天堤新一代智慧防火墙" || body="var __permission = \"360防火墙\"" || title="360网神新一代智慧防火墙" || (body="<span class=\"fwtitle_big\">360 " && body="ngfw_encode"))
+- name: Qianxin - a new generation of smart firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360天堤新一代智慧防火墙
+    - regexps:
+        body:
+            - var __permission = "360防火墙"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360网神新一代智慧防火墙

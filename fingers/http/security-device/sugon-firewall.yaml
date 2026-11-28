@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"login_main_text\">曙光龙芯防火墙</div>)"
+- name: sugon-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (class="login_main_text">曙光龙芯防火墙</div>)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Altenergy Power Control Software")
+- name: Altenergy-Power-Control-Software
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Altenergy Power Control Software

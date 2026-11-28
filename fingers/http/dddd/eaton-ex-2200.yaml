@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EX 2200")
+- name: Eaton-EX-2200
+  rule:
+    - regexps:
+        header:
+            - ex 2200

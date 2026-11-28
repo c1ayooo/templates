@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to the OrangeHRM ver" || body="name=\"hdnUserTimeZoneOffset" || title=="OrangeHRM" || body="/js/orangehrm.validate.js" || body="href=\"http://www.orangehrm.com\" target=")
+- name: Orangehrm-product
+  rule:
+    - regexps:
+        body:
+            - welcome to the orangehrm ver
+    - regexps:
+        body:
+            - name="hdnusertimezoneoffset
+    - regexps:
+        body:
+            - /js/orangehrm.validate.js
+    - regexps:
+        body:
+            - href="http://www.orangehrm.com" target=

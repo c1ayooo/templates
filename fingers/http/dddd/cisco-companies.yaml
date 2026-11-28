@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="by Cisco Systems" || (protocol="ssh" && banner="Cisco") || title="Cisco Systems" || (body="Cisco Systems, Inc. All rights reserved" && header!="boa" && body!="Server: boa"))
+- name: Cisco companies
+  rule:
+    - regexps:
+        header:
+            - by cisco systems
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Systems

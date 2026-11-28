@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="联系新订单系统开发同事进行修改。</div>")
+- name: Order management system
+  rule:
+    - regexps:
+        body:
+            - 联系新订单系统开发同事进行修改。</div>

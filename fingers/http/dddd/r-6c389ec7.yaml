@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"subNav\">飞视美</div>") || (title="飞视美视频会议系统 ")
+- name: 飞视美-视频会议系统
+  rule:
+    - regexps:
+        body:
+            - class="subnav">飞视美</div>
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*飞视美视频会议系统 '

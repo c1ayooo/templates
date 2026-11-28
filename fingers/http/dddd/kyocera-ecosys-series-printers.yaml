@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ECOSYS")
+- name: KYOCERA-ECOSYS series printers
+  rule:
+    - regexps:
+        header:
+            - ecosys

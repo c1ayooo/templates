@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR JWNR2010v5" || banner="JWNR2010v5" || title="NETGEAR Router JWNR2010v5" || title="NETGEAR Wireless Router JWNR2010v5")
+- name: NETGEAR-JWNR2010v5
+  rule:
+    - regexps:
+        regexp:
+            - netgear jwnr2010v5
+    - regexps:
+        header:
+            - jwnr2010v5
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router JWNR2010v5
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Wireless Router JWNR2010v5

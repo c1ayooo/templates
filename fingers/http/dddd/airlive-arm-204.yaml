@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AirLive ARM-204" || banner="realm=\"AirLive ARM-204")
+- name: AirLive-ARM-204
+  rule:
+    - regexps:
+        regexp:
+            - realm="airlive arm-204

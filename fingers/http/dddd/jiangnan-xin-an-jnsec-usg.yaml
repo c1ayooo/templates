@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"JnSec Web UI\"")
+- name: Jiangnan Xin'an-JNSEC-USG
+  rule:
+    - regexps:
+        body:
+            - content="jnsec web ui"

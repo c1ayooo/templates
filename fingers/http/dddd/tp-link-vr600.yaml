@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.1.0 0.9.1 v0057.0 Build 160217 Rel.53237n")
+- name: TP-LINK-VR600
+  rule:
+    - regexps:
+        header:
+            - 0.1.0 0.9.1 v0057.0 build 160217 rel.53237n

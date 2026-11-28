@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Openvox-Wireless-Gateway" || banner="realm=\"Openvox-Wireless-Gateway")
+- name: Openvox-Wireless-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="openvox-wireless-gateway

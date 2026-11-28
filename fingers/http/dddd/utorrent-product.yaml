@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"uTorrent\"" || banner="Basic realm=\"uTorrent\"" || header="www-authenticate Basic realm=\"uTorrent" || (banner="HTTP/1.1 300 ERROR" && banner="Content-Length: 15" && banner="invalid request") || (header="HTTP/1.1 300 ERROR" && header="Content-Length: 15" && body="invalid request"))
+- name: Utorrent-product
+  rule:
+    - regexps:
+        header:
+            - basic realm="utorrent"
+    - regexps:
+        regexp:
+            - www-authenticate basic realm="utorrent

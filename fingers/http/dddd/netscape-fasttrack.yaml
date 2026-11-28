@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Netscape-FastTrack" || banner="Server: Netscape-FastTrack")
+- name: Netscape-FastTrack
+  rule:
+    - regexps:
+        header:
+            - 'server: netscape-fasttrack'

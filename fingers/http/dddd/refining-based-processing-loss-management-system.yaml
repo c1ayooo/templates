@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/copl/css/landing.css\"" || (body="src=\"/copl/images/dl.png\"" && body="href=\"/copl/css/landing.css\""))
+- name: Refining Based Processing Loss Management System
+  rule:
+    - regexps:
+        body:
+            - href="/copl/css/landing.css"

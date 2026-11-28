@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"cgi-bin/ippbx.cgi?module=showlogin\"" || body="src=\"cgi-bin/httpTohttps.cgi\"")
+- name: Polycom-IPPBX
+  rule:
+    - regexps:
+        body:
+            - src="cgi-bin/ippbx.cgi?module=showlogin"
+    - regexps:
+        body:
+            - src="cgi-bin/httptohttps.cgi"

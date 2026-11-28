@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"javascript:__doPostBack('lbAnonymous',')\"")
+- name: OPT-working operation management system
+  rule:
+    - regexps:
+        body:
+            - href="javascript:__dopostback('lbanonymous',')"

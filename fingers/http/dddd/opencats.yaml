@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="opencats") || (body="<!-- CATS_LOGIN -->")
+- name: OpenCATS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*opencats
+    - regexps:
+        body:
+            - <!-- cats_login -->

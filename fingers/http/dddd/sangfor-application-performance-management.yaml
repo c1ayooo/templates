@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sangfor APM" || body="help=\"版本信息:<br/>APM-")
+- name: SangFor - Application Performance Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sangfor APM
+    - regexps:
+        body:
+            - help="版本信息:<br/>apm-

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/companyImage/agents/SDK-LOGO.png\"")
+- name: Cloud House - Network Conference
+  rule:
+    - regexps:
+        body:
+            - src="/companyimage/agents/sdk-logo.png"

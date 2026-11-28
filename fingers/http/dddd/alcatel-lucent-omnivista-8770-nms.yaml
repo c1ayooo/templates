@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Alcatel-Lucent OmniVista 8770 NMS")
+- name: Alcatel_Lucent-OmniVista-8770-NMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Alcatel-Lucent OmniVista 8770 NMS

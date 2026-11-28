@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/aboutus/magicmail.gif)"
+- name: MagicMail
+  rule:
+    - regexps:
+        regexp:
+            - (/aboutus/magicmail.gif)

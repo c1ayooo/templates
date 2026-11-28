@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Payara Micro #badassfish - Error report")
+- name: Payara-Micro
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Payara Micro #badassfish - Error report'

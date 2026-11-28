@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Wave7 Optics, Inc. All rights reserved." || title="Trident7 System Login" || body="<TD valign=\"bottom\" colspan=2><FONT size=2 align=\"justify\">&copy; ")
+- name: TRIDENT7-Wave7-OLT
+  rule:
+    - regexps:
+        body:
+            - wave7 optics, inc. all rights reserved.
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Trident7 System Login
+    - regexps:
+        body:
+            - <td valign="bottom" colspan=2><font size=2 align="justify">&copy;

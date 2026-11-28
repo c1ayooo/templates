@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="东方祥云-登录" || body="<p>版权所有：贵州东方世纪科技股份有限公司")
+- name: Oriental Century - Dongfang Xiangyun
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*东方祥云-登录
+    - regexps:
+        body:
+            - <p>版权所有：贵州东方世纪科技股份有限公司

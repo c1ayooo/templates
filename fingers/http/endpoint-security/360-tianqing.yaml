@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/task/index/detail?id={item.id}|已过期或者未授权，购买请联系4008-136-360)"
+- name: 360-TianQing
+  rule:
+    - regexps:
+        regexp:
+            - (/task/index/detail?id={item.id}|已过期或者未授权，购买请联系4008-136-360)

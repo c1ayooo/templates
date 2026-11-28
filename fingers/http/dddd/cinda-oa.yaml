@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://www.xdoa.cn</a>" || body="北京创信达科技有限公司")
+- name: Cinda-OA
+  rule:
+    - regexps:
+        body:
+            - http://www.xdoa.cn</a>
+    - regexps:
+        regexp:
+            - 北京创信达科技有限公司

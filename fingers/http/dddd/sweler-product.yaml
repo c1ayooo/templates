@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"SweetRice" || body="Powered By <a href=\"http://www.basic-cms.org\">Basic CMS SweetRice</a>")
+- name: Sweler-product
+  rule:
+    - regexps:
+        body:
+            - content="sweetrice
+    - regexps:
+        body:
+            - powered by <a href="http://www.basic-cms.org">basic cms sweetrice</a>

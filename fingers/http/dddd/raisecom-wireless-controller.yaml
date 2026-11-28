@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var oemproductname = \"mvc_MSG2300\"")
+- name: RaiseCom-wireless controller
+  rule:
+    - regexps:
+        body:
+            - var oemproductname = "mvc_msg2300"

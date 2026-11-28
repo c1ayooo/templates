@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DVS/IPC" || body="<a href=\"../geocx.exe\">")
+- name: DIT communication - webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DVS/IPC
+    - regexps:
+        body:
+            - <a href="../geocx.exe">

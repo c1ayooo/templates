@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ArcGIS Manager" || body="action=\"/arcgismanager/main/login.jsf")
+- name: ArcGIS-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ArcGIS Manager
+    - regexps:
+        regexp:
+            - action="/arcgismanager/main/login\.jsf

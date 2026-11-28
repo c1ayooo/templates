@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Huawei AR2240")
+- name: HUAWEI-AR2240
+  rule:
+    - regexps:
+        header:
+            - huawei ar2240

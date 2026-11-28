@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RethinkDB Administration")
+- name: RethinkDB
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RethinkDB Administration

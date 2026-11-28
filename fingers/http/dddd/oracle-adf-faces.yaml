@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Oracle ADF" || body="<!-- Created by Oracle ADF Faces" || body="var _AdfWindowOpenError")
+- name: Oracle-ADF-Faces
+  rule:
+    - regexps:
+        body:
+            - content="oracle adf
+    - regexps:
+        body:
+            - <!-- created by oracle adf faces
+    - regexps:
+        body:
+            - var _adfwindowopenerror

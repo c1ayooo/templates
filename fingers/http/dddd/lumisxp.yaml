@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LumisXP") || (body="Lumis Experience Platform")
+- name: LumisXP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LumisXP
+    - regexps:
+        body:
+            - lumis experience platform

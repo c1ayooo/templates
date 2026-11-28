@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NetBox" || banner="Server: NetBox" || header="逆风工作室 Netbox" || banner="逆风工作室 Netbox" || header="realm=\"Netbox" || banner="realm=\"Netbox" || banner="Netbox login")
+- name: NetBox
+  rule:
+    - regexps:
+        header:
+            - 'server: netbox'
+    - regexps:
+        header:
+            - 逆风工作室 netbox
+    - regexps:
+        header:
+            - realm="netbox
+    - regexps:
+        header:
+            - netbox login

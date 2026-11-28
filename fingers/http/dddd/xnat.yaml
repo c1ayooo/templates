@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="XNAT")
+- name: XNAT
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*XNAT

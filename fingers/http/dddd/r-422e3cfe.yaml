@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="金山安全管理" && title="终端安全系统") || (body="数据库连接异常，您可" && title!="金山终端安全系统") || (title="在线安装-V8+终端安全系统Web控制台" || body="class=\"anounceText\">为了更好的保障企业内网的安全，公司决定从即日起全面部署金山企业安全终端防护优化系统" || body="href=\"mobiletools/android/net.ejinsha…
+- name: 猎鹰安全-金山终端安全系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*在线安装-V8\+终端安全系统Web控制台
+    - regexps:
+        regexp:
+            - class="anouncetext">为了更好的保障企业内网的安全，公司决定从即日起全面部署金山企业安全终端防护优化系统
+    - regexps:
+        body:
+            - href="mobiletools/android/net.ejinshan.avclient.apk

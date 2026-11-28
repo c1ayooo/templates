@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.simplemachines.org/about/copyright.php\" title=\"Free Forum Software\" target=\"_blank" || body="<img class=\"floatright\" id=\"smflogo\" src=" || body="document.getElementById(\"upshrink\").src = smf_images_url + ")
+- name: SIMPLE_MACHINES- Products
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.simplemachines.org/about/copyright.php" title="free forum software" target="_blank
+    - regexps:
+        body:
+            - <img class="floatright" id="smflogo" src=
+    - regexps:
+        body:
+            - document.getelementbyid("upshrink").src = smf_images_url +

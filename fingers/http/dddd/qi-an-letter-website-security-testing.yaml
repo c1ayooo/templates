@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="webscan.360.cn/status/pai/hash")
+- name: Qi'an letter - website security testing
+  rule:
+    - regexps:
+        body:
+            - webscan.360.cn/status/pai/hash

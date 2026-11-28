@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PiAware Info" || body="PiAware Status" || body="<%= t('This is a PiAware ADS-B feeder') %>.")
+- name: PiAware-Info
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PiAware Info
+    - regexps:
+        body:
+            - piaware status
+    - regexps:
+        body:
+            - <%= t('this is a piaware ads-b feeder') %>.

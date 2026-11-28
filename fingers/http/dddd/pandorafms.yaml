@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Pandora FMS" || body="title=\"Pandora RSS Feed")
+- name: PANDORAFMS-产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Pandora FMS
+    - regexps:
+        body:
+            - title="pandora rss feed

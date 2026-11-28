@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="生产经营管理共享信息系统")
+- name: Production and management sharing information system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*生产经营管理共享信息系统

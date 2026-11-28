@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="srun3000")
+- name: Deep Software-Srun3000-billing certification system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*srun3000

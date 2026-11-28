@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="OLIVETTI  Printing System" || banner="OLIVETTI Printing System")
+- name: OLIVETTI-Printing-System
+  rule:
+    - regexps:
+        header:
+            - olivetti  printing system
+    - regexps:
+        header:
+            - olivetti printing system

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Postian Web Server" || banner="Server: Postian Web Server")
+- name: DEEPSOFT-Postian-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: postian web server'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="ACS5.3" && body="cisco") || body="<meta HTTP-equiv=\"REFRESH\" content=\"0;url=/acsadmin\" />" || body="href=\"/acsadmin\">Launch ACS")
+- name: Cisco-ACS
+  rule:
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0;url=/acsadmin" />
+    - regexps:
+        body:
+            - href="/acsadmin">launch acs

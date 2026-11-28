@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TL-SC2000N")
+- name: TP-LINK-TL-SC2000N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TL-SC2000N

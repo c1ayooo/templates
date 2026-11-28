@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"Sony Network Camera SNC-f\"" || banner="Basic realm=\"Sony Network Camera SNC-f\"")
+- name: SONY-Network-Camera-SNC-f
+  rule:
+    - regexps:
+        header:
+            - basic realm="sony network camera snc-f"

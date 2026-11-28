@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N2024P")
+- name: DELL-N2024P
+  rule:
+    - regexps:
+        regexp:
+            - class="login_server_default">n2024p

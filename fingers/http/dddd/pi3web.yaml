@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: Pi3Web" || banner="server: Pi3Web")
+- name: Pi3Web
+  rule:
+    - regexps:
+        header:
+            - 'server: pi3web'

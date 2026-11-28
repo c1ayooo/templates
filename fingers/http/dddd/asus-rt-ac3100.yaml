@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ASUS RT-AC3100" || body="<div class=\"prod_madelName\">RT-AC3100" || body="var product_name='RT-AC3100'" || header="realm=\"RT-AC3100" || (body="var mmc = {" && body="Asus RT-AC3100"))
+- name: ASUS-RT-AC3100
+  rule:
+    - regexps:
+        header:
+            - asus rt-ac3100
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac3100
+    - regexps:
+        body:
+            - var product_name='rt-ac3100'
+    - regexps:
+        header:
+            - realm="rt-ac3100

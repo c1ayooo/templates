@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="INetSim Mail Service")
+- name: INetSim-Mail-Service
+  rule:
+    - regexps:
+        header:
+            - inetsim mail service

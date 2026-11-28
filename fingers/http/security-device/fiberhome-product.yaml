@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(fiberhome systems, inc.|scos_fx@fiberhome.com )"
+- name: FiberHome-Product
+  rule:
+    - regexps:
+        regexp:
+            - (fiberhome systems, inc.|scos_fx@fiberhome.com )

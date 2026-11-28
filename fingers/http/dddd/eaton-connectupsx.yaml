@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: UPS_Server/" || banner="Server: UPS_Server/" || body="UPS Firmware version" || banner="ConnectUPS Web/SNMP Card" || banner="Powerware ConnectUPS")
+- name: Eaton-ConnectUPSX
+  rule:
+    - regexps:
+        regexp:
+            - 'server: ups_server/'
+    - regexps:
+        body:
+            - ups firmware version
+    - regexps:
+        header:
+            - connectups web/snmp card
+    - regexps:
+        header:
+            - powerware connectups

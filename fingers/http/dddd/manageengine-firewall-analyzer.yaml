@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<title>ManageEngine Firewall Analyzer") || (body="<title>防火墙分析仪") || (body="images/firewall_login_logo.png")
+- name: ManageEngine-Firewall-Analyzer
+  rule:
+    - regexps:
+        body:
+            - <title>manageengine firewall analyzer
+    - regexps:
+        body:
+            - <title>防火墙分析仪
+    - regexps:
+        body:
+            - images/firewall_login_logo.png

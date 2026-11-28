@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: bkhttp" || banner="Server: bkhttp")
+- name: BitKeeper- Products
+  rule:
+    - regexps:
+        regexp:
+            - 'server: bkhttp'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<img id=\"company_logo\" src=\"images/waf.company.png)"
+- name: DAS-Security-DAS-WEB-Application-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (<img id="company_logo" src="images/waf.company.png)

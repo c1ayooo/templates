@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CJ2M-EIP21")
+- name: OMRON-CJ2M-EIP21
+  rule:
+    - regexps:
+        header:
+            - cj2m-eip21

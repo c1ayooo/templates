@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Belkin")
+- name: Linksys-Modem
+  rule:
+    - regexps:
+        body:
+            - content="belkin

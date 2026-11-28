@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src='/js/PCVR_IDCard.js'>")
+- name: Provident Fund Management Center
+  rule:
+    - regexps:
+        body:
+            - src='/js/pcvr_idcard.js'>

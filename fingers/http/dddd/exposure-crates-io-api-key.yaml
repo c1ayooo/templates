@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\bcio[a-zA-Z0-9]{32}\\b")
+- name: Exposure-Crates-io-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - \bcio[a-zA-Z0-9]{32}\b

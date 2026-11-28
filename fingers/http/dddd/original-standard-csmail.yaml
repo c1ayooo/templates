@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="CSmail" || body="<frame src=\"/mainframe_zh-cn.html\" />")
+- name: Original standard-CSmail
+  rule:
+    - regexps:
+        body:
+            - <frame src="/mainframe_zh-cn.html" />

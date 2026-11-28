@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login to LynxGuide" || header="access_num=" || banner="access_num=")
+- name: LynxGuide
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login to LynxGuide
+    - regexps:
+        header:
+            - access_num=

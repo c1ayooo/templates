@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco xSeries" || banner="Cisco xSeries")
+- name: Cisco-xSeries
+  rule:
+    - regexps:
+        header:
+            - cisco xseries

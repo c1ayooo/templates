@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Apache Drill")
+- name: Apache-Drill
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Apache Drill

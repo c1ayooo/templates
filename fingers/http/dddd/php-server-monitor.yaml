@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PHP Server Monitor" || body="target=\"_blank\">PHP Server Monitor" || body="Powered by <a href=\"http://www.phpservermonitor.org/")
+- name: PHP-Server-Monitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PHP Server Monitor
+    - regexps:
+        body:
+            - target="_blank">php server monitor
+    - regexps:
+        body:
+            - powered by <a href="http://www.phpservermonitor.org/

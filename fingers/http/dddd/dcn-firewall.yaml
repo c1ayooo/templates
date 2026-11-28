@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DCFOS Web Management")
+- name: DCN-firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DCFOS Web Management

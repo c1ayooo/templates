@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="codebase=\"hisome_activex.exe")
+- name: Hisome-video surveillance
+  rule:
+    - regexps:
+        body:
+            - codebase="hisome_activex.exe

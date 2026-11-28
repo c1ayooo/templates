@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco GCT")
+- name: Cisco-GCT
+  rule:
+    - regexps:
+        header:
+            - cisco gct

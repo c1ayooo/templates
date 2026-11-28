@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Peplink Balance Series" || header="realm=\"PePLink Balance Series")
+- name: Peplink-Balance-Series
+  rule:
+    - regexps:
+        header:
+            - peplink balance series
+    - regexps:
+        regexp:
+            - realm="peplink balance series

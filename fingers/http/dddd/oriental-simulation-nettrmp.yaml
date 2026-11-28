@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="NetTrmp登录界面")
+- name: Oriental Simulation -Nettrmp
+  rule:
+    - regexps:
+        body:
+            - nettrmp登录界面

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="H2O Flow") || (icon_hash="-17431537") || (header="X-H2o-Build-")
+- name: H2O-Flow
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*H2O Flow
+    - regexps:
+        header:
+            - x-h2o-build-

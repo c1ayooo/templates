@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Powered by vBulletin" || (body="content=\"vBulletin" && header!="X-Generator: Drupal" && header!="couchdb" && body!="Server: DVRDVS-Webs") || (header="bbsessionhash" && header="bblastvisit") || body="Powered by vBulletin&trade;" || body="<!-- Do not remove this copyright notice -->Powered by < a href=\"https://www.vbulletin.com\" id=\"vbulletinlink\">")
+- name: vBulletin
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by vBulletin
+    - regexps:
+        body:
+            - powered by vbulletin&trade;
+    - regexps:
+        body:
+            - <!-- do not remove this copyright notice -->powered by < a href="https://www.vbulletin.com" id="vbulletinlink">

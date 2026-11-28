@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"ctl00_TopControl1_lblSiteDescription\"")
+- name: Viewing - Video Conference
+  rule:
+    - regexps:
+        body:
+            - id="ctl00_topcontrol1_lblsitedescription"

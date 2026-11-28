@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to NetShelter" || header="Server: NetShelter" || banner="Server: NetShelter")
+- name: Fujitsu-NetShelter-VPN
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to NetShelter
+    - regexps:
+        header:
+            - 'server: netshelter'

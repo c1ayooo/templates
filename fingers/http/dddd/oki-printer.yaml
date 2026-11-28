@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="OKIDATA-HTTPD" || (banner="OKI OkiLAN " && banner="PrintServer") || title="OkiLAN qG")
+- name: Oki-printer
+  rule:
+    - regexps:
+        header:
+            - okidata-httpd
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OkiLAN qG

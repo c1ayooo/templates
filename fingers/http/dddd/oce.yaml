@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Print Exec Workgroup" || body="/servlet/owslhtml/owslicons/header_pewg.jpg")
+- name: Oce
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Print Exec Workgroup
+    - regexps:
+        body:
+            - /servlet/owslhtml/owslicons/header_pewg.jpg

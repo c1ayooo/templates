@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to Management System" || body="<a href=http://www.vmediax.com target=")
+- name: Super - Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Management System
+    - regexps:
+        body:
+            - <a href=http://www.vmediax.com target=

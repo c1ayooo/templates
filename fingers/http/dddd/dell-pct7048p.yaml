@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">PCT7048P")
+- name: DELL-PCT7048P
+  rule:
+    - regexps:
+        regexp:
+            - class="login_server_default">pct7048p

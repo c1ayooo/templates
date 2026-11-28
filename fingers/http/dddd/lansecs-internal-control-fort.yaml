@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LanSecS内控堡垒主机")
+- name: Lansecs internal control fort
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LanSecS内控堡垒主机

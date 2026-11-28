@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DELL Web/SNMP Management Card ")
+- name: Dell-Management-Card
+  rule:
+    - regexps:
+        header:
+            - dell web/snmp management card

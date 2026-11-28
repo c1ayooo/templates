@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="static/style/cpm_style.css")
+- name: N2WS-Company products
+  rule:
+    - regexps:
+        body:
+            - static/style/cpm_style.css

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by CATALOGcreator") || (body="content=\"CATALOGcreator")
+- name: CATALOGcreator
+  rule:
+    - regexps:
+        body:
+            - powered by catalogcreator
+    - regexps:
+        body:
+            - content="catalogcreator

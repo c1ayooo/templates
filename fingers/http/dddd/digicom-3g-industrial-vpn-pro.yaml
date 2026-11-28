@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3G Industrial VPN PRO")
+- name: Digicom-3G-Industrial-VPN-PRO
+  rule:
+    - regexps:
+        header:
+            - 3g industrial vpn pro

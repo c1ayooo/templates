@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Spinnaker" || banner="server: Spinnaker") || (body="<spinnaker ng-if=\"!authenticating\"></spinnaker>") || (header="x-spinnaker-priority")
+- name: Spinnaker-product
+  rule:
+    - regexps:
+        header:
+            - 'server: spinnaker'
+    - regexps:
+        body:
+            - <spinnaker ng-if="!authenticating"></spinnaker>
+    - regexps:
+        header:
+            - x-spinnaker-priority

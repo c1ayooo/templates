@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Oracle XML DB" || banner="Server: Oracle XML DB" || (header="realm=\"XDB" && header="Oracle") || (banner="realm=\"XDB" && banner="Oracle") || ((banner="Oracle XML DB/Oracle9i Enterprise Edition" || banner="Oracle XML DB/Oracle Database") && banner!="couchdb" && banner!="drupal"))
+- name: Oracle-XDB
+  rule:
+    - regexps:
+        header:
+            - 'server: oracle xml db'

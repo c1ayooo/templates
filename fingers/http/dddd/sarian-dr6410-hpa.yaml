@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner=" Sarian DR6410-HPA ")
+- name: Sarian-DR6410-HPA
+  rule:
+    - regexps:
+        header:
+            - sarian dr6410-hpa

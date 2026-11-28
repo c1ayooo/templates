@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- SLS JavaScripts -->" || body="<form action=\"auth\" method=\"post\" name=\"LoginForm\" onsubmit=\"return checkFormSubmit();\" >" || body="<input name=\"currentRequestedPage\" type=\"hidden\" value=" || header="slsstatus" || header="Set-Cookie: SLSLanguage=" || header="Set-Cookie: SCDID_S=" || banner="Set-Cookie: SLSLanguage=" || banner="Set-Cookie: SCDID_S=")
+- name: USP-Secure-Login-Service
+  rule:
+    - regexps:
+        body:
+            - <!-- sls javascripts -->
+    - regexps:
+        body:
+            - <form action="auth" method="post" name="loginform" onsubmit="return checkformsubmit();" >
+    - regexps:
+        body:
+            - <input name="currentrequestedpage" type="hidden" value=
+    - regexps:
+        header:
+            - slsstatus
+    - regexps:
+        header:
+            - 'set-cookie: slslanguage='
+    - regexps:
+        header:
+            - 'set-cookie: scdid_s='

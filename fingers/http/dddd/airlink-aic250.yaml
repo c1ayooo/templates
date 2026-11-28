@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelName>AIC250</modelName>" || header="realm=\"AIC250" || header=" realm=AIC250" || banner="realm=\"AIC250" || banner=" realm=AIC250")
+- name: AirLink-AIC250
+  rule:
+    - regexps:
+        body:
+            - <modelname>aic250</modelname>
+    - regexps:
+        header:
+            - realm="aic250
+    - regexps:
+        header:
+            - realm=aic250

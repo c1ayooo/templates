@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"北京开维创科技有限公司")
+- name: Kaixian - visual product
+  rule:
+    - regexps:
+        body:
+            - content="北京开维创科技有限公司

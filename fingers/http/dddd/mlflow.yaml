@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MLflow")
+- name: MLflow
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MLflow

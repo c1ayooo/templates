@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: SonicWALL" || header="Server: SonicWALL" || body="This request is blocked by the SonicWALL" || (body="Web Site Blocked" && body="document.getElementById(\"nsa_banner") || banner="SonicWALL TZ " || banner="SonicWALL PRO " || banner="SonicWALL NSA " || banner="SonicWALL SRA ")
+- name: SonicWALL-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - 'server: sonicwall'
+    - regexps:
+        body:
+            - this request is blocked by the sonicwall
+    - regexps:
+        regexp:
+            - sonicwall tz
+    - regexps:
+        regexp:
+            - sonicwall pro
+    - regexps:
+        regexp:
+            - sonicwall nsa
+    - regexps:
+        regexp:
+            - sonicwall sra

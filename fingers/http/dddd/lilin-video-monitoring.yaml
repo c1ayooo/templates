@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Merit LILIN Ent. Co., Ltd" || banner="realm=\"Merit LILIN Ent. Co., Ltd")
+- name: Lilin- Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - realm="merit lilin ent. co., ltd

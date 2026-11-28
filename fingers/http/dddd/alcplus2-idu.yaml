@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ALCplus2 IDU" || banner="ALCplus2e IDU")
+- name: ALCplus2-IDU
+  rule:
+    - regexps:
+        header:
+            - alcplus2 idu
+    - regexps:
+        header:
+            - alcplus2e idu

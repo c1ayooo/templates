@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Intellian Aptus Web")
+- name: Intellian-Aptus-Web
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Intellian Aptus Web

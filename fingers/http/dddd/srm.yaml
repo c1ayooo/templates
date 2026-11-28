@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="汉得SRM")
+- name: 汉得SRM
+  rule:
+    - regexps:
+        body:
+            - 汉得srm

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UcSTAR 管理控制台")
+- name: Opto-ECSTAR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UcSTAR 管理控制台

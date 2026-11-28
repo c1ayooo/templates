@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FIR302B")
+- name: PHICOMM-FIR302B
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FIR302B

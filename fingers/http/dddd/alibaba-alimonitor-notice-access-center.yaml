@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Alimonitor通知收发中心Muses")
+- name: Alibaba-Alimonitor Notice Access Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Alimonitor通知收发中心Muses

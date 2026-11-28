@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background-image:url(images/deviceBG.jpg)")
+- name: ZKWELL-Corrosion Supervision and Corrosion Protection Management System
+  rule:
+    - regexps:
+        body:
+            - background-image:url(images/devicebg.jpg)

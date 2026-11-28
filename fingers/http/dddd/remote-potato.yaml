@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: remote-potato" || header="Server: remote-potato")
+- name: remote-potato
+  rule:
+    - regexps:
+        header:
+            - 'server: remote-potato'

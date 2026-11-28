@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="langmanulset=yes" && body="/cgi-bin/webproc") || (((title="D-LINK SYSTEMS, INC." || title="D-LINK SYSTEMS, INC" || server="Linux, HTTP/1.1, DIR-" || body="<td><img src=\"images/img_wireless_bottom.gif\"" || header="realm=\"D-Link Wireless N Router") && header!="couchdb" && header!="drupal" && body!="Server: couchdb") || banner="realm=\"D-Link Wireless N Router")
+- name: DLink-Wireless-Router
+  rule:
+    - regexps:
+        header:
+            - realm="d-link wireless n router

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="鹰眼盒子监控中心" || body="content=\"鹰眼盒子监控中心")
+- name: Tencent-Eagle Box Monitoring Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*鹰眼盒子监控中心
+    - regexps:
+        body:
+            - content="鹰眼盒子监控中心

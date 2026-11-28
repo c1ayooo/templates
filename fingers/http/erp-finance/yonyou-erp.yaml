@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(login_main_bg|login_owner)"
+- name: Yonyou-ERP
+  rule:
+    - regexps:
+        regexp:
+            - (login_main_bg|login_owner)

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="clipboard.min.js" || body="clipboard.js")
+- name: clipboard.js
+  rule:
+    - regexps:
+        body:
+            - clipboard.min.js
+    - regexps:
+        body:
+            - clipboard.js

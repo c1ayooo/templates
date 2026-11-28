@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ER5200系统管理" || header="H3C ER5200" || banner="H3C ER5200")
+- name: H3C-ER5200
+  rule:
+    - regexps:
+        header:
+            - h3c er5200

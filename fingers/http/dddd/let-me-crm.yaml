@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Resources/imgs/defaultannex/loginpictures/" || title=="欢迎使用任我行CRM")
+- name: Let me-CRM
+  rule:
+    - regexps:
+        body:
+            - /resources/imgs/defaultannex/loginpictures/

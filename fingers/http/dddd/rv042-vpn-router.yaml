@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RV042 VPN Router" || header="realm=\"RV042" || header="realm=\"klo-rv042" || banner="realm=\"RV042" || banner="realm=\"klo-rv042")
+- name: RV042-VPN-Router
+  rule:
+    - regexps:
+        header:
+            - rv042 vpn router
+    - regexps:
+        header:
+            - realm="rv042
+    - regexps:
+        header:
+            - realm="klo-rv042

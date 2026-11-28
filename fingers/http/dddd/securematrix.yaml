@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: securematrix=" || banner="Set-Cookie: securematrix=" || title="SECUREMATRIX")
+- name: SecureMatrix
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: securematrix='
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SECUREMATRIX

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="qfx5100-48t-6q" || body="class=\"jweb-title uppercase\"> - qfx5100-48t-6q")
+- name: JUNIPer-QFX5100-48t-6q
+  rule:
+    - regexps:
+        header:
+            - qfx5100-48t-6q
+    - regexps:
+        body:
+            - class="jweb-title uppercase"> - qfx5100-48t-6q

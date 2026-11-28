@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MaticsoftSNS" || (body="maticsoft" && body="/Areas/SNS/"))
+- name: Soft Excellence - Sns Share Community
+  rule:
+    - regexps:
+        regexp:
+            - maticsoftsns

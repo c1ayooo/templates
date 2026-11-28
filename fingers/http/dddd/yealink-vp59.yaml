@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Yealink VP59")
+- name: Yealink-VP59
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Yealink VP59

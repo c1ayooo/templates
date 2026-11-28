@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="H3C-CVM")
+- name: H3C-CVM-虚拟化管理平台
+  rule:
+    - regexps:
+        header:
+            - 'server: h3c-cvm'

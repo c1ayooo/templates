@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ZXHN H108L" || banner="ZXHN H108L")
+- name: ZTE-ZXHN-H108L
+  rule:
+    - regexps:
+        regexp:
+            - realm="zxhn h108l
+    - regexps:
+        header:
+            - zxhn h108l

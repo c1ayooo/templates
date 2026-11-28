@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Android TV on Tcl 901")
+- name: TCL-901
+  rule:
+    - regexps:
+        header:
+            - android tv on tcl 901

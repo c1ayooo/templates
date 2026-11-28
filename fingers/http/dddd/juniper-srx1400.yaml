@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Juniper Networks, Inc. srx1400")
+- name: JUNIPer-srx1400
+  rule:
+    - regexps:
+        header:
+            - juniper networks, inc. srx1400

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TTiC WebServer Client")
+- name: TTIC-webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TTiC WebServer Client

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Alcatel OmniStack")
+- name: Alcatel_Lucent-OmniStack
+  rule:
+    - regexps:
+        header:
+            - alcatel omnistack

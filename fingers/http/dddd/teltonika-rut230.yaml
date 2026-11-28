@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Teltonika-RUT230")
+- name: TELTONIKA-RUT230
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Teltonika-RUT230

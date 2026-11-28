@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TP-LINK TD-VG3631" || banner="TP-LINK TD-VG3631" || banner="0.6.0 1.0 v0001.0 Build 130413 Rel.52459n" || banner="0.6.0 1.0 v0001.0 Build 140415 Rel.39003n" || banner="0.6.0 1.0 v0001.0 Build 140925 Rel.50379n")
+- name: TP-LINK-TD-VG3631
+  rule:
+    - regexps:
+        regexp:
+            - tp-link td-vg3631
+    - regexps:
+        header:
+            - 0.6.0 1.0 v0001.0 build 130413 rel.52459n
+    - regexps:
+        header:
+            - 0.6.0 1.0 v0001.0 build 140415 rel.39003n
+    - regexps:
+        header:
+            - 0.6.0 1.0 v0001.0 build 140925 rel.50379n

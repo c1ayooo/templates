@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="KINGOSOFT" || body="SetKingoEncypt.jsp" || body="/jkingo.js" || (body="KINGOSOFT" && body="青果"))
+- name: Qingguo Software-CMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KINGOSOFT
+    - regexps:
+        body:
+            - setkingoencypt.jsp
+    - regexps:
+        body:
+            - /jkingo.js

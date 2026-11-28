@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ME移动协调办公平台")
+- name: UltraPower-ME Mobile Coordination Office Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ME移动协调办公平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span id=\"invocation_sum\"></span> different functions called in <span id=\"runtime_sum")
+- name: Webgrind
+  rule:
+    - regexps:
+        body:
+            - <span id="invocation_sum"></span> different functions called in <span id="runtime_sum

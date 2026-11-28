@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"SsoFromGTP6.aspx?")
+- name: SsoFromT6
+  rule:
+    - regexps:
+        body:
+            - action="ssofromgtp6.aspx?

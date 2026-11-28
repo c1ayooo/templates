@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="APR-2408")
+- name: intelbras-APR-2408
+  rule:
+    - regexps:
+        header:
+            - apr-2408

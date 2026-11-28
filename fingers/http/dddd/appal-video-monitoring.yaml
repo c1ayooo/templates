@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: AipStar RTSP Server" || (title=="用户登录" && (body="window.location.href = \"login.html\"" || body="window.location.href = '/login.html")))
+- name: Appal - Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - 'server: aipstar rtsp server'

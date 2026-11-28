@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/static/build/animate_nprogress_timepiacker_tooltipster.min.css")
+- name: Qianxin - Analysis Platform
+  rule:
+    - regexps:
+        body:
+            - href="/static/build/animate_nprogress_timepiacker_tooltipster.min.css

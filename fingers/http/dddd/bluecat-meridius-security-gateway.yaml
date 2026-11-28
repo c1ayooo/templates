@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Meridius Security Gateway")
+- name: BLUECAT-Meridius-Security-Gateway
+  rule:
+    - regexps:
+        header:
+            - meridius security gateway

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="绿盟科技企业安全中心" || body="/login_logo_espc_zh_CN.png" || title="绿盟企业安全中心" || body="/login_logo_espc_zh_CN.png")
+- name: NSFOCUS-Enterprise Security Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*绿盟科技企业安全中心
+    - regexps:
+        body:
+            - /login_logo_espc_zh_cn.png
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*绿盟企业安全中心

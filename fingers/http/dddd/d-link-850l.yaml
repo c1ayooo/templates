@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="target=\"_blank\">DIR-850L" || body="modelname\">DIR-850L" || body=">產品頁面 : DIR-850L<a href=\"javascript:check_is_modified('http://support.dlink.com/')\">")
+- name: D-link-850L
+  rule:
+    - regexps:
+        body:
+            - target="_blank">dir-850l
+    - regexps:
+        body:
+            - modelname">dir-850l
+    - regexps:
+        body:
+            - '>產品頁面 : dir-850l<a href="javascript:check_is_modified(''http://support.dlink.com/'')">'

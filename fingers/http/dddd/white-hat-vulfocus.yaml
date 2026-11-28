@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="vulfocus")
+- name: White Hat - Vulfocus
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*vulfocus

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var server_url = '/__con__/__act__';" || body="tiny_token_")
+- name: TinyRise-TinyShop
+  rule:
+    - regexps:
+        body:
+            - var server_url = '/__con__/__act__';
+    - regexps:
+        body:
+            - tiny_token_

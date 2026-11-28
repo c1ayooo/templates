@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Pumpkin Networks L7 Switch")
+- name: Pumpkin-Networks-L7-Switch
+  rule:
+    - regexps:
+        header:
+            - pumpkin networks l7 switch

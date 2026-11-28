@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="thundermail" || title="ThunderMail ")
+- name: Thundermail
+  rule:
+    - regexps:
+        header:
+            - thundermail
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*ThunderMail '

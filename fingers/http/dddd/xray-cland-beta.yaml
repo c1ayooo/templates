@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Cland Beta") || (body="/cland/js") || (body="We're sorry but cland doesn't work properly without JavaScript enabled. Please enable it to continue.")
+- name: XRAY-Cland-Beta
+  rule:
+    - regexps:
+        body:
+            - /cland/js
+    - regexps:
+        body:
+            - we're sorry but cland doesn't work properly without javascript enabled. please enable it to continue.

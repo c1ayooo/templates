@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="LinkProof OnDemand Switch" || banner="LinkProof - Entry Level" || banner="LinkProof Application Switch" || banner="LinkProof Branch")
+- name: Radware-LinkProof-Switch
+  rule:
+    - regexps:
+        header:
+            - linkproof ondemand switch
+    - regexps:
+        header:
+            - linkproof - entry level
+    - regexps:
+        header:
+            - linkproof application switch
+    - regexps:
+        header:
+            - linkproof branch

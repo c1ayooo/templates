@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="辽宁瑞思科技有限公司&nbsp;&nbsp;&nbsp;&nbsp;版权所有")
+- name: Ruis Technology - Company Products
+  rule:
+    - regexps:
+        body:
+            - 辽宁瑞思科技有限公司&nbsp;&nbsp;&nbsp;&nbsp;版权所有

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Mac OS X Server" || body="page_footer_appversion\">Mac OS X Server" || header="realm=\"Mac OS X Server" || banner="realm=\"Mac OS X Server")
+- name: Mac-OSX-Server
+  rule:
+    - regexps:
+        body:
+            - page_footer_appversion">mac os x server
+    - regexps:
+        header:
+            - realm="mac os x server

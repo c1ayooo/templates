@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TurnKey NGINX PHP FastCGI Server")
+- name: Fastcgi-Default-Test-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TurnKey NGINX PHP FastCGI Server

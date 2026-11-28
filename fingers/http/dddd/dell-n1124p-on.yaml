@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N1124P-ON")
+- name: DELL-N1124P-ON
+  rule:
+    - regexps:
+        body:
+            - class="login_server_default">n1124p-on

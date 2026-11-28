@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Teampass") || (header="teampass_session")
+- name: TEAMPASS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Teampass
+    - regexps:
+        header:
+            - teampass_session

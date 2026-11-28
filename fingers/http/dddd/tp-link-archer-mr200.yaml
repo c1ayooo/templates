@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 0.0 v004a.0 Build 151105 Rel.42292n" || banner="0.9.1 0.0 v004a.0 Build 160412 Rel.38588n" || banner="0.9.1 1.1 v004a.0 Build 160905 Rel.60037n")
+- name: TP-LINK-Archer-MR200
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 0.0 v004a.0 build 151105 rel.42292n
+    - regexps:
+        header:
+            - 0.9.1 0.0 v004a.0 build 160412 rel.38588n
+    - regexps:
+        header:
+            - 0.9.1 1.1 v004a.0 build 160905 rel.60037n

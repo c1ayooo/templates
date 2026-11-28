@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Payara Server" || title="Payara Server" || title="Payara Server Administration Console" || banner="Server: Payara Server")
+- name: paYara-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: payara server'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Payara Server
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Payara Server Administration Console

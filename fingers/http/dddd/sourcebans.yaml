@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"footqversion\">Version(" || body="http://www.sourcebans.net\" target=\"_blank\"><img src=\"images/sb.png")
+- name: SourceBans
+  rule:
+    - regexps:
+        body:
+            - <div id="footqversion">version(
+    - regexps:
+        body:
+            - http://www.sourcebans.net" target="_blank"><img src="images/sb.png

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="id=mTokenPlugin width=0 height=0 style=\"position: absolute;LEFT: 0px; TOP: 0px\"" && body="type=application/x-xtx-axhost" && cert="360企业安全集团") || title="网神SecFox安全审计系统" || title="SecFox-LAS-BH" || title="SecFox" || (body="document.getElementById('pic').src" && body="class=\"secfox-login-browser-continue\"") || body="<p>欢迎您使用网神Secfox日志收集与…
+- name: Qianxin-Secfox
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网神SecFox安全审计系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SecFox-LAS-BH
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SecFox
+    - regexps:
+        regexp:
+            - <p>欢迎您使用网神secfox日志收集与分析系统

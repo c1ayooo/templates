@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NSP-NAS FTP service")
+- name: NSP-NAS-FTP
+  rule:
+    - regexps:
+        header:
+            - nsp-nas ftp service

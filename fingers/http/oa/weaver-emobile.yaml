@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"weaver e-mobile\"|e-mobile&nbsp;|action=\"/verifylogin.do|/images/login_logo@2x.png|window.apiprifix = \"/emp\";)"
+- name: Weaver-EMobile
+  rule:
+    - regexps:
+        regexp:
+            - (content="weaver e-mobile"|e-mobile&nbsp;|action="/verifylogin.do|/images/login_logo@2x.png|window.apiprifix = "/emp";)

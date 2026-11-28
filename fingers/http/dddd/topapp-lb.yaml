@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TopApp-LB 负载均衡系统" || title="TopApp-LB Load Balancer") || (banner="TopApp")
+- name: TopApp-LB-负载均衡系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TopApp-LB 负载均衡系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TopApp-LB Load Balancer
+    - regexps:
+        header:
+            - topapp

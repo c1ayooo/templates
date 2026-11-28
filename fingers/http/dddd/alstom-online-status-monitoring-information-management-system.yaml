@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"technology_communion.asp")
+- name: Alstom - Online Status Monitoring Information Management System
+  rule:
+    - regexps:
+        body:
+            - href="technology_communion.asp

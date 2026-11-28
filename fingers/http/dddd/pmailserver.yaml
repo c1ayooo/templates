@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ESMTP(IPv4) PMailServer" || banner="ESMTP PMailServer" || banner="ESMTP(IPv4) PMailServer2")
+- name: PMailServer
+  rule:
+    - regexps:
+        header:
+            - esmtp(ipv4) pmailserver
+    - regexps:
+        header:
+            - esmtp pmailserver
+    - regexps:
+        regexp:
+            - esmtp\(ipv4\) pmailserver2

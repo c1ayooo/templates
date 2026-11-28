@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="LiteLLM API" || body="Proxy Server to call 100+ LLMs" || body="LiteLLM Admin Panel")
+- name: litellm
+  rule:
+    - regexps:
+        body:
+            - litellm api
+    - regexps:
+        body:
+            - proxy server to call 100+ llms
+    - regexps:
+        body:
+            - litellm admin panel

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ipTIME N104R")
+- name: EFM-Networks-ipTIME-N104R
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ipTIME N104R

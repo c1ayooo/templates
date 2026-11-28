@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="silex C-6600GB")
+- name: silex-C-6600GB
+  rule:
+    - regexps:
+        header:
+            - silex c-6600gb

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="type=\"application/x-dptech_ssl_vpn-mimetype") || (body="/sslvpn/portals/pub/css/sslvpnLogin.css")
+- name: DPTECH-SSLVPN
+  rule:
+    - regexps:
+        regexp:
+            - type="application/x-dptech_ssl_vpn-mimetype
+    - regexps:
+        body:
+            - /sslvpn/portals/pub/css/sslvpnlogin.css

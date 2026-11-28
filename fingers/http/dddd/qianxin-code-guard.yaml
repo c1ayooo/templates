@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360代码卫士" || body="baseUrl : 'app',        //配置模块根路径到静态资源根目录。")
+- name: Qianxin - code guard
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360代码卫士
+    - regexps:
+        body:
+            - 'baseurl : ''app'',        //配置模块根路径到静态资源根目录。'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Publish By JCms2010")
+- name: CNVP-JCMS
+  rule:
+    - regexps:
+        regexp:
+            - publish by jcms2010

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="MicroStrategy") || (body="MicroStrategy</title>")
+- name: MicroStrategy-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: microstrategy'
+    - regexps:
+        body:
+            - microstrategy</title>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"../../doc/config/shxmjgptapp.png\"")
+- name: Shuhui Information-Integrated Information Management System
+  rule:
+    - regexps:
+        body:
+            - src="../../doc/config/shxmjgptapp.png"

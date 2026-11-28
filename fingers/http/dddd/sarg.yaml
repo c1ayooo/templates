@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Squid User's Access Report" || body="class=\"logo\"><a href=\"http://sarg.sourceforge.net\"")
+- name: SARG
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Squid User's Access Report
+    - regexps:
+        body:
+            - class="logo"><a href="http://sarg.sourceforge.net"

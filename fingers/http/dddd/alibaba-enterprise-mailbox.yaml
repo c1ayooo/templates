@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"/alimail/error/browserLog" || body="content=\"阿里企业邮箱" || header="alimail_browser_instance" || banner="alimail_browser_instance")
+- name: Alibaba-enterprise mailbox
+  rule:
+    - regexps:
+        body:
+            - action="/alimail/error/browserlog
+    - regexps:
+        body:
+            - content="阿里企业邮箱
+    - regexps:
+        header:
+            - alimail_browser_instance

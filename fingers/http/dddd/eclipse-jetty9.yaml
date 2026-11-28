@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: jetty9" || header="Server: jetty9" || ((body="<h1>Jetty9 worked</h1>" || body="<h1>Welcome to Jetty 9</h1>") && title="Jetty") || (body="jetty9" && title="Error 404"))
+- name: ECLIPSE-jetty9
+  rule:
+    - regexps:
+        regexp:
+            - 'server: jetty9'

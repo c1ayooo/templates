@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta name=\"generator\" content=\"Plone - ") || (body="<div xmlns:css=\"http://namespaces.plone.org/diazo/css\"") || (body="/++plone++static/plone-compiled.css") || (body="/++plone++static/tinymce-styles.css") || (body=">Powered by Plone &amp; Python</a>")
+- name: Plone-CMS
+  rule:
+    - regexps:
+        regexp:
+            - <meta name="generator" content="plone -
+    - regexps:
+        body:
+            - <div xmlns:css="http://namespaces.plone.org/diazo/css"
+    - regexps:
+        body:
+            - /++plone++static/plone-compiled.css
+    - regexps:
+        body:
+            - /++plone++static/tinymce-styles.css
+    - regexps:
+        body:
+            - '>powered by plone &amp; python</a>'

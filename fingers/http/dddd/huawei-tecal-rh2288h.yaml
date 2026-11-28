@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Tecal-RH2288H")
+- name: HUAWEI-Tecal-RH2288H
+  rule:
+    - regexps:
+        header:
+            - tecal-rh2288h

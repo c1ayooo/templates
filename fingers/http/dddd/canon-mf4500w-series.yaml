@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Canon MF4500w Series" || body="<td>MF4500w Series</td>")
+- name: Canon-MF4500w-Series
+  rule:
+    - regexps:
+        header:
+            - canon mf4500w series
+    - regexps:
+        body:
+            - <td>mf4500w series</td>

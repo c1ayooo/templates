@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Aurora T7-PIM-8802")
+- name: Duo Group-T7-PIM-8802
+  rule:
+    - regexps:
+        header:
+            - aurora t7-pim-8802

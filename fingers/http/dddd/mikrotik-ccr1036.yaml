@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RouterOS CCR1036")
+- name: MikroTik-CCR1036
+  rule:
+    - regexps:
+        header:
+            - routeros ccr1036

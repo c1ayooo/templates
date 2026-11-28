@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="ConfD" && banner="ssh") || banner="Server: ConfD" || header="Server: ConfD")
+- name: ConfD
+  rule:
+    - regexps:
+        header:
+            - 'server: confd'

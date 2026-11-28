@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="D-LINK SYSTEMS, INC. | WIRELESS CLIENT : Login" && header="Content-Length: 8441") || body="lang_obj.write('product_page')")
+- name: D-Link-DAP-1350
+  rule:
+    - regexps:
+        body:
+            - lang_obj.write('product_page')

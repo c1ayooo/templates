@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"RedirectTo\" value=\"/zym/rbkj.nsf\"")
+- name: Soft label technology - cost integrated management system
+  rule:
+    - regexps:
+        body:
+            - name="redirectto" value="/zym/rbkj.nsf"

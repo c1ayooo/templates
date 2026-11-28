@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: IPC Server" || banner="Server: IPC Server")
+- name: IPC-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: ipc server'

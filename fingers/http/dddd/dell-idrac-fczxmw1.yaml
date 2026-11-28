@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var tmphn = \"idrac-FCZXMW1\"")
+- name: DELL-idrac-FCZXMW1
+  rule:
+    - regexps:
+        body:
+            - var tmphn = "idrac-fczxmw1"

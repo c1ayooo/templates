@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://www.netartmedia.net/realestate")
+- name: NetArtMedia-Real-Estate-Portal
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.netartmedia.net/realestate

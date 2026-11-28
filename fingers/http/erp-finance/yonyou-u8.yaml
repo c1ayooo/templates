@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(getfirstu8accid|javascript/bw8.js|var servervendor = 'yonyouupcn')"
+- name: yonyou-U8
+  rule:
+    - regexps:
+        regexp:
+            - (getfirstu8accid|javascript/bw8.js|var servervendor = 'yonyouupcn')

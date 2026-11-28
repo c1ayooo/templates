@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"Remote Support by BOMGAR" || body="<a href=\"http://www.bomgar.com/products\" class=\"inverse")
+- name: BeyondTrust-Access Control System
+  rule:
+    - regexps:
+        body:
+            - alt="remote support by bomgar
+    - regexps:
+        body:
+            - <a href="http://www.bomgar.com/products" class="inverse

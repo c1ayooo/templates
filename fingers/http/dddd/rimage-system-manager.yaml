@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="style=\"color:#330066;font-size:18pt;font-weight:bold;\">Rimage System Manager</span>")
+- name: Rimage-System-Manager
+  rule:
+    - regexps:
+        body:
+            - style="color:#330066;font-size:18pt;font-weight:bold;">rimage system manager</span>

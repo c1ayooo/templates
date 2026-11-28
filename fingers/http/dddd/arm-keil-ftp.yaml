@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Keil FTP")
+- name: arm_KEIL-FTP
+  rule:
+    - regexps:
+        header:
+            - keil ftp

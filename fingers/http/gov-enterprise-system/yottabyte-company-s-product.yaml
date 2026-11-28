@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"btn btn-primary form-btn form-btn-login pull-right\")"
+- name: Yottabyte-Company's-product
+  rule:
+    - regexps:
+        regexp:
+            - (class="btn btn-primary form-btn form-btn-login pull-right")

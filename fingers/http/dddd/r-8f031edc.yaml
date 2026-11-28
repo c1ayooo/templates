@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="全国房屋建筑和市政设施调查系统")
+- name: 全国房屋建筑和市政设施调查系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*全国房屋建筑和市政设施调查系统

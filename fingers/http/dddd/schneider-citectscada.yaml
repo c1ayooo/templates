@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta HTTP-equiv=\"REFRESH\" content=\"0; url=/CitectSCADA\">" || body="content=\"start services, start group, the start group, automation, industrial, software engineering, SCADA, PLC, RTU, rockwell, rockwell automation, allen-bradley, allen bradley, allenbradley, citect, citectscada, kingfisher" || banner="CitectSCADA")
+- name: Schneider-CitectSCADA
+  rule:
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0; url=/citectscada">
+    - regexps:
+        body:
+            - content="start services, start group, the start group, automation, industrial, software engineering, scada, plc, rtu, rockwell, rockwell automation, allen-bradley, allen bradley, allenbradley, citect, citectscada, kingfisher
+    - regexps:
+        header:
+            - citectscada

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="DT8x")
+- name: DT8x-HTTP-Server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: dt8x'

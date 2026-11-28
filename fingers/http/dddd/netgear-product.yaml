@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR") || (body="var mmc = {" && body="Netgear")
+- name: NETGEAR-Product
+  rule:
+    - regexps:
+        header:
+            - netgear

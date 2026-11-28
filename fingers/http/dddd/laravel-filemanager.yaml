@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Laravel Filemanager")
+- name: Laravel-Filemanager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Laravel Filemanager

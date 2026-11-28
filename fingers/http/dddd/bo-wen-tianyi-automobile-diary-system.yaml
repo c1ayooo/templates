@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Public/base/js/plugins/crypto/RSA.js")
+- name: Bo Wen Tianyi-Automobile Diary System
+  rule:
+    - regexps:
+        body:
+            - /public/base/js/plugins/crypto/rsa.js

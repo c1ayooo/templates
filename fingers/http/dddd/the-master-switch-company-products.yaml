@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MasterSwitch" || banner="realm=\"MasterSwitch")
+- name: THE_MASTER_SWITCH - Company Products
+  rule:
+    - regexps:
+        header:
+            - realm="masterswitch

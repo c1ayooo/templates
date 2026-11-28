@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SKY Router" || banner="realm=\"SKY Router" || (banner="Server: sky_router" && banner!="couchdb" && banner!="drupal") || (header="Server: sky_router" && header!="couchdb" && header!="drupal"))
+- name: sky-Router
+  rule:
+    - regexps:
+        header:
+            - realm="sky router

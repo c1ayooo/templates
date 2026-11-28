@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KYOCERA Print System IB-110")
+- name: KYOCERA-IB-110
+  rule:
+    - regexps:
+        header:
+            - kyocera print system ib-110

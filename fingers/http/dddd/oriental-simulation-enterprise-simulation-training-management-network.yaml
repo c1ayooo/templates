@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementById(\"hlLoginInfo\").click()")
+- name: Oriental Simulation - Enterprise Simulation Training Management Network
+  rule:
+    - regexps:
+        body:
+            - document.getelementbyid("hllogininfo").click()

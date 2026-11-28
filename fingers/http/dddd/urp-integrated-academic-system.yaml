@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<input name=\"j_captcha_response\" type=\"hidden" || title="URP 综合教务系统" || (body="北京清元优软科技有限公司" && body="教务系统"))
+- name: URP-integrated academic system
+  rule:
+    - regexps:
+        body:
+            - <input name="j_captcha_response" type="hidden
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*URP 综合教务系统

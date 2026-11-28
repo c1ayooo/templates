@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"sure\">PRIMERGY RX2510 M2")
+- name: Fujitsu-PRIMERGY-RX2510-M2
+  rule:
+    - regexps:
+        body:
+            - class="sure">primergy rx2510 m2

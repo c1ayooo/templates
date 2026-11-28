@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="layer.js" || body="layer.open(")
+- name: layer.js
+  rule:
+    - regexps:
+        body:
+            - layer.js
+    - regexps:
+        body:
+            - layer.open(

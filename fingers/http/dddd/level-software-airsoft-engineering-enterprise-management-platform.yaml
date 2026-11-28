@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="pages/login_@del.jsp")
+- name: Level Software-Airsoft Engineering Enterprise Management Platform
+  rule:
+    - regexps:
+        body:
+            - pages/login_@del.jsp

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"SimpleShare (default user name is admin and password is simple" || header="realm=\"SimpleShare (default user name is admin and password is simple")
+- name: SimpleTech-SimpleShare-NAS
+  rule:
+    - regexps:
+        header:
+            - realm="simpleshare (default user name is admin and password is simple

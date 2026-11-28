@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=".: <b>Rainmail Intranet Login </b> :.</div>" || body="href=\"/resources/RainmailVPNInstaller.exe")
+- name: Rainmail
+  rule:
+    - regexps:
+        body:
+            - '.: <b>rainmail intranet login </b> :.</div>'
+    - regexps:
+        body:
+            - href="/resources/rainmailvpninstaller.exe

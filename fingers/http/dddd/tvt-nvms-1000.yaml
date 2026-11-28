@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NVMS-1000")
+- name: TVT-NVMS-1000
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NVMS-1000

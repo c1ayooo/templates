@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="百傲瑞达"  && body="src='/login/images/zksecurity.png'") || (body="id=\"password_hidden\"" && body="class=\"login-finger-btn disabled\"") || body="SERVER_CURRENT_YEAR + \" ZKTECO CO., LTD. All rights reserved")
+- name: ZKTECO-Puba Laida Security Management System Platform
+  rule:
+    - regexps:
+        regexp:
+            - server_current_year \+ " zkteco co\., ltd\. all rights reserved

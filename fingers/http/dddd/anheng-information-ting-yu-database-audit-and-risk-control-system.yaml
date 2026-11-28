@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="明御数据库审计")
+- name: Anheng Information - Ting Yu Database Audit and Risk Control System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*明御数据库审计

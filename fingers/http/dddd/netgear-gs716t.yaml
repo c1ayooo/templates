@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"gs716tImage spacer50Percent topAlign rightHAlign\"" || title="NetGear GS716T")
+- name: NETGEAR-GS716T
+  rule:
+    - regexps:
+        body:
+            - class="gs716timage spacer50percent topalign righthalign"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGear GS716T

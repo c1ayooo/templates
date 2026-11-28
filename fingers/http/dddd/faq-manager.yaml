@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<td><font size=\"-1\">&nbsp;</font><p><b><font size=\"-1\">FAQ ADMIN AREA</font></b></td>" || body="<a href=\"admin/\">Admin Area</a></td></tr></table></body></html>")
+- name: FAQ-Manager
+  rule:
+    - regexps:
+        body:
+            - <td><font size="-1">&nbsp;</font><p><b><font size="-1">faq admin area</font></b></td>
+    - regexps:
+        body:
+            - <a href="admin/">admin area</a></td></tr></table></body></html>

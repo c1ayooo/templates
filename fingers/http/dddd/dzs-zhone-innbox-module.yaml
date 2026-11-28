@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Innbox ")
+- name: DZS-ZHONE-INNBOX-module
+  rule:
+    - regexps:
+        header:
+            - innbox

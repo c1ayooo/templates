@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="Hikvision" && cert="louyu" && cert="ivms8700" || (((body="g_szCacheTime" && body="iVMS") || title="iVMS-" || body="tab-border code-iivms\">" || body=" window.document.location = '/license!getExpireDateOfDays.action';" || body="var uuid = \"2b73083e-9b29-4005-a123-1d4ec47a36d5\"; // 用于检测VMS是否超时, chenliangyf1" || (body="class=\"enname\">iVMS-4200" && body="laRemPassword") || (…
+- name: Hikvision-iVMS
+  rule:
+    - regexps:
+        body:
+            - /views/home/file/installpackage.rar

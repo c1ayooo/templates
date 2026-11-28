@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Comcast Business Gateway" || title="Comcast Business Gateway")
+- name: Xfinity-Comcast-Business-Gateway
+  rule:
+    - regexps:
+        body:
+            - comcast business gateway
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Comcast Business Gateway

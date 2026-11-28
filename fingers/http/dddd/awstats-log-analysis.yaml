@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="generator\" content=\"AWStats" || body="<frame name=\"mainleft\" src=\"awstats.pl?config=" || body="<a href=\"http://www.awstats.org\" target=\"awstatshome\">Created by awstats ")
+- name: AWSTATS-Log Analysis
+  rule:
+    - regexps:
+        regexp:
+            - generator" content="awstats
+    - regexps:
+        regexp:
+            - <frame name="mainleft" src="awstats\.pl\?config=
+    - regexps:
+        regexp:
+            - <a href="http://www\.awstats\.org" target="awstatshome">created by awstats

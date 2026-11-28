@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DCS-2103" || banner="DCS-2103")
+- name: D_Link-DCS-2103
+  rule:
+    - regexps:
+        regexp:
+            - realm="dcs-2103
+    - regexps:
+        header:
+            - dcs-2103

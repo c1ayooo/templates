@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Etag: flask" || header="X-Powered-By: Flask" || banner="Etag: flask" || banner="X-Powered-By: Flask")
+- name: flask
+  rule:
+    - regexps:
+        header:
+            - 'etag: flask'
+    - regexps:
+        header:
+            - 'x-powered-by: flask'

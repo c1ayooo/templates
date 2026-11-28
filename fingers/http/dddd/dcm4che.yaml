@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="dcm4che")
+- name: dcm4che
+  rule:
+    - regexps:
+        header:
+            - dcm4che

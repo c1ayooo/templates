@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi-bin/login_cgi?action=checklogin")
+- name: GL_iNet-Router
+  rule:
+    - regexps:
+        body:
+            - /cgi-bin/login_cgi?action=checklogin

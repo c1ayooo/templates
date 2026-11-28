@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="安全网关" && body="lib/templates/surfilter/images/logo_big.png") || body="/lib/templates/surfilter/css/" || title="SURFNX" || banner="SURF-NGSA login")
+- name: Yisheng-SurfNx security gateway
+  rule:
+    - regexps:
+        body:
+            - /lib/templates/surfilter/css/
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SURFNX
+    - regexps:
+        header:
+            - surf-ngsa login

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Actiontec" || title="actiontec")
+- name: Actiontec-公司产品
+  rule:
+    - regexps:
+        header:
+            - actiontec
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*actiontec

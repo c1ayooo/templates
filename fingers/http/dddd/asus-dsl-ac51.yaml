@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DSL-AC51" || body="<div class=\"prod_madelName\">DSL-AC51" || banner="DSL-AC51")
+- name: ASUS-DSL-AC51
+  rule:
+    - regexps:
+        header:
+            - dsl-ac51
+    - regexps:
+        body:
+            - <div class="prod_madelname">dsl-ac51

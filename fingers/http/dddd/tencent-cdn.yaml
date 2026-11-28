@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NWSs"|| header="server: Tencent-CDN" || banner="Server: NWSs" || banner="server: Tencent-CDN")
+- name: Tencent-CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: nwss'
+    - regexps:
+        header:
+            - 'server: tencent-cdn'

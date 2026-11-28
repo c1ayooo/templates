@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Moxa Async Server ")
+- name: Moxa-Async-Server
+  rule:
+    - regexps:
+        header:
+            - moxa async server

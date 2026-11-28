@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(rubygems_[a-f0-9]{48})")
+- name: Exposure-RubyGems-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - (rubygems_[a-f0-9]{48})

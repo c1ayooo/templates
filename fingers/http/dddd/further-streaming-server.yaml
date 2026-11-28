@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Further Streaming Server")
+- name: Further-Streaming-Server
+  rule:
+    - regexps:
+        header:
+            - further streaming server

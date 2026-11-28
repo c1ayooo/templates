@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CX-U1010 RAN Gateway")
+- name: Memotec-CX-U1010
+  rule:
+    - regexps:
+        header:
+            - cx-u1010 ran gateway

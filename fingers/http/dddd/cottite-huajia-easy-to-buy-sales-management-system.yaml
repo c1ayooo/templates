@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=/css/OrderComplaint")
+- name: Cottite - Huajia Easy to buy Sales Management System
+  rule:
+    - regexps:
+        body:
+            - href=/css/ordercomplaint

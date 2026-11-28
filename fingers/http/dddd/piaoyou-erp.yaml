@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="css/sexybuttons.css" && body="Ajax/confirm.ashx") || title="票友ERP"))
+- name: PiaoYou-ERP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*票友ERP

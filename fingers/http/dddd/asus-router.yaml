@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="ASUSWRT" || header="ASUS APP" || header="Asus RT-" || header="ASUS WL-") && body!="Server: couchdb") || banner="ASUS-DSL-")
+- name: ASUS-router
+  rule:
+    - regexps:
+        header:
+            - asus-dsl-

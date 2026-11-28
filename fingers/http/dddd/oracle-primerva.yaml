@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Primavera Systems, Inc" || body="class=\"IntroAreaBuildId" || body="com.primavera.detectplugin.DetectPluginApplet.class")
+- name: Oracle-Primerva
+  rule:
+    - regexps:
+        body:
+            - primavera systems, inc
+    - regexps:
+        body:
+            - class="introareabuildid
+    - regexps:
+        body:
+            - com.primavera.detectplugin.detectpluginapplet.class

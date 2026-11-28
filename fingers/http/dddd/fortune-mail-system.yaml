@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/jdwm/cgi/login.cgi?login" || banner="jdmail SMTP")
+- name: Fortune Mail - System
+  rule:
+    - regexps:
+        body:
+            - /jdwm/cgi/login.cgi?login
+    - regexps:
+        header:
+            - jdmail smtp

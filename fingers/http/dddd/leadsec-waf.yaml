@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<div id=\"divLogin\"" && title=="网御WAF") || title="网御Web应用安全防护系统")
+- name: Leadsec-WAF
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网御Web应用安全防护系统

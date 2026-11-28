@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="PinPoint" || body="content=\"https://pinpoint.app")
+- name: Pinpoint
+  rule:
+    - regexps:
+        body:
+            - content="https://pinpoint.app

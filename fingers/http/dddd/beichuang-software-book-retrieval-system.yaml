@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="opac_two")
+- name: Beichuang Software - Book Retrieval System
+  rule:
+    - regexps:
+        body:
+            - opac_two

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZyXEL ZyAIR G-4100v2")
+- name: ZyXEL-ZyAIR-G-4100v2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL ZyAIR G-4100v2

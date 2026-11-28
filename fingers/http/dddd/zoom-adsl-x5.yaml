@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="/hag/pages/home.htm" || header="/hag/pages/home.htm")
+- name: zoom-ADSL-X5
+  rule:
+    - regexps:
+        header:
+            - /hag/pages/home.htm

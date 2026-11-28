@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="CS141")
+- name: UPS-Adapter-CS141-SNMP-Module
+  rule:
+    - regexps:
+        body:
+            - cs141

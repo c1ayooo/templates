@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(js/scripts/common/easyui/jquery.easyui.min.js)"
+- name: PCITC-File-Management-System
+  rule:
+    - regexps:
+        regexp:
+            - (js/scripts/common/easyui/jquery.easyui.min.js)

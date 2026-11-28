@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VENDOR: AudioCodes; ")
+- name: Audiocodes companies
+  rule:
+    - regexps:
+        header:
+            - 'vendor: audiocodes;'

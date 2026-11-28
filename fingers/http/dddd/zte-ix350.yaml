@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to ZTE IX350</span>")
+- name: ZTE-IX350
+  rule:
+    - regexps:
+        body:
+            - welcome to zte ix350</span>

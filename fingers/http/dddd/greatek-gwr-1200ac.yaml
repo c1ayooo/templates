@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Greatek GWR-1200AC\"" || banner="realm=\"Greatek GWR-1200AC\"" || (title="GWR-1200AC" && body="cols=\"180,844\""))
+- name: Greatek-GWR-1200AC
+  rule:
+    - regexps:
+        header:
+            - realm="greatek gwr-1200ac"

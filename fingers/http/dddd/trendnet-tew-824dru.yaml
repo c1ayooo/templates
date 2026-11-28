@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var model = \"TEW-824DRU\"" || body="Capture(status_router.sys_model)</script></div>Trendnet TEW824DRU")
+- name: TRENDnet-TEW-824DRU
+  rule:
+    - regexps:
+        body:
+            - var model = "tew-824dru"
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div>trendnet tew824dru

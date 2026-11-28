@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="method=\"post\" action=\"/Home/login/login1\"")
+- name: Communist work system
+  rule:
+    - regexps:
+        body:
+            - method="post" action="/home/login/login1"

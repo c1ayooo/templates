@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.6.0 1.12 v0021.0 Build 150507 Rel.40130n" || banner="0.6.0 1.10 v0021.0 Build 141215 Rel.41342n" || banner="0.6.0 1.12 v0021.0 Build 150507 Rel.40130n" || banner="0.6.0 1.13 v0021.0 Build 160125 Rel.52064n" || banner="0.6.0 1.8 v0021.0 Build 140925 Rel.32089n")
+- name: TP-LINK-TD-W9980
+  rule:
+    - regexps:
+        header:
+            - 0.6.0 1.12 v0021.0 build 150507 rel.40130n
+    - regexps:
+        header:
+            - 0.6.0 1.10 v0021.0 build 141215 rel.41342n
+    - regexps:
+        header:
+            - 0.6.0 1.13 v0021.0 build 160125 rel.52064n
+    - regexps:
+        header:
+            - 0.6.0 1.8 v0021.0 build 140925 rel.32089n

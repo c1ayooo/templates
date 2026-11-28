@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var pimscontextPath" || title=="发票管理系统")
+- name: Invoice management system
+  rule:
+    - regexps:
+        body:
+            - var pimscontextpath

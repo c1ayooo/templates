@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="欢迎使用三维人像综合数据门!" || body="<body onload=\"checkExplorer('/page/login_new')\">")
+- name: 3D people integrated data doors
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*欢迎使用三维人像综合数据门!
+    - regexps:
+        body:
+            - <body onload="checkexplorer('/page/login_new')">

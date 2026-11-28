@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/js/lib/panos-panos-runtime.js") || (body="window.Pan.st.st.st0") || (body="window.Pan = window.Pan ") || (body="js/lib/pan-extjs3.js")
+- name: Palo-Alto-Network
+  rule:
+    - regexps:
+        body:
+            - /js/lib/panos-panos-runtime.js
+    - regexps:
+        body:
+            - window.pan.st.st.st0
+    - regexps:
+        body:
+            - window.pan = window.pan
+    - regexps:
+        body:
+            - js/lib/pan-extjs3.js

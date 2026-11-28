@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PROLIANT-ML35")
+- name: HP-PROLIANT-ML35
+  rule:
+    - regexps:
+        header:
+            - proliant-ml35

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Easypress-Platform" || banner="Easypress-Platform")
+- name: easyPress
+  rule:
+    - regexps:
+        header:
+            - easypress-platform

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ERS-1624")
+- name: Avaya-ERS-1624
+  rule:
+    - regexps:
+        header:
+            - ers-1624

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="imageRUNNER2525i")
+- name: Canon-imageRUNNER2525i
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*imageRUNNER2525i

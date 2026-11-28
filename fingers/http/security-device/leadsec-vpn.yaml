@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/js/leadsec.js|src=\"/vpn/user/common/)"
+- name: Leadsec-VPN
+  rule:
+    - regexps:
+        regexp:
+            - (/js/leadsec.js|src="/vpn/user/common/)

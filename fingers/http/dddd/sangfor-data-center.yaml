@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="acloglogin.php" || title="SANGFOR 数据中心" || header="Location: ./src/acloglogin.php" || banner="Location: ./src/acloglogin.php")
+- name: Sangfor-Data Center
+  rule:
+    - regexps:
+        body:
+            - acloglogin.php
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SANGFOR 数据中心
+    - regexps:
+        header:
+            - 'location: ./src/acloglogin.php'

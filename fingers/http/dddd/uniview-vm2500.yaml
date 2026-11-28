@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="软件版本：  VM2500")
+- name: uniview-VM2500
+  rule:
+    - regexps:
+        body:
+            - 软件版本：  vm2500

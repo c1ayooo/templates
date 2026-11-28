@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FatPipe MPVPN")
+- name: FatPipe-MPVPN
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FatPipe MPVPN

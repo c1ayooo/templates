@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.1.0 0.9.1 v006f.0 Build 161202 Rel.49901n" || body="var modelname=\"TD-W9977\"")
+- name: TP_LINK-TD-W9977
+  rule:
+    - regexps:
+        header:
+            - 0.1.0 0.9.1 v006f.0 build 161202 rel.49901n
+    - regexps:
+        body:
+            - var modelname="td-w9977"

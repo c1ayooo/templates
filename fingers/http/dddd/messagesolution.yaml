@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MessageSolution Enterprise")
+- name: MessageSolution
+  rule:
+    - regexps:
+        regexp:
+            - messagesolution enterprise

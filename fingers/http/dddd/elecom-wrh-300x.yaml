@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WRH-300x" || banner="realm=\"WRH-300x")
+- name: ELECOM-WRH-300x
+  rule:
+    - regexps:
+        header:
+            - realm="wrh-300x

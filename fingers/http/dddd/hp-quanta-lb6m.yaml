@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Quanta LB6M")
+- name: HP-Quanta-LB6M
+  rule:
+    - regexps:
+        header:
+            - quanta lb6m

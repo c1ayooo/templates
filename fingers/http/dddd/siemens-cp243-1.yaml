@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="CP243-1 IT" || banner="CP243-1 IT")
+- name: Siemens-CP243-1
+  rule:
+    - regexps:
+        header:
+            - cp243-1 it

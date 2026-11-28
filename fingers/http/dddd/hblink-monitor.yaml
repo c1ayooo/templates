@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HBLink monitor")
+- name: HBLink-monitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HBLink monitor

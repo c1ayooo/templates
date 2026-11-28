@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="script/logo_display_set.js" && body="check code") || (body="top.location='login.php';" && body!="<head " && body!="﻿<script>top.location = \"/login.php\";</script>" && body!="text/javascript") || body="iGENUS WEBMAIL SYSTEM" || body="href=\"http://www.igenus.org/\" target=\"_blank\">" || title="iGENUS webmail")
+- name: iGENUS-webmail
+  rule:
+    - regexps:
+        regexp:
+            - igenus webmail system
+    - regexps:
+        body:
+            - href="http://www.igenus.org/" target="_blank">
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iGENUS webmail

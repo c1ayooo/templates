@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: AER2200-600M" || body="cplogin.model = \"AER2200-FIPS-600M\";")
+- name: cradlepoint-AER2200-600M
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: AER2200-600M'
+    - regexps:
+        body:
+            - cplogin.model = "aer2200-fips-600m";

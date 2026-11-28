@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var portalbrowser = window.open('popup.php?page_type='+page_type+'&lang=")
+- name: siteGENIUS
+  rule:
+    - regexps:
+        body:
+            - var portalbrowser = window.open('popup.php?page_type='+page_type+'&lang=

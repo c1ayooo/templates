@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="align=\"center\" class=\"login_pdm\">" || body="background: no-repeat url(../images/login/pdmdenglu1_28.png);")
+- name: North Tower Software-PDM Data Acquisition
+  rule:
+    - regexps:
+        body:
+            - align="center" class="login_pdm">
+    - regexps:
+        body:
+            - 'background: no-repeat url(../images/login/pdmdenglu1_28.png);'

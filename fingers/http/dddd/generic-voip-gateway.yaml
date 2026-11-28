@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="VoIP Gateway Configuration Web Server" || header="Digest realm=\" VOIP GATEWAY" || banner="VoIP Gateway Configuration Web Server" || banner="Digest realm=\" VOIP GATEWAY")
+- name: Generic-VoIP-Gateway
+  rule:
+    - regexps:
+        header:
+            - voip gateway configuration web server
+    - regexps:
+        header:
+            - digest realm=" voip gateway

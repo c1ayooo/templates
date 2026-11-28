@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MathJax.Hub.Config(config);" && body="Licensed under the Apache License") || (icon_hash="960250052") || (title="Zeppelin")
+- name: APACHE-Zeppelin
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Zeppelin

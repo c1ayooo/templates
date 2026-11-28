@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="P-2612HNU-F1F")
+- name: ZyXEL-P-2612HNU-F1F
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*P-2612HNU-F1F

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="images/adssp_favicon.ico" && ((body="SMALL_STATUS_BOX" && body="src=\"adsf/js/") || body="ManageEngine")) || title="ManageEngine - ADSelfService Plus" || cert="ManageEngine Zoho Corporation, ou=ADSelfService Plus")
+- name: ManageEngine-ADSelfService
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine - ADSelfService Plus

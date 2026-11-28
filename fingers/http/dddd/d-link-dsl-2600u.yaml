@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="DSL-2600U" || banner="DSL-2600U" || title="DSL-2600U")
+- name: D_Link-DSL-2600U
+  rule:
+    - regexps:
+        header:
+            - dsl-2600u
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DSL-2600U

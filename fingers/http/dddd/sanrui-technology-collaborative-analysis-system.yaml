@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="圈闭井位论证协同分析系统")
+- name: Sanrui Technology - Collaborative Analysis System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*圈闭井位论证协同分析系统

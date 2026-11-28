@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="榕基风险管理系统" || header="Server: RJ-RMS" || banner="Server: RJ-RMS")
+- name: Software - Risk Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*榕基风险管理系统
+    - regexps:
+        header:
+            - 'server: rj-rms'

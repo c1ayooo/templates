@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/oa/common/tools/tools_jishuanqi.htm")
+- name: 服务社-企语iFair
+  rule:
+    - regexps:
+        body:
+            - /oa/common/tools/tools_jishuanqi.htm

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Zarafa CalDav Gateway" || banner="realm=\"Zarafa CalDav Gateway")
+- name: Zarafa-CalDav-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="zarafa caldav gateway

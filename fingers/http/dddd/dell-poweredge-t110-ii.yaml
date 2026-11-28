@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="POWEREDGE-T110-II" || header="POWEREDGE-T110-II" || cert="POWEREDGE-T110-II" || banner="PowerEdge-T110" || cert="PowerEdge-T110")
+- name: DELL-POWEREDGE-T110-II
+  rule:
+    - regexps:
+        regexp:
+            - poweredge-t110-ii
+    - regexps:
+        header:
+            - poweredge-t110

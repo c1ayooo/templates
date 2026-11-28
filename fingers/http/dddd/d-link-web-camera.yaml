@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Administrator or User\"" || banner="realm=\"Administrator or User\"")
+- name: D_Link-web-camera
+  rule:
+    - regexps:
+        header:
+            - realm="administrator or user"

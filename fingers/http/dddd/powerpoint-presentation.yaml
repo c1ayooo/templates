@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="PowerPoint Presentation" || body="content=\"Microsoft PowerPoint ")
+- name: PowerPoint-Presentation
+  rule:
+    - regexps:
+        body:
+            - content="microsoft powerpoint

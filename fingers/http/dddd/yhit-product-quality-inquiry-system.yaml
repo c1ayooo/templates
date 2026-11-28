@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"仪化产品质量查询系统\"")
+- name: YHIT- Product Quality Inquiry System
+  rule:
+    - regexps:
+        body:
+            - content="仪化产品质量查询系统"

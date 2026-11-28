@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Ar-Poweredby: Arvan Cloud" || header="Server: ArvanCloud" || banner="Ar-Poweredby: Arvan Cloud" || banner="Server: ArvanCloud")
+- name: ArvanCloud
+  rule:
+    - regexps:
+        header:
+            - 'ar-poweredby: arvan cloud'
+    - regexps:
+        header:
+            - 'server: arvancloud'

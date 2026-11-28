@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="OMAudit V3版")
+- name: OMAudit
+  rule:
+    - regexps:
+        body:
+            - omaudit v3版

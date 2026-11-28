@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="DIR-600" && banner="DIR-600 Ver " && banner!="couchdb" && banner!="x-powered-by: ThinkPHP") || banner="realm=\"DIR 600" || (server="DIR-600 Ver" && header!="X-Powered-By: ThinkPHP") || (title="D-LINK SYSTEMS, INC. | WIRELESS ROUTER | HOME" && body="DIR-600") || (body="<div class=\"modelname\">DIR-600" && body="TEMP_CheckNetworkAddr") || (body="var mmc = {" && body="Dlink-DIR600"))
+- name: D-Link-DIR_600
+  rule:
+    - regexps:
+        header:
+            - realm="dir 600

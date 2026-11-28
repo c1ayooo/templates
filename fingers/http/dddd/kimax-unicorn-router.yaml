@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HUI-AI SERVER" || banner="Server: HUI-AI SERVER")
+- name: KIMAX-Unicorn-Router
+  rule:
+    - regexps:
+        header:
+            - 'server: hui-ai server'

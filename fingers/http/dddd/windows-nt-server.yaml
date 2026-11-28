@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Windows NT Server" || banner="for Windows NT/2000/XP")
+- name: Windows-NT-Server
+  rule:
+    - regexps:
+        header:
+            - windows nt server
+    - regexps:
+        header:
+            - for windows nt/2000/xp

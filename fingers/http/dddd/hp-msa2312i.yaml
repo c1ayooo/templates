@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP StorageWorks MSA2312i")
+- name: HP-MSA2312i
+  rule:
+    - regexps:
+        header:
+            - hp storageworks msa2312i

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Posterous"  || body="class=\"posterous_site_data" || header="_sharebymail_session_id=")
+- name: Posterous
+  rule:
+    - regexps:
+        body:
+            - content="posterous
+    - regexps:
+        body:
+            - class="posterous_site_data
+    - regexps:
+        header:
+            - _sharebymail_session_id=

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ER3260系统管理" || header="H3C ER3260" || banner="H3C ER3260")
+- name: H3C-ER3260
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ER3260系统管理
+    - regexps:
+        header:
+            - h3c er3260

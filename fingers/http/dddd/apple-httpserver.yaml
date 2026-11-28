@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="X-Apple-Jingle-Correlation-Key") || (body="AppleHttpServer") || (body="X-Apple-Request-UUID")
+- name: Apple-HttpServer
+  rule:
+    - regexps:
+        body:
+            - x-apple-jingle-correlation-key
+    - regexps:
+        body:
+            - applehttpserver
+    - regexps:
+        body:
+            - x-apple-request-uuid

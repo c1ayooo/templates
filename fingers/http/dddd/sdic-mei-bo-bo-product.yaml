@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="手机数据采集系统 - 美亚柏科" || body="Meiya Pico. All Rights Reserved")
+- name: SDIC-Mei Bo Bo-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*手机数据采集系统 - 美亚柏科
+    - regexps:
+        body:
+            - meiya pico. all rights reserved

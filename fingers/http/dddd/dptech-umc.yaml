@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((((header="JSESSIONID" && header="UMC") || header="Server: Dptech UMC Server" || body="onsubmit=\"return sys_submit(this)") && body!="couchdb") || banner="Server: Dptech UMC Server")
+- name: Dptech-UMC
+  rule:
+    - regexps:
+        header:
+            - 'server: dptech umc server'

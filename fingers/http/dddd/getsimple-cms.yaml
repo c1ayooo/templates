@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"GetSimple" || body="Powered by GetSimple") || (body="GetSimple CMS is a flatfile CMS")
+- name: GETSIMPLE-CMS
+  rule:
+    - regexps:
+        regexp:
+            - content="getsimple
+    - regexps:
+        body:
+            - powered by getsimple
+    - regexps:
+        body:
+            - getsimple cms is a flatfile cms

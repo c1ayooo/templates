@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title=\"Download Android\" href=\"http://www.dvripc.net/Common/Download/" || body="<p><a href=\"NVOCX_setup.exe\">Click here to download and install the ActiveX packet mannually.</a></p>")
+- name: dvripc
+  rule:
+    - regexps:
+        body:
+            - title="download android" href="http://www.dvripc.net/common/download/
+    - regexps:
+        body:
+            - <p><a href="nvocx_setup.exe">click here to download and install the activex packet mannually.</a></p>

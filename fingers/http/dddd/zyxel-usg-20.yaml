@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZyWALL USG 20" || title=="ZyWALL USG 20")
+- name: ZyXEL-USG-20
+  rule:
+    - regexps:
+        header:
+            - zywall usg 20

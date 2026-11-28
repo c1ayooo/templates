@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="EdgePrism" || header="EdgePrismSSL" || banner="Server: EdgePrism" || banner="Server: EdgePrismSSL")
+- name: EdgePrism-CDN
+  rule:
+    - regexps:
+        regexp:
+            - edgeprism
+    - regexps:
+        regexp:
+            - edgeprismssl
+    - regexps:
+        regexp:
+            - 'server: edgeprism'
+    - regexps:
+        regexp:
+            - 'server: edgeprismssl'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"GetPowerFlow.asmx?op=GetPowerFlowDealNew\"")
+- name: GetPowerFlow
+  rule:
+    - regexps:
+        body:
+            - href="getpowerflow.asmx?op=getpowerflowdealnew"

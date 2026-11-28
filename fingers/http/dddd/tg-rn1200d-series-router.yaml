@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG-NET RN1200D series router")
+- name: TG-RN1200D-series-router
+  rule:
+    - regexps:
+        header:
+            - tg-net rn1200d series router

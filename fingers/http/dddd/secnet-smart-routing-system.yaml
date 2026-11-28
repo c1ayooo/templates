@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="安网-智能路由系统" || title=="智能路由系统" || title="安网科技-智能路由系统")
+- name: Secnet - Smart Routing System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*安网-智能路由系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*安网科技-智能路由系统

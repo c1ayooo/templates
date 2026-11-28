@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="WEB应用安全防护系统" && body="class=\"logintop\"") || body="href=\"login_html_files/loginstyle.css\"")
+- name: Heavenly Letter -Web Application Safety Protection System
+  rule:
+    - regexps:
+        body:
+            - href="login_html_files/loginstyle.css"

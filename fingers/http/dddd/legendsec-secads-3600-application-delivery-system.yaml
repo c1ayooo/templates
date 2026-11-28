@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网神SecADS 3600应用交付系统")
+- name: legendsec-SECADS-3600 application delivery system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网神SecADS 3600应用交付系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"EGX100" || banner="realm=\"EGX100")
+- name: Schneider-EGX100
+  rule:
+    - regexps:
+        header:
+            - realm="egx100

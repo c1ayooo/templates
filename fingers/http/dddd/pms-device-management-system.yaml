@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/PMS2/ex_jssh/Default.aspx")
+- name: PMS device management system
+  rule:
+    - regexps:
+        body:
+            - /pms2/ex_jssh/default.aspx

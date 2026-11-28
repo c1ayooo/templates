@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"productName\">DPC3848VM</span>")
+- name: CISCO-DPC3848VM
+  rule:
+    - regexps:
+        body:
+            - class="productname">dpc3848vm</span>

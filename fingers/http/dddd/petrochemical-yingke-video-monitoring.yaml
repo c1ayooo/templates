@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="images/slider/banner-GIS.png")
+- name: Petrochemical Yingke - Video Monitoring
+  rule:
+    - regexps:
+        body:
+            - images/slider/banner-gis.png

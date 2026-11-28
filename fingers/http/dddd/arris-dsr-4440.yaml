@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DSR-4440 ")
+- name: ARRIS-DSR-4440
+  rule:
+    - regexps:
+        header:
+            - dsr-4440

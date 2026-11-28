@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: acmetool-redirector" || banner="Server: acmetool-redirector")
+- name: acmetool-redirector
+  rule:
+    - regexps:
+        regexp:
+            - 'server: acmetool-redirector'

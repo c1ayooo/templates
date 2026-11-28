@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Motorola Router")
+- name: MOTOROLA-MR2600
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Motorola Router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="食源性疾病监测报告系统")
+- name: Zhongke Tong Teng - Food Source Disease Monitoring Report System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*食源性疾病监测报告系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/VHPlot/WebResource.axd")
+- name: Weird Technology - Outline Management System
+  rule:
+    - regexps:
+        body:
+            - /vhplot/webresource.axd

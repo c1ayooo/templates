@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Raritan CC-SG" || body="src=\"images/CCSG logo.gif" || body="alt=\"CC-SG Logo" || banner="Raritan Computer; CommandCenter Secure Gateway")
+- name: RARITAN- Security Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Raritan CC-SG
+    - regexps:
+        body:
+            - src="images/ccsg logo.gif
+    - regexps:
+        body:
+            - alt="cc-sg logo
+    - regexps:
+        header:
+            - raritan computer; commandcenter secure gateway

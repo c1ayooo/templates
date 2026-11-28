@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="huawei eSpace " || title="HUAWEI ESPACE " || banner="eSpace 7900 WEB" || header="realm=\"Enterprise IP phone Huawei eSpace " || banner="realm=\"Enterprise IP phone Huawei eSpace " || (header="eSpace" && header="SEVER-VER: ") || (banner="eSpace" && banner="SEVER-VER: "))
+- name: Huawei-espace product
+  rule:
+    - regexps:
+        header:
+            - huawei espace
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*HUAWEI ESPACE '
+    - regexps:
+        header:
+            - espace 7900 web
+    - regexps:
+        regexp:
+            - realm="enterprise ip phone huawei espace

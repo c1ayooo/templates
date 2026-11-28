@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"Cisco WebEx Meetings Server\"" || title="Cisco Webex")
+- name: CISCO-WebEx
+  rule:
+    - regexps:
+        regexp:
+            - alt="cisco webex meetings server"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Webex

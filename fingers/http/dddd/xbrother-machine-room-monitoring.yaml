@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="深圳市共济科技机房监控系统" || body="id=WebClient codebase=WebClient.cab" || body="classid=clsid:6892EBC7-0186-4A73-A5CE-A144865F3DC5>")
+- name: Xbrother-machine room monitoring
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*深圳市共济科技机房监控系统
+    - regexps:
+        body:
+            - id=webclient codebase=webclient.cab
+    - regexps:
+        body:
+            - classid=clsid:6892ebc7-0186-4a73-a5ce-a144865f3dc5>

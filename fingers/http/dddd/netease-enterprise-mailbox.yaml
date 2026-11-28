@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="frmvalidator" && title="邮箱用户登录") || body="<span class=\"warn\">请您从网易企业邮箱用户登录页登录</span>" || body="src=\"http://mimg.qiye.163.com/" || body="content=\"网易企业邮箱")
+- name: Netease-Enterprise Mailbox
+  rule:
+    - regexps:
+        body:
+            - <span class="warn">请您从网易企业邮箱用户登录页登录</span>
+    - regexps:
+        body:
+            - src="http://mimg.qiye.163.com/
+    - regexps:
+        body:
+            - content="网易企业邮箱

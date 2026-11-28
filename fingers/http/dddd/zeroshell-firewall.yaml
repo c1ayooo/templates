@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZeroShell" || cert="ZeroShell")
+- name: Zeroshell-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZeroShell

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<script src=\"/ics?action=get_branding_js\" charset=\"UTF-8\"></script>" || body="<DIV style=\"visibility:hidden;display:none\" id=\"TEXT_OPENING_PRODUCT\">Opening *brand_product_name*</DIV>")
+- name: ShoreTel-Converged-Conferencing
+  rule:
+    - regexps:
+        body:
+            - <script src="/ics?action=get_branding_js" charset="utf-8"></script>
+    - regexps:
+        body:
+            - <div style="visibility:hidden;display:none" id="text_opening_product">opening *brand_product_name*</div>

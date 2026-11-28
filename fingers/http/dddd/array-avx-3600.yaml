@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AVX 3600")
+- name: Array-AVX-3600
+  rule:
+    - regexps:
+        header:
+            - avx 3600

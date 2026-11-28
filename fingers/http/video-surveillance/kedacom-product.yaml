@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(realm=\"kedacom)"
+- name: KEDACOM-Product
+  rule:
+    - regexps:
+        regexp:
+            - (realm="kedacom)

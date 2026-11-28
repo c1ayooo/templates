@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/js/report/horizontalreportpanel.js)"
+- name: Topsec-TopScanner
+  rule:
+    - regexps:
+        regexp:
+            - (/js/report/horizontalreportpanel.js)

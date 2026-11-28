@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NetEye网络流量分析与响应系统" || body="action=\"/ntars/loginAction.do" || body="href=\"/ntars/css/")
+- name: Neusoft-NetEye Network Traffic Analysis
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetEye网络流量分析与响应系统
+    - regexps:
+        body:
+            - action="/ntars/loginaction.do
+    - regexps:
+        body:
+            - href="/ntars/css/

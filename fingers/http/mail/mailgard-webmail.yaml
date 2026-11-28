@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(window.open('http://www.hechen.com'))"
+- name: Mailgard-WebMail
+  rule:
+    - regexps:
+        regexp:
+            - (window.open('http://www.hechen.com'))

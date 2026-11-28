@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="BUFFALO BS-" || banner="BUFFALO BSL-" || banner="BUFFALO WZR-")
+- name: BUFFALO-Network-Device
+  rule:
+    - regexps:
+        header:
+            - buffalo bs-
+    - regexps:
+        header:
+            - buffalo bsl-
+    - regexps:
+        header:
+            - buffalo wzr-

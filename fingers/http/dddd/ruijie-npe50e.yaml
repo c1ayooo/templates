@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Engine(NPE50E)" || banner="PLJXX_NPE50E")
+- name: Ruijie-NPE50E
+  rule:
+    - regexps:
+        header:
+            - engine(npe50e)
+    - regexps:
+        header:
+            - pljxx_npe50e

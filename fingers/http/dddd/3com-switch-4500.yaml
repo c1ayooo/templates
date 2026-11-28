@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Switch 4500" || banner="3Com Switch 4500G" || banner="Switch 4500")
+- name: 3Com-Switch-4500
+  rule:
+    - regexps:
+        regexp:
+            - 3com switch 4500
+    - regexps:
+        regexp:
+            - 3com switch 4500g
+    - regexps:
+        header:
+            - switch 4500

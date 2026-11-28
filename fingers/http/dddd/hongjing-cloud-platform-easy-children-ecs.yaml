@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/UserFiles/Admin/CustomSkin" || body="src=\"/Include/EcsServerApi.js")
+- name: Hongjing Cloud Platform - Easy Children ECS
+  rule:
+    - regexps:
+        body:
+            - /userfiles/admin/customskin
+    - regexps:
+        body:
+            - src="/include/ecsserverapi.js

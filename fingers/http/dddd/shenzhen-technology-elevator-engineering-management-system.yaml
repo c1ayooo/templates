@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/frameworks/images/ico.ico" || body="images/login/btnmobile.gif" || body="Copyright 2015 shenri Habiliment co.,Ltd. All rights reserved")
+- name: Shenzhen Technology - Elevator Engineering Management System
+  rule:
+    - regexps:
+        body:
+            - /frameworks/images/ico.ico
+    - regexps:
+        body:
+            - images/login/btnmobile.gif
+    - regexps:
+        body:
+            - copyright 2015 shenri habiliment co.,ltd. all rights reserved

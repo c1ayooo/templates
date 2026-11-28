@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(sgp_[a-zA-Z0-9]{64})")
+- name: Exposure-Segment-Public-API-Token
+  rule:
+    - regexps:
+        regexp:
+            - (sgp_[a-zA-Z0-9]{64})

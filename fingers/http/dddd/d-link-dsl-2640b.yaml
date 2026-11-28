@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Product : DSL-2640B" || title="D-Link DSL-2640B")
+- name: D-link-DSL-2640B
+  rule:
+    - regexps:
+        body:
+            - 'product : dsl-2640b'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*D-Link DSL-2640B

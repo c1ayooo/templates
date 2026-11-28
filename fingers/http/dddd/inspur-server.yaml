@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="img/inspur_logo.png" || body="<!-- add by zhchhong" || (title="Management" && body="<frame src=\"./page/blank.html\" name=\"mainFrame\" id=\"MAINFRAME\" scrolling=\"no\" noresize=\"false\"></frame>"))
+- name: INSPUR-server
+  rule:
+    - regexps:
+        body:
+            - img/inspur_logo.png
+    - regexps:
+        body:
+            - <!-- add by zhchhong

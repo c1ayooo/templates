@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MZK-MF300N" || banner="realm=\"MZK-MF300N")
+- name: PLANEX-MZK-MF300N
+  rule:
+    - regexps:
+        header:
+            - realm="mzk-mf300n

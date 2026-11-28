@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TD-8820" || banner="TD-8820")
+- name: TD-8820
+  rule:
+    - regexps:
+        regexp:
+            - realm="td-8820
+    - regexps:
+        header:
+            - td-8820

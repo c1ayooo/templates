@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/leadsec-soc" || body="action=\"/leadsec-soc/signin")
+- name: leadsec Nebula-SoC
+  rule:
+    - regexps:
+        regexp:
+            - /leadsec-soc
+    - regexps:
+        regexp:
+            - action="/leadsec-soc/signin

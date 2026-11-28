@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<link rel=\"stylesheet\" href=\"/include/firedigit.css\">" || body="<link rel=\"stylesheet\" href=\"/include/tms.css\">" || body="/include/tiger.css" || header="location: network/index.php" || title="Tiger IP Connect")
+- name: TIGER-公司产品
+  rule:
+    - regexps:
+        body:
+            - <link rel="stylesheet" href="/include/firedigit.css">
+    - regexps:
+        body:
+            - <link rel="stylesheet" href="/include/tms.css">
+    - regexps:
+        body:
+            - /include/tiger.css
+    - regexps:
+        header:
+            - 'location: network/index.php'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tiger IP Connect

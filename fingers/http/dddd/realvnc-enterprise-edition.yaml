@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: VNC Server Enterprise Edition" || banner="Server: VNC Server Enterprise Edition")
+- name: Realvnc - Enterprise Edition
+  rule:
+    - regexps:
+        header:
+            - 'server: vnc server enterprise edition'

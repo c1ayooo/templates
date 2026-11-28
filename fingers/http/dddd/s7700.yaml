@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="S7700" && header="server") || banner="S7700")
+- name: 华为-S7700交换机
+  rule:
+    - regexps:
+        header:
+            - s7700

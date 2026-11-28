@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="碧海云盒" || (body="src=\"lib/ext-lang-zh_CN.js\"" && body="<h4>欢迎登录碧海云盒</h4>"))
+- name: Bihai Network - Cloud Box Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*碧海云盒

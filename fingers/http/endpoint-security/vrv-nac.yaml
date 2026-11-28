@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(id=\"modal_delay\")"
+- name: VRV-NAC
+  rule:
+    - regexps:
+        regexp:
+            - (id="modal_delay")

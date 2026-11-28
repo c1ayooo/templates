@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: node-static" || banner="server: node-static")
+- name: node-static
+  rule:
+    - regexps:
+        header:
+            - 'server: node-static'

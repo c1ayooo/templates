@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"108M Wireless ADSL2+ Router" || banner="realm=\"108M Wireless ADSL2+ Router")
+- name: TP-LINK-108M-Wireless-ADSL2+Router
+  rule:
+    - regexps:
+        header:
+            - realm="108m wireless adsl2+ router

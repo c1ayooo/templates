@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信 TopAD")
+- name: Heavenlyman letter -topad
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信 TopAD

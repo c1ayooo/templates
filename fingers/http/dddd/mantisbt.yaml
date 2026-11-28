@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MantisBT Administration" || body="Powered by Mantis Bugtracker" || body="alt=\"Mantis Bugtracker")
+- name: MantisBT
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MantisBT Administration
+    - regexps:
+        body:
+            - powered by mantis bugtracker
+    - regexps:
+        body:
+            - alt="mantis bugtracker

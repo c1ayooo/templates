@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Treck FTP server")
+- name: Treck-FTP
+  rule:
+    - regexps:
+        header:
+            - treck ftp server

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科达ViewShot用户登录系统" || body="background=\"image/viewshotuls-di.jpg")
+- name: Kedacom-ViewShot
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科达ViewShot用户登录系统
+    - regexps:
+        regexp:
+            - background="image/viewshotuls-di\.jpg

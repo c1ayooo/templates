@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"OpenVPN" || header="Server: openvpn" || banner="Server: openvpn")
+- name: OpenVPN-Products
+  rule:
+    - regexps:
+        header:
+            - realm="openvpn
+    - regexps:
+        header:
+            - 'server: openvpn'

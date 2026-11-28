@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Remote Manage Your Intelligent Systems")
+- name: advantech_WISE
+  rule:
+    - regexps:
+        body:
+            - remote manage your intelligent systems

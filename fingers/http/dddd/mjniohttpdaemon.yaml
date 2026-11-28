@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: MJNioHttpDaemon" || banner="Server: MJNioHttpDaemon" || header="Set-Cookie: MJNIOHTTPDSESSIONID" || banner="Set-Cookie: MJNIOHTTPDSESSIONID")
+- name: MJNioHttpDaemon
+  rule:
+    - regexps:
+        header:
+            - 'server: mjniohttpdaemon'
+    - regexps:
+        header:
+            - 'set-cookie: mjniohttpdsessionid'

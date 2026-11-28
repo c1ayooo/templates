@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HMS DOCSIS Transponder")
+- name: Cisco-HMS-DOCSIS-Transponder
+  rule:
+    - regexps:
+        header:
+            - hms docsis transponder

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="360LoginFlag" && title="360安全路由") || title="360家庭防火墙")
+- name: 360-security route
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360家庭防火墙

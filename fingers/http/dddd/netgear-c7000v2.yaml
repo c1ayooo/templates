@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR C7000v2" || title="NETGEAR Gateway C7000v2" || banner="realm=\"NETGEAR C7000v2")
+- name: NETGEAR-C7000v2
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear c7000v2
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Gateway C7000v2

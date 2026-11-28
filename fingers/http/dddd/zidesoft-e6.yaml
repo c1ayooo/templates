@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/static/images/login/btn-login.gif\"")
+- name: Zidesoft-E6文档管理系统
+  rule:
+    - regexps:
+        body:
+            - src="/static/images/login/btn-login.gif"

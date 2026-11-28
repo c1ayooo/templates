@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="BASIC realm=\"PY Software Active WebCam\"" || banner="BASIC realm=\"PY Software Active WebCam\"")
+- name: PY_SOFTWARE-Active-WebCam
+  rule:
+    - regexps:
+        header:
+            - basic realm="py software active webcam"

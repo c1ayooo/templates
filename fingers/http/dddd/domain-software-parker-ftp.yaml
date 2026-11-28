@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Parker FTP server")
+- name: Domain Software -Parker-FTP
+  rule:
+    - regexps:
+        header:
+            - parker ftp server

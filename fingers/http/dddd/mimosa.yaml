@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Mimosa" || body="client/img/mimosa-white-web-logo.png" || body="mimosa.isconnected=")
+- name: mimosa-公司产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mimosa
+    - regexps:
+        body:
+            - client/img/mimosa-white-web-logo.png
+    - regexps:
+        body:
+            - mimosa.isconnected=

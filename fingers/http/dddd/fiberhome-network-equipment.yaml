@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FiberHome Networks Internetwork Operating System")
+- name: Fiberhome-network equipment
+  rule:
+    - regexps:
+        header:
+            - fiberhome networks internetwork operating system

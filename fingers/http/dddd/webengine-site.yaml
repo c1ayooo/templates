@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WebEngine Site" || body="href=\"/webengine/images/common.css" || body="location.href = \"/webengine/web/\";")
+- name: WebEngine-Site
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WebEngine Site
+    - regexps:
+        body:
+            - href="/webengine/images/common.css
+    - regexps:
+        body:
+            - location.href = "/webengine/web/";

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SR8806-X-S")
+- name: H3C-SR8806-X-S
+  rule:
+    - regexps:
+        header:
+            - sr8806-x-s

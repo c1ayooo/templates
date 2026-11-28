@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="S5730" && header="server") || banner="S5730")
+- name: Huawei-S5730 switch
+  rule:
+    - regexps:
+        header:
+            - s5730

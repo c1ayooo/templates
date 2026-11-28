@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NVR516" || banner="realm=\"NVR516")
+- name: 宇视科技-NVR516
+  rule:
+    - regexps:
+        header:
+            - realm="nvr516

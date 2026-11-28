@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="FONT><A href=\"http://www.go-redrock.com\"><FONT" || title="TutorTrac Learning Center Tracking Software" || header="Set-Cookie: ProductCode=" || header="Set-Cookie: InstallCode=" || header="location TracWeb40" || header="location TutorTrac" || banner="Set-Cookie: ProductCode=" || banner="Set-Cookie: InstallCode=")
+- name: TutorTrac
+  rule:
+    - regexps:
+        body:
+            - font><a href="http://www.go-redrock.com"><font
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TutorTrac Learning Center Tracking Software
+    - regexps:
+        header:
+            - 'set-cookie: productcode='
+    - regexps:
+        header:
+            - 'set-cookie: installcode='
+    - regexps:
+        header:
+            - location tracweb40
+    - regexps:
+        header:
+            - location tutortrac

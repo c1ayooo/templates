@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelNumber>65UM7800HNA</modelNumber>")
+- name: LG-65UM7800HNA
+  rule:
+    - regexps:
+        body:
+            - <modelnumber>65um7800hna</modelnumber>

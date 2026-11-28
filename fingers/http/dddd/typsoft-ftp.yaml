@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TYPSoft FTP")
+- name: TYPSoft-FTP
+  rule:
+    - regexps:
+        header:
+            - typsoft ftp

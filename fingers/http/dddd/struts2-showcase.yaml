@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Struts2 Showcase")
+- name: Struts2-Showcase
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Struts2 Showcase

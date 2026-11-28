@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="amazeui.min.js" || body="amazeui.js" || body="amazeui.css")
+- name: Amaze-UI
+  rule:
+    - regexps:
+        body:
+            - amazeui.min.js
+    - regexps:
+        body:
+            - amazeui.js
+    - regexps:
+        body:
+            - amazeui.css

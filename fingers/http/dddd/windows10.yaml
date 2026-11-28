@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="smb" && banner="windows 10") || banner="OS: Windows 10")
+- name: Windows10
+  rule:
+    - regexps:
+        header:
+            - 'os: windows 10'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Accton Data Center Switch")
+- name: Accton-Data-Center-Switch
+  rule:
+    - regexps:
+        header:
+            - accton data center switch

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Barix Annuncicom IC")
+- name: Barix-IC
+  rule:
+    - regexps:
+        header:
+            - barix annuncicom ic

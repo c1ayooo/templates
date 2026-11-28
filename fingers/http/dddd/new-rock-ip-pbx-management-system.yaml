@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var data = formatParams(params.data)")
+- name: NEW_ROCK-IP-PBX-Management System
+  rule:
+    - regexps:
+        body:
+            - var data = formatparams(params.data)

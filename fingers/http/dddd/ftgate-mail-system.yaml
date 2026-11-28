@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FTGate server" || banner="FTGate4" || banner="FTGate6")
+- name: FTGATE- Mail System
+  rule:
+    - regexps:
+        header:
+            - ftgate server
+    - regexps:
+        header:
+            - ftgate4
+    - regexps:
+        header:
+            - ftgate6

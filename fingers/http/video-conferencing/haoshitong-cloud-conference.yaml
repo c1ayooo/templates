@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(images/common/logina_1.gif|type=\"hidden\" id=\"app.index.configsuclogin)"
+- name: HaoShiTong-Cloud-Conference
+  rule:
+    - regexps:
+        regexp:
+            - (images/common/logina_1.gif|type="hidden" id="app.index.configsuclogin)

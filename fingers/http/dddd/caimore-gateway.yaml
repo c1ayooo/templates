@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"CaiMore Gateway" || header="realm=\"CAIMORE" || banner="realm=\"CaiMore Gateway" || banner="realm=\"CAIMORE")
+- name: CaiMore-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - realm="caimore gateway
+    - regexps:
+        header:
+            - realm="caimore

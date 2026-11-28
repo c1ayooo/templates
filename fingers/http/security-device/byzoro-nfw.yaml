@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(var title_zh = '下一代防火墙'|class=\"login_main_text\">下一代防火墙</div>)"
+- name: byzoro-NFW
+  rule:
+    - regexps:
+        regexp:
+            - (var title_zh = '下一代防火墙'|class="login_main_text">下一代防火墙</div>)

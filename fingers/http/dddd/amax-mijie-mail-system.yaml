@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/aboutus/magicmail.gif")
+- name: AMAX-Mijie Mail System
+  rule:
+    - regexps:
+        body:
+            - /aboutus/magicmail.gif

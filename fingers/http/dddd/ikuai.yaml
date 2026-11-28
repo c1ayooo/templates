@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="爱快" && body="/resources/images/land_prompt_ico01.gif") || title="登录爱快流控路由" || body="<li><a href=\"http://www.ikuai8.com\" target=\"_blank\">官网</a></li>" || body="src=/static/js/manifest.6513b08df486af67396b.js>")
+- name: iKuai-爱快流控路由
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*登录爱快流控路由
+    - regexps:
+        body:
+            - <li><a href="http://www.ikuai8.com" target="_blank">官网</a></li>
+    - regexps:
+        body:
+            - src=/static/js/manifest.6513b08df486af67396b.js>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TM502B")
+- name: APC-TM502B
+  rule:
+    - regexps:
+        header:
+            - tm502b

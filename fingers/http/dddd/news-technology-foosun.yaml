@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Created by DotNetCMS" || body="For Foosun" || body="Powered by www.Foosun.net,Products:Foosun Content Manage system")
+- name: News Technology - FOOSUN
+  rule:
+    - regexps:
+        regexp:
+            - created by dotnetcms
+    - regexps:
+        body:
+            - for foosun
+    - regexps:
+        body:
+            - powered by www.foosun.net,products:foosun content manage system

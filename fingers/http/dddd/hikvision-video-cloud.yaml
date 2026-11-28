@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: FACE-Webs" || banner="Server: FACE-Webs" || (body="placeholder=\"{{oLan.password}}" && body="oCheckUser.szPassWd" && body!="/ui/css/style.css"))
+- name: HikVision - Video Cloud
+  rule:
+    - regexps:
+        header:
+            - 'server: face-webs'

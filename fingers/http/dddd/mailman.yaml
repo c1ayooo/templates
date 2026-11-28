@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Delivered by Mailman" || body="/images/mailman" || body="href=\"http://www.gnu.org/software/mailman/index.html" || title="MailMan")
+- name: Mailman
+  rule:
+    - regexps:
+        body:
+            - delivered by mailman
+    - regexps:
+        body:
+            - /images/mailman
+    - regexps:
+        body:
+            - href="http://www.gnu.org/software/mailman/index.html
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MailMan

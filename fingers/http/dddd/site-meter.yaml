@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="sitemeter.com/meter.asp?site=" || (body="sitemeter" && body="<!-- Site Meter -->" && body="Site Meter -->" && body="sitemeter.com/js/counter.js?site="))
+- name: Site-Meter
+  rule:
+    - regexps:
+        body:
+            - sitemeter.com/meter.asp?site=

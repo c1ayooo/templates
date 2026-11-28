@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- Element where elFinder will be created (REQUIRED) -->") || (body="elFinder - file manager for web") || (body="elFinder.prototype.version =")
+- name: elFinder
+  rule:
+    - regexps:
+        body:
+            - <!-- element where elfinder will be created (required) -->
+    - regexps:
+        body:
+            - elfinder - file manager for web
+    - regexps:
+        body:
+            - elfinder.prototype.version =

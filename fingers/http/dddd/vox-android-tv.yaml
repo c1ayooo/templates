@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VOX Android TV")
+- name: VOX-Android-TV
+  rule:
+    - regexps:
+        header:
+            - vox android tv

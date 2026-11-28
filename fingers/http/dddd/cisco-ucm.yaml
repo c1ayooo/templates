@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"ccmadmin\"" || body="<a href=\"ccmadmin/" || title="Cisco Unified")
+- name: Cisco-UCM
+  rule:
+    - regexps:
+        body:
+            - <a href="ccmadmin"
+    - regexps:
+        body:
+            - <a href="ccmadmin/
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Unified

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="瑞星杀毒软件网络版" || body="src=\"RavWeb_files/")
+- name: Rising-anti-virus software network version
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*瑞星杀毒软件网络版
+    - regexps:
+        body:
+            - src="ravweb_files/

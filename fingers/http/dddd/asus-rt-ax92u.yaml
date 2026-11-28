@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"prod_madelName\">RT-AX92U")
+- name: ASUS-RT-AX92U
+  rule:
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ax92u

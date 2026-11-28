@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信异常流量管理与抗拒绝服务系统")
+- name: 天融信异常流量管理与抗拒绝服务系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信异常流量管理与抗拒绝服务系统

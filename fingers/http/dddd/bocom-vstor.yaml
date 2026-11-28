@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="VStor 登录" && body="bocom_titile_font") || body="src=\"images/bocom.png" || body=".bocom_titile_font{")
+- name: Bocom-VStor
+  rule:
+    - regexps:
+        body:
+            - src="images/bocom.png
+    - regexps:
+        body:
+            - .bocom_titile_font{

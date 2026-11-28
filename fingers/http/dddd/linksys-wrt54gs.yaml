@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="WRT54GS" || banner="WRT54GS" || header="Linksys WRT54GS" || header="Linksys-WRT54GS")
+- name: LINKSYS-WRT54GS
+  rule:
+    - regexps:
+        regexp:
+            - wrt54gs
+    - regexps:
+        regexp:
+            - linksys wrt54gs
+    - regexps:
+        regexp:
+            - linksys-wrt54gs

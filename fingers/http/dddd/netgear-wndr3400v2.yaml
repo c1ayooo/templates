@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR WNDR3400v2" || banner="NETGEAR WNDR3400v2" || title="NETGEAR Router WNDR3400v2")
+- name: NETGEAR-WNDR3400v2
+  rule:
+    - regexps:
+        regexp:
+            - netgear wndr3400v2
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router WNDR3400v2

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)\\b([0-9]+-[a-z0-9_]{32})\\.apps\\.googleusercontent\\.com")
+- name: Exposure-Google-Client-ID
+  rule:
+    - regexps:
+        regexp:
+            - (?i)\b([0-9]+-[a-z0-9_]{32})\.apps\.googleusercontent\.com

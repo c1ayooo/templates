@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://snom.com\">snom AG</a><br>" || body="<tr><td class=\"flyoutLink\" colspan=\"2\"><b><a href=http://" || body="You can enter a simple telephone number (e.g. 0114930398330) or URI like info@snom.com.")
+- name: SnomPhone
+  rule:
+    - regexps:
+        body:
+            - <a href="http://snom.com">snom ag</a><br>
+    - regexps:
+        body:
+            - <tr><td class="flyoutlink" colspan="2"><b><a href=http://
+    - regexps:
+        body:
+            - you can enter a simple telephone number (e.g. 0114930398330) or uri like info@snom.com.

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="旷视云图-公安视频图像信息数据库")
+- name: MEGVII-旷视云图
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*旷视云图-公安视频图像信息数据库

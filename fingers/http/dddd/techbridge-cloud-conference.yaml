@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/common/web_meeting/index.php" || body="href=\"http://www.techbridge-inc.com/\" target=\"_blank\"></a></span>" || body="/images/web_meeting/tool_bg.jpg" || body="/joinmeeting.js" || banner="/common/web_meeting/index.php")
+- name: Techbridge-Cloud Conference
+  rule:
+    - regexps:
+        header:
+            - /common/web_meeting/index.php
+    - regexps:
+        body:
+            - href="http://www.techbridge-inc.com/" target="_blank"></a></span>
+    - regexps:
+        body:
+            - /images/web_meeting/tool_bg.jpg
+    - regexps:
+        body:
+            - /joinmeeting.js

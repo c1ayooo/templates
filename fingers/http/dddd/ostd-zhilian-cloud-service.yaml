@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"sys-title-right\">智联云服务")
+- name: OSTD-Zhilian Cloud Service
+  rule:
+    - regexps:
+        body:
+            - class="sys-title-right">智联云服务

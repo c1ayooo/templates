@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OrangePi 系统信息" || body="<a href=\"index.jsp\" class=\"navbar-brand\">OrangePi 控制台</a>")
+- name: Towel Software - AsrangePi
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OrangePi 系统信息
+    - regexps:
+        regexp:
+            - <a href="index\.jsp" class="navbar-brand">orangepi 控制台</a>

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PSI-MODEM-3G/ROUTER" || title="PSI-MODEM-3G/ROUTER")
+- name: phoenixcontact-router
+  rule:
+    - regexps:
+        header:
+            - psi-modem-3g/router
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PSI-MODEM-3G/ROUTER

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<Meta name=\"Author\" content=\"hhdigital")
+- name: HHDIGITAL-video surveillance
+  rule:
+    - regexps:
+        body:
+            - <meta name="author" content="hhdigital

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(url[(]/images/logon/bg_login.jpg[)] repeat-x top)"
+- name: Yonyou-OA
+  rule:
+    - regexps:
+        regexp:
+            - (url[(]/images/logon/bg_login.jpg[)] repeat-x top)

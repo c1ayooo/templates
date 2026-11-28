@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: librehealthehr=" || body="LibreHealth EHR demo installation" || banner="Set-Cookie: librehealthehr=")
+- name: LibreHealth-EHR
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: librehealthehr='
+    - regexps:
+        body:
+            - librehealth ehr demo installation

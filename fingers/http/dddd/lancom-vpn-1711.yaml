@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: LANCOM 1711 VPN" || banner="LANCOM 1711 VPN" || body="src=\"/images/prodimg.jpeg\" alt=\"LANCOM 1711 VPN" || body="src=\"/images/prodimg.jpeg\" alt=\"TEST LANCOM 1711 VPN")
+- name: LANCOM-VPN-1711
+  rule:
+    - regexps:
+        regexp:
+            - 'server: lancom 1711 vpn'
+    - regexps:
+        header:
+            - lancom 1711 vpn
+    - regexps:
+        regexp:
+            - src="/images/prodimg\.jpeg" alt="lancom 1711 vpn
+    - regexps:
+        regexp:
+            - src="/images/prodimg\.jpeg" alt="test lancom 1711 vpn

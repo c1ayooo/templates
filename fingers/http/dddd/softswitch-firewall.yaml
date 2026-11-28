@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="name=\"token_code\"placeholder=\"令牌口令\"" && body="name=\"secretkey\" id=\"secretkey\"") || body="window.fgt_lang = JSON.parse(xhr.responseText)")
+- name: Softswitch firewall
+  rule:
+    - regexps:
+        body:
+            - window.fgt_lang = json.parse(xhr.responsetext)

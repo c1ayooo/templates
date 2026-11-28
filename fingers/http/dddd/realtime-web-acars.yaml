@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: acarsd" || body="content=\"KjM <acarsd@acarsd.org>" || body="content=\"Realtime Web ACARS") && body!="Server: couchdb") || banner="Server: acarsd")
+- name: RealTime-Web-ACARS
+  rule:
+    - regexps:
+        header:
+            - 'server: acarsd'

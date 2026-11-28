@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (path="/cgi-bin/welcome" && title=="Virtual Office") || ((header="Server: SonicWALL SSL-VPN" && header!="couchdb" && header!="drupal") || (banner="SonicWALL SSL-VPN " && banner!="couchdb" && banner!="drupal" && banner!="ReeCam IP Camera") || body="javascript/aventail.js" || title="SonicWall SSL VPN" || title="SonicWall - SSL VPN")
+- name: SonicWALL-SSL-VPN
+  rule:
+    - regexps:
+        body:
+            - javascript/aventail.js
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SonicWall SSL VPN
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SonicWall - SSL VPN

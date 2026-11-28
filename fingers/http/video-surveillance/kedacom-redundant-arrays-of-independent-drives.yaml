@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<meta name=\"kedacom\" content=\"true\">)"
+- name: Kedacom-Redundant-Arrays-of-Independent-Drives
+  rule:
+    - regexps:
+        regexp:
+            - (<meta name="kedacom" content="true">)

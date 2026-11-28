@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RV016 VPN Router" || header="realm=\"RV016" || banner="realm=\"RV016")
+- name: CISCO-RV016-VPN-Router
+  rule:
+    - regexps:
+        header:
+            - rv016 vpn router
+    - regexps:
+        header:
+            - realm="rv016

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Roteador Intelbras Wireless" || banner="realm=\"Roteador Intelbras Wireless")
+- name: Roteador-Intelbras-Wireless
+  rule:
+    - regexps:
+        header:
+            - realm="roteador intelbras wireless

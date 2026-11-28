@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="USB Print Server")
+- name: USB-print server
+  rule:
+    - regexps:
+        header:
+            - usb print server

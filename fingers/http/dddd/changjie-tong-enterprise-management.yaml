@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="畅捷通")
+- name: Changjie Tong - Enterprise Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*畅捷通

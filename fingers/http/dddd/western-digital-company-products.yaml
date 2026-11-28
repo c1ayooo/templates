@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="WT263CDN" || banner="WT263CDN")
+- name: Western Digital - Company Products
+  rule:
+    - regexps:
+        header:
+            - wt263cdn

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"ASA&nbsp;5500-X\"")
+- name: CISCO-ASA-5500-X
+  rule:
+    - regexps:
+        body:
+            - content="asa&nbsp;5500-x"

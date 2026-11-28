@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="SecurityGateway for Email Servers") || (body="SecurityGateway.dll") || (server="ALT-N SecurityGateway")
+- name: Alt-N-MDaemon-Security-Gateway
+  rule:
+    - regexps:
+        body:
+            - securitygateway.dll
+    - regexps:
+        header:
+            - 'server: alt-n securitygateway'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(if (suser == \"admin\" && spass == \"cetc52\") {|rfid/content/superuser)"
+- name: CETHIK-Reader-Configuration-System
+  rule:
+    - regexps:
+        regexp:
+            - (if (suser == "admin" && spass == "cetc52") {|rfid/content/superuser)

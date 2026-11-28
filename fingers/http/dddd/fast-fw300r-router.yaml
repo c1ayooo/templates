@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="FW300R" || banner="FW300R" || title=="FW300R")
+- name: FAST-FW300R router
+  rule:
+    - regexps:
+        header:
+            - fw300r

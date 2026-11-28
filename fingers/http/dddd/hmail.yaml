@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hmail" || (banner="220" && banner="211 DATA HELO EHLO MAIL NOOP QUIT RCPT RSET SAML TURN VRFY") || (banner="+OK POP3" && banner="-ERR Invalid command in current state."))
+- name: Hmail
+  rule:
+    - regexps:
+        header:
+            - hmail

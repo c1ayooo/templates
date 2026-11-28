@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="S8614")
+- name: Ruijie-RG-S8614
+  rule:
+    - regexps:
+        header:
+            - s8614

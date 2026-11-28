@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title>国标网关管理系统</title")
+- name: National standard gateway management system
+  rule:
+    - regexps:
+        body:
+            - title>国标网关管理系统</title

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="基于资产的网络安全风险管控平台" || body="风险治理平台</div>")
+- name: Telecom risk governance platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*基于资产的网络安全风险管控平台
+    - regexps:
+        body:
+            - 风险治理平台</div>

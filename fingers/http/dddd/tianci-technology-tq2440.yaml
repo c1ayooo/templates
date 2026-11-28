@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TQ2440")
+- name: Tianci Technology-TQ2440
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TQ2440

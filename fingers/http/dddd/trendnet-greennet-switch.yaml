@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="GreenNet Ethernet Switch" || banner="GreenNet Switch")
+- name: Trendnet-GreenNet-Switch
+  rule:
+    - regexps:
+        header:
+            - greennet ethernet switch
+    - regexps:
+        header:
+            - greennet switch

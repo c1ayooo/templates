@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: WSTL CPE" && header="realm") || (banner="Server: WSTL CPE" && banner=" realm") || header="realm=\"Westell Secure" || banner="realm=\"Westell Secure")
+- name: Westell-Secure
+  rule:
+    - regexps:
+        header:
+            - realm="westell secure

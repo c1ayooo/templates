@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var product_type = \"B365\"" || title="B365&nbsp路由器登录")
+- name: H3C-B365
+  rule:
+    - regexps:
+        body:
+            - var product_type = "b365"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*B365&nbsp路由器登录

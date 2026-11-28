@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Schneider Electric - PM870SD")
+- name: Schneider-PM870SD
+  rule:
+    - regexps:
+        header:
+            - schneider electric - pm870sd

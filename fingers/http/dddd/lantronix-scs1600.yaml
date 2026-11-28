@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Lantronix SCS1600")
+- name: LANTRONIX-SCS1600
+  rule:
+    - regexps:
+        regexp:
+            - lantronix scs1600

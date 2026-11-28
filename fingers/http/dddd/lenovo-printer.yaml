@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Lenovo CS" || (banner="pjl" && banner="Lenovo") || banner="Lenovo CS2010DW" || banner="Lenovo Network Printer" || (title="PrintServer HomePage" && body="<FRAME name=lower  src=\"index.files/user.files/index.htm\">"))
+- name: Lenovo-printer
+  rule:
+    - regexps:
+        header:
+            - lenovo cs
+    - regexps:
+        regexp:
+            - lenovo cs2010dw
+    - regexps:
+        header:
+            - lenovo network printer

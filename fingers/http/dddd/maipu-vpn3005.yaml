@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MPSec VPN3005C" || banner="VPN3005C")
+- name: Maipu-VPN3005
+  rule:
+    - regexps:
+        regexp:
+            - realm="mpsec vpn3005c
+    - regexps:
+        header:
+            - vpn3005c

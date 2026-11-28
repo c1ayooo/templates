@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.href=\"top_dti-debug/top_dtiSingle.html")
+- name: Tianxing Netan - Data Integration Service System
+  rule:
+    - regexps:
+        body:
+            - window.location.href="top_dti-debug/top_dtisingle.html

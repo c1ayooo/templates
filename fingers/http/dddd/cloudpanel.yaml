@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CloudPanel")
+- name: CloudPanel
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CloudPanel

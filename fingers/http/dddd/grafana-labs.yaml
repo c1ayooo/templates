@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Grafana" || body="window.grafanabootdata = ")
+- name: Grafana_Labs-公司产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Grafana
+    - regexps:
+        body:
+            - window.grafanabootdata =

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: GeoWebServer" && header!="Drupal") || (banner="Server: GeoWebServer" && banner!="Drupal" && banner!="couchdb") || title="GeoWebServer")
+- name: GeoWebServer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GeoWebServer

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="CDGServer3")
+- name: 亿赛通-电子文档安全管理系统
+  rule:
+    - regexps:
+        body:
+            - cdgserver3

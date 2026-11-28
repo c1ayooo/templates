@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: httpd" || (server="Apache" && header!="Apache-Coyote")) && header!="couchdb" && header!="drupal" && body!="<h2>My Resource</h2>" && body!="Server: CouchDB" && header!="ReeCam IP Camera" && header!="Apache,Tomcat,Jboss") || (banner="Server: httpd" || (banner="Server: Apache" && banner!="Apache-Coyote") && banner!="couchdb" && banner!="drupal" && banner!="ReeCam IP Camera"))
+- name: Apache-Web-Server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: httpd'

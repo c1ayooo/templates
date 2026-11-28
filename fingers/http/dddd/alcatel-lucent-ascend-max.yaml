@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ascend Max-")
+- name: Alcatel_Lucent-Ascend-Max
+  rule:
+    - regexps:
+        header:
+            - ascend max-

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Sagemcom SE681 WiMAX" || banner="Server: Sagemcom SE681 WiMAX" || title="Sagemcom SE681 WiMAX")
+- name: Sagemcom-SE681-WiMAX
+  rule:
+    - regexps:
+        header:
+            - 'server: sagemcom se681 wimax'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sagemcom SE681 WiMAX

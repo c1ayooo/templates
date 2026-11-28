@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"huawei IPC6625" || header="realm=\"huawei IPC6625")
+- name: HUAWEI-IPC6625
+  rule:
+    - regexps:
+        header:
+            - realm="huawei ipc6625

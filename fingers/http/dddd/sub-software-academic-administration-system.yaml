@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="style/base/jw.css" && body="content=\"站点介绍\"") || title="正方教务管理系统")
+- name: Sub-software - Academic Administration System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*正方教务管理系统

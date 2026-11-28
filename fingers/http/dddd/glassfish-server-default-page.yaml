@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="GlassFish Server - Server Running")
+- name: GlassFish-Server-Default-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GlassFish Server - Server Running

@@ -1,0 +1,28 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="eYou 邮件系统" || header="eYouWS" || body="cr\">eYouMail" || header="EMPHPSID" || body="content=\"亿邮电子邮件系统" || body="/tpl/login/user/images/dbg.png" || body="var loginssl = document.form_login.login_ssl.value;" || banner="eYou MUA")
+- name: Eyou-mail system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*eYou 邮件系统
+    - regexps:
+        header:
+            - eyouws
+    - regexps:
+        regexp:
+            - cr">eyoumail
+    - regexps:
+        header:
+            - emphpsid
+    - regexps:
+        regexp:
+            - content="亿邮电子邮件系统
+    - regexps:
+        body:
+            - /tpl/login/user/images/dbg.png
+    - regexps:
+        body:
+            - var loginssl = document.form_login.login_ssl.value;
+    - regexps:
+        header:
+            - eyou mua

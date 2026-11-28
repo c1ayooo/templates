@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Tenor Multipath Switch FTP")
+- name: Avaya-Tenor-FTP
+  rule:
+    - regexps:
+        regexp:
+            - tenor multipath switch ftp

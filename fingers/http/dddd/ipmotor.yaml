@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="window.location.replace(\"/cgi-bin/web2cgi/index.cgi\");" && body!="<a" ) || banner="quarkmail server" || body="<iframe src=\"/cgi-bin/web2cgi/index.cgi\" scrolling=\"no\" frameborder=")
+- name: IPMOTOR-快客电邮
+  rule:
+    - regexps:
+        header:
+            - quarkmail server
+    - regexps:
+        body:
+            - <iframe src="/cgi-bin/web2cgi/index.cgi" scrolling="no" frameborder=

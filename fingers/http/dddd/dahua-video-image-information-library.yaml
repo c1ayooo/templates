@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"JS_title\">视频图像信息库</span>")
+- name: Dahua-Video Image Information Library
+  rule:
+    - regexps:
+        body:
+            - id="js_title">视频图像信息库</span>

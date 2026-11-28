@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(glpat-[0-9a-zA-Z_-]{20})(?:\\b|$)")
+- name: Exposure-GitLab-Personal-Access-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(glpat-[0-9a-zA-Z_-]{20})(?:\b|$)

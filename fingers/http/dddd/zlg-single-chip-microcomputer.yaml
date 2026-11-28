@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Zlgmcu Corporation" || banner="Zlgmcu Corporation")
+- name: ZLG-single chip microcomputer
+  rule:
+    - regexps:
+        header:
+            - zlgmcu corporation

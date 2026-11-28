@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: GR-HTTPD Server" || banner="Server: GR-HTTPD Server" || title="FITELnet-" || banner="FITELnet")
+- name: Ancient River Electrotechnics - Router
+  rule:
+    - regexps:
+        regexp:
+            - 'server: gr-httpd server'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FITELnet-
+    - regexps:
+        header:
+            - fitelnet

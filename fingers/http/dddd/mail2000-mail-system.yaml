@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Mail2000郵件系統" || title=="Mail2000 Message System" || banner="Mail2000 ESMTP Server")
+- name: Mail2000-mail system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mail2000郵件系統
+    - regexps:
+        header:
+            - mail2000 esmtp server

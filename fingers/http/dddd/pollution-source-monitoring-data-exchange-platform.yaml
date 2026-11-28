@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="污染源监测数据交换平台" || body="window.location.href = '/SyncModule/SyncHome/Index';")
+- name: Pollution source monitoring data exchange platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*污染源监测数据交换平台
+    - regexps:
+        body:
+            - window.location.href = '/syncmodule/synchome/index';

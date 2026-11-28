@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"myModalLabel\">Login VAM system" || body="Powered by Virtual Airlines Manager" || body="src=\"js/vam.js\"" || body="href=\"https://virtualairlinesmanager.net/\">Virtual Airlines Manager")
+- name: VAM-corporate product
+  rule:
+    - regexps:
+        body:
+            - id="mymodallabel">login vam system
+    - regexps:
+        body:
+            - powered by virtual airlines manager
+    - regexps:
+        body:
+            - src="js/vam.js"
+    - regexps:
+        body:
+            - href="https://virtualairlinesmanager.net/">virtual airlines manager

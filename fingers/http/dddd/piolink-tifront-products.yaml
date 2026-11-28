@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TiFRONT-" || body="<em>TiFRONT, the Security Switch")
+- name: Piolink-Tifront Products
+  rule:
+    - regexps:
+        header:
+            - tifront-
+    - regexps:
+        body:
+            - <em>tifront, the security switch

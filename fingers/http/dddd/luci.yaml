@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/luci-static/openwrt.org/cascade.css" || body="LuCI - Lua Configuration Interface" || body="Powered by LuCI" || body="action=\"/cgi-bin/luci\">" || body="href=\"/cgi-bin/luci\"></a>" || body="<head> <meta http-equiv=\"refresh\" content=\"0; url=/cgi-bin/luci\" /> </head>")
+- name: LuCI
+  rule:
+    - regexps:
+        body:
+            - /luci-static/openwrt.org/cascade.css
+    - regexps:
+        body:
+            - luci - lua configuration interface
+    - regexps:
+        body:
+            - powered by luci
+    - regexps:
+        body:
+            - action="/cgi-bin/luci">
+    - regexps:
+        body:
+            - href="/cgi-bin/luci"></a>
+    - regexps:
+        body:
+            - <head> <meta http-equiv="refresh" content="0; url=/cgi-bin/luci" /> </head>

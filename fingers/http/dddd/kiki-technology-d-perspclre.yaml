@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="D.perspclre")
+- name: Kiki Technology-D.PerspClre
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*D\.perspclre

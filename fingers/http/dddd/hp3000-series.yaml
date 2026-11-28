@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP3000 SERIES")
+- name: HP3000-SERIES
+  rule:
+    - regexps:
+        header:
+            - hp3000 series

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- START NOVELL SERVICES" || header="set-cookie: njscn=" || title=="Novell Web Services" || banner="Server: GroupWise MTA" || banner="Realm=\"GroupWise Agent" || header="Server: GroupWise MTA" || header="Realm=\"GroupWise Agent")
+- name: Novell-Groupwise
+  rule:
+    - regexps:
+        body:
+            - <!-- start novell services
+    - regexps:
+        header:
+            - 'set-cookie: njscn='
+    - regexps:
+        header:
+            - 'server: groupwise mta'
+    - regexps:
+        header:
+            - realm="groupwise agent

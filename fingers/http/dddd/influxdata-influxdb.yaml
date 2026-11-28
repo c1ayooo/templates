@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"influxdb-version\"" || (body="influxdb" && port="8083" && title="InfluxDB Administration") || title="InfluxDB - Admin Interface") || (title="InfluxDB")
+- name: influxdata-InfluxDB
+  rule:
+    - regexps:
+        regexp:
+            - class="influxdb-version"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*InfluxDB - Admin Interface
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*InfluxDB

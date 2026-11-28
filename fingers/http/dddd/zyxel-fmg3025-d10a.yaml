@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FMG3025-D10A")
+- name: ZyXEL-FMG3025-D10A
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FMG3025-D10A

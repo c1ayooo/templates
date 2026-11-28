@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="医院物资供应商B2B平台")
+- name: HSPCN-Hospital Supplier B2B Platform
+  rule:
+    - regexps:
+        body:
+            - 医院物资供应商b2b平台

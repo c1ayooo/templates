@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: UCloud/CDN" || banner="Server: UCloud/CDN")
+- name: UCloud-CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: ucloud/cdn'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="x00id=DH-NVR2108HS" || header="id=DHI-NVR2108HS" || banner="id=DHI-NVR2108HS" || header="id=DH-NVR2108HS" || banner="id=DH-NVR2108HS")
+- name: dahua-DH-NVR2108HS
+  rule:
+    - regexps:
+        regexp:
+            - x00id=dh-nvr2108hs
+    - regexps:
+        header:
+            - id=dhi-nvr2108hs
+    - regexps:
+        header:
+            - id=dh-nvr2108hs

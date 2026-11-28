@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"copyright\" href=\"http://www.sensetime.com" || title="SENSEFACE")
+- name: sensetime -SenseFace
+  rule:
+    - regexps:
+        body:
+            - class="copyright" href="http://www.sensetime.com
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SENSEFACE

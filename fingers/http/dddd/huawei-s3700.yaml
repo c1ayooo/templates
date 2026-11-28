@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="S3700")
+- name: HuaWei-S3700
+  rule:
+    - regexps:
+        header:
+            - s3700

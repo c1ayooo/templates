@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NBG-416N N-lite Home Router" || header="realm=\"NBG-418N N Home Router" || banner="realm=\"NBG-416N N-lite Home Router" || banner="realm=\"NBG-418N N Home Router")
+- name: ZyXEL-NBG-416N
+  rule:
+    - regexps:
+        header:
+            - realm="nbg-416n n-lite home router
+    - regexps:
+        header:
+            - realm="nbg-418n n home router

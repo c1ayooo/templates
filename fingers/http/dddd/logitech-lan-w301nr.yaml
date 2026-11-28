@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"LAN-W301NR" || banner="realm=\"LAN-W301NR")
+- name: logitech-LAN-W301NR
+  rule:
+    - regexps:
+        header:
+            - realm="lan-w301nr

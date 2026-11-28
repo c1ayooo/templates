@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"XGS3700" || banner="XGS3700")
+- name: 合勤科技-XGS3700
+  rule:
+    - regexps:
+        regexp:
+            - realm="xgs3700
+    - regexps:
+        regexp:
+            - xgs3700

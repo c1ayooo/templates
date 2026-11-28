@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/plug-in/login/fixed/css/login.css\"")
+- name: apex-LiveBPM
+  rule:
+    - regexps:
+        body:
+            - href="/plug-in/login/fixed/css/login.css"

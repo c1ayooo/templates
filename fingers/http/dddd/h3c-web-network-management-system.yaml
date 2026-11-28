@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Web网管用户登录")
+- name: H3C-web network management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Web网管用户登录

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"btn btn-wisefi\" id=\"access_wisefi\"")
+- name: Intelbras-WiseFi
+  rule:
+    - regexps:
+        body:
+            - class="btn btn-wisefi" id="access_wisefi"

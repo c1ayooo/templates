@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="Apache ActiveMQ" || (port="8161" && header="Server: Jetty") || header="realm=\"ActiveMQRealm") && header!="couchdb" && header!="drupal" && body!="Server: couchdb") || (banner="server:ActiveMQ" || banner="Magic:ActiveMQ" || banner="realm=\"ActiveMQRealm") || banner="Apache ActiveMQ")
+- name: APACHE-ActiveMQ
+  rule:
+    - regexps:
+        header:
+            - server:activemq
+    - regexps:
+        header:
+            - magic:activemq
+    - regexps:
+        header:
+            - realm="activemqrealm
+    - regexps:
+        header:
+            - apache activemq

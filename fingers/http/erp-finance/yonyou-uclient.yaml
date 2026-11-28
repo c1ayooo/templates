@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(http-equiv=refresh content=0;url=index.jsp)"
+- name: Yonyou-Uclient
+  rule:
+    - regexps:
+        regexp:
+            - (http-equiv=refresh content=0;url=index.jsp)

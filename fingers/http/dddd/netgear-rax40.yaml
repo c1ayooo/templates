@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR RAX40" || banner="realm=\"NETGEAR RAX40")
+- name: NETGEAR-RAX40
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear rax40

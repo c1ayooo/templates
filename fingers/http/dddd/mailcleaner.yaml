@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ESMTP MailCleaner" || title="MailCleaner")
+- name: mailcleaner
+  rule:
+    - regexps:
+        header:
+            - esmtp mailcleaner
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MailCleaner

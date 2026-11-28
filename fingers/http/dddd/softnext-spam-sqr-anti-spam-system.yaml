@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="snspam/spam_request/" || title="SPAM SQR" || body="snspam/start_page.asp" || body="spam_request/spam_requestAct.asp")
+- name: SoftNext-SPAM-SQR anti-spam system
+  rule:
+    - regexps:
+        body:
+            - snspam/spam_request/
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SPAM SQR
+    - regexps:
+        body:
+            - snspam/start_page.asp
+    - regexps:
+        body:
+            - spam_request/spam_requestact.asp

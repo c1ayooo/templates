@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR R7100LG") || (header="Matts_R7100LG") || (header="realm=\"R7100LG") || (body="var mmc = {" && body="Netgear R7100LG")
+- name: NETGEAR-R7100LG
+  rule:
+    - regexps:
+        regexp:
+            - netgear r7100lg
+    - regexps:
+        header:
+            - matts_r7100lg
+    - regexps:
+        header:
+            - realm="r7100lg

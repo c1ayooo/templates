@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="e看牙文件上传API")
+- name: LinkedCare-e tooth the teeth upload
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*e看牙文件上传API

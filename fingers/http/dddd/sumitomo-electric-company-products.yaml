@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Sumitomo Electric Industries" || banner="Sumitomo Electric Industries")
+- name: SUMITOMO_ELECTRIC-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - realm="sumitomo electric industries
+    - regexps:
+        header:
+            - sumitomo electric industries

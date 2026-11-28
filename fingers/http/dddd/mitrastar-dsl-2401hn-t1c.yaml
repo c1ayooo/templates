@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelNumber>DSL-2401HN-T1C</modelNumber>" || body="<friendlyName>MitraStar DSL-2401HN-T1C Internet Sharing Gateway</friendlyName>")
+- name: MitraStar-DSL-2401HN-T1C
+  rule:
+    - regexps:
+        body:
+            - <modelnumber>dsl-2401hn-t1c</modelnumber>
+    - regexps:
+        body:
+            - <friendlyname>mitrastar dsl-2401hn-t1c internet sharing gateway</friendlyname>

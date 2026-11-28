@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Location: /workspaceone/index.html" || (banner="Location: /SAAS/apps/" && banner="Content-Length: 0") || (title="Workspace ONE Access" && (body="content=\"VMware, Inc." || body="<div class=\"admin-header-org\">Workspace ONE Access</div>")) || title="VMware Workspace ONE® Assist") || (header="/AirWatch/default.aspx") || (icon_hash="-1250474341")
+- name: vmware-Workspace-ONE-Access
+  rule:
+    - regexps:
+        header:
+            - 'location: /workspaceone/index.html'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Workspace ONE® Assist
+    - regexps:
+        header:
+            - /airwatch/default.aspx

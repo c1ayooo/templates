@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TVIP21501" || banner="realm=\"TVIP21501")
+- name: ABUS-TVIP21501
+  rule:
+    - regexps:
+        header:
+            - realm="tvip21501

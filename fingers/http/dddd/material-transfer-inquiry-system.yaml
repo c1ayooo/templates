@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var maintabstrip = Ext.getCmp('RegionPanel1_Region3_mainTabStrip');")
+- name: Material transfer inquiry system
+  rule:
+    - regexps:
+        body:
+            - var maintabstrip = ext.getcmp('regionpanel1_region3_maintabstrip');

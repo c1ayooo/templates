@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(href=\"http://bbs.yunsuo.com.cn|<img class=\"yunsuologo\")"
+- name: Yunsuo
+  rule:
+    - regexps:
+        regexp:
+            - (href="http://bbs.yunsuo.com.cn|<img class="yunsuologo")

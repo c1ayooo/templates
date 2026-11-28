@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="wfe/asg/js/")
+- name: Sophos-UTM
+  rule:
+    - regexps:
+        regexp:
+            - wfe/asg/js/

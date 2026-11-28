@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Spark Worker at" || title="spark://" || body="serversparkversion")
+- name: Spark
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Spark Worker at
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*spark://
+    - regexps:
+        body:
+            - serversparkversion

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by phpLinkDirectory" || body="content=\"PHP Link Directory")
+- name: PHP-Link-Directory
+  rule:
+    - regexps:
+        body:
+            - powered by phplinkdirectory
+    - regexps:
+        body:
+            - content="php link directory

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TEW-733GR" || (banner="TEW-733GR" && banner!="couchdb"))
+- name: TRENDnet-TEW-733GR
+  rule:
+    - regexps:
+        header:
+            - tew-733gr

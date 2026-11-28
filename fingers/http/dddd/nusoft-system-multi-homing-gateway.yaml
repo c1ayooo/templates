@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Multi-Homing Gateway" || banner="realm=\"Wi-Fi Multi-Homing")
+- name: nusoft System - Multi-Homing-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="multi-homing gateway
+    - regexps:
+        header:
+            - realm="wi-fi multi-homing

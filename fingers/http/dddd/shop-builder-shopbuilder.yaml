@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"ShopBuilder" || body="Powered by ShopBuilder" || body="ShopBuilder版权所有")
+- name: Shop_Builder-shopbuilder
+  rule:
+    - regexps:
+        regexp:
+            - content="shopbuilder
+    - regexps:
+        regexp:
+            - powered by shopbuilder
+    - regexps:
+        regexp:
+            - shopbuilder版权所有

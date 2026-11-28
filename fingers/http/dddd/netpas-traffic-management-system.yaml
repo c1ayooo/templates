@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NETPAS流量管理系统" || body="版权所有 <a href=\"http://www.netpas.cc")
+- name: NetPas-traffic management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETPAS流量管理系统
+    - regexps:
+        body:
+            - 版权所有 <a href="http://www.netpas.cc

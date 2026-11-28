@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="HiPath 4000 Administration Tutorial" && body!="Server: couchdb") || banner="Server: HiPath 4000")
+- name: Siemens-HiPath-4000
+  rule:
+    - regexps:
+        header:
+            - 'server: hipath 4000'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RG-NPE")
+- name: Ruijie-RG-NPE
+  rule:
+    - regexps:
+        header:
+            - rg-npe

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MHG-450 " || header="realm=\"MHG-450")
+- name: nusoft system-MHG-450
+  rule:
+    - regexps:
+        header:
+            - mhg-450
+    - regexps:
+        regexp:
+            - realm="mhg-450

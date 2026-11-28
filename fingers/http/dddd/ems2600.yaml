@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EMS2600" || body="<b>EMS2600 - 用户登录</b>")
+- name: EMS2600
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EMS2600
+    - regexps:
+        body:
+            - <b>ems2600 - 用户登录</b>

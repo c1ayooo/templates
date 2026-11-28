@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="eSpace U1981 ")
+- name: eSpace-U1981
+  rule:
+    - regexps:
+        header:
+            - espace u1981

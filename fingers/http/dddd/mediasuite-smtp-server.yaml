@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MediaSuite SMTP Server")
+- name: mediasuite-SMTP-Server
+  rule:
+    - regexps:
+        header:
+            - mediasuite smtp server

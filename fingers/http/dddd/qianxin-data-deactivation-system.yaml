@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"#!/home\" class=\"sysname\">360网神数据脱敏系统 ")
+- name: Qianxin - Data Deactivation System
+  rule:
+    - regexps:
+        regexp:
+            - <a href="#!/home" class="sysname">360网神数据脱敏系统

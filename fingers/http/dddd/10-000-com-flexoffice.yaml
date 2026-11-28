@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var flexofficepath=\"\\\/flexoffice\"")
+- name: 10,000.com-Flexoffice
+  rule:
+    - regexps:
+        regexp:
+            - var flexofficepath="\\/flexoffice"

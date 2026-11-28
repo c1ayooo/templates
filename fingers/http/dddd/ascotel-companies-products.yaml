@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=Ascotel domain" || banner="realm=\"Ascotel domain" || header="realm=\"Ascotel domain")
+- name: Ascotel companies products
+  rule:
+    - regexps:
+        header:
+            - realm=ascotel domain
+    - regexps:
+        header:
+            - realm="ascotel domain

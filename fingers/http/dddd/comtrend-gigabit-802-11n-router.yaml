@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Comtrend Gigabit 802.11n Router" || banner="Comtrend Gigabit 802.11n Router")
+- name: Comtrend-Gigabit-802.11n-Router
+  rule:
+    - regexps:
+        regexp:
+            - realm="comtrend gigabit 802\.11n router
+    - regexps:
+        header:
+            - comtrend gigabit 802.11n router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var titlename='TV-IP342PI'")
+- name: TRENDnet-TV-IP342PI
+  rule:
+    - regexps:
+        body:
+            - var titlename='tv-ip342pi'

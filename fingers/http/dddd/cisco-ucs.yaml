@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CIMC Debug Firmware Utility Shell")
+- name: CISCO-UCS
+  rule:
+    - regexps:
+        header:
+            - cimc debug firmware utility shell

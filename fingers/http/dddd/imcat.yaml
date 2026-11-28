@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Imcat")
+- name: Imcat
+  rule:
+    - regexps:
+        header:
+            - imcat

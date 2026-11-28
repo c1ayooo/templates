@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Minix httpd" || header="Server: Minix httpd")
+- name: Minix-httpd
+  rule:
+    - regexps:
+        header:
+            - 'server: minix httpd'

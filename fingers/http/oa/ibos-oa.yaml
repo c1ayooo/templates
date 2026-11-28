@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<meta name=\"author\" content=\"IBOS Team\" />)" || header ~= "(Set-Cookie: 8uxd_saltkey=)"
+- name: IBOS-OA
+  rule:
+    - regexps:
+        regexp:
+            - (<meta name="author" content="IBOS Team" />)
+    - regexps:
+        regexp:
+            - '(Set-Cookie: 8uxd_saltkey=)'

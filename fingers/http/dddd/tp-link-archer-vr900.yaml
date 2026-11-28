@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 1.2 v004c.0 Build 150909 Rel.39821n" || banner="0.9.1 1.4 v004c.0 Build 160316 Rel.44905n" || body="var modelname=\"Archer VR900\"")
+- name: TP-LINK-Archer-VR900
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 1.2 v004c.0 build 150909 rel.39821n
+    - regexps:
+        header:
+            - 0.9.1 1.4 v004c.0 build 160316 rel.44905n
+    - regexps:
+        body:
+            - var modelname="archer vr900"

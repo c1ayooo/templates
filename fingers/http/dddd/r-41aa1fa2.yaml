@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="eosine_login_error")
+- name: 易思无人值守智能物流系统
+  rule:
+    - regexps:
+        body:
+            - eosine_login_error

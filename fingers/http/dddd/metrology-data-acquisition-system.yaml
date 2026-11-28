@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementById(\"downloadPopup\").style.visibility")
+- name: Metrology data acquisition system
+  rule:
+    - regexps:
+        body:
+            - document.getelementbyid("downloadpopup").style.visibility

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Sony Network Camera SNC-EP521" || header="Sony Network Camera SNC-EP521")
+- name: SONY-SNC-EP521
+  rule:
+    - regexps:
+        header:
+            - sony network camera snc-ep521

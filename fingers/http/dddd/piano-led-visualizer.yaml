@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Piano LED Visualizer") || (body="Piano-LED-Visualizer")
+- name: Piano-LED-Visualizer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Piano LED Visualizer
+    - regexps:
+        body:
+            - piano-led-visualizer

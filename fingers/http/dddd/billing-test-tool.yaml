@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="计费测试工具" || body="href:'/billTool/querySum'")
+- name: Billing test tool
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*计费测试工具
+    - regexps:
+        body:
+            - href:'/billtool/querysum'

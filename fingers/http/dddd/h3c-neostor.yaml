@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="H3C NeoStor")
+- name: H3C-NeoStor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*H3C NeoStor

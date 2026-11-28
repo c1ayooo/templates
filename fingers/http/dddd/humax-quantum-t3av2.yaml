@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"product_model\"><script>dw(Mdl_name)" || body="dw(\"T3ATv2\") : dw(\"T3Av2\")")
+- name: HUMAX-QUANTUM-T3AV2
+  rule:
+    - regexps:
+        body:
+            - id="product_model"><script>dw(mdl_name)
+    - regexps:
+        body:
+            - 'dw("t3atv2") : dw("t3av2")'

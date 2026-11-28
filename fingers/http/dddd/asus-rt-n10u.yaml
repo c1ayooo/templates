@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Asus RT-N10U" || header="Asus RT N10u" || header="RT-N10U" || header="Asus_RT-N10U" || (body="var mmc = {" && body="Asus RT-N10U") || body="<div class=\"prod_madelName\">RT-N10U" || ((banner="RT-N10U login" || banner="RT-N10U" || banner="Asus RT-N10U" || banner="RT-N10U") && banner!="couchdb"))
+- name: ASUS-RT-N10U
+  rule:
+    - regexps:
+        regexp:
+            - asus rt-n10u
+    - regexps:
+        header:
+            - asus rt n10u
+    - regexps:
+        header:
+            - rt-n10u
+    - regexps:
+        regexp:
+            - asus_rt-n10u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-n10u

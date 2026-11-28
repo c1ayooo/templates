@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.href = \"/DLP/admin/user/login.action\"")
+- name: Cirrus_gate- Data Governance and Security Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - window\.location\.href = "/dlp/admin/user/login\.action"

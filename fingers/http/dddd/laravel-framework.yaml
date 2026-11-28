@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: laravel_session" || banner="Set-Cookie: laravel_session")
+- name: Laravel-Framework
+  rule:
+    - regexps:
+        regexp:
+            - 'set-cookie: laravel_session'

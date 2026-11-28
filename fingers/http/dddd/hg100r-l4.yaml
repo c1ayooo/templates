@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nav.RG_STR_INCORRECT_ID_PASSWORD" || (body="Copyright &copy; 2014 HUMAX Co., Ltd. All rights reserved" && title="Quick Setup"))
+- name: HG100R-L4
+  rule:
+    - regexps:
+        body:
+            - nav.rg_str_incorrect_id_password

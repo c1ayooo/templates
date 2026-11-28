@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"P-660RU-T1" || banner="P-660RU-T1")
+- name: ZyXEL-P-660RU-T1
+  rule:
+    - regexps:
+        regexp:
+            - realm="p-660ru-t1
+    - regexps:
+        header:
+            - p-660ru-t1

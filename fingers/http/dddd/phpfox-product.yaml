@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by phpFoX" || body="Powered By <a href=\"http://www.phpfox.com")
+- name: PHPFOX-product
+  rule:
+    - regexps:
+        body:
+            - powered by phpfox
+    - regexps:
+        body:
+            - powered by <a href="http://www.phpfox.com

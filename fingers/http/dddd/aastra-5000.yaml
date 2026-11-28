@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Aastra 5000" || banner="realm=\"Aastra 5000")
+- name: Aastra-5000
+  rule:
+    - regexps:
+        header:
+            - realm="aastra 5000

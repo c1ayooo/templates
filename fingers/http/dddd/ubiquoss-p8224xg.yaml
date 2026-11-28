@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="P8224XG")
+- name: ubiQuoss-P8224XG
+  rule:
+    - regexps:
+        header:
+            - p8224xg

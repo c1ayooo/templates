@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="october_session") || (body="OctoberCMS")
+- name: October-CMS
+  rule:
+    - regexps:
+        header:
+            - october_session
+    - regexps:
+        body:
+            - octobercms

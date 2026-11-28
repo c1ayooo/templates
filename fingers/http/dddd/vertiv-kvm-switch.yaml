@@ -1,0 +1,34 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MPU2032" || title="MPU4032DAC Explorer" || (body="src=\"/avct.js" && body="alt=\"Avocent") || banner="MPU4032DAC" || title="Avocent DSR8035" || title="Avocent DSR2035" || title="MPU1016 资源管理器" || title="MPU4032 资源管理器" || banner="A1000R 02.00.21" || banner="A1000R 02.00.22" || banner="A2000R ")
+- name: VERTIV-KVM switch
+  rule:
+    - regexps:
+        header:
+            - mpu2032
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MPU4032DAC Explorer
+    - regexps:
+        header:
+            - mpu4032dac
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Avocent DSR8035
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Avocent DSR2035
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MPU1016 资源管理器
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MPU4032 资源管理器
+    - regexps:
+        header:
+            - a1000r 02.00.21
+    - regexps:
+        header:
+            - a1000r 02.00.22
+    - regexps:
+        header:
+            - a2000r

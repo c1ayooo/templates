@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CR16010-F")
+- name: H3C-CR16010-F
+  rule:
+    - regexps:
+        header:
+            - cr16010-f

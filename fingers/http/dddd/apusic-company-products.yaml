@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="欢迎使用Apusic应用服务器" || body="<td>管理Apusic应用服务器</td>" || header="Server: Apusic Application Server" || banner="Server: Apusic Application Server") || (title="Apusic应用服务器监控管理平台")
+- name: APUSIC-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*欢迎使用Apusic应用服务器
+    - regexps:
+        body:
+            - <td>管理apusic应用服务器</td>
+    - regexps:
+        regexp:
+            - 'server: apusic application server'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Apusic应用服务器监控管理平台

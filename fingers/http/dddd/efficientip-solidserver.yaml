@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EfficientIP SOLIDserver")
+- name: EfficientIP-SOLIDserver
+  rule:
+    - regexps:
+        header:
+            - efficientip solidserver

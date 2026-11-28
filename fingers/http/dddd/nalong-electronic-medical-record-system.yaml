@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"ctl00_ContentPlaceHolder1_txtHospCode\"")
+- name: NALONG-electronic medical record system
+  rule:
+    - regexps:
+        body:
+            - id="ctl00_contentplaceholder1_txthospcode"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(asset_search_form)"
+- name: WebRAY-Cyberspace
+  rule:
+    - regexps:
+        regexp:
+            - (asset_search_form)

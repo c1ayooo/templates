@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Windows Server 2016" || server="Windows Server 2016")
+- name: Windows-Server-2016
+  rule:
+    - regexps:
+        header:
+            - windows server 2016
+    - regexps:
+        regexp:
+            - 'server: windows server 2016'

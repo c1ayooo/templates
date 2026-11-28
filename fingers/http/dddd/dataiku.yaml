@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="dataiku") || (icon_hash="-2079561533")
+- name: Dataiku
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*dataiku

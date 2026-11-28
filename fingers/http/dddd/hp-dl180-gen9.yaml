@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DL180-GEN9" || cert="DL180-GEN9")
+- name: HP-DL180-GEN9
+  rule:
+    - regexps:
+        header:
+            - dl180-gen9

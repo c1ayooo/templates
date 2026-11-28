@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OpsPlatform" || body="<h3 class=\"font-bold\">OpsPlatform</h3>" || title="OpsPlatform" || body="<h3 class=\"font-bold\">OpsPlatform</h3>" || body="textarea class=\"form-control endpoints")
+- name: Falcon
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OpsPlatform
+    - regexps:
+        body:
+            - <h3 class="font-bold">opsplatform</h3>
+    - regexps:
+        body:
+            - textarea class="form-control endpoints

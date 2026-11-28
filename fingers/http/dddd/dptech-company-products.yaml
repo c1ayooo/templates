@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location = \"html/login_en.html\";" || cert="Subject: c=CN, st=Zhejiang, l=Hangzhou, o=Dptech, ou=Dptech, cn=dptechnology.net/emailaddress=support@dptechnology.net" || title="WEB Management Interface For DPtech" || (cert="www.dptechnology.net" && cert="Dptech") || body="var valid_url=\"/func/web_main/validate?check=\"+hex_md5(s).toLowerCase()" || banner="ConplatSSH")
+- name: DPTECH-company products
+  rule:
+    - regexps:
+        body:
+            - window.location = "html/login_en.html";
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WEB Management Interface For DPtech
+    - regexps:
+        body:
+            - var valid_url="/func/web_main/validate?check="+hex_md5(s).tolowercase()
+    - regexps:
+        header:
+            - conplatssh

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"CommonWS.asmx?op=CheckPsspPassword")
+- name: CommonWS
+  rule:
+    - regexps:
+        body:
+            - href="commonws.asmx?op=checkpssppassword

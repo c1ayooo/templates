@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"cgi-bin/log.log.cgi" || body="<META name=\"Description\" content=\"UniMep Station Controller\">")
+- name: Unimep-Station-Controller
+  rule:
+    - regexps:
+        body:
+            - <a href="cgi-bin/log.log.cgi
+    - regexps:
+        body:
+            - <meta name="description" content="unimep station controller">

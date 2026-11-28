@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="\"deepspeed-mii\"")
+- name: deepspeed-mii
+  rule:
+    - regexps:
+        body:
+            - '"deepspeed-mii"'

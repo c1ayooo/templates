@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="X-Log: QVS-RTP" || header="X-Log: QVS-RTP")
+- name: Seven Niu Yun-QVS
+  rule:
+    - regexps:
+        header:
+            - 'x-log: qvs-rtp'

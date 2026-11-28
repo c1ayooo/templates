@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Web Crossing" || banner="Server: Web Crossing" || header="set-cookie: webxSess" || banner="set-cookie: webxSess")
+- name: Web-Crossing-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: web crossing'
+    - regexps:
+        header:
+            - 'set-cookie: webxsess'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VidyoRouter Configuration" || body="href=\"/vr2conf/themes/vidyo/vidyo.css") || (title="Vidyo Admin") || (title="VidyoRouter Configuration")
+- name: Vidyo-video conferencing system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VidyoRouter Configuration
+    - regexps:
+        body:
+            - href="/vr2conf/themes/vidyo/vidyo.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Vidyo Admin

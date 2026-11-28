@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(v2/global/vendor/modernizr/modernizr.js|天清web应用安全网关)"
+- name: Venustech-TianQing-Application-Security-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - (v2/global/vendor/modernizr/modernizr.js|天清web应用安全网关)

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR DG834  " || banner="NETGEAR DG834 ADSL Gateway" || banner="realm=\"NETGEAR DG834  ")
+- name: NETGEAR-DG834
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear dg834
+    - regexps:
+        regexp:
+            - netgear dg834 adsl gateway

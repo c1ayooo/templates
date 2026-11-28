@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="C300 Version" && banner="zte") || banner=" ZXAN product C300 of ZTE Corporation")
+- name: ZTE-C300
+  rule:
+    - regexps:
+        header:
+            - zxan product c300 of zte corporation

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Mas-Server" || banner="X-Mas-Server")
+- name: Tutore-Mas
+  rule:
+    - regexps:
+        header:
+            - x-mas-server

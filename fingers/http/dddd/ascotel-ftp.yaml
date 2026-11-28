@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ascotel FTP")
+- name: ASCOTEL-FTP
+  rule:
+    - regexps:
+        header:
+            - ascotel ftp

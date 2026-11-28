@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RT-N66R" || banner="RT-N66R" || body="<div class=\"prod_madelName\">RT-N66R" || body="class=\"prod_madelName\" style=\"margin-left:78px;\">RT-N66R")
+- name: ASUS-RT-N66R
+  rule:
+    - regexps:
+        regexp:
+            - realm="rt-n66r
+    - regexps:
+        header:
+            - rt-n66r
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-n66r
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-n66r

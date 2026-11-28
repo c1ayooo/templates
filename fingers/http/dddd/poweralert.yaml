@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"PowerAlert" || banner="realm=\"PowerAlert" || header="Server: PowerAlert HTTP server" || banner="Server: PowerAlert HTTP server")
+- name: PowerAlert
+  rule:
+    - regexps:
+        header:
+            - realm="poweralert
+    - regexps:
+        header:
+            - 'server: poweralert http server'

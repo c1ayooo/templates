@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP Series Router MSR930" || banner="HPE Series Router MSR930")
+- name: HP-Series-Router-MSR930
+  rule:
+    - regexps:
+        header:
+            - hp series router msr930
+    - regexps:
+        header:
+            - hpe series router msr930

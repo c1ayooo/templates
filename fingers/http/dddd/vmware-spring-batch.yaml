@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Spring Batch Admin" || title="Spring Batch Lightmin")
+- name: vmware-Spring-Batch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Spring Batch Admin
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Spring Batch Lightmin

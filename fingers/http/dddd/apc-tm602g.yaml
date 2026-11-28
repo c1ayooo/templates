@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TM602G")
+- name: APC-TM602G
+  rule:
+    - regexps:
+        header:
+            - tm602g

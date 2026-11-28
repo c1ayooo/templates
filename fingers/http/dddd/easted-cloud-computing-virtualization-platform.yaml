@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Easted云计算虚拟化平台" || body="<span>EASTED VServer虚拟数据中心系统</span></a></div>")
+- name: EASTED-cloud computing virtualization platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Easted云计算虚拟化平台
+    - regexps:
+        body:
+            - <span>easted vserver虚拟数据中心系统</span></a></div>

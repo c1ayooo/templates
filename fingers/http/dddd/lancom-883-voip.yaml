@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="LANCOM 883 VoIP" || body="src=\"/images/prodimg.jpeg\" alt=\" LANCOM 883 VoIP " || title="LANCOM-883-VoIP")
+- name: LANCOM-883-VoIP
+  rule:
+    - regexps:
+        header:
+            - lancom 883 voip
+    - regexps:
+        regexp:
+            - src="/images/prodimg\.jpeg" alt=" lancom 883 voip
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LANCOM-883-VoIP

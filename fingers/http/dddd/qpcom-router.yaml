@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="QPCOM | LOGIN")
+- name: QPCOM-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*QPCOM \| LOGIN

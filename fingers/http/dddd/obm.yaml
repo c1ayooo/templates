@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login - OBM" || header="obm_session=" || body="home_obm.png\" alt=\"OBM" || banner="obm_session=")
+- name: OBM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - OBM
+    - regexps:
+        header:
+            - obm_session=
+    - regexps:
+        body:
+            - home_obm.png" alt="obm

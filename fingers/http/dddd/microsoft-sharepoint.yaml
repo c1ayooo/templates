@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Microsoftsharepointteamservices" || header="X-Sharepointhealthscore" || header="Sharepointerror" || header="Sprequestduration" || body="content=\"Microsoft SharePoint" || body="content=\"SharePoint Team" || body="id=\"MSOWebPartPage_PostbackSource" || banner="Microsoftsharepointteamservices" || banner="X-Sharepointhealthscore" || banner="Sharepointerror" || banner="Sprequestduration")
+- name: Microsoft-SharePoint
+  rule:
+    - regexps:
+        header:
+            - microsoftsharepointteamservices
+    - regexps:
+        header:
+            - x-sharepointhealthscore
+    - regexps:
+        header:
+            - sharepointerror
+    - regexps:
+        header:
+            - sprequestduration
+    - regexps:
+        body:
+            - content="microsoft sharepoint
+    - regexps:
+        body:
+            - content="sharepoint team
+    - regexps:
+        body:
+            - id="msowebpartpage_postbacksource

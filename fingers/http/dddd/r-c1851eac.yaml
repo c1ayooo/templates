@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="酒店宽带运营系统")
+- name: 安美数字-酒店宽带运营系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*酒店宽带运营系统

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: ZM_TEST=true") || (title=="Zimbra Collaboration Suite 登录") || (body="/zimbra/img/logo/favicon.ico")
+- name: Zimbra-Collaboration-Suite
+  rule:
+    - regexps:
+        regexp:
+            - 'set-cookie: zm_test=true'
+    - regexps:
+        body:
+            - /zimbra/img/logo/favicon.ico

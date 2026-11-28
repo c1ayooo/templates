@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: GoPro Web Server" || banner="Server: GoPro Web Server")
+- name: GoPro-HERO3-camera
+  rule:
+    - regexps:
+        header:
+            - 'server: gopro web server'

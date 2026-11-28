@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZXDSL 931VII" || title="ZXDSL 931VII")
+- name: ZTE-ZXDSL-931VII
+  rule:
+    - regexps:
+        regexp:
+            - zxdsl 931vii
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZXDSL 931VII

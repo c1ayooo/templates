@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="letoDMS free document management system" || header="out/out.ViewFolder.php" || banner="out/out.ViewFolder.php")
+- name: LetoDMS
+  rule:
+    - regexps:
+        body:
+            - letodms free document management system
+    - regexps:
+        header:
+            - out/out.viewfolder.php

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="The products of network camera")
+- name: HISILICON-Hi3518E
+  rule:
+    - regexps:
+        header:
+            - the products of network camera

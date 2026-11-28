@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Actiontec xDSL Router")
+- name: Actiontec-xDSL-Router
+  rule:
+    - regexps:
+        regexp:
+            - actiontec xdsl router

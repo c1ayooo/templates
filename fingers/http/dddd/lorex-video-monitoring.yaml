@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Lorex_webplugin.exe")
+- name: Lorex-Video Monitoring
+  rule:
+    - regexps:
+        body:
+            - href="/lorex_webplugin.exe

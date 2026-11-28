@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="CentreCOM&reg; AR260S V2</SPAN>" || body="CentreCOM&reg; ARX640S</SPAN>")
+- name: Allied_telesis-centrecom-AR Series Router
+  rule:
+    - regexps:
+        body:
+            - centrecom&reg; ar260s v2</span>
+    - regexps:
+        body:
+            - centrecom&reg; arx640s</span>

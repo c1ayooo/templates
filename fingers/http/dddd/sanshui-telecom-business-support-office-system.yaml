@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background=\"images/vista.jpg\"")
+- name: Sanshui Telecom Business Support Office System
+  rule:
+    - regexps:
+        body:
+            - background="images/vista.jpg"

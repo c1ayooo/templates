@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"HP J4812A" || banner="HP J4812A")
+- name: HP-J4812A
+  rule:
+    - regexps:
+        regexp:
+            - realm="hp j4812a
+    - regexps:
+        header:
+            - hp j4812a

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: BMR HMS" || (banner="Server: BMR HMS" && banner!="couchdb"))
+- name: BMR-HMS
+  rule:
+    - regexps:
+        header:
+            - 'server: bmr hms'

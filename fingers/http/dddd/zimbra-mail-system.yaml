@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="zm_test=" || banner="zm_test=" || body="window._zimbraMail" || body="content=\"Zimbra" || banner="Zimbra IMAP4rev1" || banner="Zimbra POP3 server" || title="Zimbra 网络客户端登录")
+- name: Zimbra-mail system
+  rule:
+    - regexps:
+        regexp:
+            - zm_test=
+    - regexps:
+        body:
+            - window._zimbramail
+    - regexps:
+        body:
+            - content="zimbra
+    - regexps:
+        header:
+            - zimbra imap4rev1
+    - regexps:
+        header:
+            - zimbra pop3 server
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Zimbra 网络客户端登录

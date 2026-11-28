@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="此方法与HiWiFi中的方法保持一致" || header="Server: HiWiFi" || banner="Server: HiWiFi")
+- name: gee-HiWiFi
+  rule:
+    - regexps:
+        body:
+            - 此方法与hiwifi中的方法保持一致
+    - regexps:
+        header:
+            - 'server: hiwifi'

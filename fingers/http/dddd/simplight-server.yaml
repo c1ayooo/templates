@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SIMP LIGHT" || banner="Server: SIMP LIGHT")
+- name: SimpLight-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: simp light'

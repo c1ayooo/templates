@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SANYO NETWORK CAMERA" || title="SANYO  NETWORK CAMERA")
+- name: SANYO-NETWORK-CAMERA
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SANYO NETWORK CAMERA
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SANYO  NETWORK CAMERA

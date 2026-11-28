@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="TextInputSingleLineDTD")
+- name: Online analyzer operation monitoring management system
+  rule:
+    - regexps:
+        body:
+            - textinputsinglelinedtd

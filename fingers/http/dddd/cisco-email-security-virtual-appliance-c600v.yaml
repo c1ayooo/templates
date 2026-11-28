@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Email Security Virtual Appliance   C600V")
+- name: CISCO-Email-Security-Virtual-Appliance-C600V
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Email Security Virtual Appliance   C600V

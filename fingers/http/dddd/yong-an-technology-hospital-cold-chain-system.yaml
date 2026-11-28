@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="医院冷链管理系统")
+- name: Yong'an Technology - Hospital Cold Chain System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*医院冷链管理系统

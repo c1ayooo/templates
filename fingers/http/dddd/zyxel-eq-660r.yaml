@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EQ-660R")
+- name: ZyXEL-EQ-660R
+  rule:
+    - regexps:
+        header:
+            - eq-660r

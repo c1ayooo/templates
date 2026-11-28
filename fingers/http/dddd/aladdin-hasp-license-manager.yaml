@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HASP" || banner="Server: HASP")
+- name: Aladdin-HASP-License-Manager
+  rule:
+    - regexps:
+        header:
+            - 'server: hasp'

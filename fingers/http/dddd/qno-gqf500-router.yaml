@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="GQF500" || header="realm=\"GQF500" || header="realm=\"GQF500_4WAN_Gigabit_Router" || banner="realm=\"GQF500_4WAN_Gigabit_Router")
+- name: QNO-GQF500-Router
+  rule:
+    - regexps:
+        header:
+            - gqf500
+    - regexps:
+        regexp:
+            - realm="gqf500
+    - regexps:
+        regexp:
+            - realm="gqf500_4wan_gigabit_router

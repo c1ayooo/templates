@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ETH — Total Speed:" || body="ETH: GPU0")
+- name: MINERGATE-Claymore-Miner
+  rule:
+    - regexps:
+        body:
+            - 'eth — total speed:'
+    - regexps:
+        body:
+            - 'eth: gpu0'

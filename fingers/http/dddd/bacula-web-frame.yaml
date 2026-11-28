@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Webacula" || title="Bacula Web" || title="Bacula-Web" || title="bacula-web")
+- name: Bacula_web-frame
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Webacula
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Bacula Web
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Bacula-Web
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*bacula-web

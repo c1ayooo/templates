@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C Firewall SecPath U200-M" || banner="H3C Series Firewall SecPath U200-M")
+- name: H3C-SecPath-U200-M
+  rule:
+    - regexps:
+        header:
+            - h3c firewall secpath u200-m
+    - regexps:
+        header:
+            - h3c series firewall secpath u200-m

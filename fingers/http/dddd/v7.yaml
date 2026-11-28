@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/images/v7/cms.css\">")
+- name: 齐博软件-v7
+  rule:
+    - regexps:
+        body:
+            - /images/v7/cms.css">

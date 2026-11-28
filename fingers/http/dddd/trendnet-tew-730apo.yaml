@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Login to the TEW-730APO")
+- name: TRENDnet-TEW-730APO
+  rule:
+    - regexps:
+        body:
+            - login to the tew-730apo

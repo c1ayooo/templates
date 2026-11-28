@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SurgeMail Welcome Page" || body="href=\"/about_mail.htm\">About SurgeMail" || header="realm=\"surgemail" || banner="realm=\"surgemail" || banner="Basic realm=\"surgemail." || body="/surgemail.css" || banner="SurgeSMTP")
+- name: NetWin-Surgemail
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SurgeMail Welcome Page
+    - regexps:
+        body:
+            - href="/about_mail.htm">about surgemail
+    - regexps:
+        header:
+            - realm="surgemail
+    - regexps:
+        regexp:
+            - basic realm="surgemail\.
+    - regexps:
+        body:
+            - /surgemail.css
+    - regexps:
+        header:
+            - surgesmtp

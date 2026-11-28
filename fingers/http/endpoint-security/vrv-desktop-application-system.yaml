@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<span id=\"lblvalidcompany\" class=\"validcompany\">vrv|var vver = $('#hidverify').val();)"
+- name: VRV-Desktop-Application-System
+  rule:
+    - regexps:
+        regexp:
+            - (<span id="lblvalidcompany" class="validcompany">vrv|var vver = $('#hidverify').val();)

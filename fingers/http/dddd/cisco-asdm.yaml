@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="cisco asdm" || body="launcher_link\">Install ASDM Launcher" || (banner="Location: /admin/public/index.html" && banner="HTTP/1.1 301 Moved Permanently"))
+- name: Cisco-ASDM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*cisco asdm
+    - regexps:
+        body:
+            - launcher_link">install asdm launcher

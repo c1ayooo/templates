@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="金山毒霸企业版" || body="class=\"title\">关于全网部署金山毒霸企业版")
+- name: Falcon Safety - Jinshan Tactics Enterprise Edition
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*金山毒霸企业版
+    - regexps:
+        regexp:
+            - class="title">关于全网部署金山毒霸企业版

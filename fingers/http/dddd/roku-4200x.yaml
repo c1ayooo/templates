@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelNumber>4200X</modelNumber>")
+- name: Roku-4200X
+  rule:
+    - regexps:
+        body:
+            - <modelnumber>4200x</modelnumber>

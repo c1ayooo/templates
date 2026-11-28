@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(npm_[A-Za-z0-9]{36})")
+- name: Exposure-NPM-Access-Token
+  rule:
+    - regexps:
+        regexp:
+            - (npm_[A-Za-z0-9]{36})

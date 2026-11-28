@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="mailfront ESMTP" || banner="ESMTP mailfront")
+- name: mailfront
+  rule:
+    - regexps:
+        header:
+            - mailfront esmtp
+    - regexps:
+        header:
+            - esmtp mailfront

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="玄鸟流量管理平台")
+- name: Solidophone traffic management platform
+  rule:
+    - regexps:
+        body:
+            - 玄鸟流量管理平台

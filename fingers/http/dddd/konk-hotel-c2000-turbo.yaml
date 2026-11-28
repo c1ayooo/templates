@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="C2000 TURBO" || (body="name=\"sublog" && body="name=\"version"))
+- name: Konk Hotel-C2000-Turbo
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*C2000 TURBO

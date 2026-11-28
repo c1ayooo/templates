@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PMedia Platform" || body="src=\"images/login/badgezh_cn.png" || body="Huadean. All Rights ")
+- name: 华德安-移动执法终端
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PMedia Platform
+    - regexps:
+        body:
+            - src="images/login/badgezh_cn.png
+    - regexps:
+        body:
+            - huadean. all rights

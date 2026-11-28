@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nucleus FTP Server")
+- name: nucleus-FTP
+  rule:
+    - regexps:
+        header:
+            - nucleus ftp server

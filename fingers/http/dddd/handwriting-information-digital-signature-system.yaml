@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var certtype = XTXAPP.SOF_GetCertInfo" || title="手写信息数字签名系统")
+- name: Handwriting information Digital signature system
+  rule:
+    - regexps:
+        body:
+            - var certtype = xtxapp.sof_getcertinfo
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*手写信息数字签名系统

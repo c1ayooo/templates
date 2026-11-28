@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC12 login")
+- name: MERCUSYS-AC12
+  rule:
+    - regexps:
+        header:
+            - ac12 login

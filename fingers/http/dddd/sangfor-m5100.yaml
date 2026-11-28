@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"M5100-Q-4.0")
+- name: SANGFOR-M5100
+  rule:
+    - regexps:
+        body:
+            - value="m5100-q-4.0

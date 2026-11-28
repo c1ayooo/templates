@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"LuxCal" || body="class='footLB'>Lux" || body="content=\"Roel Buining")
+- name: LuxCal
+  rule:
+    - regexps:
+        body:
+            - content="luxcal
+    - regexps:
+        body:
+            - class='footlb'>lux
+    - regexps:
+        body:
+            - content="roel buining

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 0.1 v004b.0 Build 160116 Rel.5035n")
+- name: TP-LINK-Archer-AC3200
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 0.1 v004b.0 build 160116 rel.5035n

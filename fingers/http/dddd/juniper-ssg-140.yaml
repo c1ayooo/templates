@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SSG-140")
+- name: JUNIPer-SSG-140
+  rule:
+    - regexps:
+        header:
+            - ssg-140

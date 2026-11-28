@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ABI  Wireless Router")
+- name: abitech-Wireless-Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ABI  Wireless Router

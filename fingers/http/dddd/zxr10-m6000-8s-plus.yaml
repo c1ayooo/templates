@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZXR10 M6000-8S Plus")
+- name: ZXR10-M6000-8S-Plus
+  rule:
+    - regexps:
+        header:
+            - zxr10 m6000-8s plus

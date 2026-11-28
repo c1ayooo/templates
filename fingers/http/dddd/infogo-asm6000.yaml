@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ASM6000")
+- name: Infogo-ASM6000
+  rule:
+    - regexps:
+        header:
+            - asm6000

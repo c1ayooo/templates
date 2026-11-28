@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="安信华下一代防火墙")
+- name: Anchiva - Next Generation Firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*安信华下一代防火墙

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="platform - Login" || body="<h1 id='bluesky_education_login' " || body="<meta name='author' content='http://www.kyanmedia.com'>" || (title=="platform - Login" && body="content='http://www.kyanmedia.com'>"))
+- name: Kyan设计
+  rule:
+    - regexps:
+        body:
+            - <h1 id='bluesky_education_login'
+    - regexps:
+        body:
+            - <meta name='author' content='http://www.kyanmedia.com'>

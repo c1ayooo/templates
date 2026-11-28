@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Ping Communication NPA201E : Login")
+- name: PING_COM-NPA201E
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Ping Communication NPA201E : Login'

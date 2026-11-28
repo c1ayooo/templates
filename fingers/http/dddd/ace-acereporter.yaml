@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login @ Reporter") || (icon_hash="-1595726841")
+- name: Ace-AceReporter
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login @ Reporter

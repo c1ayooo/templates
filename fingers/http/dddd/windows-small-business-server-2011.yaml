@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Windows Small Business Server 2011")
+- name: Windows-Small-Business-Server-2011
+  rule:
+    - regexps:
+        header:
+            - windows small business server 2011

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ThinkMail 企业邮箱" || body="href='http://www.thinkcloud.cn' target='_blank'>Thinkcloud</a>.All Right Reserved</div>" || body="app_download\":\"\",\"Thinkmail官网"  || body="/webmail\"+\"/common/validatecode.do" || body="/resource/se/common/jquery.js")
+- name: ThinkMail
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ThinkMail 企业邮箱
+    - regexps:
+        body:
+            - href='http://www.thinkcloud.cn' target='_blank'>thinkcloud</a>.all right reserved</div>
+    - regexps:
+        body:
+            - app_download":"","thinkmail官网
+    - regexps:
+        body:
+            - /webmail"+"/common/validatecode.do
+    - regexps:
+        regexp:
+            - /resource/se/common/jquery\.js

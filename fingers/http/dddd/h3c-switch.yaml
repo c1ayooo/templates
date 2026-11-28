@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snnp" && banner="H3C S3600V2") || banner="H3C S5500" || banner="H3C S5500EI" || banner="H3C S9508E" || banner="H3C S5800" || (title="Web user login" && body="nLanguageSupported" && server!="Lanswitch") || banner="H3C S5560-" || header="h3c httpd" || (body="window.location = \"/wcn/banner?lang=" && body="style=\"background-color: #E1E9F5;\" onload=\"onBodyLoad()") || (body="window.locat…
+- name: H3C-switch
+  rule:
+    - regexps:
+        header:
+            - h3c s5500
+    - regexps:
+        regexp:
+            - h3c s5500ei
+    - regexps:
+        header:
+            - h3c s9508e
+    - regexps:
+        header:
+            - h3c s5800
+    - regexps:
+        header:
+            - h3c s5560-
+    - regexps:
+        header:
+            - h3c httpd

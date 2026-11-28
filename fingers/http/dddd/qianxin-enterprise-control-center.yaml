@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360企业版控制中心")
+- name: Qianxin - Enterprise Control Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360企业版控制中心

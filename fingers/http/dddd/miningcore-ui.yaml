@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="miningcore-ui" || body="\"http://www.creative-tim.com")
+- name: miningcore-ui
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*miningcore-ui
+    - regexps:
+        body:
+            - '"http://www.creative-tim.com'

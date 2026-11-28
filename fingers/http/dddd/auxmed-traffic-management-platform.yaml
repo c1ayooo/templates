@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="爱讯流量管理平台")
+- name: Auxmed traffic management platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*爱讯流量管理平台

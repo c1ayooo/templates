@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<td class=\"static_field\">Station name:</td>" || (body="portal.mwsl" && body="S7Web.css") || body="Siemens_Firmenmarke_Header.gif" || body="<td class=\"Login_Area\" colspan=\"2\"><img src=\"/SIMATIC_CONTROLLER.png\" alt=\"Simatic S7 CP\"></td>" || banner="Location: /Portal0000.htm" || banner="Siemens, SIMATIC S7")
+- name: Siemens-SIMATIC-PCS7
+  rule:
+    - regexps:
+        body:
+            - <td class="static_field">station name:</td>
+    - regexps:
+        body:
+            - siemens_firmenmarke_header.gif
+    - regexps:
+        body:
+            - <td class="login_area" colspan="2"><img src="/simatic_controller.png" alt="simatic s7 cp"></td>
+    - regexps:
+        header:
+            - 'location: /portal0000.htm'
+    - regexps:
+        regexp:
+            - siemens, simatic s7

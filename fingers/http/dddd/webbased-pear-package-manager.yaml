@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="PEAR_Frontend_Web" || body="<img src=\"?img=pear\" width=\"104\" height=\"50\" vspace=\"2\" hspace=\"5\" alt=\"PEAR\">")
+- name: Webbased-PEAR-Package-Manager
+  rule:
+    - regexps:
+        body:
+            - pear_frontend_web
+    - regexps:
+        body:
+            - <img src="?img=pear" width="104" height="50" vspace="2" hspace="5" alt="pear">

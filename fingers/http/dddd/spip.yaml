@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Composed-By: SPIP") || (header="X-Spip-Cache:") || (body="spip.php?") || (body="content=\"SPIP")
+- name: SPIP
+  rule:
+    - regexps:
+        header:
+            - 'composed-by: spip'
+    - regexps:
+        header:
+            - 'x-spip-cache:'
+    - regexps:
+        body:
+            - spip.php?
+    - regexps:
+        body:
+            - content="spip

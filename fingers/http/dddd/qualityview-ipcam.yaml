@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Welcome to QualityView Ipcam")
+- name: QualityView-Ipcam
+  rule:
+    - regexps:
+        header:
+            - welcome to qualityview ipcam

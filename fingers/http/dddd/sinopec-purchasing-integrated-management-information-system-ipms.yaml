@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/login/lpec/qrcode.html")
+- name: SINOPEC-Purchasing Integrated Management Information System IPMS
+  rule:
+    - regexps:
+        body:
+            - /login/lpec/qrcode.html

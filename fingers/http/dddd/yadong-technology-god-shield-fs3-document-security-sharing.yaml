@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="神盾FS3文档安全共享系统V2.0" || body="神盾FS<sup>3</sup>文档安全共享系统V2.0</div>")
+- name: Yadong Technology - God Shield FS3 Document Security Sharing
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*神盾FS3文档安全共享系统V2\.0
+    - regexps:
+        body:
+            - 神盾fs<sup>3</sup>文档安全共享系统v2.0</div>

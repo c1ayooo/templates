@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SE5001")
+- name: atop-SE5001
+  rule:
+    - regexps:
+        header:
+            - se5001

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Envoy-Admin")
+- name: Envoy-Admin
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Envoy-Admin

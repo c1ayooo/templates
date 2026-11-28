@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Philips IntelliSpace Portal" || body="Philips IntelliSpace Portal</span><br>")
+- name: Philips-IntelliSpace-Portal
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Philips IntelliSpace Portal
+    - regexps:
+        body:
+            - philips intellispace portal</span><br>

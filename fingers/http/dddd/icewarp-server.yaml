@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: IceWarp" && header!="X-Generator: Drupal") || (banner="Server: IceWarp" && banner!="X-Generator: Drupal") || body="Powered by <a href=\"http://www.icewarp.com" || banner="ESMTP Icewarp" || (protocol="pop3" && banner=" Merak ") || banner="IceWarp MailServer" || banner="Icewarp Mail Server" || banner="IceWarp Merak Mail Server" || banner="SMTP IceWarp")
+- name: ICewarp-server
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.icewarp.com
+    - regexps:
+        regexp:
+            - esmtp icewarp
+    - regexps:
+        regexp:
+            - icewarp mailserver
+    - regexps:
+        regexp:
+            - icewarp mail server
+    - regexps:
+        regexp:
+            - icewarp merak mail server
+    - regexps:
+        regexp:
+            - smtp icewarp

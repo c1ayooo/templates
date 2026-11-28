@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var product_type = \"R2+Pro\"")
+- name: H3C-Magic-R2+Pro
+  rule:
+    - regexps:
+        body:
+            - var product_type = "r2+pro"

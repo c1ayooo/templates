@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to P-2812HNU-F1 configuration interface")
+- name: ZyXEL-P-2812HNU-F1
+  rule:
+    - regexps:
+        body:
+            - welcome to p-2812hnu-f1 configuration interface

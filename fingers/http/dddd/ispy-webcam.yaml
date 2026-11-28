@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Access this server via http://www.ispyconnect.com")
+- name: iSpy-webcam
+  rule:
+    - regexps:
+        body:
+            - access this server via http://www.ispyconnect.com

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="iSpy") || (body="iSpy is running")
+- name: iSpy-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: ispy'
+    - regexps:
+        body:
+            - ispy is running

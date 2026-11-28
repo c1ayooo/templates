@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"PortServer TS" || banner="PortServer TS")
+- name: DIGI-PortServer-TS-Products
+  rule:
+    - regexps:
+        regexp:
+            - realm="portserver ts
+    - regexps:
+        header:
+            - portserver ts

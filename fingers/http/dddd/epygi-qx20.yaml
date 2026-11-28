@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Epygi        <span class=\"product-name\">QX20" || title="Epygi QX20")
+- name: epygi-QX20
+  rule:
+    - regexps:
+        body:
+            - epygi        <span class="product-name">qx20
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Epygi QX20

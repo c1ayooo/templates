@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DI-808HV" || banner="DI-808HV")
+- name: DLink-DI-808HV
+  rule:
+    - regexps:
+        regexp:
+            - realm="di-808hv
+    - regexps:
+        header:
+            - di-808hv

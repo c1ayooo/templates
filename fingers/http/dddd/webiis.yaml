@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="webiis Mini ASP Web WebIIS " || banner="webiis Mini ASP Web WebIIS ")
+- name: WebIIS
+  rule:
+    - regexps:
+        header:
+            - webiis mini asp web webiis

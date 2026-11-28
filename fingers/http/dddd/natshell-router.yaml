@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h4>欢迎登录NatShell</h4")
+- name: Natshell-router
+  rule:
+    - regexps:
+        body:
+            - <h4>欢迎登录natshell</h4

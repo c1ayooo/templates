@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/webpages/login.jsp" || body="href=\"http://www.cyberoam.com\" target=\"_blank\">www.cyberoam.com")
+- name: Sophos-cyberoam products
+  rule:
+    - regexps:
+        header:
+            - /webpages/login.jsp
+    - regexps:
+        body:
+            - href="http://www.cyberoam.com" target="_blank">www.cyberoam.com

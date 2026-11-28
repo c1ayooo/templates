@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="DVBLink" || (banner="DVBLink" && banner="Server: "))
+- name: dvblogic-DVBLink
+  rule:
+    - regexps:
+        header:
+            - 'server: dvblink'

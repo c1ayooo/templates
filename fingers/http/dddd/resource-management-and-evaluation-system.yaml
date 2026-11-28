@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Default/MVC/Areas/Trap170/Content/images/favicon.ico\"")
+- name: Resource management and evaluation system
+  rule:
+    - regexps:
+        body:
+            - href="/default/mvc/areas/trap170/content/images/favicon.ico"

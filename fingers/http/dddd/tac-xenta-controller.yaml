@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TAC" || banner="Server: TAC" || (body="<html><body><script>var url=\"https://\"location.hostname\"/www/index/Slogin.html\";location.href=url;</script></body></html>" && body!="Server: couchdb"))
+- name: TAC-Xenta-Controller
+  rule:
+    - regexps:
+        header:
+            - 'server: tac'

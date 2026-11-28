@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/adfs/portal/css/style.css")
+- name: ADFS
+  rule:
+    - regexps:
+        body:
+            - /adfs/portal/css/style.css

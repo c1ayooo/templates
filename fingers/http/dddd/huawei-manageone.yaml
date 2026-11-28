@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: lbserver" || banner="Server: lbserver")
+- name: HuaWei-ManageOne
+  rule:
+    - regexps:
+        header:
+            - 'server: lbserver'

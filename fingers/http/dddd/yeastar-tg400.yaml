@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TG400" || banner="Server: TG400")
+- name: Yeastar-TG400
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TG400
+    - regexps:
+        header:
+            - 'server: tg400'

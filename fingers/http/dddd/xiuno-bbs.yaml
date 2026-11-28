@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Xiuno BBS" || body="plugin/zaesky_theme_xiunoo/view/css/bootstrap.css?1.0" || body="view/js/xiuno.js?1.0" || body="xiuno.min.js")
+- name: Xiuno-BBS
+  rule:
+    - regexps:
+        body:
+            - xiuno bbs
+    - regexps:
+        regexp:
+            - plugin/zaesky_theme_xiunoo/view/css/bootstrap\.css\?1\.0
+    - regexps:
+        body:
+            - view/js/xiuno.js?1.0
+    - regexps:
+        body:
+            - xiuno.min.js

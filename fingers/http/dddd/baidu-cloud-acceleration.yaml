@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: yunjiasu" || body="data-orig-ref=\"su.baidu.com" || body="id=\"yunjiasu_link") && body!="Server: couchdb") || banner="Server: yunjiasu")
+- name: Baidu- Cloud Acceleration
+  rule:
+    - regexps:
+        header:
+            - 'server: yunjiasu'

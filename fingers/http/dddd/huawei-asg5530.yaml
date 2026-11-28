@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="('.huawei_title').html('ASG5530')" || title="Huawei ASG5530")
+- name: HUAWEI-ASG5530
+  rule:
+    - regexps:
+        regexp:
+            - \('\.huawei_title'\)\.html\('asg5530'\)
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Huawei ASG5530

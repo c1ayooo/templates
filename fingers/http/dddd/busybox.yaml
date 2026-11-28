@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="BusyBox" && banner="Built in") || banner="BusyBox on " || banner="Busybox Login" || banner="BusyBox v0.61.pre" || banner="/bin/busybox" || (banner="220 Operation successful") || (banner="HTTP/1.1 400 Bad Request" && banner="Connection: close" && banner="Content-Type: text/plain" && banner="Transfer-Encoding: chunked" && banner!="Server") || (header="HTTP/1.1 400 Bad Request" && header="C…
+- name: BUSYBOX
+  rule:
+    - regexps:
+        header:
+            - busybox on
+    - regexps:
+        header:
+            - busybox login
+    - regexps:
+        header:
+            - busybox v0.61.pre
+    - regexps:
+        header:
+            - /bin/busybox
+    - regexps:
+        header:
+            - 220 operation successful

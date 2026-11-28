@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: SNMP Research DR-Web " || header="Server: SNMP Research DR-Web ")
+- name: SNMP-Research-DR-Web
+  rule:
+    - regexps:
+        header:
+            - 'server: snmp research dr-web'

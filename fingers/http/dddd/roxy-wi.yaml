@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Roxy-WI ")
+- name: Roxy-WI
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Roxy-WI '

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="list.asp?caseid=")
+- name: Li Wei Technology - Digital Campus System
+  rule:
+    - regexps:
+        body:
+            - list.asp?caseid=

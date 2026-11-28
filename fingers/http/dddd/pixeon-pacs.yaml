@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span class=\"appTitle\" id=\"appPixViewer\">")
+- name: PIXeon-PACS
+  rule:
+    - regexps:
+        body:
+            - <span class="apptitle" id="apppixviewer">

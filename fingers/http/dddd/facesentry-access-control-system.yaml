@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FaceSentry Access Control System")
+- name: FaceSentry Access Control System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FaceSentry Access Control System

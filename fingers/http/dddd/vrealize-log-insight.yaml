@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="vRealize Log Insight" || banner="VMware vRealize Log Insight")
+- name: vRealize-Log-Insight
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*vRealize Log Insight
+    - regexps:
+        header:
+            - vmware vrealize log insight

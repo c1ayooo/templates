@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Broadview APM")
+- name: Yun-BroadView-APM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Broadview APM

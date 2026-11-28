@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<B>CS6200-28X-HI-24F</B>")
+- name: DCN-CS6200-28X-HI-24F
+  rule:
+    - regexps:
+        body:
+            - <b>cs6200-28x-hi-24f</b>

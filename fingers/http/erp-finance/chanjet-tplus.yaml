@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(><script>location='/tplus/';</script></body>)"
+- name: Chanjet-TPlus
+  rule:
+    - regexps:
+        regexp:
+            - (><script>location='/tplus/';</script></body>)

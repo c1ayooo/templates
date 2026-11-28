@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetMan 202" || title="NetMan 202")
+- name: riello-202
+  rule:
+    - regexps:
+        regexp:
+            - netman 202
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetMan 202

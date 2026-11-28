@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"javascript:update_news('board/noticelist.jsp')")
+- name: Creatsoft-Special Equipment Safety Management Platform
+  rule:
+    - regexps:
+        body:
+            - href="javascript:update_news('board/noticelist.jsp')

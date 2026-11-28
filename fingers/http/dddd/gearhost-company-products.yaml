@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Hosted-With: GearHost" || header="Hosted-By: GearHost" || banner="Hosted-With: GearHost" || banner="Hosted-By: GearHost")
+- name: Gearhost-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - 'hosted-with: gearhost'
+    - regexps:
+        regexp:
+            - 'hosted-by: gearhost'

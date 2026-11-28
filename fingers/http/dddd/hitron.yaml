@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/css/webONO.css\"")
+- name: hitron-公司产品
+  rule:
+    - regexps:
+        body:
+            - href="/css/webono.css"

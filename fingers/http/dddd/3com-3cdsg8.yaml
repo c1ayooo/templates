@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="3Com Corporation Web Interface" && body="content=\" 3CDSG8\"") || banner="3Com 3CDSG8 - ")
+- name: 3Com-3CDSG8
+  rule:
+    - regexps:
+        header:
+            - 3com 3cdsg8 -

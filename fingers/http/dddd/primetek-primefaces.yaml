@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PrimeFaces ShowCase") || (body="/javax.faces.resource/primefaces.js" && body="/javax.faces.resource/main/css/showcase.css")
+- name: Primetek-Primefaces
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PrimeFaces ShowCase

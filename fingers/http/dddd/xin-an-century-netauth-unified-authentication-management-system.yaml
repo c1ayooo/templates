@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="src=\"image/loginauthorize.png\"" && body="onmouseover=\"MM_swapImage('Image1',','image/loginok_after.gif',1)\"") || title="NetAuth统一身份认证管理系统")
+- name: Xin'an Century-NetAuth Unified Authentication Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetAuth统一身份认证管理系统

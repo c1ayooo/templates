@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Arcor-DSL WLAN-Modem" || banner="realm=\"Arcor-DSL WLAN-Modem")
+- name: Arcor-DSL-Modem
+  rule:
+    - regexps:
+        header:
+            - realm="arcor-dsl wlan-modem

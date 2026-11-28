@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网康智能营销平台")
+- name: netentsec Technology - Intelligent Marketing Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网康智能营销平台

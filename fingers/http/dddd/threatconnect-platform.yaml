@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ThreatConnect" || header="Server: ThreatConnect" || body="content=\"ThreatConnect\" />")
+- name: ThreatConnect-Platform
+  rule:
+    - regexps:
+        header:
+            - threatconnect
+    - regexps:
+        regexp:
+            - 'server: threatconnect'
+    - regexps:
+        body:
+            - content="threatconnect" />

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OWVM_PRODUCT_NAME" || body="src=\"/res/api/owvmapi.js?")
+- name: Cloud -ICONN terminal user calculation
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OWVM_PRODUCT_NAME
+    - regexps:
+        body:
+            - src="/res/api/owvmapi.js?

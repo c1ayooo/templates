@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LAPAC1750 Wireless AC1750 Access Point with PoE")
+- name: LINKSYS-LAPAC1750
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LAPAC1750 Wireless AC1750 Access Point with PoE

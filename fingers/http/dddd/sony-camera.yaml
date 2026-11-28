@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sony Network Camera" || body="inquiry.cgi?inqjs=system" || body="name=\"JSVFrame" || body="setwindowvar = window.open(\"/adm/file.cgi?next_file=setting.htm\", \"adminWin\", setWinoptions);")
+- name: Sony-camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sony Network Camera
+    - regexps:
+        regexp:
+            - inquiry\.cgi\?inqjs=system
+    - regexps:
+        body:
+            - name="jsvframe
+    - regexps:
+        body:
+            - setwindowvar = window.open("/adm/file.cgi?next_file=setting.htm", "adminwin", setwinoptions);

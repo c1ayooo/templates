@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="263会议管理中心" || body="<frame src=\"/jsp/conference/meetinglist.jsp\" name=\"mainFrame\"/>" || title=="263电话会议")
+- name: 263 Cloud Communication - Conference Management Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*263会议管理中心
+    - regexps:
+        body:
+            - <frame src="/jsp/conference/meetinglist.jsp" name="mainframe"/>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var dev_str=\"(HYC-G800)\"")
+- name: Hanyang-HYC-G800
+  rule:
+    - regexps:
+        body:
+            - var dev_str="(hyc-g800)"

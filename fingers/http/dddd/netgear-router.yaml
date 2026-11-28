@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="NETGEAR ROUTER" || header="NETGEAR-ROUTER" || header="Netgear Router" || title="NETGEAR Router") && body!="Server: couchdb") || banner="NETGEAR ROUTER")
+- name: NETGEAR-ROUTER
+  rule:
+    - regexps:
+        regexp:
+            - netgear router

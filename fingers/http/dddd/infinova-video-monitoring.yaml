@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="infinova login:" || header="Server: Infinova-Webs" || banner="Server: Infinova-Webs" || header="Basic realm=\"Infinova" || (title=="Video Management System" && body="VMS.html"))
+- name: Infinova-Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - 'infinova login:'
+    - regexps:
+        header:
+            - 'server: infinova-webs'
+    - regexps:
+        header:
+            - basic realm="infinova

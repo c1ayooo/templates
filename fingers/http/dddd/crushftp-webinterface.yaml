@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CrushFTP WebInterface" || banner="Set-Cookie: mainserverinstance=" || header="Set-Cookie: mainserverinstance=")
+- name: crushftp-WebInterface
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CrushFTP WebInterface
+    - regexps:
+        header:
+            - 'set-cookie: mainserverinstance='

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"H3C ICG 1800" || header="realm=\"H3C ICG1800" || banner="H3C ICG 1800" || banner="H3C ICG1800")
+- name: H3C-ICG1800
+  rule:
+    - regexps:
+        regexp:
+            - realm="h3c icg 1800
+    - regexps:
+        regexp:
+            - realm="h3c icg1800
+    - regexps:
+        header:
+            - h3c icg 1800
+    - regexps:
+        header:
+            - h3c icg1800

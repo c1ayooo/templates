@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="airlive AirMax5" || header="realm=\"AirLive WHA-" || header="airlive AirMax2" || banner="airlive AirMax5" || banner="realm=\"AirLive WHA-" || banner="airlive AirMax2")
+- name: AirLive-Firmware&Driver
+  rule:
+    - regexps:
+        header:
+            - airlive airmax5
+    - regexps:
+        header:
+            - realm="airlive wha-
+    - regexps:
+        header:
+            - airlive airmax2

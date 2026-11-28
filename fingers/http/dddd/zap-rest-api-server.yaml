@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ZAP API UI") || (body="Welcome to the OWASP Zed Attack Proxy (ZAP)") || (body="Access-Control-Allow-Headers: ZAP-Header")
+- name: ZAP-Rest-API-Server
+  rule:
+    - regexps:
+        body:
+            - welcome to the owasp zed attack proxy (zap)
+    - regexps:
+        body:
+            - 'access-control-allow-headers: zap-header'

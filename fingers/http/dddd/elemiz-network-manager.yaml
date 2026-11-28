@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Elemiz Network Manager")
+- name: Elemiz-Network-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Elemiz Network Manager

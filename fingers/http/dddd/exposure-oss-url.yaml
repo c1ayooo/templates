@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=".oss.aliyuncs.com")
+- name: Exposure-阿里云OSS-Url
+  rule:
+    - regexps:
+        body:
+            - .oss.aliyuncs.com

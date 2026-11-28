@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Cisco RV345P")
+- name: CISCO-RV345P
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco RV345P

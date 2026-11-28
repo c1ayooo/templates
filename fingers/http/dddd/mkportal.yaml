@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"MKPortal" || body="target=\"_blank\">MKPortal</a>")
+- name: MKPortal
+  rule:
+    - regexps:
+        body:
+            - content="mkportal
+    - regexps:
+        body:
+            - target="_blank">mkportal</a>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="onclick=\"loginsubmit()\"" && body="信呼开发团队") || body="技术支持：<a href=\"http://www.rockoa.com/\"")
+- name: Call-OA system
+  rule:
+    - regexps:
+        body:
+            - 技术支持：<a href="http://www.rockoa.com/"

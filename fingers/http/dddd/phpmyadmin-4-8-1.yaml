@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="phpMyAdmin 4.8.1")
+- name: phpMyAdmin-4.8.1
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*phpMyAdmin 4\.8\.1

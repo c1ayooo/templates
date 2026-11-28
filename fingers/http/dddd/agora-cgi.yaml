@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/agora.cgi?product=" || body="/store/agora.cgi")
+- name: agora.cgi
+  rule:
+    - regexps:
+        body:
+            - /agora.cgi?product=
+    - regexps:
+        body:
+            - /store/agora.cgi

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DSL Router" || banner="realm=\"DSL Router" || title=="DSL Router")
+- name: D-Link-DSL-Router
+  rule:
+    - regexps:
+        header:
+            - realm="dsl router

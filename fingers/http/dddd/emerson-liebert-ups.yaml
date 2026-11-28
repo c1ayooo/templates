@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Liebert UPS" || banner="Liebert Pro II Card" || banner="Liebert Smart II Card")
+- name: Emerson-Liebert-UPS
+  rule:
+    - regexps:
+        header:
+            - liebert ups
+    - regexps:
+        header:
+            - liebert pro ii card
+    - regexps:
+        header:
+            - liebert smart ii card

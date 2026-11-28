@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header=" realm=\"dubbo\"" || banner=" realm=\"dubbo\"" || title=="Dubbo" || banner="Unsupported command: GET" || banner="Unsupported command 'GET'" || protocol="apache-dubbo")
+- name: APACHE-dubbo
+  rule:
+    - regexps:
+        regexp:
+            - realm="dubbo"
+    - regexps:
+        header:
+            - 'unsupported command: get'
+    - regexps:
+        header:
+            - unsupported command 'get'

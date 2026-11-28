@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="Hello from InstructLab! Visit us at https://instructlab.ai")
+- name: instructlab
+  rule:
+    - regexps:
+        body:
+            - hello from instructlab! visit us at https://instructlab.ai

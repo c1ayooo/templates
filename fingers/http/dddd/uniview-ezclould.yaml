@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"images/pag-logo.png\"")
+- name: uniview-EZclould
+  rule:
+    - regexps:
+        body:
+            - src="images/pag-logo.png"

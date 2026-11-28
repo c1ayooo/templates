@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(directlink = \"eafc.application\";)"
+- name: Pansoft-Management-System
+  rule:
+    - regexps:
+        regexp:
+            - (directlink = "eafc.application";)

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ruijie Router" || banner="Ruijie Net Bar Router")
+- name: Ruijie-Router
+  rule:
+    - regexps:
+        header:
+            - ruijie router
+    - regexps:
+        header:
+            - ruijie net bar router

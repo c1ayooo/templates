@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WebSphere" || banner="Server: WebSphere" || body="<BR><I>IBM WebSphere Application Server</I>" || (title="IBM HTTP Server" && (body="websphere" || body="com.ibm.websphere.ihs.doc") ) || body="content=\"WebSphere Application Server")
+- name: IBM-WebSphere
+  rule:
+    - regexps:
+        header:
+            - 'server: websphere'
+    - regexps:
+        regexp:
+            - <br><i>ibm websphere application server</i>
+    - regexps:
+        body:
+            - content="websphere application server

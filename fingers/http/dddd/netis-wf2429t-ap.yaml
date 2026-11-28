@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="WF2429T AP")
+- name: Netis-WF2429T-AP
+  rule:
+    - regexps:
+        header:
+            - wf2429t ap

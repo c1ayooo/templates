@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UPS Monitor")
+- name: NAGIOS-UPS monitoring
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UPS Monitor

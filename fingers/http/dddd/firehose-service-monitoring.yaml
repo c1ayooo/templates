@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Firehose_SERVICE_MONITORING " || body="<h1>Firehose_SERVICE_MONITORING Status</h1>")
+- name: Firehose_SERVICE_MONITORING
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Firehose_SERVICE_MONITORING '
+    - regexps:
+        body:
+            - <h1>firehose_service_monitoring status</h1>

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="ionic.css" || body="ionic.min.css") || (body="ionic.js" || body="ionic.min.js"))
+- name: Ionic
+  rule:
+    - regexps:
+        body:
+            - ionic.css
+    - regexps:
+        body:
+            - ionic.min.css
+    - regexps:
+        body:
+            - ionic.js
+    - regexps:
+        body:
+            - ionic.min.js

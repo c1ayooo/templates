@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/static/yarn.css" || body="yarn.dt.plugins.js")
+- name: APACHE-hadoop-YARN
+  rule:
+    - regexps:
+        body:
+            - /static/yarn.css
+    - regexps:
+        body:
+            - yarn.dt.plugins.js

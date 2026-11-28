@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="PHP-Proxy") || (title=="PHP Proxy") || (body="content=\"php-proxy.com\"")
+- name: PHP-Proxy
+  rule:
+    - regexps:
+        body:
+            - content="php-proxy.com"

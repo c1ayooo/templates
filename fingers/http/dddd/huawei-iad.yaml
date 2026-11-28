@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Huawei TERMINAL Multi-service")
+- name: HuaWei-IAD
+  rule:
+    - regexps:
+        header:
+            - huawei terminal multi-service

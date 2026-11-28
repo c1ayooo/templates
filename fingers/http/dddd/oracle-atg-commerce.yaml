@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="x-atg-version") || (header="atg_session_id")
+- name: Oracle-ATG-Commerce
+  rule:
+    - regexps:
+        header:
+            - x-atg-version
+    - regexps:
+        header:
+            - atg_session_id

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"Welcome to IPCam !\"" || banner="Basic realm=\"Welcome to IPCam !\"")
+- name: grandtec-wifi-webcam
+  rule:
+    - regexps:
+        header:
+            - basic realm="welcome to ipcam !"

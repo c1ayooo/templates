@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"北京国信安邮科技有限公司" || body="<span> 客服邮箱：support@suremail.cn</span>")
+- name: Ante - Safety Mail
+  rule:
+    - regexps:
+        body:
+            - content="北京国信安邮科技有限公司
+    - regexps:
+        regexp:
+            - <span> 客服邮箱：support@suremail\.cn</span>

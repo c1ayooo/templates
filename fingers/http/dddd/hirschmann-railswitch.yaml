@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hirschmann Railswitch" || banner="Hirschmann Rail Switch Power")
+- name: Hirschmann-Railswitch
+  rule:
+    - regexps:
+        header:
+            - hirschmann railswitch
+    - regexps:
+        header:
+            - hirschmann rail switch power

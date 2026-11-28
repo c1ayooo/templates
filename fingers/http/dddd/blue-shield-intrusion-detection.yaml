@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="bluedon-idp - Login")
+- name: Blue Shield - intrusion detection
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*bluedon-idp - Login

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onclick=\"change('Book');" || body="/opac/periodicals" || body="class=\"jp-searchTabs" || (body="金盘软件" && body="图书"))
+- name: Gold drive software - Gold drive mobile library system
+  rule:
+    - regexps:
+        body:
+            - onclick="change('book');
+    - regexps:
+        body:
+            - /opac/periodicals
+    - regexps:
+        body:
+            - class="jp-searchtabs

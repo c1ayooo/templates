@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="BarracudaHTTP" || cert="Barracuda Networks" || banner="Server: BarracudaHTTP")
+- name: Barracuda companies
+  rule:
+    - regexps:
+        header:
+            - barracudahttp
+    - regexps:
+        regexp:
+            - 'server: barracudahttp'

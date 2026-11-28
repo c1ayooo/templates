@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src='/js/CN_CVR328W'" || body="var pidname = 'CVR328W-K9-CN'")
+- name: CISCO-CVR328W-K9-CN
+  rule:
+    - regexps:
+        body:
+            - src='/js/cn_cvr328w'
+    - regexps:
+        body:
+            - var pidname = 'cvr328w-k9-cn'

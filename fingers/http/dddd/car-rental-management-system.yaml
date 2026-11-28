@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Car Rental Management System")
+- name: Car-Rental-Management-System
+  rule:
+    - regexps:
+        body:
+            - car rental management system

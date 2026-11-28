@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="租赁合同打印管理系统")
+- name: I_Campus-Lease Contract print management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*租赁合同打印管理系统

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Copyright(C) 2005-2009　　EmsysChina Co.,Ltd." || body="<META content=\"中嵌科技")
+- name: Middle Complex Technology - Products
+  rule:
+    - regexps:
+        body:
+            - copyright(c) 2005-2009　　emsyschina co.,ltd.
+    - regexps:
+        body:
+            - <meta content="中嵌科技

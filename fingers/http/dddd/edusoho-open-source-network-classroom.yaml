@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.edusoho.com/") || (body="Powered By EduSoho")
+- name: EDUSOHO - Open source network classroom
+  rule:
+    - regexps:
+        regexp:
+            - <a href="http://www\.edusoho\.com/
+    - regexps:
+        regexp:
+            - powered by edusoho

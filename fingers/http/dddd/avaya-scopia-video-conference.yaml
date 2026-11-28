@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SCOPIA ")
+- name: Avaya-Scopia Video Conference
+  rule:
+    - regexps:
+        header:
+            - scopia

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to eDR400")
+- name: EverFocus-PowerPlex-eDR400
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to eDR400

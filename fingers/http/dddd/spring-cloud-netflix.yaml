@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Hystrix Dashboard" || header="X-Application-Context: hystrix-dashboard:" || banner="X-Application-Context: hystrix-dashboard:")
+- name: Spring-Cloud-Netflix
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hystrix Dashboard
+    - regexps:
+        regexp:
+            - 'x-application-context: hystrix-dashboard:'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DES-3526")
+- name: DLink-DES-3526
+  rule:
+    - regexps:
+        header:
+            - des-3526

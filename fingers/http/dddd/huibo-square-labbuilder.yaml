@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="LabBuilder 实验室信息管理系统")
+- name: Huibo Square-Labbuilder
+  rule:
+    - regexps:
+        body:
+            - labbuilder 实验室信息管理系统

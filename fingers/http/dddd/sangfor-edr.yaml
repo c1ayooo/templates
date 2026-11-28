@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="dataLayer','GTM-TL7G2LW'" || (cert="222.222.222.0" && cert="INFOSEC"))
+- name: SangFor-EDR
+  rule:
+    - regexps:
+        body:
+            - datalayer','gtm-tl7g2lw'

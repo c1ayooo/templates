@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"layui-main\"" || body="layui.js")
+- name: Layui
+  rule:
+    - regexps:
+        body:
+            - class="layui-main"
+    - regexps:
+        regexp:
+            - layui\.js

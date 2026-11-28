@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/ctop/index.jsp" || body="/software/jinstall.exe" || body="src=\"images/logo-ctop.gif" || body="src=\"images/ctop_logo.gif")
+- name: CTOP - Collaborative Office OA
+  rule:
+    - regexps:
+        regexp:
+            - /ctop/index\.jsp
+    - regexps:
+        body:
+            - /software/jinstall.exe
+    - regexps:
+        body:
+            - src="images/logo-ctop.gif
+    - regexps:
+        body:
+            - src="images/ctop_logo.gif

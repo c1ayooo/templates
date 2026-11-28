@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="superplaceholder.js" || body="superplaceholder.min.js")
+- name: superplaceholder.js
+  rule:
+    - regexps:
+        body:
+            - superplaceholder.js
+    - regexps:
+        body:
+            - superplaceholder.min.js

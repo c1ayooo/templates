@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"nabble\" id=\"nabble" || body=">Nabble</a>")
+- name: NABBLE-Company Products
+  rule:
+    - regexps:
+        body:
+            - class="nabble" id="nabble
+    - regexps:
+        body:
+            - '>nabble</a>'

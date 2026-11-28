@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="北京嘉和美康电子病历系统")
+- name: Jiahe - electronic medical record system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*北京嘉和美康电子病历系统

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360WiFi扩展器" || body="id=\"slogan\">欢迎使用360WiFi扩展器</div>" || body="SRouter_360R1_iOS")
+- name: 360-WiFi expander
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360WiFi扩展器
+    - regexps:
+        body:
+            - id="slogan">欢迎使用360wifi扩展器</div>
+    - regexps:
+        body:
+            - srouter_360r1_ios

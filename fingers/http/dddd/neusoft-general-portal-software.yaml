@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ecdomain/unieap/ria/unieap/themes/earth/common/unieap.css")
+- name: Neusoft-General Portal Software
+  rule:
+    - regexps:
+        body:
+            - ecdomain/unieap/ria/unieap/themes/earth/common/unieap.css

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: GrandStream Rtsp Server")
+- name: Grandstream-RTSP
+  rule:
+    - regexps:
+        regexp:
+            - 'server: grandstream rtsp server'

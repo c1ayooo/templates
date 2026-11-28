@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(arr[count++] = '%' + ('0'+(parseint(str.substr(i, 2), 16)^key[i/2%32]).tostring(16)).touppercase().slice(-2);)"
+- name: Sangfor-Company's-product
+  rule:
+    - regexps:
+        regexp:
+            - (arr[count++] = '%' + ('0'+(parseint(str.substr(i, 2), 16)^key[i/2%32]).tostring(16)).touppercase().slice(-2);)

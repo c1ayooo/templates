@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Welcome to XR-510 Setup" || banner="Welcome to XR-510 Setup")
+- name: CENTURY_SYSTEMS-XR-510
+  rule:
+    - regexps:
+        header:
+            - welcome to xr-510 setup

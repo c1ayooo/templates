@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="米酷影视 版权所有" || body="name=\"keywords\" content=\"电影,视频大全,在线高清电影,付费电影,免费电影,剧集,电影,在线观看,VIP高清电影直播\"" || body="bplay.php?play=")
+- name: Miku Jianbi - Film Management System
+  rule:
+    - regexps:
+        body:
+            - 米酷影视 版权所有
+    - regexps:
+        body:
+            - name="keywords" content="电影,视频大全,在线高清电影,付费电影,免费电影,剧集,电影,在线观看,vip高清电影直播"
+    - regexps:
+        body:
+            - bplay.php?play=

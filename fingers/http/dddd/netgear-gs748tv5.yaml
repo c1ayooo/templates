@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="gs748tv5Image spacer50Percent topAlign rightHAlign" || banner="GS748Tv5" || title="NETGEAR GS748Tv5")
+- name: NETGEAR-GS748Tv5
+  rule:
+    - regexps:
+        body:
+            - gs748tv5image spacer50percent topalign righthalign
+    - regexps:
+        header:
+            - gs748tv5
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR GS748Tv5

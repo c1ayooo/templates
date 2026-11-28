@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<FRAME name=\"reloadfrm\" src=\"refresh.php")
+- name: Storage System
+  rule:
+    - regexps:
+        body:
+            - <frame name="reloadfrm" src="refresh.php

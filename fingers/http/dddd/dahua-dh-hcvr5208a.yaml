@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HCVR5208A")
+- name: dahua-DH-HCVR5208A
+  rule:
+    - regexps:
+        header:
+            - hcvr5208a

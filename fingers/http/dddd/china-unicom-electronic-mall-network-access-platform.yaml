@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通电子商城外网接入平台")
+- name: China Unicom - Electronic Mall Network Access Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通电子商城外网接入平台

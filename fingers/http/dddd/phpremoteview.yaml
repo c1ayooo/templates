@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="phpRemoteView" && body!="<h2>Blog Comments</h2>") || body="style='Font: 8pt Verdana'>phpRemoteView")
+- name: phpRemoteView
+  rule:
+    - regexps:
+        body:
+            - 'style=''font: 8pt verdana''>phpremoteview'

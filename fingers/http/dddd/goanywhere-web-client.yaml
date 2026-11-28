@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="1484947000") || (title="GoAnywhere") || (body="https://www.GoAnywhere.com/powered-by")
+- name: GoAnywhere-Web-Client
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GoAnywhere
+    - regexps:
+        body:
+            - https://www.goanywhere.com/powered-by

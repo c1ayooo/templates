@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/newsedit/newsedit/css/login_1.css")
+- name: FOUNDER-full media editing system
+  rule:
+    - regexps:
+        body:
+            - /newsedit/newsedit/css/login_1.css

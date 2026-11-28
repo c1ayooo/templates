@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"iKEY,众人科技,IKEY" || title=="iKEY管理系统" || body="<div id=\"ikey_conter\">")
+- name: All people network -IKey management system
+  rule:
+    - regexps:
+        body:
+            - content="ikey,众人科技,ikey
+    - regexps:
+        body:
+            - <div id="ikey_conter">

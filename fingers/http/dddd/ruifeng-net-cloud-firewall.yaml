@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="睿峰网云防火墙")
+- name: Ruifeng Net Cloud - Firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*睿峰网云防火墙

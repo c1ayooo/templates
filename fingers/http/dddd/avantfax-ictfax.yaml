@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- ICTFax - Login" || body="<img src=\"images/avantfax-big.png\" border=\"0\" alt=\"ICTFax" || body="content=\"ICTFax")
+- name: AvantFAX-ICTFax
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- ICTFax - Login
+    - regexps:
+        regexp:
+            - <img src="images/avantfax-big\.png" border="0" alt="ictfax
+    - regexps:
+        body:
+            - content="ictfax

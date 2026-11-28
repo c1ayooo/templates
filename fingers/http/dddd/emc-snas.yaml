@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EMC-SNAS" || banner="EMC Celerra File Server   Project: SNAS")
+- name: EMC-SNAS
+  rule:
+    - regexps:
+        header:
+            - emc-snas
+    - regexps:
+        header:
+            - 'emc celerra file server   project: snas'

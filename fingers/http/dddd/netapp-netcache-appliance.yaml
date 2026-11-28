@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NetCache appliance" || banner="Server: NetCache appliance")
+- name: NetApp-NetCache-Appliance
+  rule:
+    - regexps:
+        header:
+            - 'server: netcache appliance'

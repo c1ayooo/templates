@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var stargeturl = \"index.php?disp=dynamic" || body="content=\"phpSysInfo" || title="phpSysInfo - " || body="href=\"http://phpsysinfo.sourceforge.net/\">phpSysInfo" || body="/templates/phpsysinfo.css")
+- name: phpSysInfo
+  rule:
+    - regexps:
+        body:
+            - var stargeturl = "index.php?disp=dynamic
+    - regexps:
+        body:
+            - content="phpsysinfo
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*phpSysInfo - '
+    - regexps:
+        body:
+            - href="http://phpsysinfo.sourceforge.net/">phpsysinfo
+    - regexps:
+        body:
+            - /templates/phpsysinfo.css

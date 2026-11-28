@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ALCATEL SR 7750")
+- name: Alcatel_Lucent-SR-7750
+  rule:
+    - regexps:
+        header:
+            - alcatel sr 7750

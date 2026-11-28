@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"airlive wl-" || header="realm=\"airlive wt-" || header="realm=\"airlive N.Power" || header="realm=\"AirLive WMM-" || header="realm=\"AirLive AP60" || header="realm=\"AirLive Air3G" || header="realm=\"AirLive G.DUO" || banner="realm=\"airlive wl-" || banner="realm=\"airlive wt-" || banner="realm=\"airlive N.Power" || banner="realm=\"AirLive WMM-" || banner="realm=\"AirLive AP60" ||…
+- name: AirLive-Wireless-Device
+  rule:
+    - regexps:
+        header:
+            - realm="airlive wl-
+    - regexps:
+        header:
+            - realm="airlive wt-
+    - regexps:
+        header:
+            - realm="airlive n.power
+    - regexps:
+        header:
+            - realm="airlive wmm-
+    - regexps:
+        header:
+            - realm="airlive ap60
+    - regexps:
+        header:
+            - realm="airlive air3g
+    - regexps:
+        header:
+            - realm="airlive g.duo

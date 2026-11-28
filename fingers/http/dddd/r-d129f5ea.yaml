@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="id=\"ckbIsADay\" type=\"checkbox\" name=\"ckbIsADay\"" && body!="MyMar") || title="协同办公系统")
+- name: 协同办公系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*协同办公系统

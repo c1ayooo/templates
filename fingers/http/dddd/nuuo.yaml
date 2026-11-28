@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Web Remote Client" || body="href=\"liveview-htmlskin/LiveView.html")
+- name: NUUO-视频监控
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Web Remote Client
+    - regexps:
+        body:
+            - href="liveview-htmlskin/liveview.html

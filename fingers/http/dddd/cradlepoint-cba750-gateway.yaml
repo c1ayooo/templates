@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="CradlePoint CBA750 Gateway" || banner="CradlePoint CBA750")
+- name: cradlepoint-CBA750-Gateway
+  rule:
+    - regexps:
+        body:
+            - cradlepoint cba750 gateway
+    - regexps:
+        regexp:
+            - cradlepoint cba750

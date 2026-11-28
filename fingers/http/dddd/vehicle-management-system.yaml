@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url(/_layouts/images/ywgk/yanzhengbg.gif)" || body="background-image: url('IMAGE/bg-snippet1.png')")
+- name: Vehicle management system
+  rule:
+    - regexps:
+        body:
+            - url(/_layouts/images/ywgk/yanzhengbg.gif)
+    - regexps:
+        body:
+            - 'background-image: url(''image/bg-snippet1.png'')'

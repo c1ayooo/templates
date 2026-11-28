@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var s3_app_address=\"https://gyj.icbc.com.cn\"")
+- name: ICBC-work and silver aggressive platform
+  rule:
+    - regexps:
+        body:
+            - var s3_app_address="https://gyj.icbc.com.cn"

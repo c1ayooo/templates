@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="lgDynaCodeBtn" || (body="vop" && body="id=\"lgForm\" action=\"/SSO/login"))
+- name: China Unicom-VOP
+  rule:
+    - regexps:
+        body:
+            - lgdynacodebtn

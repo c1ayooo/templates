@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-R330" || cert="PowerEdge-R330")
+- name: DELL-PowerEdge-R330
+  rule:
+    - regexps:
+        header:
+            - poweredge-r330

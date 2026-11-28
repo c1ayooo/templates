@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="td class=\"right\">RG5500N")
+- name: AnyGate-RG5500N
+  rule:
+    - regexps:
+        body:
+            - td class="right">rg5500n

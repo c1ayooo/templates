@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: reyzar-waf" || banner="Server: reyzar-waf")
+- name: Ruizhe Technology -Waf
+  rule:
+    - regexps:
+        header:
+            - 'server: reyzar-waf'

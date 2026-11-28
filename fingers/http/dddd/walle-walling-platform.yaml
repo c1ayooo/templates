@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Walle 瓦力平台" || ((body="/dist/js/jquery.mobile.custom.min.js" && body="jQuery('.widget-box.visible').removeClass('visible')") && body="walle"))
+- name: Walle-Walling Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Walle 瓦力平台

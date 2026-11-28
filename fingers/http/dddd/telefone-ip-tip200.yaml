@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TELEFONE IP TIP200" || banner="realm=\"TELEFONE IP TIP200" || title="TELEFONE IP TIP200/200 LITE")
+- name: TELEFONE-IP-TIP200
+  rule:
+    - regexps:
+        header:
+            - realm="telefone ip tip200
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TELEFONE IP TIP200/200 LITE

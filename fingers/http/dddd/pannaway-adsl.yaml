@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Pannaway BAS-ADSL48R" || banner="Pannaway RGN-ADSL")
+- name: Pannaway-ADSL
+  rule:
+    - regexps:
+        header:
+            - pannaway bas-adsl48r
+    - regexps:
+        header:
+            - pannaway rgn-adsl

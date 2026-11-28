@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jquery.mobile.custom.js" || body="jquery.mobile.js")
+- name: jquerymobile
+  rule:
+    - regexps:
+        regexp:
+            - jquery\.mobile\.custom\.js
+    - regexps:
+        regexp:
+            - jquery\.mobile\.js

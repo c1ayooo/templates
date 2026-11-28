@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3S-Smart Software Solutions")
+- name: CODESYS-3S-Smart-Software-Company Products
+  rule:
+    - regexps:
+        header:
+            - 3s-smart software solutions

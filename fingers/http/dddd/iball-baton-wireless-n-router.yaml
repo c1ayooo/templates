@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="iBall Baton Wireless-N Router")
+- name: iball-Baton-Wireless-N-Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iBall Baton Wireless-N Router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Content/Home/tzjLog.ico\"")
+- name: Tongjie -RP information management system
+  rule:
+    - regexps:
+        body:
+            - href="/content/home/tzjlog.ico"

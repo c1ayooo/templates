@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="motorola" && banner="SVG1202") || banner="MODEL: SVG1202")
+- name: Motorola-SVG1202
+  rule:
+    - regexps:
+        header:
+            - 'model: svg1202'

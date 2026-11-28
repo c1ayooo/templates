@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var unitid = GetPageRequestValue(\"UnitID\")")
+- name: CSEI-risk assessment system
+  rule:
+    - regexps:
+        body:
+            - var unitid = getpagerequestvalue("unitid")

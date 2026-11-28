@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="onclick=\"javascript:document.loginForm.reset();\"" && body="font-family:Verdana, Geneva, sans-serif") || title="移动应用管理平台")
+- name: Mobile application management platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*移动应用管理平台

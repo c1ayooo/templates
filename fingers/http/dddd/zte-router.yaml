@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Router of ZTE Corporation" || ( banner="ZXR10" && banner!="switch") || header="Server: ZTE/ROSNG" || banner="Server: ZTE/ROSNG")
+- name: ZTE-router
+  rule:
+    - regexps:
+        header:
+            - router of zte corporation
+    - regexps:
+        header:
+            - 'server: zte/rosng'

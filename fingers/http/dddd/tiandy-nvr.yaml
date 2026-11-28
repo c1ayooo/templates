@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="id=\"maintaince_dialog_ok\"" && body="Playback</a>") || body="if(GetDiscription(\"application/x-rs-sclient-v3")
+- name: Tiandy-NVR
+  rule:
+    - regexps:
+        body:
+            - if(getdiscription("application/x-rs-sclient-v3

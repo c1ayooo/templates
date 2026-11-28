@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="970132176") || (title="3CX Phone System Management Console" || body="src=\"/public/vendor.26422846c5ea381c.js\"" || body="src=\"/public/app.807e10d98cfac19e.js\"") || (body="Welcome to the 3CX Management Console") || (title="3CX Webclient") || (body="<meta name=\"description\" content=\"3CX\">")
+- name: 3CX-Phone-System-Management-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*3CX Phone System Management Console
+    - regexps:
+        body:
+            - src="/public/vendor.26422846c5ea381c.js"
+    - regexps:
+        body:
+            - src="/public/app.807e10d98cfac19e.js"
+    - regexps:
+        body:
+            - welcome to the 3cx management console
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*3CX Webclient
+    - regexps:
+        body:
+            - <meta name="description" content="3cx">

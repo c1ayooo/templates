@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/app_qjuserinfo/qjuserinfoadd.jsp|/images/default/first/xtoa_logo.png|src=\"systemfiles/js/iawebclientactivexcheck.js\")"
+- name: Xtoa-OA
+  rule:
+    - regexps:
+        regexp:
+            - (/app_qjuserinfo/qjuserinfoadd.jsp|/images/default/first/xtoa_logo.png|src="systemfiles/js/iawebclientactivexcheck.js")

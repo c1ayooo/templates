@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR D6400" || (body="content=\"D6400\"" &&cert="NETGEAR"))
+- name: NETGEAR-D6400
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear d6400

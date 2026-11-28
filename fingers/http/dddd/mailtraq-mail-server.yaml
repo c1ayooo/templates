@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="Mailtraq" && banner!="couchdb") || header="Server: Mailtraq" || (title="Mailtraq" && body!="<h2>Blog Comments</h2>"))
+- name: MailTraq-mail server
+  rule:
+    - regexps:
+        header:
+            - 'server: mailtraq'

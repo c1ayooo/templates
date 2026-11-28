@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="footerVersion\">Oracle Access Manager Version" || header="Set-Cookie: ObSSOCookie=" || header="obrareq.cgi" || banner="Set-Cookie: ObSSOCookie=" || banner="obrareq.cgi" || title="Oracle Access Manager")
+- name: Oracle-Access-Manager
+  rule:
+    - regexps:
+        body:
+            - footerversion">oracle access manager version
+    - regexps:
+        header:
+            - 'set-cookie: obssocookie='
+    - regexps:
+        header:
+            - obrareq.cgi
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Oracle Access Manager

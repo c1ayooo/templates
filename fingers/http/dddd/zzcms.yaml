@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="zzcms-" || body="/zx/search.php" || body="/inc/showuserlogin.php?style=H&t=Math.random()")
+- name: ZZCMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*zzcms-
+    - regexps:
+        body:
+            - /zx/search.php
+    - regexps:
+        body:
+            - /inc/showuserlogin.php?style=h&t=math.random()

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nexus 3000 Switch" || banner="Cisco NX-OS(tm) n3000")
+- name: Nexus-3000-Switch
+  rule:
+    - regexps:
+        header:
+            - nexus 3000 switch
+    - regexps:
+        regexp:
+            - cisco nx-os\(tm\) n3000

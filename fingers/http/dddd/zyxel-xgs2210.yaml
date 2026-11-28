@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"XGS2210" || banner="realm=\"XGS2210")
+- name: ZyXEL-XGS2210
+  rule:
+    - regexps:
+        header:
+            - realm="xgs2210

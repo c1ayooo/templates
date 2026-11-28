@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="realm=\"xAuth_SESSION_ID" && body="Thomson Gateway") || header="realm=\"Thomson Gateway" || banner="realm=\"Thomson Gateway" || title="Thomson Gateway")
+- name: Thomson-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="thomson gateway
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Thomson Gateway

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kedacom Meeting Teminal " || title="Meeting Control System - Kedacom")
+- name: Kedacom-Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Kedacom Meeting Teminal '
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Meeting Control System - Kedacom

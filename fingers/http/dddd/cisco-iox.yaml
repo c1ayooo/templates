@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Cisco IOx Local Manager" || body="var g_url_version = \"/iox/api/v2\"")
+- name: CISCO-IOx
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco IOx Local Manager
+    - regexps:
+        body:
+            - var g_url_version = "/iox/api/v2"

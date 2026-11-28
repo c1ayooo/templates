@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"images/bicesoft.css\"" || body="佰思超强自定义问卷调查系统(BiceSoft.Com)")
+- name: Software - Investigation Voting System
+  rule:
+    - regexps:
+        body:
+            - href="images/bicesoft.css"
+    - regexps:
+        body:
+            - 佰思超强自定义问卷调查系统(bicesoft.com)

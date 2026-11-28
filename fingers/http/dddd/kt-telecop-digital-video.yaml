@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="https://itunes.apple.com/us/app/ismart-viewer/")
+- name: KT_telecop-Digital-Video
+  rule:
+    - regexps:
+        body:
+            - https://itunes.apple.com/us/app/ismart-viewer/

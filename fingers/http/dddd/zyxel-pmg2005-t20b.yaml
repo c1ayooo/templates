@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="PMG2005-T20B" && body="xPON ONU</font>") || banner="PMG2005-T20B")
+- name: ZyXEL-PMG2005-T20B
+  rule:
+    - regexps:
+        header:
+            - pmg2005-t20b

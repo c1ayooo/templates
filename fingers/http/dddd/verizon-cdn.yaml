@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ECD (" || banner="Server: ECD (" || header="Server: ECS (" || banner="Server: ECS (")
+- name: Verizon-CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: ecd ('
+    - regexps:
+        header:
+            - 'server: ecs ('

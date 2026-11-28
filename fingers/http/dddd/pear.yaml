@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Installed packages, channel pear" || body="content=\"Webbased PEAR Package Manager")
+- name: PEAR
+  rule:
+    - regexps:
+        body:
+            - installed packages, channel pear
+    - regexps:
+        body:
+            - content="webbased pear package manager

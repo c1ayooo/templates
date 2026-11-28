@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="SaltStack" || cert="SaltStack") || (body="SaltStack Config")
+- name: SALTSTACK-产品
+  rule:
+    - regexps:
+        body:
+            - saltstack config

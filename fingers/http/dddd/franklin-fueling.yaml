@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Franklin Fueling Systems")
+- name: Franklin-Fueling
+  rule:
+    - regexps:
+        body:
+            - franklin fueling systems

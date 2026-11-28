@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="spcnj2001/index.php")
+- name: French compilation information system
+  rule:
+    - regexps:
+        body:
+            - spcnj2001/index.php

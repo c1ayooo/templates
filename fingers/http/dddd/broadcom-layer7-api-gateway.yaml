@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Layer7-API-Gateway" || header="Server: Layer7-API-Gateway" || banner="Layer7 API Gateway")
+- name: BROADCOM-Layer7-API-Gateway
+  rule:
+    - regexps:
+        header:
+            - 'server: layer7-api-gateway'
+    - regexps:
+        header:
+            - layer7 api gateway

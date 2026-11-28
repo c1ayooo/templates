@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="主机及网络管理系统")
+- name: Telecom host and network management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*主机及网络管理系统

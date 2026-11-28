@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Siqura" || banner="realm=\"Siqura" || body="class=\"small\">Powered by Siqura" || body="<img src='../common/logo_Siqura.jpg'")
+- name: TKH-video surveillance
+  rule:
+    - regexps:
+        header:
+            - realm="siqura
+    - regexps:
+        body:
+            - class="small">powered by siqura
+    - regexps:
+        body:
+            - <img src='../common/logo_siqura.jpg'

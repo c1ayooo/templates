@@ -1,0 +1,46 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="owa" || body="owaLgnBdy" || banner="Microsoft ESMTP MAIL Service" || banner="Microsoft Exchange Server" || body="<!-- owapage = ASP.auth_logon_aspx" || body="/exchweb/bin/auth/owalogon.asp" || header="x-owa-version" || body="/exchweb/bin/auth/owalogon.asp?url=" || body="href=\"/owa/auth/" || body="window.location.replace(\"/owa/\" + window.location.hash);</script></head><body></body>" || …
+- name: Microsoft-Exchange
+  rule:
+    - regexps:
+        body:
+            - owalgnbdy
+    - regexps:
+        header:
+            - microsoft esmtp mail service
+    - regexps:
+        regexp:
+            - microsoft exchange server
+    - regexps:
+        body:
+            - <!-- owapage = asp.auth_logon_aspx
+    - regexps:
+        body:
+            - /exchweb/bin/auth/owalogon.asp
+    - regexps:
+        header:
+            - x-owa-version
+    - regexps:
+        regexp:
+            - /exchweb/bin/auth/owalogon\.asp\?url=
+    - regexps:
+        body:
+            - href="/owa/auth/
+    - regexps:
+        body:
+            - window.location.replace("/owa/" + window.location.hash);</script></head><body></body>
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" contect="0;url=/owa">
+    - regexps:
+        header:
+            - microsoft exchange
+    - regexps:
+        body:
+            - themes/resources/segoeui-semibold.ttf
+    - regexps:
+        body:
+            - aria-label="outlook web app
+    - regexps:
+        header:
+            - outlooksession

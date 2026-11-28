@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"validatecode.aspx\"|class=\"f-loading-mask ui-widget ui-widget-content\")"
+- name: pcitc-RemoteSystem
+  rule:
+    - regexps:
+        regexp:
+            - (src="validatecode.aspx"|class="f-loading-mask ui-widget ui-widget-content")

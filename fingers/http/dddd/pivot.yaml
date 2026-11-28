@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered byPivot" || body="href=\"http://www.pivotlog.net/?ver=Pivot")
+- name: Pivot-产品
+  rule:
+    - regexps:
+        body:
+            - powered bypivot
+    - regexps:
+        body:
+            - href="http://www.pivotlog.net/?ver=pivot

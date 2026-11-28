@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.href = '/ui/html/login.html';" || title="移动办公系统")
+- name: Mobile office system
+  rule:
+    - regexps:
+        body:
+            - window.location.href = '/ui/html/login.html';
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*移动办公系统

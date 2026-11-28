@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Speco IP Camera")
+- name: speco-IP-Camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Speco IP Camera

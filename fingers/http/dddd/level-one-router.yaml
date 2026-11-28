@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Wireless Broadband NAT Router Web-Console")
+- name: Level_one-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Wireless Broadband NAT Router Web-Console

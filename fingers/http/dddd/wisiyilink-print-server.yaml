@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a class=\"brand\" href=http://www.wisiyilink.com" || body="WiSiYiLink©2013-2017版权所有 专注打印服务器")
+- name: WisiyiLink-Print Server
+  rule:
+    - regexps:
+        body:
+            - <a class="brand" href=http://www.wisiyilink.com
+    - regexps:
+        body:
+            - wisiyilink©2013-2017版权所有 专注打印服务器

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="Goliath")
+- name: Goliath
+  rule:
+    - regexps:
+        header:
+            - 'server: goliath'

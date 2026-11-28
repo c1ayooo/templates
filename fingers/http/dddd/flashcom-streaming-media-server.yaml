@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: FlashCom" || banner="Server: FlashCom")
+- name: Flashcom streaming media server
+  rule:
+    - regexps:
+        header:
+            - 'server: flashcom'

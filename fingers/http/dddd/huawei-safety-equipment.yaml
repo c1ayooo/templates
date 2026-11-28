@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="sweb-lib/resource/" || body="sweb-lib/plat/login/Login_New.js")
+- name: Huawei-safety equipment
+  rule:
+    - regexps:
+        body:
+            - sweb-lib/resource/
+    - regexps:
+        body:
+            - sweb-lib/plat/login/login_new.js

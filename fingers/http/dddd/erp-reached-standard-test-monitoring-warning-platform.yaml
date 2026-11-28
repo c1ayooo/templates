@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ERP达标考核监控预警平台")
+- name: ERP reached standard test monitoring warning platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ERP达标考核监控预警平台

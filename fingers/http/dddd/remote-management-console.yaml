@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="\\xff\\xfd\\x18\\xff\\xfb\\x01\\xff\\xfe\\x01\\xff\\xfd\\x03Remote Management Console")
+- name: Remote management console
+  rule:
+    - regexps:
+        header:
+            - \xff\xfd\x18\xff\xfb\x01\xff\xfe\x01\xff\xfd\x03remote management console

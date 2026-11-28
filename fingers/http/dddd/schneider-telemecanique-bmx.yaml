@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TELEMECANIQUE BMX")
+- name: Schneider-TELEMECANIQUE-BMX
+  rule:
+    - regexps:
+        header:
+            - telemecanique bmx

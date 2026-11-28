@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/webimages/raidenmaild.jpg" || banner="RaidenMAILD POP3" || banner="RaidenMAILD ESMTP" || banner="RaidenMAILD IMAP4rev1" || banner="RaidenMAILD SMTP")
+- name: RAIDEN-mail server
+  rule:
+    - regexps:
+        body:
+            - /webimages/raidenmaild.jpg
+    - regexps:
+        header:
+            - raidenmaild pop3
+    - regexps:
+        header:
+            - raidenmaild esmtp
+    - regexps:
+        header:
+            - raidenmaild imap4rev1
+    - regexps:
+        header:
+            - raidenmaild smtp

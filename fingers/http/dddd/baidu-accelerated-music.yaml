@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="__jsluid" || (body="notice-jiasule" && header="HTTP/1.1 403") || body="static.jiasule.com/static/js/http_error.js" || banner="__jsluid")
+- name: Baidu-accelerated music
+  rule:
+    - regexps:
+        header:
+            - __jsluid
+    - regexps:
+        body:
+            - static.jiasule.com/static/js/http_error.js

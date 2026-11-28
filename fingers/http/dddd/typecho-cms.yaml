@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="generator\" content=\"Typecho" || (body="强力驱动" && body="Typecho") || body="content=\"Typecho" || body="class=\"typecho-login-wrap")
+- name: typecho-CMS
+  rule:
+    - regexps:
+        regexp:
+            - generator" content="typecho
+    - regexps:
+        regexp:
+            - content="typecho
+    - regexps:
+        regexp:
+            - class="typecho-login-wrap

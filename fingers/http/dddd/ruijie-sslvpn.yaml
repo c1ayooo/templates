@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.cookie = \"rjsslvpn_encookie=yes;\"" || (header="SVPNNETWORKCOOKIE" && header="path=/remote/network" && cert="Ruijie"))
+- name: Ruijie-SSLVPN
+  rule:
+    - regexps:
+        body:
+            - document.cookie = "rjsslvpn_encookie=yes;"

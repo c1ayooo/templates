@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RockMongo")
+- name: RockMongo
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RockMongo

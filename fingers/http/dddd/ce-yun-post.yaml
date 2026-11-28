@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://webmail.zmail300.cn" || body="href=\"/page/help/mailConfig/config/index.html")
+- name: CE- Yun Post
+  rule:
+    - regexps:
+        body:
+            - href="http://webmail.zmail300.cn
+    - regexps:
+        body:
+            - href="/page/help/mailconfig/config/index.html

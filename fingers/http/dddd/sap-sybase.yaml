@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: AdaptiveServerAnywhere" || banner="Server: AdaptiveServerAnywhere" || header="Server: SQLAnywhere" || banner="Server: SQLAnywhere")
+- name: SAP-Sybase
+  rule:
+    - regexps:
+        regexp:
+            - 'server: adaptiveserveranywhere'
+    - regexps:
+        header:
+            - 'server: sqlanywhere'

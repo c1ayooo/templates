@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NSFOCUS" || (banner="Server: NSFOCUS" && banner!="couchdb"))
+- name: NSFOCUS-公司产品
+  rule:
+    - regexps:
+        header:
+            - 'server: nsfocus'

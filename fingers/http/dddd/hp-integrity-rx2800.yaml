@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="rx2800" || body="class=\"loginTitleSub\">HPE Integrity rx2800")
+- name: HP-Integrity-rx2800
+  rule:
+    - regexps:
+        header:
+            - rx2800
+    - regexps:
+        body:
+            - class="logintitlesub">hpe integrity rx2800

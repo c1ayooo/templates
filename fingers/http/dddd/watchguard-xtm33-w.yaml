@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="XTM33-W")
+- name: WatchGuard-XTM33-W
+  rule:
+    - regexps:
+        header:
+            - xtm33-w

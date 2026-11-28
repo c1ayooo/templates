@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<script src=\"get_status.cgi" && body="scrolling=\"auto\" src=\"login.htm\"></iframe>" && server="boa/") || (body="pluginspage=\"IPCWebComponents.exe\" type=\"application/ipcam-regplugin\"" && body="id=\"maskHeaderDiv\"") || banner="Foscam FTP" || body="id=\"ptzguard\"" || (body="style=\"background:url(images/con-logo-bg.png);" && title="IPCam Client"))
+- name: FOSCAM-camera
+  rule:
+    - regexps:
+        header:
+            - foscam ftp
+    - regexps:
+        body:
+            - id="ptzguard"

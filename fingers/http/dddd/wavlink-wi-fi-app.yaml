@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SYS_DOMAIN1=\"wifi.wavlink.com\"") || (title="Wi-Fi APP Login") || (icon_hash="-1350437236")
+- name: WAVLINK-Wi-Fi-APP
+  rule:
+    - regexps:
+        regexp:
+            - sys_domain1="wifi\.wavlink\.com"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Wi-Fi APP Login

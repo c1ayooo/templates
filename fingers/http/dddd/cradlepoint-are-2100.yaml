@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cradlepoint 2100" || title="Login :: 2100")
+- name: cradlepoint-ARE-2100
+  rule:
+    - regexps:
+        regexp:
+            - cradlepoint 2100
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: 2100'

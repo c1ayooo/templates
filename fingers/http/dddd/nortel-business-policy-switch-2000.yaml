@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Business Policy Switch 2000")
+- name: Nortel-Business-Policy-Switch-2000
+  rule:
+    - regexps:
+        header:
+            - business policy switch 2000

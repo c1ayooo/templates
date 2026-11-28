@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC1000MS login")
+- name: ReadyNet-AC1000MS
+  rule:
+    - regexps:
+        header:
+            - ac1000ms login

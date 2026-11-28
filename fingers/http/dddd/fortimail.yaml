@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FortiMail" || banner="fortimail login" || banner="FortiMail Server.")
+- name: FortiMail
+  rule:
+    - regexps:
+        header:
+            - fortimail
+    - regexps:
+        regexp:
+            - fortimail login
+    - regexps:
+        regexp:
+            - fortimail server\.

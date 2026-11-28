@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="module/image/pldsec.css")
+- name: PLDSEC- Unified Safety Management and Integrated Audit System
+  rule:
+    - regexps:
+        body:
+            - module/image/pldsec.css

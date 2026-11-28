@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="深度上网行为管理" || body="assets/img/ip-com-logo.png" || (header="ugwsessionid=" && body="parent.location.href=\"/login\""))
+- name: IP_COM-deep Internet behavior management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*深度上网行为管理
+    - regexps:
+        body:
+            - assets/img/ip-com-logo.png

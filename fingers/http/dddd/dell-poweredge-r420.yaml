@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"serverinfo\"> PowerEdge R420" || banner="PowerEdge R420")
+- name: DELL-PowerEdge-R420
+  rule:
+    - regexps:
+        body:
+            - id="serverinfo"> poweredge r420
+    - regexps:
+        header:
+            - poweredge r420

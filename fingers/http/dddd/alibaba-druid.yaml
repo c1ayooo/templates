@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Druid Stat Index") || (title=="druid monitor") || (body="druid.login.unamecr")
+- name: Alibaba-Druid
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Druid Stat Index
+    - regexps:
+        regexp:
+            - druid\.login\.unamecr

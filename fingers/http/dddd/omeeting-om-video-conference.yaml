@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OM视频会议" || body="<p><a href=\"http://www.omeeting.com\" target='_blank'>Powered by" || body="content=\"OM视频会议" || body="onclick=\"GotoMeeting('/gotomeeting.php")
+- name: Omeeting-OM video conference
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OM视频会议
+    - regexps:
+        body:
+            - <p><a href="http://www.omeeting.com" target='_blank'>powered by
+    - regexps:
+        regexp:
+            - content="om视频会议
+    - regexps:
+        body:
+            - onclick="gotomeeting('/gotomeeting.php

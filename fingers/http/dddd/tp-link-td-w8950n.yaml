@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Router TD-W8950N" || body="Model No. TD-W8950N" || banner="TD-W8950N 1.0 DSL Modem Router")
+- name: TP_LINK-TD-W8950N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Router TD-W8950N
+    - regexps:
+        body:
+            - model no. td-w8950n
+    - regexps:
+        header:
+            - td-w8950n 1.0 dsl modem router

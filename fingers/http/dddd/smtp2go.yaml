@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="SMTP2GO") || (body="2022 &copy; SMTP2GO.")
+- name: SMTP2GO
+  rule:
+    - regexps:
+        body:
+            - 2022 &copy; smtp2go.

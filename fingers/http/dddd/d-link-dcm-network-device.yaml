@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DCM-704" || banner="DCM-604")
+- name: D_LINK-DCM network device
+  rule:
+    - regexps:
+        header:
+            - dcm-704
+    - regexps:
+        header:
+            - dcm-604

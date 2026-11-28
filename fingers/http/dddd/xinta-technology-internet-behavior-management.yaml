@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span id=\"copyright\">胜鑫塔上网行为管理</span>")
+- name: Xinta Technology - Internet Behavior Management
+  rule:
+    - regexps:
+        body:
+            - <span id="copyright">胜鑫塔上网行为管理</span>

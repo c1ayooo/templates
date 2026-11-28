@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SX3000")
+- name: SX3000
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SX3000

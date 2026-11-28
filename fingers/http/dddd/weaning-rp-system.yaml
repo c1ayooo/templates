@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/javascript/js/WITFunctions.js")
+- name: Weaning -RP system
+  rule:
+    - regexps:
+        body:
+            - /javascript/js/witfunctions.js

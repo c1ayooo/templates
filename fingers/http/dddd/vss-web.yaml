@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.vssweb.net/IVSWeb.exe" || (header="Server: WCY_WEBServer" && body!="28ZE") || (banner="Server: WCY_WEBServer" && banner!="28ZE"))
+- name: VSS-Web
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.vssweb.net/ivsweb.exe

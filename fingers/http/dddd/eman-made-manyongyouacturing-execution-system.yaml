@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span i18n=\"1\">益模模具智能制造系统</span>")
+- name: Eman - Made Manyongyouacturing Execution System
+  rule:
+    - regexps:
+        body:
+            - <span i18n="1">益模模具智能制造系统</span>

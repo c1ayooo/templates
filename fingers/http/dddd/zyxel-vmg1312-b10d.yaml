@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VMG1312-B10D" || banner="Zyxel VMG1312-B10D")
+- name: ZyXEL-VMG1312-B10D
+  rule:
+    - regexps:
+        header:
+            - vmg1312-b10d
+    - regexps:
+        regexp:
+            - zyxel vmg1312-b10d

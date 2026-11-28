@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Tomcat Monitor uses WADL to describe services it can offer")
+- name: Tomcat-Monitor-uses-WADL
+  rule:
+    - regexps:
+        body:
+            - tomcat monitor uses wadl to describe services it can offer

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Redback Networks SmartEdge OS")
+- name: Redback-Networks-SEOS
+  rule:
+    - regexps:
+        header:
+            - redback networks smartedge os

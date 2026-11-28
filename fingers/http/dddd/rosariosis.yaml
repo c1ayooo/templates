@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RosarioSIS=")
+- name: Rosariosis
+  rule:
+    - regexps:
+        header:
+            - rosariosis=

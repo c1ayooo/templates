@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Identity Services Engine")
+- name: Cisco-ISE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Identity Services Engine

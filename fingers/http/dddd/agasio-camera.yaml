@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/videostream.cgi?loginuse=")
+- name: Agasio- camera
+  rule:
+    - regexps:
+        body:
+            - /videostream.cgi?loginuse=

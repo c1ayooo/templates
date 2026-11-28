@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/images/hyscm.jpg")
+- name: Hongye Technology - Supply Chain System
+  rule:
+    - regexps:
+        body:
+            - src="/images/hyscm.jpg

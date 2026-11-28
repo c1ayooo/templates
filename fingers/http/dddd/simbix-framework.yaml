@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="X-Powered-By: Simbix Framework" || body="content=\"Simbix Framework " || body="logo-lpage-owner.png" || body="<div class=\"image\"><img src=\"/logo-lpage.png\" width=\"40\" height=\"40\" alt=\"Simbix Framework\" /></div>") && body!="Server: couchdb") || banner="X-Powered-By: Simbix Framework")
+- name: Simbix-Framework
+  rule:
+    - regexps:
+        header:
+            - 'x-powered-by: simbix framework'

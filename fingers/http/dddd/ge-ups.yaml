@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="GE UPS SNMP" || body="<td>GEDE-SNMP-UPS-Interface" || title="GEDE UPS SNMP" || title="SNMP/Web Interface")
+- name: GE-UPS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GE UPS SNMP
+    - regexps:
+        body:
+            - <td>gede-snmp-ups-interface
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GEDE UPS SNMP
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SNMP/Web Interface

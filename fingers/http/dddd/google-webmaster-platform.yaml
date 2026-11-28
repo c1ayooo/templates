@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="google-site-verification")
+- name: Google- Webmaster Platform
+  rule:
+    - regexps:
+        body:
+            - google-site-verification

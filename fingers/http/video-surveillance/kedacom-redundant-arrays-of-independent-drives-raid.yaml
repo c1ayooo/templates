@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(href=\"kstormon.exe)"
+- name: Kedacom-Redundant-Arrays-of-Independent-Drives（RAID）
+  rule:
+    - regexps:
+        regexp:
+            - (href="kstormon.exe)

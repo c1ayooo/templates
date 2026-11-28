@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"prod_madelName\">Lyra_Trio</div>" || title="ASUS Wireless Router Lyra_Trio")
+- name: ASUS-Lyra_Trio
+  rule:
+    - regexps:
+        body:
+            - class="prod_madelname">lyra_trio</div>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ASUS Wireless Router Lyra_Trio

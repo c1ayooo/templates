@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Proxy-Agent: CSCSSM" || banner="Proxy-Agent: CSCSSM")
+- name: Cisco-CSCSSM
+  rule:
+    - regexps:
+        regexp:
+            - 'proxy-agent: cscssm'

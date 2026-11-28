@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Acrolinx Dashboard") || (body="com.acrolinx.dashboard.Dashboard/com.acrolinx.dashboard.Dashboard.nocache.js")
+- name: Acrolinx-Dashboard
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Acrolinx Dashboard
+    - regexps:
+        body:
+            - com.acrolinx.dashboard.dashboard/com.acrolinx.dashboard.dashboard.nocache.js

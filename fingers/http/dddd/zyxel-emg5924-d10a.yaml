@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EMG5924-D10A")
+- name: ZyXEL-EMG5924-D10A
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EMG5924-D10A

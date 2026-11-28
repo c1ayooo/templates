@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"D-Link DIR-615" || banner="realm=\"D-Link DIR-615" || (title="DIR-615" && (body="content=\"D-LINK DEVICE" || body="content=\"DIR-615")) || body="<a href='http://support.dlink.com.tw'  target=_blank><font class=l_tb>DIR-615" || body="var modemver=\"DIR-615\"" || body="<div class=\"modelname\">DIR-615") || (title="Roteador Wireless")
+- name: D-Link-DIR-615
+  rule:
+    - regexps:
+        header:
+            - realm="d-link dir-615
+    - regexps:
+        body:
+            - <a href='http://support.dlink.com.tw'  target=_blank><font class=l_tb>dir-615
+    - regexps:
+        body:
+            - var modemver="dir-615"
+    - regexps:
+        body:
+            - <div class="modelname">dir-615
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Roteador Wireless

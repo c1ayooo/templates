@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="webpy_session_id" || banner="webpy_session_id")
+- name: WebPy
+  rule:
+    - regexps:
+        header:
+            - webpy_session_id

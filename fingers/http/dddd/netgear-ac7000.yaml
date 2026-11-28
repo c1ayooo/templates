@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC7000 login")
+- name: NETGEAR-AC7000
+  rule:
+    - regexps:
+        header:
+            - ac7000 login

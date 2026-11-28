@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetMizer")
+- name: Net Pioneer - Company Products
+  rule:
+    - regexps:
+        header:
+            - netmizer

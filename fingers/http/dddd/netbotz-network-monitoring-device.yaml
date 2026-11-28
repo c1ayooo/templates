@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NetBotz( Network Monitoring) Appliance" || body="href=\"/netbotz.css" || header="realm=\"NetBotz Appliance" || body="href=\"http://www.netbotz.com\" target" || banner="realm=\"NetBotz Appliance")
+- name: NetBotz-Network-Monitoring-Device
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetBotz\( Network Monitoring\) Appliance
+    - regexps:
+        body:
+            - href="/netbotz.css
+    - regexps:
+        header:
+            - realm="netbotz appliance
+    - regexps:
+        body:
+            - href="http://www.netbotz.com" target

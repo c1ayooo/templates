@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="href=\"style/main_login.css\"" && body="<div id=\"wrapper\">" && title="人力资源管理系统") || (body="background: url(images/ente.png) no-repeat") || body="document.theForm.action=\"loginLAP.jsp\"")
+- name: Human resource management system
+  rule:
+    - regexps:
+        body:
+            - 'background: url(images/ente.png) no-repeat'
+    - regexps:
+        regexp:
+            - document\.theform\.action="loginlap\.jsp"

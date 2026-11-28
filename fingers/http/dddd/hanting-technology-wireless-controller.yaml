@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="var oemproductname = \"mvc_howay6000\"" || body="<select id = \"selcLangSwitch\" class=\"langSwitch\" onchange = \"switchPageLanguage()\">") && body="苏州汉明科技有限公司") || body="var oemproductname = \"mvc_howay6100\")" || (body="src=\"images/ACChtext.png\"" && body="版权所有 &copy 2009-2017</div>"))
+- name: Hanting Technology - Wireless Controller
+  rule:
+    - regexps:
+        body:
+            - var oemproductname = "mvc_howay6100")

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天清WAG" || title="Venusense WAF" || (header="vwphpsessid=" && title!="网御WAF" ))
+- name: venustech-Tianqing WAG
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天清WAG
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Venusense WAF

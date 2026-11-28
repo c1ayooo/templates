@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="js/promise/themes/apple/images/logo_promise.png" || body="src=\"js/dojo/promise.js")
+- name: Promise-WebPAM
+  rule:
+    - regexps:
+        body:
+            - js/promise/themes/apple/images/logo_promise.png
+    - regexps:
+        body:
+            - src="js/dojo/promise.js

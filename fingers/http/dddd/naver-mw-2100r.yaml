@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MW-2100R" || banner="realm=\"MW-2100R")
+- name: NAVER-MW-2100R
+  rule:
+    - regexps:
+        header:
+            - realm="mw-2100r

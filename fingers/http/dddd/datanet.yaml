@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href='/scada'>DataNet Scada Interface")
+- name: DataNet
+  rule:
+    - regexps:
+        body:
+            - href='/scada'>datanet scada interface

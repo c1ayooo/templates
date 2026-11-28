@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hirschmann MACH" || banner="Hirschmann MACH100")
+- name: Hirschmann-MACH
+  rule:
+    - regexps:
+        header:
+            - hirschmann mach
+    - regexps:
+        regexp:
+            - hirschmann mach100

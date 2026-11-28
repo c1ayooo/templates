@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Ethereum Network Status" || body="avg network hashrate")
+- name: Ethereum_miner
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Ethereum Network Status
+    - regexps:
+        body:
+            - avg network hashrate

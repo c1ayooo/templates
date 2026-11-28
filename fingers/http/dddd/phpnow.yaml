@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PHPnow Works!" || body="href=\"http://phpnow.org/go.php?id=1005\">" || body="content=\"YinzCN@Gmail.com" || body="by <a href=\"http://phpnow.org\">PHPnow.org")
+- name: PHPnow
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PHPnow Works!
+    - regexps:
+        body:
+            - href="http://phpnow.org/go.php?id=1005">
+    - regexps:
+        body:
+            - content="yinzcn@gmail.com
+    - regexps:
+        body:
+            - by <a href="http://phpnow.org">phpnow.org

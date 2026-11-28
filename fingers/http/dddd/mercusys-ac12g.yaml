@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AC12G")
+- name: MERCUSYS-AC12G
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AC12G

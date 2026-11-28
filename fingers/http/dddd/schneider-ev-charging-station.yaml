@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="cgiServer" && title="Charging station") || title="Charging station interface")
+- name: Schneider-EV-charging-station
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Charging station interface

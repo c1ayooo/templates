@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.open(\"/shjl/KnowledgeArt/Default.aspx\",\"_self\")")
+- name: Statistics system
+  rule:
+    - regexps:
+        body:
+            - window.open("/shjl/knowledgeart/default.aspx","_self")

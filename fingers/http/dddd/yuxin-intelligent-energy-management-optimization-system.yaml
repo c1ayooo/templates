@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Ashx/Log/loginCheck.ashx?fresh=\" + Math.random()")
+- name: Yuxin - Intelligent Energy Management Optimization System
+  rule:
+    - regexps:
+        body:
+            - /ashx/log/logincheck.ashx?fresh=" + math.random()

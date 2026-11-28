@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login\">物联网供应链与金融风险管理服务")
+- name: WSNCM-Internet of Things Supply Chain and Financial Risk Management Service System
+  rule:
+    - regexps:
+        body:
+            - class="login">物联网供应链与金融风险管理服务

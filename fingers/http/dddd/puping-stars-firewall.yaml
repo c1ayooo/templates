@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="var title_zh = '天清汉马USG防火墙';" || body="Venusense FW") && title!="应用交付系统") || title="天清汉马USG" || title="Venusense USG" || title="启明星辰 安全系统")
+- name: Puping Stars - Firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天清汉马USG
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Venusense USG
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*启明星辰 安全系统

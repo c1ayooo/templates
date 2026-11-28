@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="location.replace('login.action?_='+ new Date().getTime());" && body!="<a " && body="<body onload=\"gotoLogin()\">") || body="esight_login_copy_right_font" || header="sso/login.action" || banner="sso/login.action")
+- name: HuaWei-eSight
+  rule:
+    - regexps:
+        body:
+            - esight_login_copy_right_font
+    - regexps:
+        header:
+            - sso/login.action

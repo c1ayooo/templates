@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PROLIANT-ML10" || cert="PROLIANT-ML10")
+- name: HP-PROLIANT-ML10
+  rule:
+    - regexps:
+        header:
+            - proliant-ml10

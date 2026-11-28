@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="PSG-1218" || header="PSG1218" || banner="PSG-1218" || banner="PSG1218" || banner="PHICOMM_PSG1218")
+- name: PHICOMM-PSG1218
+  rule:
+    - regexps:
+        header:
+            - psg-1218
+    - regexps:
+        header:
+            - psg1218
+    - regexps:
+        regexp:
+            - phicomm_psg1218

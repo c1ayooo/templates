@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content: \"/lfsms/user/login2?go=\" + go" || title="科研仪器网络服务平台")
+- name: Pengde Technology-Research Instrument Network Service Platform
+  rule:
+    - regexps:
+        body:
+            - 'content: "/lfsms/user/login2?go=" + go'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科研仪器网络服务平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EMA at Carmel")
+- name: POLY-Video Conference Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EMA at Carmel

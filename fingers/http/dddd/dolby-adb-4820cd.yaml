@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ADB-4820CD login")
+- name: Dolby-ADB-4820CD
+  rule:
+    - regexps:
+        header:
+            - adb-4820cd login

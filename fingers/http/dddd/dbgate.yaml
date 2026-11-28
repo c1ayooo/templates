@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DbGate")
+- name: DbGate
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DbGate

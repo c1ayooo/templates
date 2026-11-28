@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"iB-WRA300N3G" || title="iB-WRA300N3GT" || banner="realm=\"iB-WRA300N3G")
+- name: iball-iB-WRA300N3G
+  rule:
+    - regexps:
+        header:
+            - realm="ib-wra300n3g
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iB-WRA300N3GT

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="技术支持：广东旭诚科技有限公司")
+- name: SUNCERE-air quality monitoring platform
+  rule:
+    - regexps:
+        body:
+            - 技术支持：广东旭诚科技有限公司

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cellopoint E-mail Firewall")
+- name: CELLOPOINT-E-mail-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - cellopoint e-mail firewall

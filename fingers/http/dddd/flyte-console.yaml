@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Flyte Console") || (body="content=\"flyteconsole")
+- name: Flyte-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Flyte Console
+    - regexps:
+        body:
+            - content="flyteconsole

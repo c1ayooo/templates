@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="lang=\"en\" ng-app=\"cerebro")
+- name: Cerebro
+  rule:
+    - regexps:
+        body:
+            - lang="en" ng-app="cerebro

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"finereport--web reporting tool\")"
+- name: fanruansem-FineReport
+  rule:
+    - regexps:
+        regexp:
+            - (content="finereport--web reporting tool")

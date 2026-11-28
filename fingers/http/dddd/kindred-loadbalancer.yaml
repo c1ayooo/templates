@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: kindred-loadbalancer" || banner="Server: kindred-loadbalancer")
+- name: kindred-loadbalancer
+  rule:
+    - regexps:
+        header:
+            - 'server: kindred-loadbalancer'

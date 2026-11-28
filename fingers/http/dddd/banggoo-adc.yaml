@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Banggoo ADC " || title="登录(ADC :: Adc1)" || body="欢迎登录Banggoo ADC管理界面</div>")
+- name: Banggoo-ADC
+  rule:
+    - regexps:
+        body:
+            - content="banggoo adc
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*登录\(ADC :: Adc1\)'
+    - regexps:
+        body:
+            - 欢迎登录banggoo adc管理界面</div>

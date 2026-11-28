@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="5900-G3" || header="5900-G3" || body="5900-G3")
+- name: H3C-5900-G3
+  rule:
+    - regexps:
+        header:
+            - 5900-g3
+    - regexps:
+        body:
+            - 5900-g3

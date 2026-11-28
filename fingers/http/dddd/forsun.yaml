@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科盾网关控制台")
+- name: FORSUN-科盾安全网关控制台
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科盾网关控制台

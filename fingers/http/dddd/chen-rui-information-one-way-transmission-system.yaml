@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="辰锐单向传输系统")
+- name: Chen Rui Information - One-way transmission system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*辰锐单向传输系统

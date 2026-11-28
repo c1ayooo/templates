@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://www.mihalism.com/product/mmh/\">Mihalism Multi Host" || body="Powered by Mihalism Multi Host" || body="content=\"Mihalism Multi Host")
+- name: Mihalism-Multi-Host
+  rule:
+    - regexps:
+        body:
+            - http://www.mihalism.com/product/mmh/">mihalism multi host
+    - regexps:
+        body:
+            - powered by mihalism multi host
+    - regexps:
+        body:
+            - content="mihalism multi host

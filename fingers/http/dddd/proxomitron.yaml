@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="The Proxomitron")
+- name: Proxomitron
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*The Proxomitron

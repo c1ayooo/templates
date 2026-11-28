@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"author\" content=\"leanote,蚂蚁笔记\"")
+- name: LEANOTE-蚂蚁笔记
+  rule:
+    - regexps:
+        body:
+            - name="author" content="leanote,蚂蚁笔记"

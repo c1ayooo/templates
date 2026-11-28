@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="https://seal.thawte.com/getthawteseal")
+- name: Symantec-thawte_ssl_cert
+  rule:
+    - regexps:
+        body:
+            - https://seal.thawte.com/getthawteseal

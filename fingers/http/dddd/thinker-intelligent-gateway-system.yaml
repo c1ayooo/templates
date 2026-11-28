@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="智能网关系统<BR>")
+- name: Thinker-intelligent gateway system
+  rule:
+    - regexps:
+        body:
+            - 智能网关系统<br>

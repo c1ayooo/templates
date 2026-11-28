@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Acenter" || body="/js/roomHeight.js" || body="meetingShow!show.action")
+- name: IATIVE- Yunview platform
+  rule:
+    - regexps:
+        body:
+            - /js/roomheight.js
+    - regexps:
+        regexp:
+            - meetingshow!show\.action

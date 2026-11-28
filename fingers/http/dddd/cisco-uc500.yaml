@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, UC500 Software")
+- name: Cisco-UC500
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, uc500 software

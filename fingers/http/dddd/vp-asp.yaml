@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.vpasp.com\">" || body="src=\"vs350.js" || body="shopdisplayproducts.asp?id=" || title="VP-ASP Shopping Cart")
+- name: VP-ASP
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.vpasp.com">
+    - regexps:
+        body:
+            - src="vs350.js
+    - regexps:
+        body:
+            - shopdisplayproducts.asp?id=
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VP-ASP Shopping Cart

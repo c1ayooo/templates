@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url=/vicidial/welcome.php" || banner="Server: ViciDial")
+- name: VICIdial
+  rule:
+    - regexps:
+        body:
+            - url=/vicidial/welcome.php
+    - regexps:
+        header:
+            - 'server: vicidial'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="登录-天兔 数据库监控系统" || (body="language/switchover\"+'/'+current_language" && body="登录"))
+- name: LePus-Database Monitoring System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*登录-天兔 数据库监控系统

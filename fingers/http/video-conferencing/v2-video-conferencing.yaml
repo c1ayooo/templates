@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<frame src=\"../conference/currentconfaction.do|src=\"content.jsp\")"
+- name: V2-Video-Conferencing
+  rule:
+    - regexps:
+        regexp:
+            - (<frame src="../conference/currentconfaction.do|src="content.jsp")

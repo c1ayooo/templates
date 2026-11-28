@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Bandwidth Management Gateway " || banner="Bandwidth Management Gateway")
+- name: Bandwidth-Management-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - realm="bandwidth management gateway
+    - regexps:
+        header:
+            - bandwidth management gateway

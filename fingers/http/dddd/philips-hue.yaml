@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="hue personal wireless lighting" && (body="hue-logo.png" || body="Use a modern browser to view this resource.") || banner="hue personal wireless lighting")
+- name: PHILIPS-Hue
+  rule:
+    - regexps:
+        header:
+            - hue personal wireless lighting

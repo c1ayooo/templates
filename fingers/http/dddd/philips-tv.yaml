@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Philips TV")
+- name: PHILIPS-TV
+  rule:
+    - regexps:
+        header:
+            - philips tv

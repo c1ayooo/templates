@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ISC2500-S")
+- name: uniview-ISC2500-S
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ISC2500-S

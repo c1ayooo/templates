@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"VigorAP710" || banner="realm=\"VigorAP710")
+- name: DrayTek-Vigor-AP710
+  rule:
+    - regexps:
+        header:
+            - realm="vigorap710

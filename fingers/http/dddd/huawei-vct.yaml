@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="vct inner web" || body="src=\"system/ressrv/zh-CN.js" || (title="Huawei Inner Web" && body="<frame name=\"hidden_frame\" id=\"hidden_frame\" src=\"hidden_frame.html\" noresize=\"noresize") || header="TSP_HTTP_SERVER/2.1.3 VCT WEB") && body!="Server: couchdb") || banner="TSP_HTTP_SERVER/2.1.3 VCT WEB 1.0")
+- name: HuaWei-VCT
+  rule:
+    - regexps:
+        header:
+            - tsp_http_server/2.1.3 vct web 1.0

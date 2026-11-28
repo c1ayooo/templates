@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(css/css_whir.css)"
+- name: Whir
+  rule:
+    - regexps:
+        regexp:
+            - (css/css_whir.css)

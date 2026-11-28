@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 0.1 v005f.0 Build 160603 Rel.61835n" || (body="var mmc = {" && body="TP-Link Archer C3150") || body="var modelname=\"Archer C3150\"")
+- name: TP_LINK-Archer-C3150
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 0.1 v005f.0 build 160603 rel.61835n
+    - regexps:
+        body:
+            - var modelname="archer c3150"

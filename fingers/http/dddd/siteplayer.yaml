@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SitePlayer Telnet" || banner="Server: SitePlayer Telnet" || header="realm=\"SitePlayer Telnet Configuration" || banner="realm=\"SitePlayer Telnet Configuration")
+- name: SitePlayer
+  rule:
+    - regexps:
+        header:
+            - 'server: siteplayer telnet'
+    - regexps:
+        header:
+            - realm="siteplayer telnet configuration

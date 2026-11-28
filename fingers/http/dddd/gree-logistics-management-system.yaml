@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Images/gree/gree.gif")
+- name: Gree-logistics management system
+  rule:
+    - regexps:
+        body:
+            - /images/gree/gree.gif

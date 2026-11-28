@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nimble Storage ")
+- name: HP-Nimble-Storage
+  rule:
+    - regexps:
+        header:
+            - nimble storage

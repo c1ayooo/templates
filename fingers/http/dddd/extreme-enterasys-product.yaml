@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Enterasys Networks, Inc. " || banner="Enterasys Login")
+- name: Extreme-enterasys- product
+  rule:
+    - regexps:
+        header:
+            - enterasys networks, inc.
+    - regexps:
+        header:
+            - enterasys login

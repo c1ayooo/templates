@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-SC1425" || header="PowerEdge-SC1425")
+- name: DELL-PowerEdge-SC1425
+  rule:
+    - regexps:
+        header:
+            - poweredge-sc1425

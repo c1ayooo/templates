@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"JYmusic音乐管理系统" || body="public/static/libs/jymusic/css")
+- name: JYMUSiC
+  rule:
+    - regexps:
+        body:
+            - content="jymusic音乐管理系统
+    - regexps:
+        body:
+            - public/static/libs/jymusic/css

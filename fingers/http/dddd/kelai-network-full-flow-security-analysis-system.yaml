@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科来网络全流量安全分析系统 - 服务器" || (body="data-i18n=\"[html]USERNAME\">#USERNAME&nbsp;&nbsp;</td>" && body="nfr=\"true\""))
+- name: Kelai-Network Full Flow Security Analysis System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科来网络全流量安全分析系统 - 服务器

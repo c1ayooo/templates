@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="x-pantheon-edge" || banner="x-pantheon-edge")
+- name: Pantheon
+  rule:
+    - regexps:
+        header:
+            - x-pantheon-edge

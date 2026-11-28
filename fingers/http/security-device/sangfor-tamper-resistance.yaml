@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<li style=\"color:#999999;margin-left:6px;list-style:circle inside;\">如忘记密码，请与防火墙管理员联系</li>|href=\"tamper/style/control.css\")"
+- name: Sangfor-Tamper-resistance
+  rule:
+    - regexps:
+        regexp:
+            - (<li style="color:#999999;margin-left:6px;list-style:circle inside;">如忘记密码，请与防火墙管理员联系</li>|href="tamper/style/control.css")

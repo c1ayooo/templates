@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/jwglxt/logo/favicon.ico\"")
+- name: Software - Teaching Integrated Information Services Platform
+  rule:
+    - regexps:
+        body:
+            - href="/jwglxt/logo/favicon.ico"

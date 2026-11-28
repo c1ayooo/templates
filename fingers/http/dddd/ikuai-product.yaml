@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="fc tc Y_bg prompt-head-div")
+- name: iKuai-product
+  rule:
+    - regexps:
+        body:
+            - fc tc y_bg prompt-head-div

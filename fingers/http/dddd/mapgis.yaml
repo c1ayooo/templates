@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MapGIS Server Manager")
+- name: 中地数码-MapGIS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MapGIS Server Manager

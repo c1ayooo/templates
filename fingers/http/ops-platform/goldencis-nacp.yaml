@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<div class=\"tit_b\"> 通过管理员分配的密码使用紧急入口。</div>)"
+- name: Goldencis-NACP
+  rule:
+    - regexps:
+        regexp:
+            - (<div class="tit_b"> 通过管理员分配的密码使用紧急入口。</div>)

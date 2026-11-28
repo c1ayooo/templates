@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Azure-Webrole-Instance-Id" || banner="Azure-Webrole-Instance-Id" || banner="Windows Azure" || title="Microsoft Azure")
+- name: Azure
+  rule:
+    - regexps:
+        header:
+            - azure-webrole-instance-id
+    - regexps:
+        header:
+            - windows azure
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Microsoft Azure

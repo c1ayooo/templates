@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Interactsh Server")
+- name: Interactsh-Server
+  rule:
+    - regexps:
+        body:
+            - interactsh server

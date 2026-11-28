@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SMS (Chinacache Smart Media Server)" || banner="Server: SMS (Chinacache Smart Media Server)")
+- name: Chinacache-SMS
+  rule:
+    - regexps:
+        header:
+            - 'server: sms (chinacache smart media server)'

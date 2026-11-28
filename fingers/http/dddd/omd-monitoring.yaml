@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"OMD Monitoring" || banner="realm=\"OMD Monitoring")
+- name: OMD-Monitoring
+  rule:
+    - regexps:
+        header:
+            - realm="omd monitoring

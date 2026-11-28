@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Uniview MS8500" || title="IVS-MS8500" || title="MS8500配置管理系统")
+- name: 宇视科技-Uniview-MS8500
+  rule:
+    - regexps:
+        header:
+            - uniview ms8500
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IVS-MS8500
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MS8500配置管理系统

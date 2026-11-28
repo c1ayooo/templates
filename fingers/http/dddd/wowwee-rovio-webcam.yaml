@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"Rovio\"" || banner="Basic realm=\"Rovio\"")
+- name: WowWee-Rovio-webcam
+  rule:
+    - regexps:
+        header:
+            - basic realm="rovio"

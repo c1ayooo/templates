@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"disclaimer\" style=\"color: #ffffff\">《盛邦安全网站监控预警平台服务协议》</a>)"
+- name: WebRay-Situation-Awareness
+  rule:
+    - regexps:
+        regexp:
+            - '(class="disclaimer" style="color: #ffffff">《盛邦安全网站监控预警平台服务协议》</a>)'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"doc/进出厂操作文档20140508.docx\"")
+- name: Factory management system
+  rule:
+    - regexps:
+        body:
+            - href="doc/进出厂操作文档20140508.docx"

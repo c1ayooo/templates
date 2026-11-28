@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="悟空CRM" || body="/Public/js/5kcrm.js")
+- name: Goku CRM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*悟空CRM
+    - regexps:
+        body:
+            - /public/js/5kcrm.js

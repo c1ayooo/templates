@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="springercomcountry=" || banner="springercomcountry=" || body="src=\"//static.springer.com/")
+- name: Springer-product
+  rule:
+    - regexps:
+        header:
+            - springercomcountry=
+    - regexps:
+        body:
+            - src="//static.springer.com/

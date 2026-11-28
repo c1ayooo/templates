@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Integrated Management Controller" || title="Cisco Integrated Management Controller")
+- name: CISCO-Integrated-Management-Controller
+  rule:
+    - regexps:
+        header:
+            - cisco integrated management controller
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Integrated Management Controller

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C Series Router")
+- name: H3C-Series-Router
+  rule:
+    - regexps:
+        header:
+            - h3c series router

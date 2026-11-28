@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MERCURY Router Module, Tainet Communication System Corp.")
+- name: Tainet-MERCURY-Router-Module
+  rule:
+    - regexps:
+        header:
+            - mercury router module, tainet communication system corp.

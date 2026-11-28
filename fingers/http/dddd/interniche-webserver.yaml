@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: InterNiche Technologies WebServer" || banner="server: InterNiche Technologies WebServer")
+- name: InterNiche-WebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: interniche technologies webserver'

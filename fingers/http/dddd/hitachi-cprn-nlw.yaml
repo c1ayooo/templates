@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"CPRN-NLW\"" || header="realm=\"CPRN-NLW\"")
+- name: HITACHI-CPRN-NLW
+  rule:
+    - regexps:
+        header:
+            - realm="cprn-nlw"

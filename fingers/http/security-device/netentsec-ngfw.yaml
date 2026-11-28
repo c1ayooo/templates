@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/images/dashboard/dashboard.png)"
+- name: NETENTSEC-NGFW
+  rule:
+    - regexps:
+        regexp:
+            - (/images/dashboard/dashboard.png)

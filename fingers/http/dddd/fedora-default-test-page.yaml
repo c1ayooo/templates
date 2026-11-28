@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Test Page for the HTTP Server on Fedora")
+- name: Fedora-Default-Test-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Test Page for the HTTP Server on Fedora

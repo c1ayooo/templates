@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"专业的WEB医学影像浏览器")
+- name: Hua Shu Technology-Mobile Medical Imaging Diagnostic System
+  rule:
+    - regexps:
+        body:
+            - content="专业的web医学影像浏览器

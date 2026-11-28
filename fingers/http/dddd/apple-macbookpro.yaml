@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MacBookPro12,1")
+- name: Apple-MacBookPro
+  rule:
+    - regexps:
+        header:
+            - macbookpro12,1

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AMPLESKY TC5000D" || body="var fullmessage = \"天地阳光通信科技（北京）有限公司" || title="流媒体单元管理平台---天地阳光通信科技（北京）有限公司")
+- name: AMPLESKY-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AMPLESKY TC5000D
+    - regexps:
+        body:
+            - var fullmessage = "天地阳光通信科技（北京）有限公司
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*流媒体单元管理平台---天地阳光通信科技（北京）有限公司

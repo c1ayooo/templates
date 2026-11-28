@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"loginIn loginIn1\"")
+- name: Ruijing Wisdom - Drainage Flow Level Detection Internet of Things System
+  rule:
+    - regexps:
+        body:
+            - class="loginin loginin1"

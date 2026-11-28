@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="atos" || title="Aethra Telecommunications Operating System" || banner="atos")
+- name: Aethra-Telecommunications-OS
+  rule:
+    - regexps:
+        header:
+            - atos
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Aethra Telecommunications Operating System

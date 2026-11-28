@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="金山VGM防毒墙") || (title="猎鹰VGM防毒墙系统")
+- name: 金山VGM防毒墙
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*金山VGM防毒墙
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*猎鹰VGM防毒墙系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com OfficeConnect")
+- name: 3COM-OfficeConnect
+  rule:
+    - regexps:
+        header:
+            - 3com officeconnect

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TR069 Client" || header="Server: TR069" || banner="realm=\"TR069 Client" || banner="Server: TR069")
+- name: TR069-Client
+  rule:
+    - regexps:
+        header:
+            - realm="tr069 client
+    - regexps:
+        header:
+            - 'server: tr069'

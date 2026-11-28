@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Lexmark Optra")
+- name: Lexmark-Optra-Printer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Lexmark Optra

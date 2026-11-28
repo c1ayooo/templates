@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EG766HW-GC")
+- name: Shanghai Bell-EG766HW
+  rule:
+    - regexps:
+        header:
+            - eg766hw-gc

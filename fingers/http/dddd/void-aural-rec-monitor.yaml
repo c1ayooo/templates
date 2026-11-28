@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AURALL Web Player") || (icon_hash="1679692454")
+- name: Void-Aural-Rec-Monitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AURALL Web Player

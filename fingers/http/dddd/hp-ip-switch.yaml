@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP IP Console Switch")
+- name: HP-IP-Switch
+  rule:
+    - regexps:
+        header:
+            - hp ip console switch

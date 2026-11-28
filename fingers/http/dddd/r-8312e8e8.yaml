@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: JDVR/4.0" || (banner="Server: JDVR/4.0" && banner!="X-Generator: Drupal") || body="data-i18n-l=\"jovision")
+- name: 中维世纪-云视通视频监控
+  rule:
+    - regexps:
+        header:
+            - 'server: jdvr/4.0'
+    - regexps:
+        regexp:
+            - data-i18n-l="jovision

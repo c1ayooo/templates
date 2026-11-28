@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Sametime Server" || banner="Server: Sametime Server" || body="src=\"sametime/avtest.js\"" || body="href=\"sametime/meetingCenter-moz.css\"" || body="class=\"sametimeMeetingsButtonTransparent\"" || body="sametime/themes/images/blank.gif" || title="IBM Lotus Sametime")
+- name: IBM-Lotus-Sametime
+  rule:
+    - regexps:
+        header:
+            - 'server: sametime server'
+    - regexps:
+        body:
+            - src="sametime/avtest.js"
+    - regexps:
+        body:
+            - href="sametime/meetingcenter-moz.css"
+    - regexps:
+        body:
+            - class="sametimemeetingsbuttontransparent"
+    - regexps:
+        body:
+            - sametime/themes/images/blank.gif
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IBM Lotus Sametime

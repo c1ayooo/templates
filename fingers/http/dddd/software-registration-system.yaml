@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background=\"App_Themes/default/images/RegisterMiddle.gif")
+- name: Software registration system
+  rule:
+    - regexps:
+        body:
+            - background="app_themes/default/images/registermiddle.gif

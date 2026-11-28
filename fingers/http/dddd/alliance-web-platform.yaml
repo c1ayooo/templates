@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Default Alliance Web Platform Application" || body="window.location = \"/swp/group/admin\";")
+- name: Alliance-Web-Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Default Alliance Web Platform Application
+    - regexps:
+        body:
+            - window.location = "/swp/group/admin";

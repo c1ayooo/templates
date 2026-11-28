@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SANGFOR FW" || title="SANGFOR | NGAF " || title="SANGFOR | AF " || body="if (!this.SF)" || ((body="SF.cookie('sangfor_session_id" || (body="version = _(\"异步获取提交成功，但是获取版本信息失败\");" && body="this.sf = {};")) && body!="<div class=\"title title-login\">登录防火墙WEB防篡改管理系统</div>") || (body="return decodeURIComponent(arr.join('))" && body="…
+- name: SangFor-Firewall
+  rule:
+    - regexps:
+        body:
+            - sangfor fw
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*SANGFOR \| NGAF '
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*SANGFOR \| AF '
+    - regexps:
+        body:
+            - if (!this.sf)

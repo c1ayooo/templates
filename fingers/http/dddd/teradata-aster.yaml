@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="images/Teradata_Aster_logo.png")
+- name: teradata-Aster
+  rule:
+    - regexps:
+        body:
+            - images/teradata_aster_logo.png

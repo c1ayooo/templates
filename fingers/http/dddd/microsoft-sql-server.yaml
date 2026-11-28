@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (protocol="mssql" || banner="MSSQL Server" || protocol="ms-sql")
+- name: Microsoft-SQL-Server
+  rule:
+    - regexps:
+        header:
+            - mssql server

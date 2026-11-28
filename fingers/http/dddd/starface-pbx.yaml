@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: STARFACE PBX")
+- name: STARFACE-PBX
+  rule:
+    - regexps:
+        header:
+            - 'server: starface pbx'

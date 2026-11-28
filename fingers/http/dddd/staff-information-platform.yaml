@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="input id=\"ck_yhmmm\" type=\"checkbox\" name=\"ck_yhmmm\"")
+- name: Staff information platform
+  rule:
+    - regexps:
+        body:
+            - input id="ck_yhmmm" type="checkbox" name="ck_yhmmm"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(EAACEdEose0cBA[a-zA-Z0-9]+)\\b")
+- name: Exposure-Facebook-Access-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(EAACEdEose0cBA[a-zA-Z0-9]+)\b

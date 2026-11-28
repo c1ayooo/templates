@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By: web2py" || body="<meta name=\"generator\" content=\"Web2py " || banner="X-Powered-By: web2py")
+- name: Web2py
+  rule:
+    - regexps:
+        header:
+            - 'x-powered-by: web2py'
+    - regexps:
+        body:
+            - <meta name="generator" content="web2py

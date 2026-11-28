@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NB2700 Web Manager")
+- name: NB2700-Web-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NB2700 Web Manager

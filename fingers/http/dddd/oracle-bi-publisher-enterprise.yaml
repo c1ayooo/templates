@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Oracle BI Publisher Enterprise")
+- name: Oracle-BI-Publisher-Enterprise
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Oracle BI Publisher Enterprise

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to Windows Small Business Server" || body="src=\"images/sbslogo.gif" || body="href=\"/Remote\">Remote Web Workplace")
+- name: Windows-Business-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Windows Small Business Server
+    - regexps:
+        body:
+            - src="images/sbslogo.gif
+    - regexps:
+        body:
+            - href="/remote">remote web workplace

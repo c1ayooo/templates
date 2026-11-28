@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<td><script>I18N(\"h\", \"Model Name\");</script> : DIR-842" || body="<h1>DIR-842 Login</h1>")
+- name: D_Link-DIR-842
+  rule:
+    - regexps:
+        body:
+            - '<td><script>i18n("h", "model name");</script> : dir-842'
+    - regexps:
+        body:
+            - <h1>dir-842 login</h1>

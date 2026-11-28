@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中新金盾漏洞扫描系统ZX-Scanner")
+- name: 中新网安-中新金盾漏洞扫描系统ZX-Scanner
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中新金盾漏洞扫描系统ZX-Scanner

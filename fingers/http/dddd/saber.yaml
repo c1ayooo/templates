@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Saber企业级开发平台" || body="<strong>很抱歉，如果没有 JavaScript 支持，Saber 将不能正常工作")
+- name: Saber企业级开发平台
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Saber企业级开发平台
+    - regexps:
+        body:
+            - <strong>很抱歉，如果没有 javascript 支持，saber 将不能正常工作

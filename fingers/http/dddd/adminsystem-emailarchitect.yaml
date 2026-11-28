@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EmailArchitect" || (title="EmailArchitect Web Access" || body="Powered                                 by AdminSystem Software Limited"))
+- name: AdminSystem-EmailArchitect
+  rule:
+    - regexps:
+        header:
+            - emailarchitect
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EmailArchitect Web Access
+    - regexps:
+        body:
+            - powered                                 by adminsystem software limited

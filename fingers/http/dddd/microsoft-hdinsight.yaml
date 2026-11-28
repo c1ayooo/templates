@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=HDInsight" || title="HDInsight" || banner="realm=HDInsight")
+- name: Microsoft-HDInsight
+  rule:
+    - regexps:
+        header:
+            - realm=hdinsight
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HDInsight

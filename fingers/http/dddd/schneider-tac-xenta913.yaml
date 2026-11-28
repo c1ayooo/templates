@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TAC XENTA913" || banner="Server: TAC/Xenta913")
+- name: Schneider-TAC-XENTA913
+  rule:
+    - regexps:
+        header:
+            - tac xenta913
+    - regexps:
+        regexp:
+            - 'server: tac/xenta913'

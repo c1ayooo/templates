@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Copyright © fastadmin.net" || title=="FastAdmin" || body="class=\"navbar-brand\">FastAdmin</a>" || body="<a href=\"/\" class=\"navbar-brand\">FastAdmin</a>" || (title="fastadmin" && (body="<h1>FastAdmin</h1>" || body="fastadmin.net")))
+- name: Fastadmin-frame
+  rule:
+    - regexps:
+        regexp:
+            - copyright © fastadmin\.net
+    - regexps:
+        regexp:
+            - class="navbar-brand">fastadmin</a>
+    - regexps:
+        regexp:
+            - <a href="/" class="navbar-brand">fastadmin</a>

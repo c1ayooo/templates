@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ZyXEL Keenetic" || banner="ZyXEL-Keenetic" || title="ZyXEL Keenetic")
+- name: ZyXEL-Keenetic
+  rule:
+    - regexps:
+        header:
+            - realm="zyxel keenetic
+    - regexps:
+        header:
+            - zyxel-keenetic
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL Keenetic

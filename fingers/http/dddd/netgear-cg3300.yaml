@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"CG3300CMR-1CEIFS" || banner="realm=\"CG3300CMR-1CEIFS")
+- name: NETGEAR-CG3300
+  rule:
+    - regexps:
+        header:
+            - realm="cg3300cmr-1ceifs

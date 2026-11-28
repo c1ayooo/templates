@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/xsl/accesspoint.xsl\"")
+- name: SES-imagotag
+  rule:
+    - regexps:
+        body:
+            - href="/xsl/accesspoint.xsl"

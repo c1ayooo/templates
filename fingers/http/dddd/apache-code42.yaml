@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"https://code42.com\">Code42 homepage</a>")
+- name: Apache-Code42
+  rule:
+    - regexps:
+        body:
+            - <a href="https://code42.com">code42 homepage</a>

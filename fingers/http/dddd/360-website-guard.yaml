@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="360wzb" || server="360wzws" || header="WZWS-RAY: " || banner="360wzb" || banner="360wzws" || banner="WZWS-RAY: ")
+- name: 360-website guard
+  rule:
+    - regexps:
+        header:
+            - 360wzb
+    - regexps:
+        regexp:
+            - 'server: 360wzws'
+    - regexps:
+        regexp:
+            - 'wzws-ray:'
+    - regexps:
+        header:
+            - 360wzws

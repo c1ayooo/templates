@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="220 Firewall Authentication required before proceeding with service")
+- name: FORTINET-Fortigate-Application-filtering
+  rule:
+    - regexps:
+        header:
+            - 220 firewall authentication required before proceeding with service

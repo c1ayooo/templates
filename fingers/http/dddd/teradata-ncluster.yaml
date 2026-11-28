@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Redirecting to Aster nCluster Management Console (AMC)")
+- name: teradata-nCluster
+  rule:
+    - regexps:
+        body:
+            - redirecting to aster ncluster management console (amc)

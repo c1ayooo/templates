@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<img src=\"static/images/login/loading.gif\" /><span id=\"message\">loading......</span>)"
+- name: topsec-DLP
+  rule:
+    - regexps:
+        regexp:
+            - (<img src="static/images/login/loading.gif" /><span id="message">loading......</span>)

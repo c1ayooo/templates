@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Michelangelo PRO-V")
+- name: Michelangelo-PRO-V
+  rule:
+    - regexps:
+        header:
+            - michelangelo pro-v

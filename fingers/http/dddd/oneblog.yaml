@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="OneBlog开源博客后台管理系统") || (body="<meta name=\"keywords\" content=\"OneBlog")
+- name: OneBlog
+  rule:
+    - regexps:
+        body:
+            - <meta name="keywords" content="oneblog

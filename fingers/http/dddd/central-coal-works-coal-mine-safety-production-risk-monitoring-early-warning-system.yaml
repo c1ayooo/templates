@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/CariWeb/Images/images-new")
+- name: Central Coal Works - Coal Mine Safety Production Risk Monitoring Early Warning System
+  rule:
+    - regexps:
+        body:
+            - src="/cariweb/images/images-new

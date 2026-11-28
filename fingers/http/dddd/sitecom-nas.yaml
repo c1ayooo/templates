@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SITECOM LOGIN Enter Password (default is sitecom)" || banner="realm=\"SITECOM LOGIN Enter Password (default is sitecom)")
+- name: Sitecom-NAS
+  rule:
+    - regexps:
+        regexp:
+            - realm="sitecom login enter password \(default is sitecom\)

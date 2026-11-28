@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="802.11n Wireless ADSL 2/2+ Router")
+- name: Router product
+  rule:
+    - regexps:
+        header:
+            - 802.11n wireless adsl 2/2+ router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MMC Technology MW")
+- name: MMC-MW-2060AP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MMC Technology MW

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Google Frontend" || banner="Server: Google Frontend" || header="Server: GFE" || banner="Server: GFE" || (banner="HTTP/1.0 200 OK" && banner="Server: Development/" && banner!="Date") || (header="HTTP/1.0 200 OK" && header="Server: Development/" && header!="Date"))
+- name: Google-Frontend-HttpServer
+  rule:
+    - regexps:
+        header:
+            - 'server: google frontend'
+    - regexps:
+        header:
+            - 'server: gfe'

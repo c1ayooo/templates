@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RedisInsight")
+- name: RedisInsight
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RedisInsight

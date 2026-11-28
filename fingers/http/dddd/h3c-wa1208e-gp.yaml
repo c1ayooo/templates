@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C WA1208E-GP")
+- name: H3C-WA1208E-GP
+  rule:
+    - regexps:
+        header:
+            - h3c wa1208e-gp

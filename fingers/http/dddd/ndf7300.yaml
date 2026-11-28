@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NDF7300")
+- name: NDF7300
+  rule:
+    - regexps:
+        header:
+            - ndf7300

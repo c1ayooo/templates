@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(window.location = \"html/login_en.html\";|/func/web_main/validate?check=\"+hex_md5(s).tolowercase())"
+- name: Dptech-Device
+  rule:
+    - regexps:
+        regexp:
+            - (window.location = "html/login_en.html";|/func/web_main/validate?check="+hex_md5(s).tolowercase())

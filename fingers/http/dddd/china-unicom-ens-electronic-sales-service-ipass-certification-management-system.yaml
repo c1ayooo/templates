@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ESS电子化销售服务iPASS认证管理系统")
+- name: China Unicom-Ens Electronic Sales Service IPASS Certification Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ESS电子化销售服务iPASS认证管理系统

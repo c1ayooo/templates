@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TivoWebPlus" || banner="realm=\"TivoWebPlus")
+- name: TivoWebPlus
+  rule:
+    - regexps:
+        header:
+            - realm="tivowebplus

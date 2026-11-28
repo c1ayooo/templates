@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UltraCRM by ToneThink.Soft" || body="&nbsp;ToneThink.Soft&nbsp;&nbsp;All Rights Reserved")
+- name: Strong News Technology - ULTRACRM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UltraCRM by ToneThink\.Soft
+    - regexps:
+        body:
+            - '&nbsp;tonethink.soft&nbsp;&nbsp;all rights reserved'

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Signet Explorer") || (body="Signet Explorer</") || (body="mempool-summary") || (body="mempool-space")
+- name: Signet-Explorer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Signet Explorer
+    - regexps:
+        body:
+            - signet explorer</
+    - regexps:
+        body:
+            - mempool-summary
+    - regexps:
+        body:
+            - mempool-space

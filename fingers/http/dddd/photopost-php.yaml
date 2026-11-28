@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"adm-misc.php?admact=mainmenu" || title="Powered by PhotoPost" || body="href=\"http://www.photopost.com\">PhotoPost")
+- name: PhotoPost-PHP
+  rule:
+    - regexps:
+        body:
+            - src="adm-misc.php?admact=mainmenu
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by PhotoPost
+    - regexps:
+        body:
+            - href="http://www.photopost.com">photopost

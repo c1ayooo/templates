@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by phpDenora" || body="content=\"Chat4all phpDenora" || body="Powered by <a href=\"http://denorastats.org/")
+- name: phpDenora
+  rule:
+    - regexps:
+        body:
+            - powered by phpdenora
+    - regexps:
+        body:
+            - content="chat4all phpdenora
+    - regexps:
+        body:
+            - powered by <a href="http://denorastats.org/

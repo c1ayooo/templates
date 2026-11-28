@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Expressway-E</legend>")
+- name: CISCO-Expressway
+  rule:
+    - regexps:
+        body:
+            - expressway-e</legend>

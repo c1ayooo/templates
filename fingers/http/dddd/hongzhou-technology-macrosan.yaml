@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MacroSAN数据存储设备")
+- name: Hongzhou Technology - Macrosan
+  rule:
+    - regexps:
+        body:
+            - macrosan数据存储设备

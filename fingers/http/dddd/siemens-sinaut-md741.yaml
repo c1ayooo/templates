@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SINAUT MD741" || banner="realm=\"SINAUT MD741")
+- name: SIEMENS-SINAUT-MD741
+  rule:
+    - regexps:
+        header:
+            - realm="sinaut md741

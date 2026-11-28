@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Data Center Network Manager")
+- name: CISCO-Data-Center-Network-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Data Center Network Manager

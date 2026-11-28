@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SAP IGS" && body="is running") || (header="SAP Internet Graphics Server")
+- name: SAP-Internet-Graphics-Server
+  rule:
+    - regexps:
+        header:
+            - sap internet graphics server

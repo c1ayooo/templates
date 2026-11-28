@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: FUHO-DVR" || banner="Server: FUHO-DVR" || header="realm=\"DVR manager" || banner="realm=\"DVR manager")
+- name: FOHO-DVR
+  rule:
+    - regexps:
+        header:
+            - 'server: fuho-dvr'
+    - regexps:
+        header:
+            - realm="dvr manager

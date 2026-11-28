@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: AbelCam" || banner="Server: AbelCam" || body="content=\"AbelCam " || body="href=\"https://www.abelcam.com/en/\" title=\"AbelCam.com webcam software")
+- name: Abelcam-Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - 'server: abelcam'
+    - regexps:
+        body:
+            - content="abelcam
+    - regexps:
+        body:
+            - href="https://www.abelcam.com/en/" title="abelcam.com webcam software

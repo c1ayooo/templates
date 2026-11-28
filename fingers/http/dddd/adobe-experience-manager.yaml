@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="Adobe Experience Manager" && body=" class=\"coral-Heading coral-Heading--1\"") ||(title=="AEM 登录" && body="Adobe")) || (body="Welcome to Adobe Experience Manager") || (icon_hash="-144483185")
+- name: Adobe-Experience-Manager
+  rule:
+    - regexps:
+        body:
+            - welcome to adobe experience manager

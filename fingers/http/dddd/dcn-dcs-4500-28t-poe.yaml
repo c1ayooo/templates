@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<B>DCS-4500-28T-POE</B>")
+- name: DCN-DCS-4500-28T-POE
+  rule:
+    - regexps:
+        body:
+            - <b>dcs-4500-28t-poe</b>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ManageEngine ServiceDesk" || (body=",'ManageEngine ServiceDesk Plus'," && header!="couchdb" && header!="boa"))
+- name: ManageEngine-ServiceDesk
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine ServiceDesk

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Elvaco CMe3000")
+- name: Elvaco-CMe3000
+  rule:
+    - regexps:
+        header:
+            - elvaco cme3000

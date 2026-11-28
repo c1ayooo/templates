@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TM604G")
+- name: APC-TM604G
+  rule:
+    - regexps:
+        header:
+            - tm604g

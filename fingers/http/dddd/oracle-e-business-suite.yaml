@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="E-Business Suite Home Page Redirect") || (title=="Login" && header="X-ORACLE-DMS-ECID" && status="200")
+- name: Oracle-E-Business-Suite
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*E-Business Suite Home Page Redirect

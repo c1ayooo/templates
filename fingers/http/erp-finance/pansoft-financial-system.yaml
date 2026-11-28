@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(pansoftplugins/multithreading/pancalc.js|src=\"/login/img/loading.gif\")"
+- name: Pansoft-Financial-System
+  rule:
+    - regexps:
+        regexp:
+            - (pansoftplugins/multithreading/pancalc.js|src="/login/img/loading.gif")

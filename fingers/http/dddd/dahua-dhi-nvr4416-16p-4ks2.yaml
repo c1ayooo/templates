@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DHI-NVR4416-16P-4KS2")
+- name: dahua-DHI-NVR4416-16P-4KS2
+  rule:
+    - regexps:
+        header:
+            - dhi-nvr4416-16p-4ks2

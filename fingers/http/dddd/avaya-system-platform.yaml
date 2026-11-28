@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"0;url=vsplogin.action")
+- name: Avaya-System-Platform
+  rule:
+    - regexps:
+        regexp:
+            - content="0;url=vsplogin\.action

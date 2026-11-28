@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.acmailer.jp\"><img src=\"img/logo.jpg")
+- name: ACMAILER-mail system
+  rule:
+    - regexps:
+        regexp:
+            - <a href="http://www\.acmailer\.jp"><img src="img/logo\.jpg

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IceWarp WebClient")
+- name: IceWarp-WebClient
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IceWarp WebClient

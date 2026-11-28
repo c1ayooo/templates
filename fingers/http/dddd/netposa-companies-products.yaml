@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1>万解 - 东方网力: </h1>" || body="<span class=\"copyright\">东方网力科技股份有限公司" || body="<a href=\"http://www.netposa.com/\">关于我们</a>" || body="<span class=\"big\">东方网力科技股份有限公司")
+- name: Netposa companies products
+  rule:
+    - regexps:
+        body:
+            - '<h1>万解 - 东方网力: </h1>'
+    - regexps:
+        body:
+            - <span class="copyright">东方网力科技股份有限公司
+    - regexps:
+        body:
+            - <a href="http://www.netposa.com/">关于我们</a>
+    - regexps:
+        body:
+            - <span class="big">东方网力科技股份有限公司

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"trackerlogin.aspx" || body="_TrackerMain_GTVTSeries")
+- name: meitrack-products
+  rule:
+    - regexps:
+        body:
+            - action="trackerlogin.aspx
+    - regexps:
+        body:
+            - _trackermain_gtvtseries

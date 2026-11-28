@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.write(\"<div id='web_bottom'><h2>\" + copy_right.VOIP + \"</h2></div>\");")
+- name: Citywide-VOIP
+  rule:
+    - regexps:
+        body:
+            - document.write("<div id='web_bottom'><h2>" + copy_right.voip + "</h2></div>");

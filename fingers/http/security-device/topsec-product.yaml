@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"jnsec web ui\")"
+- name: TOPSEC-Product
+  rule:
+    - regexps:
+        regexp:
+            - (content="jnsec web ui")

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"m2m server" || header="Server: idvhttpd" || banner="Server: idvhttpd" || banner="realm=\"m2m server")
+- name: M2M-Server
+  rule:
+    - regexps:
+        header:
+            - realm="m2m server
+    - regexps:
+        header:
+            - 'server: idvhttpd'

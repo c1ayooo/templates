@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="lin-cms") || (body="display 1s ease" && body="rotate(22.5deg")
+- name: LIN-CMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*lin-cms

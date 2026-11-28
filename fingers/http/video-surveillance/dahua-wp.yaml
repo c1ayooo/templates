@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"/wpms/asset/common/js/jsencrypt.min.js\")"
+- name: dahua-WP
+  rule:
+    - regexps:
+        regexp:
+            - (src="/wpms/asset/common/js/jsencrypt.min.js")

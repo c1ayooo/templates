@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR500")
+- name: Yamaha-NVR500
+  rule:
+    - regexps:
+        header:
+            - nvr500

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco Acceleration" || banner="Server: Cisco Acceleration")
+- name: Cisco-Acceleration
+  rule:
+    - regexps:
+        header:
+            - cisco acceleration
+    - regexps:
+        regexp:
+            - 'server: cisco acceleration'

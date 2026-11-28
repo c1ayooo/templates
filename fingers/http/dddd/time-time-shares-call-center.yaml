@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="欢迎您使用集时通讯呼叫中心" && body="justadmin") || body="form.action=\"/justadmin/index.html\";" || body="<a href=\"http://www.justcall.cn\" target=\"_blank\">" || (body="userweb/index.php?module=user&action=login" && body="justadmin"))
+- name: Time-Time Shares - Call Center
+  rule:
+    - regexps:
+        regexp:
+            - form\.action="/justadmin/index\.html";
+    - regexps:
+        body:
+            - <a href="http://www.justcall.cn" target="_blank">

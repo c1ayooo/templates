@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="chat.53kf.com/kf.php" || body="chat.53kf.com/company.php" || header="customer_service_language" || body="Powered by 53KF" || body="tb.53kf.com/code/")
+- name: 53 Happy Service - Company Products
+  rule:
+    - regexps:
+        regexp:
+            - chat\.53kf\.com/kf\.php
+    - regexps:
+        regexp:
+            - chat\.53kf\.com/company\.php
+    - regexps:
+        header:
+            - customer_service_language
+    - regexps:
+        body:
+            - powered by 53kf
+    - regexps:
+        regexp:
+            - tb\.53kf\.com/code/

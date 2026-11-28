@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<a href=\"../client/site-downloadruntimedetector)"
+- name: Venustech-TianYue
+  rule:
+    - regexps:
+        regexp:
+            - (<a href="../client/site-downloadruntimedetector)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Purveyor Encrypt" || banner="Server: Purveyor Encrypt")
+- name: Purveyor-Encrypt-WebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: purveyor encrypt'

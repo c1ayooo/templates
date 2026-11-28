@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Arago Project http://arago-project.org")
+- name: Arago-Project
+  rule:
+    - regexps:
+        header:
+            - arago project http://arago-project.org

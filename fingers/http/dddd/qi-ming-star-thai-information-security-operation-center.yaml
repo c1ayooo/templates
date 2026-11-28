@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="泰合信息安全运营中心")
+- name: Qi Ming Star-Thai Information Security Operation Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*泰合信息安全运营中心

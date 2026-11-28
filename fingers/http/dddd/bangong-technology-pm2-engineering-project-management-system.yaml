@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: accId=1001" || title="PM2工程项目管理系统" || body="PM2项目管理系统BS版增强工具.zip" || banner="Set-Cookie: accId=1001")
+- name: Bangong Technology-PM2 Engineering Project Management System
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: accid=1001'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PM2工程项目管理系统
+    - regexps:
+        body:
+            - pm2项目管理系统bs版增强工具.zip

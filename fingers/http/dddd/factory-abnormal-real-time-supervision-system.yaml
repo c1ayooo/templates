@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/js/svgchart/svgview/svgview.router.js\"")
+- name: Factory abnormal real-time supervision system
+  rule:
+    - regexps:
+        body:
+            - src="/js/svgchart/svgview/svgview.router.js"

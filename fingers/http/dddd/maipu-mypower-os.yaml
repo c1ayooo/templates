@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MyPower (R) Operating System Software")
+- name: Maipu-MyPower-OS
+  rule:
+    - regexps:
+        header:
+            - mypower (r) operating system software

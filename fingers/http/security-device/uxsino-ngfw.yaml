@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(http://www.uxsino.com)"
+- name: UXSINO-NGFW
+  rule:
+    - regexps:
+        regexp:
+            - (http://www.uxsino.com)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: cprelogin=" || banner="Set-Cookie: cprelogin=" || (body="cPanel, Inc." && title=="cPanel 登录"))
+- name: CPANEL-Management Products
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: cprelogin='

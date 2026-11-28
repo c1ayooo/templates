@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="QQMail POP3 Server" || banner="Esmtp QQ Mail Server")
+- name: Tencent-QQMail
+  rule:
+    - regexps:
+        header:
+            - qqmail pop3 server
+    - regexps:
+        header:
+            - esmtp qq mail server

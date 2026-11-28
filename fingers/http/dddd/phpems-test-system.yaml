@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="phpems" || body="content=\"PHPEMS")
+- name: Phpems-test system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*phpems
+    - regexps:
+        regexp:
+            - content="phpems

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: IBR350L" || banner="Cradlepoint IBR350L")
+- name: cradlepoint-IBR350L
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: IBR350L'
+    - regexps:
+        regexp:
+            - cradlepoint ibr350l

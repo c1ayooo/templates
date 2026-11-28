@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WSO2 API Manager")
+- name: WSO2-API-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WSO2 API Manager

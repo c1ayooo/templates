@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"动力启航,DTCMS")
+- name: Power launch-DTCMS
+  rule:
+    - regexps:
+        regexp:
+            - content="动力启航,dtcms

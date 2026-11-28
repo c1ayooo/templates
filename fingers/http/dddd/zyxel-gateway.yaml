@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AMG1001-" || banner="realm=\"AMG1001-")
+- name: ZyXEL-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="amg1001-

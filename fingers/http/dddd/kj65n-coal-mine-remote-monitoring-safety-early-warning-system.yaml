@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="images/login/top002.gif" && body="WorldDesktop/WebForm1.aspx") || title="KJ65N")
+- name: KJ65N Coal Mine Remote Monitoring Safety Early Warning System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KJ65N

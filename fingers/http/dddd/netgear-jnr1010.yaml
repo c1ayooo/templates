@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR JNR1010" || header="NETGEAR  JNR1010" || banner="NETGEAR JNR1010" || banner="NETGEAR  JNR1010")
+- name: NETGEAR-JNR1010
+  rule:
+    - regexps:
+        regexp:
+            - netgear jnr1010
+    - regexps:
+        regexp:
+            - netgear  jnr1010

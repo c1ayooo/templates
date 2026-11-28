@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Sap-System" || banner="realm=\"Sap-System")
+- name: SAP-System
+  rule:
+    - regexps:
+        header:
+            - realm="sap-system

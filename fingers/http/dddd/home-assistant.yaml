@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Home Assistant" || banner="Server: Home Assistant" || title="Home Assistant" || (body="content=\"/static/icons/tile-win-70x70.png\"" && body="Home Assistant"))
+- name: Home-Assistant
+  rule:
+    - regexps:
+        header:
+            - 'server: home assistant'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Home Assistant

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By: GrandNode" || header=".Grand.customer=" || header=" .Grand.Antiforgery" || banner=".Grand.customer=" || banner=" .Grand.Antiforgery" || body="name=\"generator\" content=\"grandnode" || banner="X-Powered-By: GrandNode")
+- name: Grandnode
+  rule:
+    - regexps:
+        header:
+            - 'x-powered-by: grandnode'
+    - regexps:
+        header:
+            - .grand.customer=
+    - regexps:
+        header:
+            - .grand.antiforgery
+    - regexps:
+        body:
+            - name="generator" content="grandnode

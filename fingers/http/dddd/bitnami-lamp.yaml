@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Bitnami: Open Source. Simplified")
+- name: Bitnami-LAMP
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Bitnami: Open Source\. Simplified'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RT-AC55UHP" || body="<div class=\"prod_madelName\">RT-AC55UHP" || (banner="RT-AC55UHP" && banner!="couchdb"))
+- name: ASUS-RT-AC55UHP
+  rule:
+    - regexps:
+        header:
+            - rt-ac55uhp
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac55uhp

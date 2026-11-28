@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.open(\"http://itmc.mmsh.sinopec.com/itgk/sysMgr/productRegister/yunweiProRegister.view\"); }  ")
+- name: Petrochemical Yingke - Control Platform
+  rule:
+    - regexps:
+        body:
+            - window.open("http://itmc.mmsh.sinopec.com/itgk/sysmgr/productregister/yunweiproregister.view"); }

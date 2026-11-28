@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TRENDnet | TW100-" || banner="TRENDnet | TW100-")
+- name: TRENDnet-TW100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TRENDnet \| TW100-
+    - regexps:
+        header:
+            - trendnet | tw100-

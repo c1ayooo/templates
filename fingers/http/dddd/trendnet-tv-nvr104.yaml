@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TV-NVR104" || header="realm=\"TV-NVR104")
+- name: TRENDnet-TV-NVR104
+  rule:
+    - regexps:
+        header:
+            - tv-nvr104
+    - regexps:
+        regexp:
+            - realm="tv-nvr104

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<li><p>欢迎进入身份与安全管控系统</p></li>")
+- name: UltraPower-identity and security control system
+  rule:
+    - regexps:
+        body:
+            - <li><p>欢迎进入身份与安全管控系统</p></li>

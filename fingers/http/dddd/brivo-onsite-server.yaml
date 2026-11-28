@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Brivo OnSite Server" || banner="Server: Brivo OnSite Server")
+- name: brivo-Onsite-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: brivo onsite server'

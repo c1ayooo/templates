@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="phpmumbleadmin_session=" || banner="phpmumbleadmin_session=")
+- name: phpMumbleAdmin
+  rule:
+    - regexps:
+        header:
+            - phpmumbleadmin_session=

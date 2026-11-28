@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to C-Lodop" || body="<h1>关于C-Lodop免费和注册授权</h1>" || body="document.getElementById(\"reqid\").value==document.getElementById(\"licid\").value")
+- name: LODOP-cloud printing
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to C-Lodop
+    - regexps:
+        body:
+            - <h1>关于c-lodop免费和注册授权</h1>
+    - regexps:
+        body:
+            - document.getelementbyid("reqid").value==document.getelementbyid("licid").value

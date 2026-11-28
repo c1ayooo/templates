@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(window.sessionstorage.removeitem('serialcheckobj')|src=\"/apps/secvisual/static/js/runtime.js?|url: '../auth_manage/auth_manage/on_login')"
+- name: sangfor-sip
+  rule:
+    - regexps:
+        regexp:
+            - '(window.sessionstorage.removeitem(''serialcheckobj'')|src="/apps/secvisual/static/js/runtime.js?|url: ''../auth_manage/auth_manage/on_login'')'

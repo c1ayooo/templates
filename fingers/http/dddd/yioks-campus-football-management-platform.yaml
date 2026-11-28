@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<script>document.location='/index.mpl?a=login'</script>")
+- name: YiOks - Campus Football Management Platform
+  rule:
+    - regexps:
+        body:
+            - <script>document.location='/index.mpl?a=login'</script>

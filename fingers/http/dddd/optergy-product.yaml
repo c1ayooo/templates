@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/css/optergy.css" || title="211 Wellington Road Building C")
+- name: OpTergy-product
+  rule:
+    - regexps:
+        body:
+            - /css/optergy.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*211 Wellington Road Building C

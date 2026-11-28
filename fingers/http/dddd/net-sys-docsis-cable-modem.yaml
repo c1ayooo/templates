@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NET&SYS DOCSIS 2.0 Cable Modem" || banner="NET&SYS DOCSIS Cable Modem")
+- name: NET&SYS-DOCSIS-Cable-Modem
+  rule:
+    - regexps:
+        header:
+            - net&sys docsis 2.0 cable modem
+    - regexps:
+        header:
+            - net&sys docsis cable modem

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MT200 FTP")
+- name: TOSHIBA-MT200
+  rule:
+    - regexps:
+        header:
+            - mt200 ftp

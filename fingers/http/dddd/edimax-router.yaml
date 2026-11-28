@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\" Default  Name:admin  Password:1234" || header="realm=\"Default: admin/1234" || banner="Edimax Router")
+- name: EdiMax-router
+  rule:
+    - regexps:
+        header:
+            - realm=" default  name:admin  password:1234
+    - regexps:
+        header:
+            - 'realm="default: admin/1234'
+    - regexps:
+        header:
+            - edimax router

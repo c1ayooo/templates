@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"LiveboxProv3" || banner="realm=\"LiveboxProv3")
+- name: Orange-LiveboxProv3
+  rule:
+    - regexps:
+        header:
+            - realm="liveboxprov3

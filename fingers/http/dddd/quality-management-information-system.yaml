@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="src=\"/shcpzl/index/commons/js/function.js\"" && body="form1.action =\"/shcpzl/index/CheckUser.jsp\"") || body="form1.action = \"/shcpzl/index/CheckUser.jsp\"")
+- name: Quality management information system
+  rule:
+    - regexps:
+        regexp:
+            - form1\.action = "/shcpzl/index/checkuser\.jsp"

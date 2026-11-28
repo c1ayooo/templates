@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VMware Aria Operations")
+- name: VMware-Aria-Operations
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Aria Operations

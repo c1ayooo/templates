@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco-VDS" || banner="Server: Cisco-VDS")
+- name: Cisco-VDS
+  rule:
+    - regexps:
+        header:
+            - cisco-vds
+    - regexps:
+        regexp:
+            - 'server: cisco-vds'

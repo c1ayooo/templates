@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Connect WAN 3G IA " || banner="Connect WAN 3G Verizon")
+- name: Verizon-Connect-WAN-3G
+  rule:
+    - regexps:
+        header:
+            - connect wan 3g ia
+    - regexps:
+        header:
+            - connect wan 3g verizon

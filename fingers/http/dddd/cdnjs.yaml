@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="cdnjs.cloudflare.com/ajax/libs" || banner="cdnjs.cloudflare.com/ajax/libs" || body="cdnjs.cloudflare.com/ajax/libs")
+- name: cdnjs
+  rule:
+    - regexps:
+        regexp:
+            - cdnjs\.cloudflare\.com/ajax/libs
+    - regexps:
+        body:
+            - cdnjs.cloudflare.com/ajax/libs

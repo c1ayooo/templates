@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://cf.kampyle.com/k_button.js" || body="Start Kampyle Feedback Form Button")
+- name: Kampyle companies
+  rule:
+    - regexps:
+        body:
+            - http://cf.kampyle.com/k_button.js
+    - regexps:
+        body:
+            - start kampyle feedback form button

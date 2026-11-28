@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(net110网络安全审计系统|simplemodal.1.4.1.min.js)"
+- name: Surfilter-NET110
+  rule:
+    - regexps:
+        regexp:
+            - (net110网络安全审计系统|simplemodal.1.4.1.min.js)

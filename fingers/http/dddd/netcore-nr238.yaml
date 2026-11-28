@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETCORE NR238" || banner="realm=\"NETCORE NR238")
+- name: netcore-NR238
+  rule:
+    - regexps:
+        regexp:
+            - realm="netcore nr238

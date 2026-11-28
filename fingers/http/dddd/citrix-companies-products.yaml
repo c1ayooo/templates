@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"guia\" selected" || (title="Citrix Login" && body!="Netscape/Firefox/Opera" && body!="DVRDVS-Webs"))
+- name: Citrix companies products
+  rule:
+    - regexps:
+        body:
+            - value="guia" selected

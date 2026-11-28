@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="cloudboot" || body="/clipboard/ZeroClipboard.min")
+- name: IDCOS-CloudBoot cloud boot loader platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*cloudboot
+    - regexps:
+        body:
+            - /clipboard/zeroclipboard.min

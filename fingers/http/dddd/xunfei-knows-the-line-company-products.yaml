@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="action=\"/datacenter/authentication/login.do\" method=\"post" || body="location.href=contextPath+\"/login/password/password.jsp" || body="var contextpath = \"/datacenter" || body="/static/thirdparty/jquery/"))
+- name: Xunfei knows the line - Company products
+  rule:
+    - regexps:
+        body:
+            - action="/datacenter/authentication/login.do" method="post
+    - regexps:
+        body:
+            - location.href=contextpath+"/login/password/password.jsp
+    - regexps:
+        body:
+            - var contextpath = "/datacenter
+    - regexps:
+        regexp:
+            - /static/thirdparty/jquery/

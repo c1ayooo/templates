@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="HIKVISION V2.3控件网页DEMO" && body="杭州海康威视数字技术股份有限公司") || body="if(m_bDVRControl.StopTalk())")
+- name: HikVision-V2.3 control
+  rule:
+    - regexps:
+        body:
+            - if(m_bdvrcontrol.stoptalk())

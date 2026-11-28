@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Trend Micro Deep Security" || body="Deep Security</h4>")
+- name: TREND_MICRO-公司产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Trend Micro Deep Security
+    - regexps:
+        body:
+            - deep security</h4>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NORTEL, Succession 1000/M Call Server")
+- name: Nortel-Call-Server
+  rule:
+    - regexps:
+        header:
+            - nortel, succession 1000/m call server

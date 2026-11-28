@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="开启U8 cloud云端之旅") || (body="uclient.yonyou.com/api/uclient/public")
+- name: Yonyou-U8-Cloud
+  rule:
+    - regexps:
+        body:
+            - 开启u8 cloud云端之旅
+    - regexps:
+        regexp:
+            - uclient\.yonyou\.com/api/uclient/public

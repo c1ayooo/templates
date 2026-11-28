@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Automatic People Counting Device")
+- name: TrafSys-People-Counting
+  rule:
+    - regexps:
+        header:
+            - automatic people counting device

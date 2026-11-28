@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IND780") || (body="excalweb.dll")
+- name: IND780
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IND780
+    - regexps:
+        body:
+            - excalweb.dll

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Oracle-ILOM-Web-Server" || banner="server: Oracle-ILOM-Web-Server" || header="Server: Sun-ILOM-Web-Server" || banner="Server: Sun-ILOM-Web-Server")
+- name: Oracle-ILOM-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: oracle-ilom-web-server'
+    - regexps:
+        header:
+            - 'server: sun-ilom-web-server'

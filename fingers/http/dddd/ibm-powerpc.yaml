@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerPC CHRP Computer")
+- name: IBM-PowerPC
+  rule:
+    - regexps:
+        header:
+            - powerpc chrp computer

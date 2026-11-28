@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- Powered by PhpCollab" || body="content='PhpCollab")
+- name: phpCollab
+  rule:
+    - regexps:
+        body:
+            - <!-- powered by phpcollab
+    - regexps:
+        body:
+            - content='phpcollab

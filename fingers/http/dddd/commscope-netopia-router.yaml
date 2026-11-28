@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Netopia-" || header="realm=\"Netopia-" || header="netopia-payments." || banner="Netopia Router")
+- name: CommScope-netopia-router
+  rule:
+    - regexps:
+        header:
+            - netopia-
+    - regexps:
+        regexp:
+            - realm="netopia-
+    - regexps:
+        regexp:
+            - netopia-payments\.
+    - regexps:
+        header:
+            - netopia router

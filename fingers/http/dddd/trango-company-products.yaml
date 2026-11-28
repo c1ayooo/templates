@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Trango Systems Inc. SNMP ")
+- name: TRANGO-company products
+  rule:
+    - regexps:
+        header:
+            - trango systems inc. snmp

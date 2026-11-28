@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Sorry,you need to use IE brower")
+- name: Techbridge-video surveillance
+  rule:
+    - regexps:
+        regexp:
+            - sorry,you need to use ie brower

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"Powered by PHP Layers Menu" || body="<!-- end of menu header - PHP Layers Menu" || body="<!-- beginning of menu header - PHP Layers Menu")
+- name: PHP-Layers
+  rule:
+    - regexps:
+        body:
+            - alt="powered by php layers menu
+    - regexps:
+        body:
+            - <!-- end of menu header - php layers menu
+    - regexps:
+        body:
+            - <!-- beginning of menu header - php layers menu

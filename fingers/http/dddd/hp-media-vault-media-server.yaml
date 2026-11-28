@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelName>HP Media Vault - Media Server</modelName>" || title="HP Media Vault" || banner="<title>HP Media Vault")
+- name: HP-Media-Vault-Media-Server
+  rule:
+    - regexps:
+        body:
+            - <modelname>hp media vault - media server</modelname>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HP Media Vault
+    - regexps:
+        header:
+            - <title>hp media vault

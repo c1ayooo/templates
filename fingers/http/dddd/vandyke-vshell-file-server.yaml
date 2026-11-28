@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VShell File Server" || (banner="VShell" && (banner="ssh" || banner="VanDyke Software VShell" || banner="Server: VShell-HTTPS")) || header="Server: VShell-HTTPS")
+- name: VANDYKE-VShell-File-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VShell File Server
+    - regexps:
+        header:
+            - 'server: vshell-https'

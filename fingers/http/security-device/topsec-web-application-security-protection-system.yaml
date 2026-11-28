@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"logintop\"|href=\"login_html_files/loginstyle.css\")"
+- name: Topsec-Web-application-security-&-protection-system
+  rule:
+    - regexps:
+        regexp:
+            - (class="logintop"|href="login_html_files/loginstyle.css")

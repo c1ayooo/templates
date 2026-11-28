@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="wizbank")
+- name: Cyberwisdom-WizBank integrated management learning platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*wizbank

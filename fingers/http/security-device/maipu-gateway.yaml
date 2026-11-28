@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/webui/images/maipu/login/login_adminbg_a.gif)"
+- name: MAiPU-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - (/webui/images/maipu/login/login_adminbg_a.gif)

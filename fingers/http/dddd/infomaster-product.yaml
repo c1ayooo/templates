@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/MasterView.css" || body="/masterView.js" || body="/MasterView/MPLeftNavStyle/PanelBar.MPIFMA.css")
+- name: Infomaster-product
+  rule:
+    - regexps:
+        body:
+            - /masterview.css
+    - regexps:
+        body:
+            - /masterview.js
+    - regexps:
+        body:
+            - /masterview/mpleftnavstyle/panelbar.mpifma.css

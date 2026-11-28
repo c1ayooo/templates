@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="帕拉迪Core4A-UTM" || title="帕拉迪 iCore-4A")
+- name: Palladium-Core4A-UTM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*帕拉迪Core4A-UTM
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*帕拉迪 iCore-4A

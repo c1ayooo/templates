@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ATP200" || banner="ATP200")
+- name: ATP200
+  rule:
+    - regexps:
+        header:
+            - atp200

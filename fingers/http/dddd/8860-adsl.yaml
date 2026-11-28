@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="8860-C1. H/W: ADSL-M")
+- name: 8860-ADSL
+  rule:
+    - regexps:
+        header:
+            - '8860-c1. h/w: adsl-m'

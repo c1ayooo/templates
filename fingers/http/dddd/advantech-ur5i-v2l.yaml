@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UR5i-v2L")
+- name: Advantech-UR5i-v2L
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UR5i-v2L

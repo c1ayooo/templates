@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/barracuda.css" && title!="vpn" && title!="Balancer") || body="http://www.barracudanetworks.com?a=bsf_product")
+- name: Barracuda-Spam-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - http://www\.barracudanetworks\.com\?a=bsf_product

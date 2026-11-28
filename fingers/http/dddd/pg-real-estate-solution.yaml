@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PG Real Estate Solution" || body=">PG Real Estate Solution - real estate web site design")
+- name: PG-Real-Estate-Solution
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PG Real Estate Solution
+    - regexps:
+        body:
+            - '>pg real estate solution - real estate web site design'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.location.href=\"/cgi-bin/cgiServer?_dstp_functionid=HOMEPAGE&language_type=")
+- name: POLY-DST-MCS-Video Conference
+  rule:
+    - regexps:
+        body:
+            - document.location.href="/cgi-bin/cgiserver?_dstp_functionid=homepage&language_type=

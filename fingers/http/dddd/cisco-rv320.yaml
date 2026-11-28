@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Small Business RV320" || banner="Cisco RV320")
+- name: CISCO-RV320
+  rule:
+    - regexps:
+        header:
+            - cisco small business rv320
+    - regexps:
+        header:
+            - cisco rv320

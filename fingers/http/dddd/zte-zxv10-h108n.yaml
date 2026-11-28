@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZXV10 H108N")
+- name: ZTE-ZXV10-H108N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZXV10 H108N

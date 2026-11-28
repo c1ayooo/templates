@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var sys_target = \"W20E\"")
+- name: Tenda-W20E
+  rule:
+    - regexps:
+        body:
+            - var sys_target = "w20e"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="data-redirect=\"Account/SystemConfiguration.aspx\"")
+- name: Marco_PACS-Products
+  rule:
+    - regexps:
+        body:
+            - data-redirect="account/systemconfiguration.aspx"

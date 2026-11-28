@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RT-AC53U" || banner="RT-AC53U" || body="<div class=\"prod_madelName\">RT-AC53U")
+- name: ASUS-RT-AC53U
+  rule:
+    - regexps:
+        regexp:
+            - realm="rt-ac53u
+    - regexps:
+        regexp:
+            - rt-ac53u
+    - regexps:
+        regexp:
+            - <div class="prod_madelname">rt-ac53u

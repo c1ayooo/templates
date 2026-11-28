@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WeOnlyDo" || banner="Server: WeOnlyDo" || (banner="WeOnlyDo" && banner!="couchdb"))
+- name: WEONLYDO-product
+  rule:
+    - regexps:
+        header:
+            - 'server: weonlydo'

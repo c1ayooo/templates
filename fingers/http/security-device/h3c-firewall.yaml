@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"dl_margin0\" align=\"left\">web网管用户登录</div>|/php/common/checknum_creat.php?module=config_authnum)"
+- name: H3C-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (class="dl_margin0" align="left">web网管用户登录</div>|/php/common/checknum_creat.php?module=config_authnum)

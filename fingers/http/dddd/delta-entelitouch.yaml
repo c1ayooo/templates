@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: DELTA enteliTOUCH" || body="id=\"LoginForm\" action=\"hmi_login.asp?target=") && body!="couchdb") || banner="Server: DELTA enteliTOUCH")
+- name: DELTA-enteliTOUCH
+  rule:
+    - regexps:
+        header:
+            - 'server: delta entelitouch'

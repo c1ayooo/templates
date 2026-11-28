@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Network Storage Link for USB 2.0 Disks" || body="href=\"Management/setup.cgi?next_file=lan.htm")
+- name: Linksys-USB-HDD
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Network Storage Link for USB 2\.0 Disks
+    - regexps:
+        body:
+            - href="management/setup.cgi?next_file=lan.htm

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nautel NxLink Remote Monitoring and Control Device")
+- name: Nautel-NxLink-Remote-Monitoring
+  rule:
+    - regexps:
+        header:
+            - nautel nxlink remote monitoring and control device

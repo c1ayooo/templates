@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="H3 BPM Suite信息化的最佳实践")
+- name: Authine-H3-BPM system
+  rule:
+    - regexps:
+        regexp:
+            - h3 bpm suite信息化的最佳实践

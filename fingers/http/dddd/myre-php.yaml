@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- BEGIN: MENU FOOTER don't change anything" || body="<b><u>My Last Viewed</u></b>")
+- name: MYRE-PHP
+  rule:
+    - regexps:
+        body:
+            - '<!-- begin: menu footer don''t change anything'
+    - regexps:
+        body:
+            - <b><u>my last viewed</u></b>

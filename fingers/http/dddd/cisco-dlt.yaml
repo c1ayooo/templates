@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco-DLT" || body="System name: Cisco DLT" || banner="Server: Cisco-DLT")
+- name: Cisco-DLT
+  rule:
+    - regexps:
+        header:
+            - cisco-dlt
+    - regexps:
+        regexp:
+            - 'system name: cisco dlt'
+    - regexps:
+        regexp:
+            - 'server: cisco-dlt'

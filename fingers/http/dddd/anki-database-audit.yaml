@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="昂楷数据库审计系统" || body="support@ankki.com")
+- name: Anki-Database Audit
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*昂楷数据库审计系统
+    - regexps:
+        body:
+            - support@ankki.com

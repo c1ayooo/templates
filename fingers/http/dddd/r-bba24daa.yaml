@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="建设工程造价市场监管监测信息系统")
+- name: 睿恒智晟软件-建设工程造价市场监管监测信息系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*建设工程造价市场监管监测信息系统

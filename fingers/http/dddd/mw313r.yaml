@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: MW313R" || banner="Server: MW313R" || title="MW313R")
+- name: 美科星-MW313R
+  rule:
+    - regexps:
+        header:
+            - 'server: mw313r'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MW313R

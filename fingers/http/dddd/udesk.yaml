@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="assets-cli.udesk.cn/im_client/js/udeskApi.js" || body="udesk.cn/im_client/?web_plugin_id=")
+- name: udesk
+  rule:
+    - regexps:
+        body:
+            - assets-cli.udesk.cn/im_client/js/udeskapi.js
+    - regexps:
+        body:
+            - udesk.cn/im_client/?web_plugin_id=

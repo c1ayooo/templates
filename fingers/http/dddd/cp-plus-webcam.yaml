@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CPPLUS Remote – Web View" || (body="dhvideowhmode" && body="platformHtm" && body="cpplus_bottom"))
+- name: CP_PLUS-webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CPPLUS Remote – Web View

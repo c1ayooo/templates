@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: web2project" || body="</head><body>Fatal Error. You haven't created a config file yet.<br/><a href=" || banner="Set-Cookie: web2project")
+- name: web2Project
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: web2project'
+    - regexps:
+        body:
+            - </head><body>fatal error. you haven't created a config file yet.<br/><a href=

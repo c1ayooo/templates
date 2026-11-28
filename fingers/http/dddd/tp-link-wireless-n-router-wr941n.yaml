@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="realm=\"TP-LINK Wireless N Router WR941N" || title="TL-WR941N" || header="TP-Link TL-WR941N" || header="TP-LINK Wireless WR941N" || header="Server: Wireless N Router WR941N") && header!="ReeCam IP Camera") || (banner="Server: Wireless N Router WR941N"))
+- name: TP-LINK-Wireless-N-Router-WR941N
+  rule:
+    - regexps:
+        header:
+            - 'server: wireless n router wr941n'

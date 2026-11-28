@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="JUCI" || body="src=\"/js/50-juci-event.js\"")
+- name: JUCI
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*JUCI
+    - regexps:
+        body:
+            - src="/js/50-juci-event.js"

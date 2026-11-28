@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AtBrain Camera-Streaming" || banner="realm=\"AtBrain Camera-Streaming")
+- name: AtBrain-Camera-Streaming
+  rule:
+    - regexps:
+        header:
+            - realm="atbrain camera-streaming

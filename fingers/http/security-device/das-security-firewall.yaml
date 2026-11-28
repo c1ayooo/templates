@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(scripts/web-common.js|dbapp security)"
+- name: DAS-Security-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (scripts/web-common.js|dbapp security)

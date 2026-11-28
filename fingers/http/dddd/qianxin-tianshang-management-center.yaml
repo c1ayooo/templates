@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360天机管理中心" || body="src=\"/resource/img/login/logo_403.png\" alt=\"360天机\"/></a>")
+- name: Qianxin - Tianshang Management Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360天机管理中心
+    - regexps:
+        body:
+            - src="/resource/img/login/logo_403.png" alt="360天机"/></a>

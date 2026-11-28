@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MAXPRINT MaxLink-300-2A")
+- name: maxprint-MaxLink-300-2A
+  rule:
+    - regexps:
+        header:
+            - realm="maxprint maxlink-300-2a

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="Smart Protection Server" || (body="lastrow_right" && body="redirect_reason") || title="趋势科技云安全智能防护服务器")
+- name: Trend-Smart-Protection-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*趋势科技云安全智能防护服务器

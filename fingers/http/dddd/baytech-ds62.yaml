@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DS62 Host Module")
+- name: BayTech-DS62
+  rule:
+    - regexps:
+        header:
+            - ds62 host module

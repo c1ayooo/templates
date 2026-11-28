@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ProMail &trade; - Login" || body="Powered by Squirrelmail.org. Squirrelmail")
+- name: ProMail
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ProMail &trade; - Login
+    - regexps:
+        regexp:
+            - powered by squirrelmail\.org\. squirrelmail

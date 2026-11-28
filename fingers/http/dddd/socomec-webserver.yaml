@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="diag.htm?src=index" || (body="jqu_cke.js" && body="utility.js"))
+- name: socomec-WebServer
+  rule:
+    - regexps:
+        body:
+            - diag.htm?src=index

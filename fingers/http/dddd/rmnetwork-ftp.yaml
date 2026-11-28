@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RMNetwork FTP")
+- name: RMNetwork-FTP
+  rule:
+    - regexps:
+        header:
+            - rmnetwork ftp

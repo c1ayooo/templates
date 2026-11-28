@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<p>Click <a href=\"./login.ml?form_method=get" || body="<meta name=\"generator\" content=\"WebGateInc\">" || title="WebEye User Login" || title="WebEye Index Page" || title="WebEye Java Applet Page")
+- name: WebEye-Network-Camera
+  rule:
+    - regexps:
+        body:
+            - <p>click <a href="./login.ml?form_method=get
+    - regexps:
+        regexp:
+            - <meta name="generator" content="webgateinc">
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WebEye User Login
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WebEye Index Page
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WebEye Java Applet Page

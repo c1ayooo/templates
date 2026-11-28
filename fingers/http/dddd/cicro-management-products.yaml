@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="Cicro" && body="CWS") || body="content=\"Cicro" || body="index.files/cicro_userdefine.css" || (body="structure/index" && body="window.location.href="))
+- name: CICRO-Management Products
+  rule:
+    - regexps:
+        body:
+            - content="cicro
+    - regexps:
+        body:
+            - index.files/cicro_userdefine.css

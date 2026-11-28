@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="HP System Management Homepage" || header="Server: CompaqHTTPServer" || header="Set-Cookie: Compaq-HMMD") && header!="ReeCam IP Camera") || banner="Server: CompaqHTTPServer" || banner="Set-Cookie: Compaq-HMMD")
+- name: HP-System-Management
+  rule:
+    - regexps:
+        regexp:
+            - 'server: compaqhttpserver'
+    - regexps:
+        header:
+            - 'set-cookie: compaq-hmmd'

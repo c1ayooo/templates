@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RF 301K")
+- name: intelbras-RF-301K
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RF 301K

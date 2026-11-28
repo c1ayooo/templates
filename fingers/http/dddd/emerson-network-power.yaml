@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="SiteMonitor!" && body="Emerson Network Power") || title="UsbVideo WebPlayer" || (banner="ups" && banner="Emerson Network Power Co.") || banner="Emerson Network Power")
+- name: Emerson-Network-Power
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UsbVideo WebPlayer
+    - regexps:
+        header:
+            - emerson network power

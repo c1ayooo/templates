@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ioLogik Web Server" || (banner="ioLogik Web Server" && banner!="couchdb"))
+- name: Moxa-ioLogik-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: iologik web server'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body="汉得信息" || body="hand-china.com" || body="oauth/static/default"
+- name: HZERO
+  rule:
+    - regexps:
+        body:
+            - 汉得信息
+    - regexps:
+        body:
+            - hand-china.com
+    - regexps:
+        body:
+            - oauth/static/default

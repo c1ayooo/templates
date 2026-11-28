@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Timelink" || body="Link International Corp. All Rights Reserved" || body="<link rel=\"shortcut icon\" type=\"image/png\" href=\"/timelink/images/favicon.ico\"/>")
+- name: TimeLink
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Timelink
+    - regexps:
+        body:
+            - link international corp. all rights reserved
+    - regexps:
+        body:
+            - <link rel="shortcut icon" type="image/png" href="/timelink/images/favicon.ico"/>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ECOSYS P3155dn")
+- name: KYOCERA-ECOSYS-P3155dn
+  rule:
+    - regexps:
+        regexp:
+            - ecosys p3155dn

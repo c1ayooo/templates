@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="location.href='/Otter'")
+- name: HEADING-WEB server
+  rule:
+    - regexps:
+        body:
+            - location.href='/otter'

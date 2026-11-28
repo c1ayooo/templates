@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/server/page_download/" || body="download/imo_setup.exe" || title="imo云办公室" || body="title=\"imo云办公室\" href=\"http://imoffice.com" || banner="/server/page_download/")
+- name: IMO-Cloud Office
+  rule:
+    - regexps:
+        header:
+            - /server/page_download/
+    - regexps:
+        body:
+            - download/imo_setup.exe
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*imo云办公室
+    - regexps:
+        body:
+            - title="imo云办公室" href="http://imoffice.com

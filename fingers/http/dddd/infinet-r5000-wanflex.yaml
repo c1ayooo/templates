@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="R5000 WANFleX" || banner="Revolution Wireless Router R5000-CPE")
+- name: Infinet-R5000-WANFleX
+  rule:
+    - regexps:
+        header:
+            - r5000 wanflex
+    - regexps:
+        header:
+            - revolution wireless router r5000-cpe

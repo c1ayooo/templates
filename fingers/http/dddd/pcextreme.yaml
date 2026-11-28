@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="Deze server is eigendom van <a" && body!="Server: Couchdb") || header="Server: PCX/No-Cache" || banner="Server: PCX/No-Cache" || header="Server: PCX/Dynamic" || banner="Server: PCX/Dynamic")
+- name: pcextreme
+  rule:
+    - regexps:
+        header:
+            - 'server: pcx/no-cache'
+    - regexps:
+        header:
+            - 'server: pcx/dynamic'

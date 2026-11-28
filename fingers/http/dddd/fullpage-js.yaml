@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="fullpage.css" || body="fullpage.min.js")
+- name: fullpage.js
+  rule:
+    - regexps:
+        body:
+            - fullpage.css
+    - regexps:
+        body:
+            - fullpage.min.js

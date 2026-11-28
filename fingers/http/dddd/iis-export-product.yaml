@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Iisexport" || banner="IISExport")
+- name: IIS_EXPORT-product
+  rule:
+    - regexps:
+        header:
+            - iisexport

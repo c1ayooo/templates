@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="T64E/T128" && banner="zte" ) || (banner="ZXR10_T128"))
+- name: ZTE-telecommunications level high-end router
+  rule:
+    - regexps:
+        header:
+            - zxr10_t128

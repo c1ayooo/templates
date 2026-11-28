@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"DavMail Gateway" || header="realm=\"DavMail Gateway" || banner="Server: DavMail Gateway" || header="Server: DavMail Gateway")
+- name: DavMail-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="davmail gateway
+    - regexps:
+        header:
+            - 'server: davmail gateway'

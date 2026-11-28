@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FUSION FTP")
+- name: Fusion-Embedded™-FTP
+  rule:
+    - regexps:
+        header:
+            - fusion ftp

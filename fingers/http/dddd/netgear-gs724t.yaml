@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://kbserver.netgear.com/products/GS724T.asp" || title="NetGear GS724T")
+- name: NETGEAR-GS724T
+  rule:
+    - regexps:
+        body:
+            - http://kbserver.netgear.com/products/gs724t.asp
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGear GS724T

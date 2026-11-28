@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/advantech/advantech/css/main.css")
+- name: ADVANTECH-WISE-3610
+  rule:
+    - regexps:
+        body:
+            - /advantech/advantech/css/main.css

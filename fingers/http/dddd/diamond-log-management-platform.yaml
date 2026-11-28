@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="琢蓝日志大数据管理平台")
+- name: Diamond Log Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*琢蓝日志大数据管理平台

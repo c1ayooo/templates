@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(SourceControl=\"EpointCommon\" ></script>|<script>window.location.href='../netoffice6';</script>)"
+- name: Epoint-OA
+  rule:
+    - regexps:
+        regexp:
+            - (SourceControl="EpointCommon" ></script>|<script>window.location.href='../netoffice6';</script>)

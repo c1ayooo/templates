@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TeaView一体化监控运维管理平台")
+- name: Lianhuamin-TEAVIEW
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TeaView一体化监控运维管理平台

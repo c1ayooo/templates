@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SUGAR.themes.theme_name = 'SuiteP'" || (body="SUGAR.themes.theme_name      = 'SuiteR'" && body="src=\"img/suitecrm.png\" alt=\"Bitnami SuiteCRM Stack\"") || body="Supercharged by SuiteCRM" || (body="src=\"custom/themes/default/images/company_logo.png" && body="alt=\"SuiteCRM\"") || header="Set-Cookie: sugar_user_theme=SuiteP" || banner="Set-Cookie: sugar_user_theme=SuiteP")
+- name: Suite_CRM-Products
+  rule:
+    - regexps:
+        body:
+            - sugar.themes.theme_name = 'suitep'
+    - regexps:
+        regexp:
+            - supercharged by suitecrm
+    - regexps:
+        header:
+            - 'set-cookie: sugar_user_theme=suitep'

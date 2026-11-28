@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AAM6000EV" || header="realm=\"AAM6010EV" || header="realm=\"AAM6020BI" || header="realm=\"AAM6020VI" || banner="realm=\"AAM6000EV" || banner="realm=\"AAM6010EV" || banner="realm=\"AAM6020BI" || banner="realm=\"AAM6020VI")
+- name: ASUS-Modem
+  rule:
+    - regexps:
+        header:
+            - realm="aam6000ev
+    - regexps:
+        header:
+            - realm="aam6010ev
+    - regexps:
+        header:
+            - realm="aam6020bi
+    - regexps:
+        header:
+            - realm="aam6020vi

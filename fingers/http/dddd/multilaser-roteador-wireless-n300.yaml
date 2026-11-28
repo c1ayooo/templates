@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="rel=\"shortcut icon\" href=\"./multi_icone.ico\"" || body="rel=\"shortcut icon\" href=\"/multi_icone.ico\"")
+- name: MULTILASER-Roteador-Wireless-N300
+  rule:
+    - regexps:
+        body:
+            - rel="shortcut icon" href="./multi_icone.ico"
+    - regexps:
+        body:
+            - rel="shortcut icon" href="/multi_icone.ico"

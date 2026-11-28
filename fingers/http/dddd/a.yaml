@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/pf/portal/login/css/fonts/style.css")
+- name: 用友A++
+  rule:
+    - regexps:
+        body:
+            - /pf/portal/login/css/fonts/style.css

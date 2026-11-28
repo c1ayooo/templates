@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Brickstream 1100" || body="<h1>Brickstream 1100 Basic Configuration</h1>")
+- name: FLIR-Brickstream-1100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Brickstream 1100
+    - regexps:
+        body:
+            - <h1>brickstream 1100 basic configuration</h1>

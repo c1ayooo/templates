@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="https://seal.wosign.com/tws.js" || body="https://seal.wosign.com/Signature")
+- name: Wo Tong - Wosign-SSL-CERT
+  rule:
+    - regexps:
+        regexp:
+            - https://seal\.wosign\.com/tws\.js
+    - regexps:
+        regexp:
+            - https://seal\.wosign\.com/signature

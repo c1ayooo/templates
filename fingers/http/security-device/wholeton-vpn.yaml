@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(images/l_name.jpg|jtpsoft style1)"
+- name: wholeton-VPN
+  rule:
+    - regexps:
+        regexp:
+            - (images/l_name.jpg|jtpsoft style1)

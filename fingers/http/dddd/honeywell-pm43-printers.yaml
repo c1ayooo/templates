@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/main/login.lua?pageid=")
+- name: Honeywell PM43 Printers
+  rule:
+    - regexps:
+        body:
+            - /main/login.lua?pageid=

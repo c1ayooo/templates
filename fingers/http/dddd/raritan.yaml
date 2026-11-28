@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AKC Client Check" || body="<!-- Raritan logo -->" || body="<div id=\"raritan_logo")
+- name: Raritan-公司产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AKC Client Check
+    - regexps:
+        body:
+            - <!-- raritan logo -->
+    - regexps:
+        body:
+            - <div id="raritan_logo

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"htcss/loginDf.css\"")
+- name: Score system
+  rule:
+    - regexps:
+        body:
+            - href="htcss/logindf.css"

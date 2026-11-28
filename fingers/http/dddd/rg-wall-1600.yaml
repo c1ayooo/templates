@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RG-WALL-1600" || ((header="Server: xxxxxxxx" || banner="Server: xxxxxxxx") && cert="Ruijie"))
+- name: RG-WALL-1600
+  rule:
+    - regexps:
+        regexp:
+            - rg-wall-1600

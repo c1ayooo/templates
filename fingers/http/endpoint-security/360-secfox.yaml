@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(id=mtokenplugin width=0 height=0 style=\"position: absolute;left: 0px; top: 0px\"|type=application/x-xtx-axhost|document.getelementbyid('pic').src|class=\"secfox-login-browser-continue\"|<p>欢迎您使用网神secfox日志收集与分析系统)"
+- name: 360-SecFox
+  rule:
+    - regexps:
+        regexp:
+            - '(id=mtokenplugin width=0 height=0 style="position: absolute;left: 0px; top: 0px"|type=application/x-xtx-axhost|document.getelementbyid(''pic'').src|class="secfox-login-browser-continue"|<p>欢迎您使用网神secfox日志收集与分析系统)'

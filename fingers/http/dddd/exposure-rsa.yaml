@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="-----BEGIN RSA PRIVATE KEY-----")
+- name: Exposure-RSA私钥
+  rule:
+    - regexps:
+        body:
+            - '-----begin rsa private key-----'

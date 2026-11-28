@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Tsunami QB" || banner="Tsunami MP")
+- name: Proxim-WireLes-Tsunami router
+  rule:
+    - regexps:
+        header:
+            - tsunami qb
+    - regexps:
+        header:
+            - tsunami mp

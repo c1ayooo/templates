@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Index - Elasticsearch Engineer")
+- name: elastic-Elasticsearch-Engineer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Index - Elasticsearch Engineer

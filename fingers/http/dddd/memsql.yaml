@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="MemSQL Ops" || body="<h1>This browser is not supported by MemSQL Ops</h2>")
+- name: MemSQL
+  rule:
+    - regexps:
+        body:
+            - <h1>this browser is not supported by memsql ops</h2>

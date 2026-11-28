@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TV7230" || header="realm=\"TV7230" || banner="realm=\"TV7230")
+- name: Abus-TV7230
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TV7230
+    - regexps:
+        header:
+            - realm="tv7230

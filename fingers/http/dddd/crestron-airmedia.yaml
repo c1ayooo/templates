@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Crestron-AirMedia") || (body="Download AirMedia Utility Software</span></td>")
+- name: Crestron-AirMedia
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Crestron-AirMedia
+    - regexps:
+        body:
+            - download airmedia utility software</span></td>

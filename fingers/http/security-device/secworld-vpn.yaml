@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(admin/js/virtual_keyboard.js|src=\"images/login_logo.gif\"|/images/sslvpnportallogo.jpg|证书认证|secworld)"
+- name: Secworld-VPN
+  rule:
+    - regexps:
+        regexp:
+            - (admin/js/virtual_keyboard.js|src="images/login_logo.gif"|/images/sslvpnportallogo.jpg|证书认证|secworld)

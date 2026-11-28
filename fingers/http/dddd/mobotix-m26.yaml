@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"bold featurestypeinfo\">M26")
+- name: MOBOTIX-M26
+  rule:
+    - regexps:
+        body:
+            - class="bold featurestypeinfo">m26

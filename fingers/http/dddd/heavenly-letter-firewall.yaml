@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TOPSEC TOS Web User" || (header="TopWebServer" && body="WEB User Interface"))
+- name: Heavenly letter - firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TOPSEC TOS Web User

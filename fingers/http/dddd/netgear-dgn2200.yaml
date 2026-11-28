@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR DGN2200" || title="NETGEAR Router DGN2200" || banner="NETGEAR DGN2200")
+- name: NETGEAR-DGN2200
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear dgn2200
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router DGN2200
+    - regexps:
+        regexp:
+            - netgear dgn2200

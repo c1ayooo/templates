@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="Ollama is running")
+- name: ollama
+  rule:
+    - regexps:
+        body:
+            - ollama is running

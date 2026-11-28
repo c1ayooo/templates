@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Model Name -->L-04D Connection Manager")
+- name: NTT_docomo-L-04D
+  rule:
+    - regexps:
+        body:
+            - model name -->l-04d connection manager

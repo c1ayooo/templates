@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Blackboard-Product" || header="X-Blackboard-Appserver" || banner="X-Blackboard-Product" || banner="X-Blackboard-Appserver")
+- name: Blackboard companies
+  rule:
+    - regexps:
+        header:
+            - x-blackboard-product
+    - regexps:
+        header:
+            - x-blackboard-appserver

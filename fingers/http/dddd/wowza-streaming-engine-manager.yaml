@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Wowza Streaming Engine") || (server="Wowza Streaming Engine")
+- name: Wowza Streaming Engine Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Wowza Streaming Engine
+    - regexps:
+        header:
+            - 'server: wowza streaming engine'

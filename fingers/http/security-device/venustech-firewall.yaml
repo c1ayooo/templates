@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(var title_zh = '天清汉马usg防火墙';|venusense fw)"
+- name: Venustech-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (var title_zh = '天清汉马usg防火墙';|venusense fw)

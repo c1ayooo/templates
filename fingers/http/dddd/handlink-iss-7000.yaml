@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="window.location='login.cgi';" && body!="<a") || title="HANDLINK ISS-7000")
+- name: Handlink-ISS-7000
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HANDLINK ISS-7000

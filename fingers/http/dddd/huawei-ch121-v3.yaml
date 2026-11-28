@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProductName/CH121 V3")
+- name: HUAWEI-CH121-V3
+  rule:
+    - regexps:
+        header:
+            - productname/ch121 v3

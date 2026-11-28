@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="License Tool" && body="class=\"easyui-layout") || title="InCloudSphere")
+- name: Inspur-Yunhai virtualization
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*InCloudSphere

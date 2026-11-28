@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ZTC TLP 2824 Plus</H1>")
+- name: ZEBRA-TLP-2824-Plus
+  rule:
+    - regexps:
+        body:
+            - ztc tlp 2824 plus</h1>

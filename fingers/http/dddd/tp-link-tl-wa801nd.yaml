@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TP-LINK Wireless WA801ND" || banner="TP-LINK Wireless WA801ND" || header="realm=\"TP-LINK Wireless N Access Point WA801ND" || banner="realm=\"TP-LINK Wireless N Access Point WA801ND" || body="Model No. TL-WA801ND </td></tr>" || (body="if (url.indexOf(\"tplinklogin.net\")" && body="TL-WA801ND"))
+- name: TP_LINK-TL-WA801ND
+  rule:
+    - regexps:
+        regexp:
+            - tp-link wireless wa801nd
+    - regexps:
+        regexp:
+            - realm="tp-link wireless n access point wa801nd
+    - regexps:
+        body:
+            - model no. tl-wa801nd </td></tr>

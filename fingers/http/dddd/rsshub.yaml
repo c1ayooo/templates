@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to RSSHub!") || (icon_hash="-1893514038")
+- name: RSSHub
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to RSSHub!

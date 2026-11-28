@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=http://www.redlion.net>Red Lion")
+- name: Red-Lion-HMI
+  rule:
+    - regexps:
+        body:
+            - powered by <a href=http://www.redlion.net>red lion

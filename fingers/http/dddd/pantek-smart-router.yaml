@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"歡迎使用智慧路由器\"")
+- name: Pantek-Smart Router
+  rule:
+    - regexps:
+        body:
+            - alt="歡迎使用智慧路由器"

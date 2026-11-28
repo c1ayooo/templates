@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NETSurveillance WEB")
+- name: XM熊迈-视频监控
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETSurveillance WEB

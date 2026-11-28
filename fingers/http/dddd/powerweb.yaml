@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: powerweb" || banner="Server: powerweb")
+- name: PowerWeb
+  rule:
+    - regexps:
+        header:
+            - 'server: powerweb'

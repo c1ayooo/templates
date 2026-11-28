@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/Animation/images/teacher_2.png\"")
+- name: Tong Soft Network Technology - Smart Campus Information Management Platform
+  rule:
+    - regexps:
+        body:
+            - src="/animation/images/teacher_2.png"

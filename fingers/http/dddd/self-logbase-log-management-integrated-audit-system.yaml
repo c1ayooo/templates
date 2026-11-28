@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="Logbase" || header="Server: dummy" || body="onclick=\"location.href='trustcert.cgi'") && body!="couchdb") || banner="Server: dummy")
+- name: Self-Logbase Log Management Integrated Audit System
+  rule:
+    - regexps:
+        header:
+            - 'server: dummy'

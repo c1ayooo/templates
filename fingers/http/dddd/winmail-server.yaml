@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="magicwinmail_default_language" || body="AMAX Information Technologies Inc." || body="POP3,SMTP Server: <font color=red>" || body="src=\"themes/default/images/mail_pic.jpg" || (body="sessid" && body="encryptPwd" && body="f_theme" && body="pwdPlaceholder") || banner="Winmail Mail Server" || (body="Winmail Mail Server" && body="(build ") || body="background=\"customer/winmail_bg11.jpg" || bo…
+- name: Winmail-Server
+  rule:
+    - regexps:
+        header:
+            - magicwinmail_default_language
+    - regexps:
+        body:
+            - amax information technologies inc.
+    - regexps:
+        body:
+            - 'pop3,smtp server: <font color=red>'
+    - regexps:
+        body:
+            - src="themes/default/images/mail_pic.jpg
+    - regexps:
+        header:
+            - winmail mail server
+    - regexps:
+        body:
+            - background="customer/winmail_bg11.jpg
+    - regexps:
+        body:
+            - src="customer/index_winmail_new.gif

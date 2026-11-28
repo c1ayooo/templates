@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((((body="Forms/rpAuth_1" && body!="Alcatel-Lucent") || (header="Ndm-Sysmode" || body="href=\"/zyxel.ico")) && body!="Server: couchdb") || banner="Vendor: ZyXEL Communication Corp." || banner="Zyxel SSH server")
+- name: Zyxel companies products
+  rule:
+    - regexps:
+        header:
+            - 'vendor: zyxel communication corp.'
+    - regexps:
+        header:
+            - zyxel ssh server

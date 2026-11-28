@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: QC-Webs" || banner="Server: QC-Webs")
+- name: QUALCOMM-router
+  rule:
+    - regexps:
+        header:
+            - 'server: qc-webs'

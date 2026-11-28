@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CradlePoint CTR500 Gateway" || banner="CTR500 login:")
+- name: cradlepoint-CTR500
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CradlePoint CTR500 Gateway
+    - regexps:
+        header:
+            - 'ctr500 login:'

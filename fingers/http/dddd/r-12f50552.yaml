@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/ry-ui.css" || body="/ry-ui.js" || title="若依管理系统")
+- name: 若依-管理系统
+  rule:
+    - regexps:
+        regexp:
+            - /ry-ui\.css
+    - regexps:
+        body:
+            - /ry-ui.js
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*若依管理系统

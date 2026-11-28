@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(usbkey_plugin.cab|无服务权限|网神)"
+- name: Secworld-SecIPS
+  rule:
+    - regexps:
+        regexp:
+            - (usbkey_plugin.cab|无服务权限|网神)

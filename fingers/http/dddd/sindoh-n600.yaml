@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SINDOH N600")
+- name: Sindoh-N600
+  rule:
+    - regexps:
+        regexp:
+            - sindoh n600

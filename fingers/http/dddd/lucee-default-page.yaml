@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Rapid web development with Lucee!")
+- name: Lucee-Default-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Rapid web development with Lucee!

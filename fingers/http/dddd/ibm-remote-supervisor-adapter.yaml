@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IBM Remote Supervisor Adapter II" || body="<FRAME scrolling=\"no\" src=\"/private/userlogin_logo.ssi" || header="/private/testcookie.ssi?sessid=")
+- name: IBM-Remote-Supervisor-Adapter
+  rule:
+    - regexps:
+        header:
+            - ibm remote supervisor adapter ii
+    - regexps:
+        body:
+            - <frame scrolling="no" src="/private/userlogin_logo.ssi
+    - regexps:
+        header:
+            - /private/testcookie.ssi?sessid=

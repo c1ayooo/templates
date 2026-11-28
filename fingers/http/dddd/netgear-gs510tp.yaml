@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"gs510tpImage spacer50Percent topAlign rightHAlign\"" || banner="GS510TP" || title="NetGear GS510TP")
+- name: NETGEAR-GS510TP
+  rule:
+    - regexps:
+        body:
+            - class="gs510tpimage spacer50percent topalign righthalign"
+    - regexps:
+        header:
+            - gs510tp
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGear GS510TP

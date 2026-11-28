@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to IBM Sterling File Gateway")
+- name: IBM-Sterling-File-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to IBM Sterling File Gateway

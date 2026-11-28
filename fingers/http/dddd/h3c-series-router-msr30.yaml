@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C Series Router MSR30")
+- name: H3C-Series-Router-MSR30
+  rule:
+    - regexps:
+        regexp:
+            - h3c series router msr30

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<li class=\"modelname\">NBG6616</li>" || banner="NBG6616" || title="ZyXEL NBG6616")
+- name: ZyXEL-NBG6616
+  rule:
+    - regexps:
+        body:
+            - <li class="modelname">nbg6616</li>
+    - regexps:
+        header:
+            - nbg6616
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL NBG6616

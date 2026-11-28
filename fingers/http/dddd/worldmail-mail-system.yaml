@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="WorldMail POP3 Server" || banner="WorldMail ESMTP" || banner="ESMTP Service (Worldmail" || banner="POP3 server ready (Worldmail" || banner="WorldMail IMAP4" || banner="IMAP4 server ready (Worldmail")
+- name: Worldmail- mail system
+  rule:
+    - regexps:
+        header:
+            - worldmail pop3 server
+    - regexps:
+        header:
+            - worldmail esmtp
+    - regexps:
+        header:
+            - esmtp service (worldmail
+    - regexps:
+        header:
+            - pop3 server ready (worldmail
+    - regexps:
+        header:
+            - worldmail imap4
+    - regexps:
+        header:
+            - imap4 server ready (worldmail

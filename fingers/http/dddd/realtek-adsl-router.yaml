@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Realtek ADSL Router" || banner="realm=\"Realtek ADSL Router")
+- name: REALTEK-ADSL-Router
+  rule:
+    - regexps:
+        header:
+            - realm="realtek adsl router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="蓝盾防火墙" || (body="class=\"banquan\">蓝盾信息安全技术股份有限公司" && title="防火墙"))
+- name: Blue shield - firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*蓝盾防火墙

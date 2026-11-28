@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"webstyles/webstyle1/style1/css.css\"")
+- name: VictorySoft-source data acquisition system
+  rule:
+    - regexps:
+        body:
+            - href="webstyles/webstyle1/style1/css.css"

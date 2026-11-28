@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WebServer(IPCamera_Logo)" || (banner="Server: WebServer(IPCamera_Logo)" && banner!="couchdb"))
+- name: WebServer(IPCamera_Logo)
+  rule:
+    - regexps:
+        header:
+            - 'server: webserver(ipcamera_logo)'

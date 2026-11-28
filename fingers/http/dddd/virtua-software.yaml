@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="876876147") || (body="<title id=\"tituloPagina\">Virtua Software</title>")
+- name: Virtua-Software
+  rule:
+    - regexps:
+        body:
+            - <title id="titulopagina">virtua software</title>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DSL-7740C")
+- name: D_Link-DSL-7740C
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DSL-7740C

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://www.whmcs.com" || body="<div id=\"welcome_box\">Please <a href=\"clientarea.php\" title=\"Login\"><strong>Login</strong></a> or <a href=\"register.php\" title=\"Register\"><strong>Register</strong></a></div>")
+- name: WHMCS
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.whmcs.com
+    - regexps:
+        body:
+            - <div id="welcome_box">please <a href="clientarea.php" title="login"><strong>login</strong></a> or <a href="register.php" title="register"><strong>register</strong></a></div>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="803527991") || (title="Gophish - Login")
+- name: Gophish
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Gophish - Login

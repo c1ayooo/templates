@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"DATAcentre" || header="Server: Tektroniks" || banner="Server: Tektroniks" || (body="<td width=\"100\"><label id=\"AU_LOGIN_ID_label\" for=\"AU_LOGIN_ID\" datatype=\"\" required=\"true\">User Name:</label></td>" && body!="Server: couchdb"))
+- name: TEK_TRONIKS-Company Products
+  rule:
+    - regexps:
+        header:
+            - basic realm="datacentre
+    - regexps:
+        header:
+            - 'server: tektroniks'

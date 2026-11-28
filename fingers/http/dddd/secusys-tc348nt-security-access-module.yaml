@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TC348NT Pannel")
+- name: Secusys-TC348NT Security Access Module
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TC348NT Pannel

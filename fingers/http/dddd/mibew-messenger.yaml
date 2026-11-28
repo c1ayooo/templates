@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"empty_inner" || body="class=\"flink\">Mibew Messenger")
+- name: Mibew-Messenger
+  rule:
+    - regexps:
+        body:
+            - class="empty_inner
+    - regexps:
+        regexp:
+            - class="flink">mibew messenger

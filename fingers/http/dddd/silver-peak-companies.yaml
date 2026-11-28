@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Silver Peak Systems, Inc. ")
+- name: Silver_peak companies
+  rule:
+    - regexps:
+        header:
+            - silver peak systems, inc.

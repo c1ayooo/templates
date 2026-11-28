@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="App_Themes/1/Style.css" || body="window.location = \"homepages/index.aspx" || body="homepages/content_page.aspx")
+- name: Sinosoft-e-government
+  rule:
+    - regexps:
+        body:
+            - app_themes/1/style.css
+    - regexps:
+        body:
+            - window.location = "homepages/index.aspx
+    - regexps:
+        body:
+            - homepages/content_page.aspx

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TEG-082WS")
+- name: TRENDnet-TEG-082WS
+  rule:
+    - regexps:
+        header:
+            - teg-082ws

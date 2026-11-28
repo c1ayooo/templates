@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="EGSS_User" || title="SoEasy网站集群")
+- name: SoEasy-website cluster system
+  rule:
+    - regexps:
+        body:
+            - egss_user
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SoEasy网站集群

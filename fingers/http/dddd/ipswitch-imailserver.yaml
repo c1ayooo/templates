@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="myICalUserName" || header="Server: Ipswitch-IMail" || banner="Server: Ipswitch-IMail" || (banner="IMail" && banner!="couchdb" && (banner="pop3" || banner="IMAP4" || banner="NT-ESMTP Server")))
+- name: Ipswitch-imailserver
+  rule:
+    - regexps:
+        body:
+            - myicalusername
+    - regexps:
+        regexp:
+            - 'server: ipswitch-imail'

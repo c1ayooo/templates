@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Seeyon-Server" || (banner="Server: Seeyon-Server" && banner!="couchdb"))
+- name: Zhiyuan Interconnection - Sheyon-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: seeyon-server'

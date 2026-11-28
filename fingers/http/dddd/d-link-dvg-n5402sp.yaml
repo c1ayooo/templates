@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DVG-N5402SP/C1" || ((body="Welcome to DVG-N5402SP-R" || body="Welcome to DVG-N5402SP") && body!="lang_firmwareLogin"))
+- name: D_Link-DVG-N5402SP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DVG-N5402SP/C1

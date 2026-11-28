@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="OpenCPU Test Page") || (body="OpenCPU API Explorer")
+- name: OpenCPU
+  rule:
+    - regexps:
+        body:
+            - opencpu test page
+    - regexps:
+        body:
+            - opencpu api explorer

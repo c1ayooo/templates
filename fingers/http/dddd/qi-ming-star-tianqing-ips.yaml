@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/css/cover_admin.css" && (body="NIPS" || body="入侵防御系统")) || title="天清入侵防御系统")
+- name: Qi Ming Star - Tianqing IPS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天清入侵防御系统

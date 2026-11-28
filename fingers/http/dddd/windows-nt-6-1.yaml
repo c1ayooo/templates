@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server OS: Windows NT 6.1" || server="Windows NT 6.1")
+- name: Windows-NT-6.1
+  rule:
+    - regexps:
+        header:
+            - 'server os: windows nt 6.1'
+    - regexps:
+        header:
+            - 'server: windows nt 6.1'

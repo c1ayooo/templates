@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to LG Electronics") || (title="LG Network Storage") || (body="style=\"background:url('../images/login/form_bg_LG_NAS_Storage.gif'); background-repeat:no-repeat;\">")
+- name: LG-NAS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to LG Electronics
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LG Network Storage
+    - regexps:
+        regexp:
+            - style="background:url\('\.\./images/login/form_bg_lg_nas_storage\.gif'\); background-repeat:no-repeat;">

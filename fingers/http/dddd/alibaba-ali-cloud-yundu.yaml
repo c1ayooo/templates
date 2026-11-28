@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: YUNDUN" || header="Set-Cookie: yundun_404" || banner="Server: YUNDUN" || banner="Set-Cookie: yundun_404")
+- name: Alibaba - Ali Cloud - Yundu
+  rule:
+    - regexps:
+        regexp:
+            - 'server: yundun'
+    - regexps:
+        regexp:
+            - 'set-cookie: yundun_404'

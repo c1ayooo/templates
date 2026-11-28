@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Anet FTP")
+- name: Anet-FTP
+  rule:
+    - regexps:
+        header:
+            - anet ftp

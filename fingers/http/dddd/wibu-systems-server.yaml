@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: WIBU-SYSTEMS HTTP Server" || header="Server: WIBU-SYSTEMS HTTP Server")
+- name: WIBU_SYSTEMS-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: wibu-systems http server'

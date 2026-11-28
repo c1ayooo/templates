@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var is_tplogin = CUR_URL.indexOf(\"tplogin.cn\")" || body="class=\"link-detail-table detail\"")
+- name: TP_LINK-Enterprise Wireless Router
+  rule:
+    - regexps:
+        body:
+            - var is_tplogin = cur_url.indexof("tplogin.cn")
+    - regexps:
+        body:
+            - class="link-detail-table detail"

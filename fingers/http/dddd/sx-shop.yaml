@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alert(\"Ihr Suchbegriff muss mind. aus 3 Zeichen bestehen.\");" || body="content=\"Source WorX - Software Development\">")
+- name: sX-Shop
+  rule:
+    - regexps:
+        body:
+            - alert("ihr suchbegriff muss mind. aus 3 zeichen bestehen.");
+    - regexps:
+        body:
+            - content="source worx - software development">

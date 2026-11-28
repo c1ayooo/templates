@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RICOH Aficio " || banner="RICOH Aficio")
+- name: Ricoh-Aficio printer
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*RICOH Aficio '
+    - regexps:
+        header:
+            - ricoh aficio

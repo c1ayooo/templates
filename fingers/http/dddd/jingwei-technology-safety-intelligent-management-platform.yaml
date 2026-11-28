@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Nanjing RickyInfo Technology")
+- name: Jingwei Technology - Safety Intelligent Management Platform
+  rule:
+    - regexps:
+        body:
+            - nanjing rickyinfo technology

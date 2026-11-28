@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NOS Netchina" || banner="SSH-2.0-NOS-" || banner="NOS  Version")
+- name: NOS
+  rule:
+    - regexps:
+        header:
+            - nos netchina
+    - regexps:
+        header:
+            - ssh-2.0-nos-
+    - regexps:
+        header:
+            - nos  version

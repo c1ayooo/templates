@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Slackware")
+- name: SLACKWARE-operating system
+  rule:
+    - regexps:
+        header:
+            - slackware

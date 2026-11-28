@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Utility/CoreScripts/Widget.js")
+- name: 微厦科技-在线学习云服务平台
+  rule:
+    - regexps:
+        body:
+            - /utility/corescripts/widget.js

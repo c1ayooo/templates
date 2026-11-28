@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<font class=\"bottomFont\">航天信息股份有限公司 电信行业版")
+- name: Aisino-Telecom Edition
+  rule:
+    - regexps:
+        body:
+            - <font class="bottomfont">航天信息股份有限公司 电信行业版

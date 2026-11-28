@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG650")
+- name: technicolor-TG650
+  rule:
+    - regexps:
+        header:
+            - tg650

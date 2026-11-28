@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Realisiert mit Shopware") || (body="Realised with Shopware") || (body="Shopware Administration (c) shopware AG") || (title=="Shopware 5 - Backend (c) shopware AG") || (body="Shopware.Application.start")
+- name: Shopware-CMS
+  rule:
+    - regexps:
+        body:
+            - realisiert mit shopware
+    - regexps:
+        body:
+            - realised with shopware
+    - regexps:
+        body:
+            - shopware administration (c) shopware ag
+    - regexps:
+        body:
+            - shopware.application.start

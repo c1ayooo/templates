@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="vrmchunk.setHelpName('VRM_Monitor')" || body="The requested URL '/' was not found on the Divar")
+- name: BOSCH-DIVAR-IP
+  rule:
+    - regexps:
+        body:
+            - vrmchunk.sethelpname('vrm_monitor')
+    - regexps:
+        body:
+            - the requested url '/' was not found on the divar

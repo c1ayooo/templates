@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by qibosoft V1.0")
+- name: Qi Bo Software - Microwate
+  rule:
+    - regexps:
+        regexp:
+            - powered by qibosoft v1\.0

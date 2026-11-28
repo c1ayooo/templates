@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="McuV572_1" || body="document.location.href = jarName + \"/login.asp\" + query" || title=="MCU Default Page")
+- name: Avaya-MCU video conferencing system
+  rule:
+    - regexps:
+        body:
+            - mcuv572_1
+    - regexps:
+        body:
+            - document.location.href = jarname + "/login.asp" + query

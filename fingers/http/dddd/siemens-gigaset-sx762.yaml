@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SiemensGigaset-Server" || banner="Server: SiemensGigaset-Server")
+- name: SIEMENS-Gigaset-sx762
+  rule:
+    - regexps:
+        header:
+            - 'server: siemensgigaset-server'

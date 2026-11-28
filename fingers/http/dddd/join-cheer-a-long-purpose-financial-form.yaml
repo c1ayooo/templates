@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="久其报表大厅" || body="北京久其软件股份有限公司 版权所有" || body="/netrep/intf" || body="/netrep/message2/" || body="<meta http-equiv=\"refresh\" content=\"0\";url=\"../netrep\">")
+- name: JOIN_CHEER - a long-purpose financial form
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*久其报表大厅
+    - regexps:
+        body:
+            - 北京久其软件股份有限公司 版权所有
+    - regexps:
+        regexp:
+            - /netrep/intf
+    - regexps:
+        regexp:
+            - /netrep/message2/
+    - regexps:
+        regexp:
+            - <meta http-equiv="refresh" content="0";url="\.\./netrep">

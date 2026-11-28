@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Drcom-Server/internet")
+- name: DRCOM-Company Product
+  rule:
+    - regexps:
+        header:
+            - drcom-server/internet

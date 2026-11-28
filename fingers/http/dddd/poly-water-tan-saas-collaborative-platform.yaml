@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="聚水潭SaaS协同平台")
+- name: Poly Water Tan - Saas Collaborative Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*聚水潭SaaS协同平台

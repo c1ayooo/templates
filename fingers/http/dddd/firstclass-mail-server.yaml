@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FirstClass ESMTP Mail Server" || banner="FirstClass SMTP Submission Server")
+- name: FirstClass-Mail-Server
+  rule:
+    - regexps:
+        header:
+            - firstclass esmtp mail server
+    - regexps:
+        header:
+            - firstclass smtp submission server

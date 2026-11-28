@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Intelligent WAPPLES")
+- name: Intelligent-WAPPLES
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Intelligent WAPPLES

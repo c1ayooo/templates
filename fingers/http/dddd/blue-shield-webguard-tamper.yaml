@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="BACKGROUND: url(images/loginbg.jpg) #e5f1fc")
+- name: Blue Shield - WebGuard tamper
+  rule:
+    - regexps:
+        body:
+            - 'background: url(images/loginbg.jpg) #e5f1fc'

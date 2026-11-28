@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="placeholder=\"AD域账号 / 系统账号\"")
+- name: Information operation and maintenance support system
+  rule:
+    - regexps:
+        body:
+            - placeholder="ad域账号 / 系统账号"

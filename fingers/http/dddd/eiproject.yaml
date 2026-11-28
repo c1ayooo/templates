@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EIProject" || body="Hello EIProject <br>")
+- name: eiProject
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EIProject
+    - regexps:
+        body:
+            - hello eiproject <br>

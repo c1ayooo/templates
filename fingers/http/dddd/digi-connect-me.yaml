@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="Digi Connect ME" || banner="Digi Connect ME4") || body="Digi Connect ME")
+- name: Digi-Connect-ME
+  rule:
+    - regexps:
+        header:
+            - digi connect me
+    - regexps:
+        regexp:
+            - digi connect me4
+    - regexps:
+        body:
+            - digi connect me

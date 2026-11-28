@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="北京数字天堂信息科技有限责任公司" || title="MKey" || title="MKey5云平台" || title="MKey®无线中间件")
+- name: MKey
+  rule:
+    - regexps:
+        body:
+            - 北京数字天堂信息科技有限责任公司
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MKey
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MKey5云平台
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MKey®无线中间件

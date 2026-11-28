@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WGR-614L" || header="realm=\"WGR614v2" || header="realm=\"WGR614v3" || header="realm=\"WGR614v4" || header="realm=\"WGR614v6" || header="realm=\"WGR614v7" || banner="realm=\"WGR-614L" || banner="realm=\"WGR614v2" || banner="realm=\"WGR614v3" || banner="realm=\"WGR614v4" || banner="realm=\"WGR614v6" || banner="realm=\"WGR614v7")
+- name: NETGEAR-WGR-614L
+  rule:
+    - regexps:
+        header:
+            - realm="wgr-614l
+    - regexps:
+        header:
+            - realm="wgr614v2
+    - regexps:
+        header:
+            - realm="wgr614v3
+    - regexps:
+        header:
+            - realm="wgr614v4
+    - regexps:
+        header:
+            - realm="wgr614v6
+    - regexps:
+        header:
+            - realm="wgr614v7

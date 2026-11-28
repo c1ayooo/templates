@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(sk-[a-zA-Z0-9]{48})")
+- name: Exposure-OpenAI-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - (sk-[a-zA-Z0-9]{48})

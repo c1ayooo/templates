@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Isode M-Box IMAP4rev1")
+- name: Isode-M-Box
+  rule:
+    - regexps:
+        header:
+            - isode m-box imap4rev1

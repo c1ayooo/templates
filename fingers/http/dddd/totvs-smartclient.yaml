@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<param name=\"Environment\" value=")
+- name: TOTVS-SmartClient
+  rule:
+    - regexps:
+        body:
+            - <param name="environment" value=

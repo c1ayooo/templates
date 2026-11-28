@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="-2017596142") || (body="href=\"./_nuxt/nocodb-sdk") || (body="href=\"./_nuxt/NocoIcon")
+- name: NocoDB
+  rule:
+    - regexps:
+        regexp:
+            - href="\./_nuxt/nocodb-sdk
+    - regexps:
+        regexp:
+            - href="\./_nuxt/nocoicon

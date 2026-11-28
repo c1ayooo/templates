@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: LANCOM 1781EF" || banner="Server: LANCOM 1781EF")
+- name: LANCOM-VPN-1781EF
+  rule:
+    - regexps:
+        regexp:
+            - 'server: lancom 1781ef'

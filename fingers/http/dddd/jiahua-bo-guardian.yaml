@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.host + \"/agweb\"")
+- name: Jiahua Bo-Guardian
+  rule:
+    - regexps:
+        body:
+            - window.location.host + "/agweb"

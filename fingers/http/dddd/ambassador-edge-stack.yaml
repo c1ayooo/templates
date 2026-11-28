@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Ambassador Edge Stack")
+- name: Ambassador-Edge-Stack
+  rule:
+    - regexps:
+        body:
+            - ambassador edge stack

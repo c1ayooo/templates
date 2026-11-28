@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NSFOCUS NIDPS")
+- name: NSFOCUS-NIDPS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NSFOCUS NIDPS

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((banner="Windows Server 2008" && banner!="boa" && banner!="drupal") || banner="Windows Server (R) 2008 " || banner="Windows Web Server 2008 " || banner="Windows (R) Web Server 2008 " || (server="Windows Server 2008" && header!="couchdb" && body!="Server: couchdb")) || title="Microsoft Windows Server 2008")
+- name: Windows-Server-2008
+  rule:
+    - regexps:
+        header:
+            - windows server (r) 2008
+    - regexps:
+        header:
+            - windows web server 2008
+    - regexps:
+        header:
+            - windows (r) web server 2008
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Microsoft Windows Server 2008

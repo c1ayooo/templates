@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="client_check/js/global.js")
+- name: Lnfogo-wireless access system
+  rule:
+    - regexps:
+        body:
+            - client_check/js/global.js

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">network tracker<")
+- name: Network-Tracker
+  rule:
+    - regexps:
+        body:
+            - '>network tracker<'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Snap Server" || header="Server: Snap Appliance" || banner="Server: Snap Appliance" || header="Server: Quantum Corporation" || banner="Server: Quantum Corporation")
+- name: Snap-Appliance-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Snap Server
+    - regexps:
+        header:
+            - 'server: snap appliance'
+    - regexps:
+        header:
+            - 'server: quantum corporation'

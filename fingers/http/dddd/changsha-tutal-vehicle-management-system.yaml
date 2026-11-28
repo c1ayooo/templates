@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Content/login-ui/static/h-ui.admin/css/H-ui.login.css\"")
+- name: Changsha Tutal - Vehicle Management System
+  rule:
+    - regexps:
+        regexp:
+            - href="/content/login-ui/static/h-ui\.admin/css/h-ui\.login\.css"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Stonesoft Security Engine Firewall/VPN")
+- name: Qual-VPN
+  rule:
+    - regexps:
+        header:
+            - stonesoft security engine firewall/vpn

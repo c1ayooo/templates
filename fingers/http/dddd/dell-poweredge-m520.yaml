@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"serverinfo\"> PowerEdge M520")
+- name: DELL-PowerEdge-M520
+  rule:
+    - regexps:
+        body:
+            - id="serverinfo"> poweredge m520

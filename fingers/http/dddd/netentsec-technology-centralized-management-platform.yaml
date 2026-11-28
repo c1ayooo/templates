@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网康集中管理平台")
+- name: netentsec Technology - Centralized Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网康集中管理平台

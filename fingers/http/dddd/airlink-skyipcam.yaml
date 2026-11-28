@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SkyIPCam" || banner="realm=\"SkyIPCam")
+- name: AirLink-SkyIPCam
+  rule:
+    - regexps:
+        header:
+            - realm="skyipcam

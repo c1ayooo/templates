@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by <a href=\"http://www.ispconfig.org")
+- name: ISPCONFIG-product
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.ispconfig.org

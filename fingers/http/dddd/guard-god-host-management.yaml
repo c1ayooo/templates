@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="护卫神·主机管理系统")
+- name: Guard God - Host Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*护卫神·主机管理系统

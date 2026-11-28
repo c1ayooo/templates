@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(var cookiename = \"sagloginfailtimes\";|<img src=\"securitycodeservlet|href=\"leadsec.cer|www.leadsec.com.cn</a>|content=\"北京启明星辰信息安全技术有限公司\")"
+- name: Leadsec-Security-gateway
+  rule:
+    - regexps:
+        regexp:
+            - (var cookiename = "sagloginfailtimes";|<img src="securitycodeservlet|href="leadsec.cer|www.leadsec.com.cn</a>|content="北京启明星辰信息安全技术有限公司")

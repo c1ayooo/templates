@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Cisco Systems, Inc. VPN 3000 Concentrator ")
+- name: Cisco-VPN-3000-Concentrator
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Cisco Systems, Inc\. VPN 3000 Concentrator '

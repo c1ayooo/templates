@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Basic realm=\"DCS-5220PUERTA\"")
+- name: D_Link-DCS-5220PUERTA
+  rule:
+    - regexps:
+        body:
+            - basic realm="dcs-5220puerta"

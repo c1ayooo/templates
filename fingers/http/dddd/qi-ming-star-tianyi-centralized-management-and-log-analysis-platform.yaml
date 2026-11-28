@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天玥集中管理与日志分析平台")
+- name: Qi Ming Star - Tianyi Centralized Management and Log Analysis Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天玥集中管理与日志分析平台

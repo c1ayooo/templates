@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="photo_new/syno_photo_main.js" || body="content=\"Photo Station 6\"" || (body!="content=\"service_not_available\"" && title="Photo Station 6") || (body="content=\"Photo Station" && body="content=\"album"))
+- name: Synology-photo-station
+  rule:
+    - regexps:
+        body:
+            - photo_new/syno_photo_main.js
+    - regexps:
+        body:
+            - content="photo station 6"

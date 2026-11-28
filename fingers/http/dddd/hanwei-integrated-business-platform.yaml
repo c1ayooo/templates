@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="系统需要.net框架2.0，请点击安装!"  && body="onclick=\"window.navigate(this.fName);enableSetup();\"") || (body="东营汉威石油技术开发有限公司" && body="content=\"Microsoft Visual Studio .NET 7.1\"") || body="id=\"loginpwdcontiner\"" || (body="window.location.href=\"/源头数据资源管理/default/default.aspx\"") || body="directlink = \"ProgramStartup.application\…
+- name: HanWei-integrated business platform
+  rule:
+    - regexps:
+        body:
+            - id="loginpwdcontiner"
+    - regexps:
+        body:
+            - window.location.href="/源头数据资源管理/default/default.aspx"
+    - regexps:
+        body:
+            - directlink = "programstartup.application"

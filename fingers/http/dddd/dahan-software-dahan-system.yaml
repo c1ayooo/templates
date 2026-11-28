@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Produced By 大汉网络" || body="<a href='http://www.hanweb.com' style='display:none'>" || body="<meta name='Generator' content='大汉版通'>" || body="<meta name='Author' content='大汉网络'>" || body="/jcms_files/jcms")
+- name: Dahan Software - Dahan System
+  rule:
+    - regexps:
+        regexp:
+            - produced by 大汉网络
+    - regexps:
+        body:
+            - <a href='http://www.hanweb.com' style='display:none'>
+    - regexps:
+        body:
+            - <meta name='generator' content='大汉版通'>
+    - regexps:
+        regexp:
+            - <meta name='author' content='大汉网络'>
+    - regexps:
+        regexp:
+            - /jcms_files/jcms

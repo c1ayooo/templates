@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SpeakIntertScarch.aspx")
+- name: Gold drive software -CMS
+  rule:
+    - regexps:
+        body:
+            - speakintertscarch.aspx

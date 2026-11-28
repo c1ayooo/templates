@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 2.3 v0025.0 Build 150616 Rel.59521n" || banner="1.0.9 Build 160614 Rel.41323")
+- name: TP-LINK-TD-W9970
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 2.3 v0025.0 build 150616 rel.59521n
+    - regexps:
+        header:
+            - 1.0.9 build 160614 rel.41323

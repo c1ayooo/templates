@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="KILL邮件安全网关" || body="background=\"Skins/Default/Images/login_ksgm.jpg")
+- name: Crown Jinshen - KILL Mail Security Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KILL邮件安全网关
+    - regexps:
+        body:
+            - background="skins/default/images/login_ksgm.jpg

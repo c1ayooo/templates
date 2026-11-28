@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Kannel/" || header="Server: Kannel/" || title="Kannel")
+- name: kannel
+  rule:
+    - regexps:
+        header:
+            - 'server: kannel/'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kannel

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="<head profile=\"http://www.quescom.com" || body="href=\"/qpuser.css" || header="Server: OctoWebSvr/COM" || body="<FRAME src=\"/cticall/cticall_close.asp\" name=\"cticlose") && body!="Server: couchdb") || banner="Server: OctoWebSvr/COM")
+- name: QuesCom-Qportal
+  rule:
+    - regexps:
+        header:
+            - 'server: octowebsvr/com'

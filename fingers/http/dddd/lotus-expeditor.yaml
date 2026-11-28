@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Lotus Expeditor Web" || banner="Server: Lotus Expeditor Web")
+- name: Lotus-Expeditor
+  rule:
+    - regexps:
+        header:
+            - 'server: lotus expeditor web'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="NF5280M4" || banner="NF5280M4")
+- name: Inspur-NF5280M4
+  rule:
+    - regexps:
+        header:
+            - nf5280m4

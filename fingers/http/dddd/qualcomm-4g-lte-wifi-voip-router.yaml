@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="4G LTE WiFi VoIP Router")
+- name: Qualcomm-4G-LTE-WiFi-VoIP-Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*4G LTE WiFi VoIP Router

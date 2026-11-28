@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="minio console")
+- name: MINIO-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*minio console

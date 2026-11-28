@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var title    = \"预约挂号系统\";")
+- name: Micro-doctor - Appointment Registration System
+  rule:
+    - regexps:
+        body:
+            - var title    = "预约挂号系统";

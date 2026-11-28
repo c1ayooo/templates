@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Rimes-Cisco" || banner="Rimes-Cisco")
+- name: Cisco-Rimes
+  rule:
+    - regexps:
+        header:
+            - rimes-cisco

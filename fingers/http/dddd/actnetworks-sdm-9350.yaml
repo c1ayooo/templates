@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ACT Networks - SDM-9350")
+- name: ACTNetworks-SDM-9350
+  rule:
+    - regexps:
+        header:
+            - act networks - sdm-9350

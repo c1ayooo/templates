@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="wdcp服务器" || title="lanmp_wdcp 安装成功")
+- name: WD-WDCP management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*wdcp服务器
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*lanmp_wdcp 安装成功

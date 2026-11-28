@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NetGear WNHD3004v2" || banner="realm=\"NetGear WNHD3004v2")
+- name: NETGEAR-WNHD3004v2
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear wnhd3004v2

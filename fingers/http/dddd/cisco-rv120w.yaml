@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RV120W" || (cert="RV120W" && cert="Cisco Systems, Inc."))
+- name: CISCO-RV120W
+  rule:
+    - regexps:
+        header:
+            - rv120w

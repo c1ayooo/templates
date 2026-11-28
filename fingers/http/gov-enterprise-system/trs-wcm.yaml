@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(window.location.href = \"/wcm\";|forum.trs.com.cn)"
+- name: TRS-WCM
+  rule:
+    - regexps:
+        regexp:
+            - (window.location.href = "/wcm";|forum.trs.com.cn)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AIOT结构健康监测系统")
+- name: Accurate_iot-aiot Structure Health Monitoring System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AIOT结构健康监测系统

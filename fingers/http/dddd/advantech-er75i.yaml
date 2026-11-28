@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ER75i")
+- name: Advantech-ER75i
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ER75i

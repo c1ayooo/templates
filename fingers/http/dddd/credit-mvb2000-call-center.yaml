@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MVB2000")
+- name: Credit-MVB2000-Call Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MVB2000

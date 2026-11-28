@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR R8000P" || banner="NETGEAR R8000P" || body="content=\"R8000P")
+- name: NETGEAR-R8000P
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear r8000p
+    - regexps:
+        regexp:
+            - netgear r8000p
+    - regexps:
+        body:
+            - content="r8000p

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="IPCam_Streamer.RunElevatedWeb(window.location.href)")
+- name: LG-Smart-IP-Camera
+  rule:
+    - regexps:
+        body:
+            - ipcam_streamer.runelevatedweb(window.location.href)

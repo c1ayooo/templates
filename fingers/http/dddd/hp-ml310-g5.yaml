@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ML310-G5")
+- name: HP-ML310-G5
+  rule:
+    - regexps:
+        header:
+            - ml310-g5

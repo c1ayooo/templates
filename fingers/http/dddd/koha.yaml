@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Koha " || body="name=\"koha_login_context")
+- name: Koha
+  rule:
+    - regexps:
+        body:
+            - content="koha
+    - regexps:
+        body:
+            - name="koha_login_context

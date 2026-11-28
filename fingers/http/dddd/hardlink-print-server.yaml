@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<FRAME name=\"down\" src=\"menuindex5.htm\"" || title="Hardlink USB MFP")
+- name: Hardlink-print server
+  rule:
+    - regexps:
+        body:
+            - <frame name="down" src="menuindex5.htm"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hardlink USB MFP

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="APEX IT Help Desk")
+- name: APEX-IT-Help-Desk
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*APEX IT Help Desk

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="The ISA Server denied the specified Uniform Resource Locator" || body="The server denied the specified Uniform Resource Locator (URL). Contact the server administrator")
+- name: Microsoft-ISA-Server
+  rule:
+    - regexps:
+        regexp:
+            - the isa server denied the specified uniform resource locator
+    - regexps:
+        regexp:
+            - the server denied the specified uniform resource locator \(url\)\. contact the server administrator

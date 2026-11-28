@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="/essframe" && banner="Location") || header="ESSFRAMEPLS_2I_JSESSIONID" || banner="ESSFRAMEPLS_2I_JSESSIONID")
+- name: China Unicom-EsS
+  rule:
+    - regexps:
+        regexp:
+            - essframepls_2i_jsessionid

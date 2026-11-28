@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="Code Crafters Ability Mail Server" && banner!="couchdb") || header="Server: Code Crafters Ability Mail Server" || header="Server: Code-Crafters Ability Mail Server" || (banner="Code-Crafters Ability Mail Server" && banner!="couchdb"))
+- name: Code_Crafters-Ability-Mail-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: code crafters ability mail server'
+    - regexps:
+        header:
+            - 'server: code-crafters ability mail server'

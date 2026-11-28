@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="-582931176") || (title="Powered by NexusPHP")
+- name: NexusPHP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by NexusPHP

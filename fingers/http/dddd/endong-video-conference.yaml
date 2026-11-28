@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="会讯通电话会议系统" || header="Set-Cookie: EasyMeetingSession=" || (body="Easymeeting Web " && body!="Server: couchdb") || banner="Set-Cookie: EasyMeetingSession=")
+- name: Endong - Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*会讯通电话会议系统
+    - regexps:
+        regexp:
+            - 'set-cookie: easymeetingsession='

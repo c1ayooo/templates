@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="中企动力提供技术支持")
+- name: China Enterprise Power - Portal CMS
+  rule:
+    - regexps:
+        body:
+            - 中企动力提供技术支持

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login - SmarterStats" || body="<td class=bar1inner>SmarterStats")
+- name: SmarterStats
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - SmarterStats
+    - regexps:
+        body:
+            - <td class=bar1inner>smarterstats

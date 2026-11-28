@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url=iPortal/Login.aspx")
+- name: Danchuang Technology-BPM Management Platform
+  rule:
+    - regexps:
+        body:
+            - url=iportal/login.aspx

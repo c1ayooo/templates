@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-R540" || cert="PowerEdge-R540" || title="PowerEdge-R540")
+- name: DELL-POWEREDGE-R540
+  rule:
+    - regexps:
+        header:
+            - poweredge-r540
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PowerEdge-R540

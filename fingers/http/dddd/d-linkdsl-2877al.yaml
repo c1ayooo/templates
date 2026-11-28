@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DSL-2877AL" || banner="DSL-2877AL")
+- name: D-LinkDSL-2877AL
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DSL-2877AL
+    - regexps:
+        header:
+            - dsl-2877al

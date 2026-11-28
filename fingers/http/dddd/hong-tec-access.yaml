@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC-HONG.TEC-Access ")
+- name: HONG.TEC-Access
+  rule:
+    - regexps:
+        header:
+            - ac-hong.tec-access

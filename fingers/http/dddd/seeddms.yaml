@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SeedDMS")
+- name: SeedDMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SeedDMS

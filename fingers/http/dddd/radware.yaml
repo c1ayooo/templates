@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Alteon (D.S.) Server" || banner="server: Alteon (D.S.) Server" || banner="SSH-2.0-Alteon")
+- name: radware-公司产品
+  rule:
+    - regexps:
+        header:
+            - 'server: alteon (d.s.) server'
+    - regexps:
+        header:
+            - ssh-2.0-alteon

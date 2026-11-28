@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="mas移动代理服务器" || body="action='/mas_security_check'>" || (body="if(!isNotNull(document.forms[0].filepath.value, \"证书文件\"))" && title="移动代理服务器"))
+- name: MAS mobile proxy server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*mas移动代理服务器
+    - regexps:
+        regexp:
+            - action='/mas_security_check'>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By: Lussumo Vanilla" || banner="X-Powered-By: Lussumo Vanilla")
+- name: Lussumo-Vanilla
+  rule:
+    - regexps:
+        header:
+            - 'x-powered-by: lussumo vanilla'

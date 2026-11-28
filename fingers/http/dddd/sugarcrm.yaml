@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\" javascript:void window.open('http://support.sugarcrm.com')\">Support</a>" || body="<img style='margin-top: 2px' border='0' width='106' height='23' src='include/images/poweredby_sugarcrm.png' alt='Powered By SugarCRM'>" || body="<script>var module_sugar_grp1 = 'Users';</script><script>var action_sugar_grp1 = 'Login';</script><script>jscal_today" || header="index.php?action=Login&m…
+- name: SugarCRM
+  rule:
+    - regexps:
+        body:
+            - <a href=" javascript:void window.open('http://support.sugarcrm.com')">support</a>
+    - regexps:
+        body:
+            - '<img style=''margin-top: 2px'' border=''0'' width=''106'' height=''23'' src=''include/images/poweredby_sugarcrm.png'' alt=''powered by sugarcrm''>'
+    - regexps:
+        body:
+            - <script>var module_sugar_grp1 = 'users';</script><script>var action_sugar_grp1 = 'login';</script><script>jscal_today
+    - regexps:
+        header:
+            - index.php?action=login&module=users
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SugarCRM

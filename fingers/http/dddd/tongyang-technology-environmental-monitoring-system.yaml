@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Content/tongyang-login.css")
+- name: Tongyang Technology - Environmental Monitoring System
+  rule:
+    - regexps:
+        body:
+            - /content/tongyang-login.css

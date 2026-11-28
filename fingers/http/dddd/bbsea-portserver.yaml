@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="BBSea PortServer")
+- name: BBSea-PortServer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*BBSea PortServer

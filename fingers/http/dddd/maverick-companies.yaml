@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Maverick_SSHD")
+- name: MAVERICK companies
+  rule:
+    - regexps:
+        header:
+            - maverick_sshd

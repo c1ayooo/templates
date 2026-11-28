@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(images/slider/banner-gis.png)"
+- name: PCITC-Cameras-and-Surveillance
+  rule:
+    - regexps:
+        regexp:
+            - (images/slider/banner-gis.png)

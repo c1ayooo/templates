@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ns4000.twinservers.net" || header="ns4000.twinservers.net" || body="url=https://ns4000.twinservers.net")
+- name: Casa-NS4000
+  rule:
+    - regexps:
+        header:
+            - ns4000.twinservers.net
+    - regexps:
+        body:
+            - url=https://ns4000.twinservers.net

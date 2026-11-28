@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="海纳医信医疗影像信息管理系统" || body="var iconbaseurl = BaseUrl + 'Content/site/icons/';")
+- name: Hinacom-Medical Image Information Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*海纳医信医疗影像信息管理系统
+    - regexps:
+        body:
+            - var iconbaseurl = baseurl + 'content/site/icons/';

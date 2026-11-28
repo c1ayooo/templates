@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="FUEL CMS") || (body="\"fuel_developed_by\":\"")
+- name: FUEL-CMS
+  rule:
+    - regexps:
+        body:
+            - fuel cms
+    - regexps:
+        body:
+            - '"fuel_developed_by":"'

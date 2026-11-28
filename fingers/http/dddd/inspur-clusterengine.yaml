@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="TSCEV4.0 login</title>") || (body="ClusterEngine V4.0")
+- name: Inspur-ClusterEngine
+  rule:
+    - regexps:
+        body:
+            - tscev4.0 login</title>
+    - regexps:
+        regexp:
+            - clusterengine v4\.0

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<title>杏和区域检验业务协同平台登录界面</title>")
+- name: Apricot and Software - Regional Inspection Business Collaborative Platform
+  rule:
+    - regexps:
+        body:
+            - <title>杏和区域检验业务协同平台登录界面</title>

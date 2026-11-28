@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="obj.reserve = strReserve")
+- name: MECHAT-voice video chat server
+  rule:
+    - regexps:
+        body:
+            - obj.reserve = strreserve

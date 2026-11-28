@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/HWface/script/LoginCheck.js") || (body="汉王人脸考勤管理系统")
+- name: Hanwang - Human Face Recognition Attendance Data Inquiry System
+  rule:
+    - regexps:
+        body:
+            - /hwface/script/logincheck.js
+    - regexps:
+        body:
+            - 汉王人脸考勤管理系统

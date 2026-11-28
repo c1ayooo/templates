@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Juniper SRX-220h" || banner="juniper srx220" || banner="Juniper SRX220h" || banner="Juniper SRX220H2" || banner="SRX 220")
+- name: Juniper-SRX220
+  rule:
+    - regexps:
+        header:
+            - juniper srx-220h
+    - regexps:
+        header:
+            - juniper srx220
+    - regexps:
+        regexp:
+            - juniper srx220h
+    - regexps:
+        regexp:
+            - juniper srx220h2
+    - regexps:
+        header:
+            - srx 220

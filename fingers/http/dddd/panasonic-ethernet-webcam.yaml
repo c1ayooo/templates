@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"NCS G 2062\"")
+- name: Panasonic-Ethernet-webcam
+  rule:
+    - regexps:
+        body:
+            - content="ncs g 2062"

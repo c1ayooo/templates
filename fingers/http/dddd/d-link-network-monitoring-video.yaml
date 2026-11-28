@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DNR-" || banner="realm=\"DNR-")
+- name: D_LINK-Network Monitoring Video
+  rule:
+    - regexps:
+        header:
+            - realm="dnr-

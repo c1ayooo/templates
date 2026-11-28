@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Embedthis-Appweb" || title="Embedthis Appweb" || banner="server: Embedthis-Appweb")
+- name: Embedthis-Appweb
+  rule:
+    - regexps:
+        regexp:
+            - 'server: embedthis-appweb'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Embedthis Appweb

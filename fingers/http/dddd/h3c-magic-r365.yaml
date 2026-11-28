@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var product_type = \"R365\"")
+- name: H3C-Magic-R365
+  rule:
+    - regexps:
+        body:
+            - var product_type = "r365"

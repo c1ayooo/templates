@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NF5270M3")
+- name: Inspur-NF5270M3
+  rule:
+    - regexps:
+        header:
+            - nf5270m3

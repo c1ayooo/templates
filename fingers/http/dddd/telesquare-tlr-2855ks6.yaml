@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login to TLR-2855KS6")
+- name: Telesquare-TLR-2855KS6
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login to TLR-2855KS6

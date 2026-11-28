@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/sys/index.php?m=user&f=login&referer=)"
+- name: Ranzhi-OA
+  rule:
+    - regexps:
+        regexp:
+            - (/sys/index.php?m=user&f=login&referer=)

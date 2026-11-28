@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TMSoft Solucoes (www.tmsoft.com.br)" || header="x-software-info MyAuth Gateway" || header="x-software-owner Patrick Brandao" || header="x-manager-by MyAuth Gateway" || header="set-cookie MyAuth" || banner="TMSoft Solucoes (www.tmsoft.com.br)" || banner="x-software-info MyAuth Gateway" || banner="x-software-owner Patrick Brandao" || banner="x-manager-by MyAuth Gateway" || banner="set-cooki…
+- name: TMSoft-MyAuth-Gateway
+  rule:
+    - regexps:
+        header:
+            - tmsoft solucoes (www.tmsoft.com.br)
+    - regexps:
+        header:
+            - x-software-info myauth gateway
+    - regexps:
+        header:
+            - x-software-owner patrick brandao
+    - regexps:
+        header:
+            - x-manager-by myauth gateway
+    - regexps:
+        header:
+            - set-cookie myauth

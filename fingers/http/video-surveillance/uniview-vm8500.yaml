@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(vm8500-imos110)"
+- name: Uniview-VM8500
+  rule:
+    - regexps:
+        regexp:
+            - (vm8500-imos110)

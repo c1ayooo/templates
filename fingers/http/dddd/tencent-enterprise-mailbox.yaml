@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi-bin/getinvestigate?flowid=" || header="ssl_edition=mail.qq.com" || body="/cgi-bin/bizmail_portal" || title="腾讯企业邮箱" || body="content=\"登录腾讯企业邮箱")
+- name: Tencent - enterprise mailbox
+  rule:
+    - regexps:
+        body:
+            - /cgi-bin/getinvestigate?flowid=
+    - regexps:
+        header:
+            - ssl_edition=mail.qq.com
+    - regexps:
+        body:
+            - /cgi-bin/bizmail_portal
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*腾讯企业邮箱
+    - regexps:
+        body:
+            - content="登录腾讯企业邮箱

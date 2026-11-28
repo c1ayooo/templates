@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<Frame src=\"login.aspx\" name=\"contents\"  scrolling=Auto FRAMEBORDER")
+- name: Vision-video surveillance
+  rule:
+    - regexps:
+        body:
+            - <frame src="login.aspx" name="contents"  scrolling=auto frameborder

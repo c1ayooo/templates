@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Flowchart Maker") || (body="https://desk.draw.io/support") || (icon_hash="346586834")
+- name: Drawio
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Flowchart Maker
+    - regexps:
+        body:
+            - https://desk.draw.io/support

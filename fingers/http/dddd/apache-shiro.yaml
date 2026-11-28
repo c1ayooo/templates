@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="</i> Shiro</li>" || header="shiro-cas" || banner="shiro-cas" || header="rememberme=deleteMe" || title="Apache Shiro Quickstart")
+- name: APACHE-Shiro
+  rule:
+    - regexps:
+        body:
+            - </i> shiro</li>
+    - regexps:
+        header:
+            - shiro-cas
+    - regexps:
+        regexp:
+            - rememberme=deleteme
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Apache Shiro Quickstart

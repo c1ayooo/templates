@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Powered-By-ChinaCache" || banner="Powered-By-ChinaCache")
+- name: Bluetrum-CDN
+  rule:
+    - regexps:
+        header:
+            - powered-by-chinacache

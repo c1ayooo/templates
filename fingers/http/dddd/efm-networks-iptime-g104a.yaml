@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"/images2/login_title.g104a.gif\"" || body="\"/images/login_back_g104a.gif\"")
+- name: EFM-Networks-ipTIME-G104A
+  rule:
+    - regexps:
+        body:
+            - '"/images2/login_title.g104a.gif"'
+    - regexps:
+        body:
+            - '"/images/login_back_g104a.gif"'

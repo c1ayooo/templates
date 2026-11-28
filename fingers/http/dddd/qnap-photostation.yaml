@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Photo Station")
+- name: QNAP-PhotoStation
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Photo Station

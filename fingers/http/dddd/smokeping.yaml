@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<A href=\"http://oss.oetiker.ch/smokeping/counter.cgi/" || body="<tr><td class=\"menuitem\" colspan=\"2\">&nbsp;-&nbsp;<a class=\"menulink\" href=\"?target=")
+- name: SmokePing
+  rule:
+    - regexps:
+        body:
+            - <a href="http://oss.oetiker.ch/smokeping/counter.cgi/
+    - regexps:
+        body:
+            - <tr><td class="menuitem" colspan="2">&nbsp;-&nbsp;<a class="menulink" href="?target=

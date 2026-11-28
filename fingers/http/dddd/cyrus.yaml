@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cyrus IMAP" || banner="Cyrus POP3" || banner="Cyrus IMAP4" || banner="Cyrus timsieved" || banner="Cyrus ready.")
+- name: Cyrus-邮件系统
+  rule:
+    - regexps:
+        header:
+            - cyrus imap
+    - regexps:
+        header:
+            - cyrus pop3
+    - regexps:
+        regexp:
+            - cyrus imap4
+    - regexps:
+        header:
+            - cyrus timsieved
+    - regexps:
+        header:
+            - cyrus ready.

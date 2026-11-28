@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SERCOMM CPE Authentication" || banner="realm=\"SERCOMM CPE Authentication")
+- name: SERCOMM-CPE
+  rule:
+    - regexps:
+        header:
+            - realm="sercomm cpe authentication

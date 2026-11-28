@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/SouthidcKeFu.js" || body="content=\"Copyright 2003-2015 - Southidc.net" || body="/Southidcj2f.Js")
+- name: Southern Data-CMS
+  rule:
+    - regexps:
+        body:
+            - /southidckefu.js
+    - regexps:
+        body:
+            - content="copyright 2003-2015 - southidc.net
+    - regexps:
+        body:
+            - /southidcj2f.js

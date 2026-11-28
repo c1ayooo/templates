@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="263人事管理系统" || body="<p align=\"center\">请使用263EM登陆!</p>")
+- name: 263 Cloud Communication - Personnel Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*263人事管理系统
+    - regexps:
+        body:
+            - <p align="center">请使用263em登陆!</p>

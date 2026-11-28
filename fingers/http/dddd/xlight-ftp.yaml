@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Xlight FTP")
+- name: Xlight-FTP
+  rule:
+    - regexps:
+        header:
+            - xlight ftp

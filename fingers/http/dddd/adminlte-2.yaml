@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AdminLTE 2")
+- name: AdminLTE-2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AdminLTE 2

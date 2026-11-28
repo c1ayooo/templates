@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="D-link DSL-2640NRU" || body="content=\"D-link DSL-2640NRU")
+- name: D_Link-DSL-2640NRU
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*D-link DSL-2640NRU
+    - regexps:
+        body:
+            - content="d-link dsl-2640nru

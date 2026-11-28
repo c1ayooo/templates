@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Delsa Telecommunication Technology" || banner="realm=\"Delsa Telecommunication Technology")
+- name: Delsa companies products
+  rule:
+    - regexps:
+        header:
+            - realm="delsa telecommunication technology

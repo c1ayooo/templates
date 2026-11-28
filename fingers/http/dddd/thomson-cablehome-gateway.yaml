@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Thomson CableHome Gateway ")
+- name: Thomson-CableHome-Gateway
+  rule:
+    - regexps:
+        header:
+            - thomson cablehome gateway

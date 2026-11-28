@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<p>This site is powered by <a href=\"http://status.net/\">StatusNet</a> version" || body="It runs the <a href=\"http://status.net/\">StatusNet</a> microblogging software, version ")
+- name: StatusNet
+  rule:
+    - regexps:
+        body:
+            - <p>this site is powered by <a href="http://status.net/">statusnet</a> version
+    - regexps:
+        body:
+            - it runs the <a href="http://status.net/">statusnet</a> microblogging software, version

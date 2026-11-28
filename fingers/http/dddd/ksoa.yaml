@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onmouseout=\"this.classname='btn btnOff'\"")
+- name: 用友-时空KSOA
+  rule:
+    - regexps:
+        body:
+            - onmouseout="this.classname='btn btnoff'"

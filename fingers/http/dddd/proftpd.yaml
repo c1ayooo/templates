@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="ftp" && banner="ProFTPD") || header="realm=\"ProFTPD" || banner="realm=\"ProFTPD" || banner="ProFTP-Server" || banner="proftp server" || (banner="550 SSL/TLS required on the control channel" && banner="220 "))
+- name: ProFTPD
+  rule:
+    - regexps:
+        header:
+            - realm="proftpd
+    - regexps:
+        header:
+            - proftp-server
+    - regexps:
+        header:
+            - proftp server

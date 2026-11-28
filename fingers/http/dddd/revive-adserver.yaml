@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Revive Adserver") || (icon_hash="106844876")
+- name: Revive-Adserver
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Revive Adserver

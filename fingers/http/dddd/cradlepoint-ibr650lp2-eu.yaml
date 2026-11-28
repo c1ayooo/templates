@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="cplogin.model = \"IBR650LP2-EU\";")
+- name: cradlepoint-IBR650LP2-EU
+  rule:
+    - regexps:
+        body:
+            - cplogin.model = "ibr650lp2-eu";

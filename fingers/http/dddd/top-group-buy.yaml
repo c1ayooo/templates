@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="help/zuitu.php")
+- name: Top group buy
+  rule:
+    - regexps:
+        body:
+            - help/zuitu.php

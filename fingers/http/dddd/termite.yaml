@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"termite-nest" || header="realm=\"termite-nest")
+- name: Termite
+  rule:
+    - regexps:
+        header:
+            - realm="termite-nest

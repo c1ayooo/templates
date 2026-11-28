@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="防火墙WEB防篡改管理系统" || body="<li style=\"color:#999999;margin-left:6px;list-style:circle inside;\">如忘记密码，请与防火墙管理员联系</li>" || body="href=\"tamper/style/control.css\"")
+- name: SangFor- tampermatch system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*防火墙WEB防篡改管理系统
+    - regexps:
+        body:
+            - <li style="color:#999999;margin-left:6px;list-style:circle inside;">如忘记密码，请与防火墙管理员联系</li>
+    - regexps:
+        body:
+            - href="tamper/style/control.css"

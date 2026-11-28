@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Ericsson IP telephone")
+- name: Ericsson-IP-telephone
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Ericsson IP telephone

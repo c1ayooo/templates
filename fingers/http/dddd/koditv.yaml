@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Kodi" || body="title=\"Kodi Library" || banner="<title>Kodi</title>")
+- name: KodiTV
+  rule:
+    - regexps:
+        body:
+            - title="kodi library
+    - regexps:
+        header:
+            - <title>kodi</title>

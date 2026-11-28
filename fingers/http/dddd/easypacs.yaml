@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Easy PACS - Home Page")
+- name: EasyPACS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Easy PACS - Home Page

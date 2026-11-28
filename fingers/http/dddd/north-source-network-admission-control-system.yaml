@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"modal_delay\"")
+- name: North Source - Network Admission Control System
+  rule:
+    - regexps:
+        body:
+            - id="modal_delay"

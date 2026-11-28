@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RBT Gateway Management System")
+- name: Huawei-RBT Gateway Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RBT Gateway Management System

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Tableau: Tableau Server") || (server="Tableau") || (body="VizPortalRun") || (body="vizportal")
+- name: Tableau-Server
+  rule:
+    - regexps:
+        header:
+            - 'x-tableau: tableau server'
+    - regexps:
+        header:
+            - 'server: tableau'
+    - regexps:
+        regexp:
+            - vizportalrun
+    - regexps:
+        body:
+            - vizportal

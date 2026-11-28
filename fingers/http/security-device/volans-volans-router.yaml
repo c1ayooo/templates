@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(飞鱼星科技volans)"
+- name: Volans-VOLANS-Router
+  rule:
+    - regexps:
+        regexp:
+            - (飞鱼星科技volans)

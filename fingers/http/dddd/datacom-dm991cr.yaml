@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DM991cr" || banner="Type ENTER to run terminal " || banner="DM706CR" || banner="DM991CS")
+- name: Datacom-DM991CR
+  rule:
+    - regexps:
+        header:
+            - dm991cr
+    - regexps:
+        header:
+            - type enter to run terminal
+    - regexps:
+        header:
+            - dm706cr
+    - regexps:
+        header:
+            - dm991cs

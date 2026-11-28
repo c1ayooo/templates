@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: EnergyICT RTU" || body="<frame name=\"WebRTUMenu\" target=\"main\" src=\"WebRTUMenu.shtml" || title=="WebRTU z1") && body!="Server: couchdb") || banner="Server: EnergyICT RTU")
+- name: Honeywell-RTU
+  rule:
+    - regexps:
+        header:
+            - 'server: energyict rtu'

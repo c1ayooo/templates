@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="备份管理服务器 ")
+- name: HikVision-Backup Management Server
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*备份管理服务器 '

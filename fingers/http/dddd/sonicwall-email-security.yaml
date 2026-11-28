@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ESMTP SonicWall") || (icon_hash="2063459123")
+- name: SonicWall-Email-Security
+  rule:
+    - regexps:
+        regexp:
+            - esmtp sonicwall

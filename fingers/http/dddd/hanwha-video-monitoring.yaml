@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="css/techwin.css")
+- name: Hanwha-Video Monitoring
+  rule:
+    - regexps:
+        body:
+            - css/techwin.css

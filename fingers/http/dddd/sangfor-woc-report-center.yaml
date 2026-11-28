@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sangfor WOC Report Center" || header="Set-Cookie: sf_session=a%3A5%" || banner="Set-Cookie: sf_session=a%3A5%")
+- name: SANGFOR-WOC-Report-Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sangfor WOC Report Center
+    - regexps:
+        header:
+            - 'set-cookie: sf_session=a%3a5%'

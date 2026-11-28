@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SafeCom Mobile Print")
+- name: Nuance-SafeCom
+  rule:
+    - regexps:
+        body:
+            - safecom mobile print

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="基于SpringBoot2.0的权限管理系统" && body="mybatis") || body="<li><i class=\"fa fa-arrow-circle-o-right m-r-xs\"></i> Mybatis</li>" || (header="X-Application-Context" && header="include-mybatis:") || (banner="X-Application-Context" && banner="include-mybatis:"))
+- name: MyBatis
+  rule:
+    - regexps:
+        body:
+            - <li><i class="fa fa-arrow-circle-o-right m-r-xs"></i> mybatis</li>

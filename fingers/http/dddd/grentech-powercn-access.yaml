@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC-Powercn-Access")
+- name: grentech - PowerCN-Access
+  rule:
+    - regexps:
+        header:
+            - ac-powercn-access

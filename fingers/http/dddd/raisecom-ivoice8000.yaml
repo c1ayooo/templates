@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"com_raisecom_ums_aos_portal_login_domain")
+- name: RAISECOM-iVoice8000
+  rule:
+    - regexps:
+        body:
+            - id="com_raisecom_ums_aos_portal_login_domain

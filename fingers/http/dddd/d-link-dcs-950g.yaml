@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="if (document.domain.toLowerCase() == \"DCS-950G\".toLowerCase())" || banner="DCS-950G")
+- name: D-Link-DCS-950G
+  rule:
+    - regexps:
+        body:
+            - if (document.domain.tolowercase() == "dcs-950g".tolowercase())
+    - regexps:
+        header:
+            - dcs-950g

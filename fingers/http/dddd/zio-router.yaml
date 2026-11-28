@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZIO Router")
+- name: Zio-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZIO Router

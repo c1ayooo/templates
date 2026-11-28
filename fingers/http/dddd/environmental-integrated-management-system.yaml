@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="case \"Overdue\"" && body="src=\"/Content/gislogin/js/TweenLite.min.js") || body="url: contentPath + \"/Login/GetNotice\"")
+- name: Environmental integrated management system
+  rule:
+    - regexps:
+        body:
+            - 'url: contentpath + "/login/getnotice"'

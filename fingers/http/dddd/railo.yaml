@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="railo-version" || banner="railo-version")
+- name: Railo
+  rule:
+    - regexps:
+        header:
+            - railo-version

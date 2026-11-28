@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="DeleGate" || banner="Server: DeleGate")
+- name: Delegate- product
+  rule:
+    - regexps:
+        header:
+            - delegate
+    - regexps:
+        regexp:
+            - 'server: delegate'

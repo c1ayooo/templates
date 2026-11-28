@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta http-equiv=\"Refresh\" content=\"0;url=/userMainAction.action\" />" || title="天行安全单向导入系统")
+- name: Tianxing Netan - Safety One-way Import System
+  rule:
+    - regexps:
+        regexp:
+            - <meta http-equiv="refresh" content="0;url=/usermainaction\.action" />
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天行安全单向导入系统

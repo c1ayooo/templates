@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="nowrap>Router Model:" || body="About Nortel Secure Router" || header="Server: Nortel Http Server") && body!="Server: couchdb") || banner="Server: Nortel Http Server")
+- name: Nortel-Router
+  rule:
+    - regexps:
+        header:
+            - 'server: nortel http server'

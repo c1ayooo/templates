@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="Efficient ") || banner="Efficient Networks ")
+- name: Efficient-gateway
+  rule:
+    - regexps:
+        header:
+            - efficient networks

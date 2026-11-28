@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="瑞友天翼－应用虚拟化系统") || (title="瑞友应用虚拟化系统") || (body="action=\"/CasMain.XGI")
+- name: REALOR-天翼应用虚拟化系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*瑞友天翼－应用虚拟化系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*瑞友应用虚拟化系统
+    - regexps:
+        body:
+            - action="/casmain.xgi

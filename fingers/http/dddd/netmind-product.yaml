@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Netmindsessionid" || banner="Netmindsessionid")
+- name: NetMind-product
+  rule:
+    - regexps:
+        header:
+            - netmindsessionid

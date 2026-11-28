@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="IBM Flex System EN2092")
+- name: IBM-Flex-System-EN2092
+  rule:
+    - regexps:
+        body:
+            - ibm flex system en2092

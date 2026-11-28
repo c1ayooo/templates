@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="dm500plus login")
+- name: dm500plus
+  rule:
+    - regexps:
+        header:
+            - dm500plus login

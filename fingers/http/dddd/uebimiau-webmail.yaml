@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Uebimiau" || body="<script type=\"text/javascript\" src=\"themes/default/js/webmail.js\"></script>")
+- name: Uebimiau-Webmail
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Uebimiau
+    - regexps:
+        body:
+            - <script type="text/javascript" src="themes/default/js/webmail.js"></script>

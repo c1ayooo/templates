@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="iLO 4") || (title=="HPE iLO Login") || (body="js/iLO.js") || (server="HP-iLO-Server")
+- name: HPE-ILO
+  rule:
+    - regexps:
+        body:
+            - js/ilo.js
+    - regexps:
+        header:
+            - 'server: hp-ilo-server'

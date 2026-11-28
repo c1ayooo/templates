@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- Aurion Teal will be used as the login-time default" || body="/aurion.js")
+- name: Aurion-Company Products
+  rule:
+    - regexps:
+        body:
+            - <!-- aurion teal will be used as the login-time default
+    - regexps:
+        body:
+            - /aurion.js

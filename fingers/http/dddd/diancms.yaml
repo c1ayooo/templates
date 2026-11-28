@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="DianCMS_SiteName" || body="DianCMS_用户登陆引用")
+- name: DianCMS
+  rule:
+    - regexps:
+        body:
+            - diancms_sitename
+    - regexps:
+        body:
+            - diancms_用户登陆引用

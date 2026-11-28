@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/modules/core/client/views/sidemenu.client.view.html)"
+- name: yonyou-IntelligentPlant
+  rule:
+    - regexps:
+        regexp:
+            - (/modules/core/client/views/sidemenu.client.view.html)

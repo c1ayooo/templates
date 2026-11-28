@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/808gps/") || (body="./open/webApi.html")
+- name: 通天星CMSV6车载定位监控平台
+  rule:
+    - regexps:
+        body:
+            - /808gps/
+    - regexps:
+        body:
+            - ./open/webapi.html

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Protected-By: AnHui Web Firewall" || banner="Protected-By: AnHui Web Firewall")
+- name: Anhui Net Shield
+  rule:
+    - regexps:
+        header:
+            - 'protected-by: anhui web firewall'

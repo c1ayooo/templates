@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Bay Networks, Inc." || banner="Bay Networks")
+- name: Avaya-Bay-Networks-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - bay networks, inc\.
+    - regexps:
+        header:
+            - bay networks

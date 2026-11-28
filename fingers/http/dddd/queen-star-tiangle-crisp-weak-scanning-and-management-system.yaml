@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天镜脆弱性扫描" || (body="document.location=\"login/loginIndex.action\";" && body!="<a") || (body="document.location=\"login/loginIndex.action\";" && header="Content-Length: 208"))
+- name: Queen Star-Tiangle Crisp Weak Scanning and Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天镜脆弱性扫描

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Reprise License Manager") || (path="/goforms/menu")
+- name: Reprise-License-Manager
+  rule:
+    - regexps:
+        body:
+            - reprise license manager

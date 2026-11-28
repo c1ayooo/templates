@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR WNDR4000" || banner="Netgear WNDR4000")
+- name: NETGEAR-WNDR4000
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear wndr4000
+    - regexps:
+        regexp:
+            - netgear wndr4000

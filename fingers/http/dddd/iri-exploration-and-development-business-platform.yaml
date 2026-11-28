@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国石化勘探开发业务平台")
+- name: IRI- Exploration and Development Business Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国石化勘探开发业务平台

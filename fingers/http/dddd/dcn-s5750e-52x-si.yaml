@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<B>S5750E-52X-SI</B>")
+- name: DCN-S5750E-52X-SI
+  rule:
+    - regexps:
+        body:
+            - <b>s5750e-52x-si</b>

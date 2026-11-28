@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(360entinst|关于全网部署360私有云的通知|私有云控制中心|/download/360inst.exe)"
+- name: 360-Enterprise-security
+  rule:
+    - regexps:
+        regexp:
+            - (360entinst|关于全网部署360私有云的通知|私有云控制中心|/download/360inst.exe)

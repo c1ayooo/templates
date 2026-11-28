@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="css/vkb.css" || body="Advanced session parameters")
+- name: FreeRDP-WebConnect
+  rule:
+    - regexps:
+        body:
+            - css/vkb.css
+    - regexps:
+        body:
+            - advanced session parameters

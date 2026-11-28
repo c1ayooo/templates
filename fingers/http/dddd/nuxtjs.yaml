@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/_nuxt/")
+- name: NuxtJS
+  rule:
+    - regexps:
+        body:
+            - /_nuxt/

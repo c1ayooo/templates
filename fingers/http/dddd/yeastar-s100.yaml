@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Yeastar S100")
+- name: Yeastar-S100
+  rule:
+    - regexps:
+        header:
+            - 'server: yeastar s100'

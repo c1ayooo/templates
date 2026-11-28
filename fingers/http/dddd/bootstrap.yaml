@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (( body="bootstrap.css" || body="bootstrap.min.css" ) || ( body="bootstrap.js" || body="bootstrap.min.js" ))
+- name: Bootstrap
+  rule:
+    - regexps:
+        body:
+            - bootstrap.css
+    - regexps:
+        body:
+            - bootstrap.min.css
+    - regexps:
+        body:
+            - bootstrap.js
+    - regexps:
+        body:
+            - bootstrap.min.js

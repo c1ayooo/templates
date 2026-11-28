@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="WS-C3750G" || body="<H2>Accessing Cisco WS-C3750G")
+- name: CISCO-Catalyst-WS-C3750G
+  rule:
+    - regexps:
+        header:
+            - ws-c3750g
+    - regexps:
+        regexp:
+            - <h2>accessing cisco ws-c3750g

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"DBNameDdl\"")
+- name: Fang Tian Software -B9ERP
+  rule:
+    - regexps:
+        body:
+            - name="dbnameddl"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Proxicast LAN-Cell" || title="WAN-Proxicast LAN-Cell")
+- name: Proxicast-Enterprise-3G/4G-Router
+  rule:
+    - regexps:
+        header:
+            - proxicast lan-cell
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WAN-Proxicast LAN-Cell

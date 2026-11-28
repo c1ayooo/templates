@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.dlink.com.tw\" target=_blank>DAP-1160" || body="<a href=\"http://support.dlink.com.tw/\">DAP-1160")
+- name: D-Link-DAP-1160
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.dlink.com.tw" target=_blank>dap-1160
+    - regexps:
+        body:
+            - <a href="http://support.dlink.com.tw/">dap-1160

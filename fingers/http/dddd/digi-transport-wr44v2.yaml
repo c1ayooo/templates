@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"heading\">TransPort WR44v2" || banner="Digi TransPort WR44v2")
+- name: DIGI-TransPort-WR44v2
+  rule:
+    - regexps:
+        body:
+            - class="heading">transport wr44v2
+    - regexps:
+        header:
+            - digi transport wr44v2

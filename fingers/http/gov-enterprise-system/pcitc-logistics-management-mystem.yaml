@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "( href=\"/newimages/login/logo_icon.ico)"
+- name: PCITC-Logistics Management Mystem
+  rule:
+    - regexps:
+        regexp:
+            - ( href="/newimages/login/logo_icon.ico)

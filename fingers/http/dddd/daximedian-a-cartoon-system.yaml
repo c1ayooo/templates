@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.href=\"single/EmpMain2.aspx")
+- name: Daximedian - a cartoon system
+  rule:
+    - regexps:
+        body:
+            - window.location.href="single/empmain2.aspx

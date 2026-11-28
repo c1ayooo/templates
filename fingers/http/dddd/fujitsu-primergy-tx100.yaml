@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PRIMERGY-TX100" || cert="PRIMERGY-TX100")
+- name: FUJITSU-PRIMERGY-TX100
+  rule:
+    - regexps:
+        header:
+            - primergy-tx100

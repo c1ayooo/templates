@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CradlePoint CTR")
+- name: cradlepoint-CTR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CradlePoint CTR

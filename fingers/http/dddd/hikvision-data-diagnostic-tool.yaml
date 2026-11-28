@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="大数据诊断工具</strong>")
+- name: HikVision - Data Diagnostic Tool
+  rule:
+    - regexps:
+        body:
+            - 大数据诊断工具</strong>

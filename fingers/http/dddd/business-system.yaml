@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="onsubmit=\"return checksubmit()" && body="function hiddenPass(e)") || body="window.location=contextPath+\"/work/index.jsp\"" || (body="function omiga_window(url)" && body="Images/login_d.png") || body="function updataPipeline(pipelineName)")
+- name: business system
+  rule:
+    - regexps:
+        regexp:
+            - window\.location=contextpath\+"/work/index\.jsp"
+    - regexps:
+        body:
+            - function updatapipeline(pipelinename)

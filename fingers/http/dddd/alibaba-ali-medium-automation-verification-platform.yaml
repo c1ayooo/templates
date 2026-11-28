@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="阿里中间件自动化验证平台")
+- name: Alibaba-Ali Medium Automation Verification Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*阿里中间件自动化验证平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"frameUI/js/gridPanel.js")
+- name: Operation and maintenance application server
+  rule:
+    - regexps:
+        body:
+            - src="frameui/js/gridpanel.js

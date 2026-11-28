@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onkeydown=\"return cms.util.keyDownPermit")
+- name: HikVision-IVMS-7200 mobile video surveillance platform
+  rule:
+    - regexps:
+        body:
+            - onkeydown="return cms.util.keydownpermit

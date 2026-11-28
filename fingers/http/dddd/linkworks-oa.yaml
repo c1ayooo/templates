@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Services/Identification/")
+- name: 广联达-Linkworks办公OA
+  rule:
+    - regexps:
+        body:
+            - /services/identification/

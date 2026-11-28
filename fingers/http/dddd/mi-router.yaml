@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="小米路由器" && (header="Tx-Server: MiXr" || body="url=/cgi-bin/luci/web")) || body="MiRouter-Router-2</a>" || header="realm=\"MI-" || header="MI-Router" || header="MI-Routers" || header="MiRouter3" || header="MIRouter" || banner="realm=\"MI-" || banner="MI-Router" || banner="MI-Routers" || banner="MiRouter3" || banner="MIRouter") || (icon_hash="-1472951746")
+- name: Mi-router
+  rule:
+    - regexps:
+        body:
+            - mirouter-router-2</a>
+    - regexps:
+        header:
+            - realm="mi-
+    - regexps:
+        header:
+            - mi-router
+    - regexps:
+        regexp:
+            - mi-routers
+    - regexps:
+        regexp:
+            - mirouter3
+    - regexps:
+        header:
+            - mirouter

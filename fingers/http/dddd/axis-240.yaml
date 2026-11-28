@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AXIS 240 Camera Server")
+- name: AXIS-240
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AXIS 240 Camera Server

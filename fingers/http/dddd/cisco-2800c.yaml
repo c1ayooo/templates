@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, 2800C Software")
+- name: CISCO-2800C
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, 2800c software

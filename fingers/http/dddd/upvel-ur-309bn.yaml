@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="UR-309BN")
+- name: upvel-UR-309BN
+  rule:
+    - regexps:
+        header:
+            - ur-309bn

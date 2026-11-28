@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP ProCurve Access Point" || banner="ProCurve Access Point ")
+- name: HP-ProCurve-Access-Point
+  rule:
+    - regexps:
+        regexp:
+            - hp procurve access point
+    - regexps:
+        header:
+            - procurve access point

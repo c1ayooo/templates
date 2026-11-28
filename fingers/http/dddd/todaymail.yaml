@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Todaynic.com,Inc." || body="TodayMail Anti-Spam Police" || body="['Company']=\"TodayMail" || title="&#26102;&#20195;&#20225;&#19994;&#37038")
+- name: TodayMail
+  rule:
+    - regexps:
+        body:
+            - todaynic.com,inc.
+    - regexps:
+        body:
+            - todaymail anti-spam police
+    - regexps:
+        body:
+            - '[''company'']="todaymail'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*&#26102;&#20195;&#20225;&#19994;&#37038

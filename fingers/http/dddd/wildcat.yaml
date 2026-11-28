@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Wildcat" || banner="Server: Wildcat" || server="Wildcat.Net")
+- name: Wildcat
+  rule:
+    - regexps:
+        header:
+            - 'server: wildcat'
+    - regexps:
+        regexp:
+            - 'server: wildcat\.net'

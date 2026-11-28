@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PRIMERGY BX900")
+- name: Fujitsu-PRIMERGY-BX900
+  rule:
+    - regexps:
+        header:
+            - primergy bx900

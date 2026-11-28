@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Epson Network Projector")
+- name: Epson-Network-Projector
+  rule:
+    - regexps:
+        header:
+            - epson network projector

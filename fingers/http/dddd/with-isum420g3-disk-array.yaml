@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="iSUM420G3")
+- name: With -isum420g3 disk array
+  rule:
+    - regexps:
+        header:
+            - isum420g3

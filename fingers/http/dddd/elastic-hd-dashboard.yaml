@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Elastic HD Dashboard") || (body="Elastic HD Dashboard" && body="elasticsearch go Edition head plugin")
+- name: Elastic-HD-Dashboard
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Elastic HD Dashboard

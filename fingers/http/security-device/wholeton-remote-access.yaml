@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "( 远程接入平台|<a href=\"http://www.wholeton.com\" target=\"_blank\">)"
+- name: WHOLETON-Remote-Access
+  rule:
+    - regexps:
+        regexp:
+            - ( 远程接入平台|<a href="http://www.wholeton.com" target="_blank">)

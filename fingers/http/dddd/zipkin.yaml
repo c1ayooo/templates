@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<base href=\"/zipkin/\">" || (banner="location: /zipkin/" && banner="Armeria") || (banner="Location: ./zipkin/" && banner="Content-Length: 0"))
+- name: Zipkin
+  rule:
+    - regexps:
+        body:
+            - <base href="/zipkin/">

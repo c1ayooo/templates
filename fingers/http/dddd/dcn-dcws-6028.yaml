@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"span_thead\">DCWS-6028</span>" || banner="DCWS-6028")
+- name: DCN-DCWS-6028
+  rule:
+    - regexps:
+        body:
+            - id="span_thead">dcws-6028</span>
+    - regexps:
+        header:
+            - dcws-6028

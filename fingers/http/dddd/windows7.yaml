@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Windows Version 6.1" || banner="windows 7 " || banner="Native OS : Windows 6.1")
+- name: Windows7
+  rule:
+    - regexps:
+        header:
+            - windows version 6.1
+    - regexps:
+        header:
+            - windows 7
+    - regexps:
+        header:
+            - 'native os : windows 6.1'

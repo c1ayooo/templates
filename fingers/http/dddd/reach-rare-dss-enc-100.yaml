@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="视音频编码器DSS-ENC-100" && body="深圳市锐取软件技术有限公司") || title=":::SD Encoder(ENC110):::")
+- name: REACH Rare-DSS-ENC-100
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*:::SD Encoder\(ENC110\):::'

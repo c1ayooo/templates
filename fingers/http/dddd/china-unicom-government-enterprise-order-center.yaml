@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"政企订单中心")
+- name: China Unicom - Government Enterprise Order Center
+  rule:
+    - regexps:
+        body:
+            - content="政企订单中心

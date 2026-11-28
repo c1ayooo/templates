@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="images/common/logina_1.gif" || body="content=\"fsmeeting" || body="type=\"hidden\" id=\"app.index.configsuclogin")
+- name: 好视通-云会议
+  rule:
+    - regexps:
+        body:
+            - images/common/logina_1.gif
+    - regexps:
+        regexp:
+            - content="fsmeeting
+    - regexps:
+        body:
+            - type="hidden" id="app.index.configsuclogin

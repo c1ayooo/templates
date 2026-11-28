@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"程序\"->\"jtsec\"->" || banner="JTSEC-OS")
+- name: National Bao Jintai - Company Products
+  rule:
+    - regexps:
+        body:
+            - '"程序"->"jtsec"->'
+    - regexps:
+        header:
+            - jtsec-os

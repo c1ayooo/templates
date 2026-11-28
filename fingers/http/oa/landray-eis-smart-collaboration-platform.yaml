@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/scripts/jquery.landray.common.js|v11_qrcodebar clr)"
+- name: Landray-EIS-Smart-collaboration-platform
+  rule:
+    - regexps:
+        regexp:
+            - (/scripts/jquery.landray.common.js|v11_qrcodebar clr)

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FortiWifi" || banner="FortiWifi60b" || banner="FortiWifi60c" || header="FortiWiFi")
+- name: FortiWifi
+  rule:
+    - regexps:
+        header:
+            - fortiwifi
+    - regexps:
+        regexp:
+            - fortiwifi60b
+    - regexps:
+        regexp:
+            - fortiwifi60c

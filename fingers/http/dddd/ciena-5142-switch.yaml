@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="5142 Service Aggregation Switch")
+- name: Ciena-5142-Switch
+  rule:
+    - regexps:
+        header:
+            - 5142 service aggregation switch

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://pritlog.com/\">Pritlog" || body="<em id=\"jserror\">Please enable Javascript for full functionality")
+- name: PRITLOG
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://pritlog.com/">pritlog
+    - regexps:
+        body:
+            - <em id="jserror">please enable javascript for full functionality

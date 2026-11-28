@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<b>Login to the TEW-651BR</b>" || title="TEW-651BR")
+- name: TRENDnet-TEW-651BR
+  rule:
+    - regexps:
+        body:
+            - <b>login to the tew-651br</b>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TEW-651BR

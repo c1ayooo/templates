@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="armv5tejl")
+- name: armv5tejl
+  rule:
+    - regexps:
+        header:
+            - armv5tejl

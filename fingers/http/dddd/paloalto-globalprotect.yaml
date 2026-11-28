@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="global-protect/login.esp" && body="submitClicked") || title="GlobalProtect Portal")
+- name: PaloAlto-GlobalProtect
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GlobalProtect Portal

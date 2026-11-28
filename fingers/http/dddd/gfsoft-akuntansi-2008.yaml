@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"images/Box%20Akuntansi%202008.png\"")
+- name: GFSOFT-Akuntansi-2008
+  rule:
+    - regexps:
+        body:
+            - src="images/box%20akuntansi%202008.png"

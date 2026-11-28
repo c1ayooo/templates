@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="journalx/authorLogOn.action?mag_Id")
+- name: Margatek -Journalx
+  rule:
+    - regexps:
+        regexp:
+            - journalx/authorlogon\.action\?mag_id

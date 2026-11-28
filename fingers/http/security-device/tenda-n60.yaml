@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"loagin_title\">tenda n60|tenda n60|tenda n60)"
+- name: Tenda-N60
+  rule:
+    - regexps:
+        regexp:
+            - (class="loagin_title">tenda n60|tenda n60|tenda n60)

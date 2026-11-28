@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="chart.js" || body="chart.min.js")
+- name: Chart.js
+  rule:
+    - regexps:
+        body:
+            - chart.js
+    - regexps:
+        body:
+            - chart.min.js

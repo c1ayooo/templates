@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background=\"images/login_sample_bgz.jpg\"" || title="智邦国际企业管理软件")
+- name: Intelligent International - Enterprise Management Software
+  rule:
+    - regexps:
+        body:
+            - background="images/login_sample_bgz.jpg"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*智邦国际企业管理软件

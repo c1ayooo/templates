@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Systems WS-" || banner="Cisco Systems, Inc. WS-" || (body="<H2>Accessing Cisco WS-" && body!="Server: couchdb"))
+- name: Cisco-WS switch
+  rule:
+    - regexps:
+        header:
+            - cisco systems ws-
+    - regexps:
+        header:
+            - cisco systems, inc. ws-

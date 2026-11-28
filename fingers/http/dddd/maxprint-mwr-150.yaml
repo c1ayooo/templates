@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MAXPRINT MWR-150" || header="realm=\" MAXPRINT MWR-150" || banner="realm=\"MAXPRINT MWR-150" || banner="realm=\" MAXPRINT MWR-150")
+- name: maxprint-MWR-150
+  rule:
+    - regexps:
+        header:
+            - realm="maxprint mwr-150
+    - regexps:
+        header:
+            - realm=" maxprint mwr-150

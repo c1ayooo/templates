@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<link href=\"ismB014.css\"" || title="OceanStor ISM" || body="class=\"ContextGray\">OceanStor" || body="document.location.href=thisURL + \"index_cn.cgi\";" || body="//begin h90005710  redirect http to https")
+- name: HuaWei-ISM
+  rule:
+    - regexps:
+        body:
+            - <link href="ismb014.css"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OceanStor ISM
+    - regexps:
+        body:
+            - class="contextgray">oceanstor
+    - regexps:
+        body:
+            - document.location.href=thisurl + "index_cn.cgi";
+    - regexps:
+        body:
+            - //begin h90005710  redirect http to https

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Axiom Storage Services Manager")
+- name: Pillar-Axiom-Software
+  rule:
+    - regexps:
+        body:
+            - axiom storage services manager

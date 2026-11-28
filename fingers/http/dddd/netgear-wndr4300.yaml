@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR WNDR4300" || (body="var mmc = {" && body="Netgear WNDR4300") || title="NETGEAR Router WNDR4300" || banner="Netgear WNDR4300")
+- name: NETGEAR-WNDR4300
+  rule:
+    - regexps:
+        regexp:
+            - netgear wndr4300
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router WNDR4300

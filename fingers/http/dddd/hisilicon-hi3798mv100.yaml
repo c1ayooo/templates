@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hi3798MV100")
+- name: HISILICON-Hi3798MV100
+  rule:
+    - regexps:
+        header:
+            - hi3798mv100

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="GoAnywhere Managed File Transfer")
+- name: GoAnywhere-Managed-File-Transfer
+  rule:
+    - regexps:
+        body:
+            - goanywhere managed file transfer

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to Movable Type")
+- name: Movable-Default-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Movable Type

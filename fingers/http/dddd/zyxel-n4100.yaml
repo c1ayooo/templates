@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZyXEL N4100" || title="ZyXEL ZyAIR N4100")
+- name: ZyXEL-N4100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL N4100
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL ZyAIR N4100

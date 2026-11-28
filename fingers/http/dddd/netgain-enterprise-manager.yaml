@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NetGain EM" || title="NetGain Enterprise Manager")
+- name: NetGain_Enterprise_Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGain EM
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGain Enterprise Manager

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="您访问的是主机宝服务器默认页" || title="主机宝" || body="<a href=\"http://z.admin5.com/\" target=")
+- name: Host treasure
+  rule:
+    - regexps:
+        body:
+            - 您访问的是主机宝服务器默认页
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*主机宝
+    - regexps:
+        body:
+            - <a href="http://z.admin5.com/" target=

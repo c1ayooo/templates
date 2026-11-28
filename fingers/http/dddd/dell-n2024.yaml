@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N2024" || banner="Dell Networking N2024")
+- name: DELL-N2024
+  rule:
+    - regexps:
+        body:
+            - class="login_server_default">n2024
+    - regexps:
+        header:
+            - dell networking n2024

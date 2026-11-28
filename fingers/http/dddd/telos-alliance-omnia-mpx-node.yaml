@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Omnia MPX Node | Login")
+- name: Telos-Alliance-Omnia-MPX-Node
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Omnia MPX Node \| Login

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DPTECH DPX8000" || (banner="DPX8000" && banner="DPTECH"))
+- name: Dptech-DPX8000
+  rule:
+    - regexps:
+        header:
+            - dptech dpx8000

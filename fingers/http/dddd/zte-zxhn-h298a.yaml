@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZXHN H298A")
+- name: ZTE-ZXHN-H298A
+  rule:
+    - regexps:
+        header:
+            - zxhn h298a

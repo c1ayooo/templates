@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="欢迎使用DVR接入网关" || (body="classid=\"clsid:23CF673F-3FE7-467D-AA36-D2AA72D5361B" && ( body="src='images/ind_log_kedacom.png')" || body="苏州科达科技有限公司" || body="/kdc/")))
+- name: Kedacom-DVR access gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*欢迎使用DVR接入网关

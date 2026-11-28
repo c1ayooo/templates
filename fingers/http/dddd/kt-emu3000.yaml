@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EMU3000")
+- name: KT-EMU3000
+  rule:
+    - regexps:
+        header:
+            - emu3000

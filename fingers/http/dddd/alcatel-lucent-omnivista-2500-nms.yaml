@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OmniVista 2500 NMS" || cert="ov2500-upam-cportal.al-enterprise.com")
+- name: Alcatel_Lucent-OmniVista-2500-NMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OmniVista 2500 NMS

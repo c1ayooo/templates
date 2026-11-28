@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MPSec-VPN3005S")
+- name: Maipu-VPN3005S
+  rule:
+    - regexps:
+        header:
+            - mpsec-vpn3005s

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"manage_sgroup.asp")
+- name: TV Subbertess System
+  rule:
+    - regexps:
+        body:
+            - href="manage_sgroup.asp

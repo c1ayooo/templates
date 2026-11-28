@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Alcatel-EG662HW")
+- name: Alcatel_Lucent-EG662HW
+  rule:
+    - regexps:
+        header:
+            - alcatel-eg662hw

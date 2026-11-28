@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- Residetial Gateway - RPA Networks" || body="<td align='middle' class='TB_SkyBg'>")
+- name: RPA-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- Residetial Gateway - RPA Networks
+    - regexps:
+        body:
+            - <td align='middle' class='tb_skybg'>

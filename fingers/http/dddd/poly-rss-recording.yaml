@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Polycom RSS " || body="window.location.replace(\"/rss/\")")
+- name: POLY-RSS- recording
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Polycom RSS '
+    - regexps:
+        body:
+            - window.location.replace("/rss/")

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(大数据诊断工具</strong>)"
+- name: HIKVISION-BigDataDiagnosis
+  rule:
+    - regexps:
+        regexp:
+            - (大数据诊断工具</strong>)

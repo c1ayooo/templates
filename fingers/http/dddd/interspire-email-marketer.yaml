@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title=="Control Panel" && body="Email Marketer") || body="<img src=\"images/logo.jpg\" alt=\"Interspire Email Marketer")
+- name: Interspire-Email-Marketer
+  rule:
+    - regexps:
+        body:
+            - <img src="images/logo.jpg" alt="interspire email marketer

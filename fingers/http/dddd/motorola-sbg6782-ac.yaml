@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"thisModelNumberIs\">SBG6782-AC")
+- name: Motorola-SBG6782-AC
+  rule:
+    - regexps:
+        body:
+            - id="thismodelnumberis">sbg6782-ac

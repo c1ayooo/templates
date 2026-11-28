@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=/static/ipconfig/ip.js")
+- name: BDES - Grid Environment VOCS Online Monitoring System
+  rule:
+    - regexps:
+        body:
+            - src=/static/ipconfig/ip.js

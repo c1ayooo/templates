@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="M2Soft Report Designer Server" || header="Server: RDServer" || banner="Server: RDServer")
+- name: M2Soft-RDServer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*M2Soft Report Designer Server
+    - regexps:
+        header:
+            - 'server: rdserver'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Promotic" || banner="Server: Promotic" || title="PROMOTIC Redirection")
+- name: Promotic companies products
+  rule:
+    - regexps:
+        header:
+            - 'server: promotic'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PROMOTIC Redirection

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VIID公安视频图像信息数据库")
+- name: NetPosa-VIID公安视频图像信息数据库
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VIID公安视频图像信息数据库

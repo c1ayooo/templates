@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AnyGate" || body="/anygate.php" || header="AnyGate" || banner="AnyGate")
+- name: Anygate companies
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AnyGate
+    - regexps:
+        regexp:
+            - /anygate\.php
+    - regexps:
+        header:
+            - anygate

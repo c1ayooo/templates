@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RT-N66U" || banner="RT-N66U" || header="Asus RT-N66U " || body="<div class=\"prod_madelName\">RT-N66U" || body="Capture(status_router.sys_model)</script></div> Asus RT-N66U&nbsp;" || body="Capture(status_router.sys_model)</script></div>Asus RT-N66U" || body="class=\"prod_madelName\" style=\"margin-left:78px;\">RT-N66U" || title="RT-N66U" || banner="Asus RT-N66U")
+- name: ASUS-RT-N66U
+  rule:
+    - regexps:
+        header:
+            - rt-n66u
+    - regexps:
+        regexp:
+            - asus rt-n66u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-n66u
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div> asus rt-n66u&nbsp;
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div>asus rt-n66u
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-n66u
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RT-N66U

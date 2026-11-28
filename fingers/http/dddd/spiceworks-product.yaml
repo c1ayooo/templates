@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta name=\"author\" content=\"Spiceworks, Inc.\" />" || body="<link href=\"/stylesheets/general.css?" || body="<h1><img alt=\"Spiceworks\" src=\"/images/logos/large.png" || header="Set-Cookie: spiceworks_session=" || banner="Set-Cookie: spiceworks_session=")
+- name: Spiceworks-product
+  rule:
+    - regexps:
+        body:
+            - <meta name="author" content="spiceworks, inc." />
+    - regexps:
+        body:
+            - <link href="/stylesheets/general.css?
+    - regexps:
+        body:
+            - <h1><img alt="spiceworks" src="/images/logos/large.png
+    - regexps:
+        header:
+            - 'set-cookie: spiceworks_session='

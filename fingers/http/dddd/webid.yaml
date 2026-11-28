@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://www.webidsupport.com/\">WeBid" || body="<meta name=\"generator\" content=\"WeBid\">" || header="Set-Cookie: WEBID_ONLINE=" || banner="Set-Cookie: WEBID_ONLINE=")
+- name: WeBid
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.webidsupport.com/">webid
+    - regexps:
+        body:
+            - <meta name="generator" content="webid">
+    - regexps:
+        header:
+            - 'set-cookie: webid_online='

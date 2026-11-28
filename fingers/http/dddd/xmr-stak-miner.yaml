@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Digest realm=\"XMR-Stak-Miner" ||banner="Digest realm=\"XMR-Stak-Miner")
+- name: XMR-Stak-Miner
+  rule:
+    - regexps:
+        header:
+            - digest realm="xmr-stak-miner

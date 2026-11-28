@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(resources/themes/images/logo/favicon.ico)"
+- name: HUAWEI-FusionCompute
+  rule:
+    - regexps:
+        regexp:
+            - (resources/themes/images/logo/favicon.ico)

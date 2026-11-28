@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Accton 24 port Cheetah Switch")
+- name: Accton-24port-Switch
+  rule:
+    - regexps:
+        header:
+            - accton 24 port cheetah switch

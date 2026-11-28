@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)codeclima.{0,50}\\b([a-f0-9]{64})\\b")
+- name: Exposure-CodeClimate-Token
+  rule:
+    - regexps:
+        regexp:
+            - (?i)codeclima.{0,50}\b([a-f0-9]{64})\b

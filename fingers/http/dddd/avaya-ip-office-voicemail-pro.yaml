@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IP Office Voicemail Pro" || cert="IP Office Voicemail Pro")
+- name: AVAYA-IP-Office-Voicemail-Pro
+  rule:
+    - regexps:
+        header:
+            - ip office voicemail pro

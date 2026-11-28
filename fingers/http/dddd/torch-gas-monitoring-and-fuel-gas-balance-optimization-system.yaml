@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="shws/系统日常操作介绍.mht")
+- name: Torch gas monitoring and fuel gas balance optimization system
+  rule:
+    - regexps:
+        body:
+            - shws/系统日常操作介绍.mht

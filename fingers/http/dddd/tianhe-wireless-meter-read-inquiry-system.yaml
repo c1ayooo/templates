@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="关于正则表达式的内容在本书的第10章中有较详细的讨论")
+- name: Tianhe - Wireless Meter Read Inquiry System
+  rule:
+    - regexps:
+        body:
+            - 关于正则表达式的内容在本书的第10章中有较详细的讨论

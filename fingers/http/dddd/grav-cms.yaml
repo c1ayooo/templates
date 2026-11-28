@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: grav-site-") || (body="<meta name=\"generator\" content=\"GravCMS\" />")
+- name: Grav-CMS
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: grav-site-'
+    - regexps:
+        body:
+            - <meta name="generator" content="gravcms" />

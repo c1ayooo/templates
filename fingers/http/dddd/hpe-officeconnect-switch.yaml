@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HPE OfficeConnect Switch" || banner="HPE OfficeConnect Switch")
+- name: HPE-OfficeConnect-Switch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HPE OfficeConnect Switch
+    - regexps:
+        header:
+            - hpe officeconnect switch

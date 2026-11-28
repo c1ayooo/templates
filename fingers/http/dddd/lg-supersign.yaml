@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/ssw/js/user/index.js")
+- name: LG-SuperSign
+  rule:
+    - regexps:
+        body:
+            - src="/ssw/js/user/index.js

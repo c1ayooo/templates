@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Konka Android TV 2969")
+- name: KONKA-TV-2969
+  rule:
+    - regexps:
+        header:
+            - konka android tv 2969

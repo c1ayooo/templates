@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="mint" || header="Server: LinuxMint" || banner="Server: LinuxMint")
+- name: LinuxMint
+  rule:
+    - regexps:
+        header:
+            - mint
+    - regexps:
+        regexp:
+            - 'server: linuxmint'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Draytek V3300 Advanced Router")
+- name: DrayTek-V3300
+  rule:
+    - regexps:
+        header:
+            - draytek v3300 advanced router

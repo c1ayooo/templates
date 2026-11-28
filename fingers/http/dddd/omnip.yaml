@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="static/style/images/tou.png\") no-repeat")
+- name: Omnip
+  rule:
+    - regexps:
+        body:
+            - static/style/images/tou.png") no-repeat

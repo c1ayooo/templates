@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by <a href=\"http://www.phorum.org")
+- name: Phorum
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.phorum.org

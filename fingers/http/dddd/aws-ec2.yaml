@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Ec2-Instance-Id" || banner="Ec2-Instance-Id" || body="Welcome to nginx on Amazon EC2!") || (server="EC2ws")
+- name: AWS-EC2
+  rule:
+    - regexps:
+        header:
+            - ec2-instance-id
+    - regexps:
+        body:
+            - welcome to nginx on amazon ec2!
+    - regexps:
+        header:
+            - 'server: ec2ws'

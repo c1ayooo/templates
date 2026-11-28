@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="$(document).attr(\"title\",\"我被修改啦.哈哈\"")
+- name: Daydao-Property Management Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - $(document).attr("title","我被修改啦.哈哈"

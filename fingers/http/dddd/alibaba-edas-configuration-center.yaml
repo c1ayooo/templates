@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="EDAS配置中心" || body="lccCommonController")
+- name: Alibaba-EDAS Configuration Center
+  rule:
+    - regexps:
+        body:
+            - lcccommoncontroller

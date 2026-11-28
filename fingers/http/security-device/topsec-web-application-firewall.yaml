@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(evpng.fix('div, ul, img, li, input'); //evpng.fix('pngid1, pngid2'))"
+- name: Topsec-WEB-application-firewall
+  rule:
+    - regexps:
+        regexp:
+            - (evpng.fix('div, ul, img, li, input'); //evpng.fix('pngid1, pngid2'))

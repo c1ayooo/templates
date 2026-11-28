@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="new Backbone.Model()" || body="backbone-validation-min.js" || body="backbone.js")
+- name: Backbone
+  rule:
+    - regexps:
+        body:
+            - new backbone.model()
+    - regexps:
+        body:
+            - backbone-validation-min.js
+    - regexps:
+        body:
+            - backbone.js

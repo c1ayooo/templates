@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProductName/CloudIVS 3000S")
+- name: HUAWEI-CloudIVS-3000S
+  rule:
+    - regexps:
+        header:
+            - productname/cloudivs 3000s

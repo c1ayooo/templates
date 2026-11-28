@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SOUND4 PULSE")
+- name: SOUND4-PULSE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SOUND4 PULSE

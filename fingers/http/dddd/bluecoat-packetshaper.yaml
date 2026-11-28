@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PacketShaper Customer Login" || header="pscfgstr=" || banner="pscfgstr=")
+- name: BlueCoat-PacketShaper
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PacketShaper Customer Login
+    - regexps:
+        header:
+            - pscfgstr=

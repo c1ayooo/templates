@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Atlantis" || banner="Server: Atlantis" || title=="Atlantis")
+- name: Atlantis
+  rule:
+    - regexps:
+        header:
+            - 'server: atlantis'

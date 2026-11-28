@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: JSESSIONID" || banner="Set-Cookie: JSESSIONID" || body="<h2>Struts Problem Report</h2>" || body="There is no Action mapped for namespace" || body="No result defined for action and result input" || header="X-Powered-By: Servlet" || banner="X-Powered-By: Servlet" || (header="JBoss" && header="X-Powered-By" && header!="Router") || (banner="JBoss" && banner="X-Powered-By" && banne…
+- name: Oracle-JAVA
+  rule:
+    - regexps:
+        regexp:
+            - 'set-cookie: jsessionid'
+    - regexps:
+        body:
+            - <h2>struts problem report</h2>
+    - regexps:
+        regexp:
+            - there is no action mapped for namespace
+    - regexps:
+        body:
+            - no result defined for action and result input
+    - regexps:
+        regexp:
+            - 'x-powered-by: servlet'
+    - regexps:
+        regexp:
+            - index\.jsp

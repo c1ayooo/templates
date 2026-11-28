@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Reolink Cloud" || banner="Server: Reolink Cloud")
+- name: reolink-Cloud
+  rule:
+    - regexps:
+        header:
+            - 'server: reolink cloud'

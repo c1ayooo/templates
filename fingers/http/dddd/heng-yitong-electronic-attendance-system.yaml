@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<input class=\"an1\" name=\"BtnRst\" id=\"BtnRst\" type=\"reset\" value=\" \" />")
+- name: Heng Yitong - Electronic Attendance System
+  rule:
+    - regexps:
+        body:
+            - <input class="an1" name="btnrst" id="btnrst" type="reset" value=" " />

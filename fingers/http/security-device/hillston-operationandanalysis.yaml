@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/static/css/main.4672616b.chunk.css)"
+- name: hillston-OperationAndAnalysis
+  rule:
+    - regexps:
+        regexp:
+            - (/static/css/main.4672616b.chunk.css)

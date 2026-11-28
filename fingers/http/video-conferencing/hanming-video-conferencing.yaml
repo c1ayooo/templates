@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"win_introduce|/resources/fmweb/other/js/login.js)"
+- name: Hanming-Video-Conferencing
+  rule:
+    - regexps:
+        regexp:
+            - (class="win_introduce|/resources/fmweb/other/js/login.js)

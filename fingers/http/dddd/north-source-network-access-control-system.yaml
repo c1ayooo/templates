@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="欢迎登录北信源网络接入控制系统" || body="localStorage.setItem('docTitle','北信源网络接入控制系统')")
+- name: North Source - Network Access Control System
+  rule:
+    - regexps:
+        body:
+            - 欢迎登录北信源网络接入控制系统
+    - regexps:
+        body:
+            - localstorage.setitem('doctitle','北信源网络接入控制系统')

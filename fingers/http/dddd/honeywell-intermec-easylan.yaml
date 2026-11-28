@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: XCD WebAdmin" || banner="Server: XCD WebAdmin" || body="color=\"BLACK\" size=\"5\">Intermec EasyLAN")
+- name: Honeywell-Intermec-EasyLAN
+  rule:
+    - regexps:
+        regexp:
+            - 'server: xcd webadmin'
+    - regexps:
+        body:
+            - color="black" size="5">intermec easylan

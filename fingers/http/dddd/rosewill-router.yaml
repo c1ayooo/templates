@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RNX-N300RT" || header="Default: admin/admin" || banner="RNX-N300RT")
+- name: rosewill-router
+  rule:
+    - regexps:
+        header:
+            - rnx-n300rt
+    - regexps:
+        header:
+            - 'default: admin/admin'

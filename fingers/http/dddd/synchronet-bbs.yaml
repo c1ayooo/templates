@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Synchronet BBS " || (banner="Server: Synchronet BBS " && banner!="couchdb"))
+- name: Synchronet-BBS
+  rule:
+    - regexps:
+        header:
+            - 'server: synchronet bbs'

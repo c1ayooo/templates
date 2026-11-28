@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="trixbox - User Mode") || (body="/css/trixbox.css") || (body="title=\"trixbox Admin\"")
+- name: Trixbox
+  rule:
+    - regexps:
+        body:
+            - /css/trixbox.css
+    - regexps:
+        body:
+            - title="trixbox admin"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: VPOP3 Mail Http Server" || (banner="Server: VPOP3 Mail Http Server" && banner!="couchdb"))
+- name: VPOP3-Mail-Http-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: vpop3 mail http server'

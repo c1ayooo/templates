@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="PowerLogic" && title="ION" && header="Allegro-Software-RomPager") || header="7650 ION" || header="7550 ION" || header="8650 ION" || header="8600 ION" || header="7300 ION" || header="6200 ION" || banner="7650 ION" || banner="7550 ION" || banner="8650 ION" || banner="8600 ION" || banner="7300 ION" || banner="6200 ION")
+- name: Schneider-PowerLogic-ION
+  rule:
+    - regexps:
+        header:
+            - 7650 ion
+    - regexps:
+        header:
+            - 7550 ion
+    - regexps:
+        header:
+            - 8650 ion
+    - regexps:
+        header:
+            - 8600 ion
+    - regexps:
+        header:
+            - 7300 ion
+    - regexps:
+        header:
+            - 6200 ion

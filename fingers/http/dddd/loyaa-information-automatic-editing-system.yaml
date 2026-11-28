@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Loyaa/common.lib.js")
+- name: Loyaa information automatic editing system
+  rule:
+    - regexps:
+        body:
+            - /loyaa/common.lib.js

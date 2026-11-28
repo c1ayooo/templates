@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">TT-168L</a>")
+- name: TTLiNK-TT-168L
+  rule:
+    - regexps:
+        body:
+            - '>tt-168l</a>'

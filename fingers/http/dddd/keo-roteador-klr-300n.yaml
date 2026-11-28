@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Roteador Wireless KLR 300N")
+- name: KEO-Roteador-KLR-300N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Roteador Wireless KLR 300N

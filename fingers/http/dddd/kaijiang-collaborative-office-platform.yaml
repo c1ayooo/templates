@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/kjoa/sheep/login/login.js")
+- name: Kaijiang- collaborative office platform
+  rule:
+    - regexps:
+        body:
+            - src="/kjoa/sheep/login/login.js

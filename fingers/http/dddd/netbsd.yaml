@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetBSD" || banner="NetBSD-")
+- name: NetBSD
+  rule:
+    - regexps:
+        header:
+            - netbsd
+    - regexps:
+        regexp:
+            - netbsd-

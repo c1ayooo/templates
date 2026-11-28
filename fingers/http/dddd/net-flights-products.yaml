@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"WrzcNet.ico" || body="<a href=\"mailto:webmaster@wrzc.net" || body="url = 'WrzcNet_Vote.asp?stype=view';")
+- name: Net Flights - Products
+  rule:
+    - regexps:
+        body:
+            - href="wrzcnet.ico
+    - regexps:
+        body:
+            - <a href="mailto:webmaster@wrzc.net
+    - regexps:
+        body:
+            - url = 'wrzcnet_vote.asp?stype=view';

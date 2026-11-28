@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<B>S4600-10P-SI</B>")
+- name: DCN-S4600-10P-SI
+  rule:
+    - regexps:
+        body:
+            - <b>s4600-10p-si</b>

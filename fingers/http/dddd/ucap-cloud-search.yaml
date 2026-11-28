@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="智能搜索系统" || body="src=\"http://so.kaipuyun.cn?sitecode=" || body="method=\"post\" action=\"s\" onsubmit=\"return checkSearchForm();\">")
+- name: UCAP-cloud search
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*智能搜索系统
+    - regexps:
+        body:
+            - src="http://so.kaipuyun.cn?sitecode=
+    - regexps:
+        body:
+            - method="post" action="s" onsubmit="return checksearchform();">

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sony LIV" || body="http://sonyliv.com/asset/socialShareLogo" || body="<meta name=\"author\" content=\"Sony Pictures Networks India Pvt. Ltd\">" || body="<meta name=\"twitter:image\" content=\"http://sonyliv.com/asset/socialShareLogo\"/>" || body="content=\"Sony LIV")
+- name: SONY-LIV
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sony LIV
+    - regexps:
+        body:
+            - http://sonyliv.com/asset/socialsharelogo
+    - regexps:
+        body:
+            - <meta name="author" content="sony pictures networks india pvt. ltd">
+    - regexps:
+        regexp:
+            - <meta name="twitter:image" content="http://sonyliv\.com/asset/socialsharelogo"/>
+    - regexps:
+        body:
+            - content="sony liv

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信WEB应用安全网关" || body="this.src='/style/images/rand.php?update=1'")
+- name: Tianren Letter -Web Application Safety Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信WEB应用安全网关
+    - regexps:
+        body:
+            - this.src='/style/images/rand.php?update=1'

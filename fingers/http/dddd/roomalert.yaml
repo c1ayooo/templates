@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RoomAlert" || banner="Room Alert")
+- name: RoomAlert
+  rule:
+    - regexps:
+        header:
+            - roomalert
+    - regexps:
+        header:
+            - room alert

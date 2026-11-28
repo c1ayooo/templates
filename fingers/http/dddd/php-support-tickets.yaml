@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title=\"php support tickets\">PHP Support Tickets" || title="PHP Support Tickets" || body="content=\"Triangle Solutions Ltd")
+- name: PHP-Support-Tickets
+  rule:
+    - regexps:
+        body:
+            - title="php support tickets">php support tickets
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PHP Support Tickets
+    - regexps:
+        body:
+            - content="triangle solutions ltd

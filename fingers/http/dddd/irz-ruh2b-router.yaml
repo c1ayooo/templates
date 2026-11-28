@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IRZ-RUH2b-ROUTER" || title="iRZ RUH2b Router")
+- name: iRZ-RUH2b-ROUTER
+  rule:
+    - regexps:
+        header:
+            - irz-ruh2b-router
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iRZ RUH2b Router

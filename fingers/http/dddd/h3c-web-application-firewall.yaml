@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="H3C WEB应用防火墙")
+- name: H3C-web application firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*H3C WEB应用防火墙

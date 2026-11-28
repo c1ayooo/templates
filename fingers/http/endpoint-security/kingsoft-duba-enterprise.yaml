@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"title\">关于全网部署金山毒霸企业版)"
+- name: kingsoft-DuBa-Enterprise
+  rule:
+    - regexps:
+        regexp:
+            - (class="title">关于全网部署金山毒霸企业版)

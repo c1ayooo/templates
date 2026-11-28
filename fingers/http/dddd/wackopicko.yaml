@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h2>Welcome to WackoPicko</h2>" || body="<h1 id=\"title\"><a href=\"/\">WackoPicko.com</a></h1>")
+- name: WackoPicko
+  rule:
+    - regexps:
+        body:
+            - <h2>welcome to wackopicko</h2>
+    - regexps:
+        body:
+            - <h1 id="title"><a href="/">wackopicko.com</a></h1>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Powered By LJCMS" || (body="/data/attachment" && (body="http://www.itf4.cn" || body="liangjing.org" || body="/tpl/templets" || body="LJCMS")))
+- name: Good Jing Technology - Good Jing Content Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered By LJCMS

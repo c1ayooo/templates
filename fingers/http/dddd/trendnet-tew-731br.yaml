@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<font size=4><b>TEW-731BR")
+- name: TRENDnet-TEW-731BR
+  rule:
+    - regexps:
+        body:
+            - <font size=4><b>tew-731br

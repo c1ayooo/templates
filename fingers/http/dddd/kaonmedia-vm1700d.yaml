@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VM1700D")
+- name: Kaonmedia-VM1700D
+  rule:
+    - regexps:
+        header:
+            - vm1700d

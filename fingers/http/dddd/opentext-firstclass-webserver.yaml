@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: OpenText FC WebServer" || banner="Server: OpenText FC WebServer")
+- name: OpenText-FirstClass-WebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: opentext fc webserver'

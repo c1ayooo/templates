@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span>浩云安防</span></div>")
+- name: Hao Yun Technology - Hao Yun An Defense
+  rule:
+    - regexps:
+        regexp:
+            - <span>浩云安防</span></div>

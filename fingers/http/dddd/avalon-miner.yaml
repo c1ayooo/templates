@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi-bin/luci/avalon/page/index")
+- name: Avalon-Miner
+  rule:
+    - regexps:
+        body:
+            - /cgi-bin/luci/avalon/page/index

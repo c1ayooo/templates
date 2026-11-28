@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="江苏欧索软件有限公司" || body="/ocensoftComm.js" || body="技术支持：<a href=\"http://www.oceansoft.com.cn/\">" || body="Aspx/CaseCenter/ACaseCenter.aspx?pagetype=sxcx&casetype=sscs&casename=" || (body="href=\"/e/action/ListInfo/?" && body="江苏欧索"))
+- name: Ou Co Software
+  rule:
+    - regexps:
+        regexp:
+            - 江苏欧索软件有限公司
+    - regexps:
+        body:
+            - /ocensoftcomm.js
+    - regexps:
+        body:
+            - 技术支持：<a href="http://www.oceansoft.com.cn/">
+    - regexps:
+        body:
+            - aspx/casecenter/acasecenter.aspx?pagetype=sxcx&casetype=sscs&casename=

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DES:Pantum P3000" || title="SEINE P3000" || body="function GotoSN() {location=\"/index.html")
+- name: PANTUM-printer P3000
+  rule:
+    - regexps:
+        header:
+            - des:pantum p3000
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SEINE P3000
+    - regexps:
+        body:
+            - function gotosn() {location="/index.html

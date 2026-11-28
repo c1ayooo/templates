@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NR8000!")
+- name: ZTE-ZXMW-NR8000
+  rule:
+    - regexps:
+        header:
+            - nr8000!

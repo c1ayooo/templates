@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://epbp.jhpa.sinopec.com.cn/\"")
+- name: EPBP system
+  rule:
+    - regexps:
+        body:
+            - href="http://epbp.jhpa.sinopec.com.cn/"

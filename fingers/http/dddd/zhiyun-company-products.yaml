@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="登录智选云" || body="handleXpApplyContact")
+- name: Zhiyun - Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*登录智选云
+    - regexps:
+        body:
+            - handlexpapplycontact

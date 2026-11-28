@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"includes/js/pivotx.js" || body="templates_internal/assets/pivotx.png\" alt=\"PivotX" || body="content=\"PivotX")
+- name: PivotX-Forum
+  rule:
+    - regexps:
+        body:
+            - src="includes/js/pivotx.js
+    - regexps:
+        body:
+            - templates_internal/assets/pivotx.png" alt="pivotx
+    - regexps:
+        body:
+            - content="pivotx

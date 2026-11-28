@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title=".:: Welcome to the Web-Based Configuration::." && body="ZyXEL") || (title=".:: Welcome to the Web-Based Configurator::." && (body="/zycss.css" || body="zyxel")) || title="do Router ZyXEL" || title="Welcome to ZyROUTER" || title="ZyXEL Router" || body="<friendlyName>ZyXEL Router</friendlyName>" || banner="ZyXEL-router")
+- name: ZyXEL-Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*do Router ZyXEL
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to ZyROUTER
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL Router
+    - regexps:
+        body:
+            - <friendlyname>zyxel router</friendlyname>
+    - regexps:
+        header:
+            - zyxel-router

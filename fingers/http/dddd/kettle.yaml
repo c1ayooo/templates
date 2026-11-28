@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Kettle\"")
+- name: Kettle
+  rule:
+    - regexps:
+        header:
+            - realm="kettle"

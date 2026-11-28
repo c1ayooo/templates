@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="OBJECT id=ClientOcx classid=clsid" && body!="Server: couchdb") || (protocol="snmp" && banner="ZNV ZXNVM") || banner="HDIPCam login:")
+- name: Znv-Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - 'hdipcam login:'

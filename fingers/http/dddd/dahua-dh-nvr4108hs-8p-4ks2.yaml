@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DH-NVR4108HS-8P-4KS2")
+- name: dahua-DH-NVR4108HS-8P-4KS2
+  rule:
+    - regexps:
+        header:
+            - dh-nvr4108hs-8p-4ks2

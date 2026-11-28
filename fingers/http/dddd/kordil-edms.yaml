@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="kordil_edms" || banner="kordil_edms" || body=">Kordil EDMS")
+- name: Kordil-EDMS
+  rule:
+    - regexps:
+        header:
+            - kordil_edms
+    - regexps:
+        body:
+            - '>kordil edms'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"huawei M2241")
+- name: HUAWEI-M2241
+  rule:
+    - regexps:
+        header:
+            - realm="huawei m2241

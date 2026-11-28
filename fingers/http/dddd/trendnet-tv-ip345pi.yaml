@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="span>TV-IP345PI</span>")
+- name: TRENDnet-TV-IP345PI
+  rule:
+    - regexps:
+        body:
+            - span>tv-ip345pi</span>

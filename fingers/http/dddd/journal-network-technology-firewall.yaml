@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="apw_form_token" || (body="class=\"login-head clearfix\"" && body="action=\"/logincheck\""))
+- name: Journal Network Technology - Firewall
+  rule:
+    - regexps:
+        body:
+            - apw_form_token

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="TMS8500-IMOS110")
+- name: uniview-TMS8500
+  rule:
+    - regexps:
+        body:
+            - tms8500-imos110

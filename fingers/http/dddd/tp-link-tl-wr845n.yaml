@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="(url.indexOf(\"tplinklogin.net\")" && body="TL-WR845N") || title="TL-WR845N" || header="realm=\"TP-LINK Wireless N Router WR845N" || banner="realm=\"TP-LINK Wireless N Router WR845N")
+- name: TP_LINK-TL-WR845N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TL-WR845N
+    - regexps:
+        regexp:
+            - realm="tp-link wireless n router wr845n

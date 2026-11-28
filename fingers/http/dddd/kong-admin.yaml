@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kong Admin") || (title="kong-admin")
+- name: Kong-Admin
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kong Admin
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*kong-admin

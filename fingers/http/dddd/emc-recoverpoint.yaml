@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="RecoverPoint Management Application" && body="content=\"RecoverPoint Management Application") || body="src=\"scripts/services/wizardDataSharingService.js\"")
+- name: EMC-RecoverPoint
+  rule:
+    - regexps:
+        body:
+            - src="scripts/services/wizarddatasharingservice.js"

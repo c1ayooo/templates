@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ADVA FSP " || body="var gtitle = 'ADVA FSP ")
+- name: ADVA-FSP
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*ADVA FSP '
+    - regexps:
+        body:
+            - var gtitle = 'adva fsp

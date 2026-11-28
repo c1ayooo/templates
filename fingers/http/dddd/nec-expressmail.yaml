@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ESMTP ExpressMail" || (banner="ExpressMail" && banner="POP server"))
+- name: NEC-ExpressMail
+  rule:
+    - regexps:
+        regexp:
+            - esmtp expressmail

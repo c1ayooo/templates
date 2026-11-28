@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="..poMMo.. ." || body="powered by <a href=\"http://www.pommo.org/" || body="poMMo.confirmmsg = ")
+- name: poMMo
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*\.\.poMMo\.\. \.
+    - regexps:
+        body:
+            - powered by <a href="http://www.pommo.org/
+    - regexps:
+        body:
+            - pommo.confirmmsg =

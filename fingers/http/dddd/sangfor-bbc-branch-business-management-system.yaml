@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="location.href = '/bbc/index'")
+- name: Sangfor-BBC branch business management system
+  rule:
+    - regexps:
+        body:
+            - location.href = '/bbc/index'

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered By <a href=\"http://www.mybboard.com" || body="<!-- MyBB is free software developed and maintained" || body="visibility of the MyBB copyright at any time" || body="onchange=\"MyBB.changeLanguage();" || header=" mybb[lastvisit]=" || banner=" mybb[lastvisit]=")
+- name: MyBB
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.mybboard.com
+    - regexps:
+        body:
+            - <!-- mybb is free software developed and maintained
+    - regexps:
+        body:
+            - visibility of the mybb copyright at any time
+    - regexps:
+        body:
+            - onchange="mybb.changelanguage();
+    - regexps:
+        header:
+            - mybb[lastvisit]=

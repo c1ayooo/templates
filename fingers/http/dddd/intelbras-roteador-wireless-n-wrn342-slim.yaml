@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Roteador Wireless N WRN342 Slim")
+- name: Intelbras-Roteador-Wireless-N-WRN342-Slim
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Roteador Wireless N WRN342 Slim

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Access Point 7760")
+- name: HP-3Com-Access-Point-7760
+  rule:
+    - regexps:
+        header:
+            - 3com access point 7760

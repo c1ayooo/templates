@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Cisco IOS-XR" || banner="Cisco IOS XR")
+- name: Cisco-IOS-XR
+  rule:
+    - regexps:
+        header:
+            - 'server: cisco ios-xr'
+    - regexps:
+        header:
+            - cisco ios xr

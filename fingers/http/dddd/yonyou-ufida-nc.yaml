@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Yonyou UAP") || ((body="UFIDA" && body="logo/images/") || (body="logo/images/ufida_nc.png") || title="Yonyou NC" || body="<div id=\"nc_text\">" || body="<div id=\"nc_img\" onmouseover=\"overImage('nc');" || (title=="产品登录界面" && body="UFIDA NC"))
+- name: Yonyou-UFIDA-NC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Yonyou UAP
+    - regexps:
+        regexp:
+            - logo/images/ufida_nc\.png
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Yonyou NC
+    - regexps:
+        body:
+            - <div id="nc_text">
+    - regexps:
+        body:
+            - <div id="nc_img" onmouseover="overimage('nc');

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="zepto.js" || body="zepto.min.js")
+- name: zepto.JS
+  rule:
+    - regexps:
+        body:
+            - zepto.js
+    - regexps:
+        body:
+            - zepto.min.js

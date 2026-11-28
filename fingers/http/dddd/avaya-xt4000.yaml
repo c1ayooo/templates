@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SCOPIA XT4000")
+- name: AVAYA-XT4000
+  rule:
+    - regexps:
+        regexp:
+            - scopia xt4000

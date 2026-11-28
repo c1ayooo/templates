@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"iB-WRA150N" || banner="realm=\"iB-WRA150N")
+- name: iB-WRA150N
+  rule:
+    - regexps:
+        header:
+            - realm="ib-wra150n

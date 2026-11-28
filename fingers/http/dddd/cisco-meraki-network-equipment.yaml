@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Meraki " || ((body="alt=\"Cisco Meraki\" src=\"img/cisco-meraki.png\"" || body="src=\"images/cisco-meraki.png\"") && body!="Server: couchdb"))
+- name: Cisco-meraki network equipment
+  rule:
+    - regexps:
+        header:
+            - meraki

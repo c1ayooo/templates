@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: DrWebServer" || banner="Server: DrWebServer/" || body="alt=\"Dr.Web \"" || header="drweb_personal_office=" || body="/avdesk/includes/system/templates/images/logo_en.png")
+- name: Dr.Web-anti-virus products
+  rule:
+    - regexps:
+        header:
+            - 'server: drwebserver'
+    - regexps:
+        regexp:
+            - 'server: drwebserver/'
+    - regexps:
+        body:
+            - alt="dr.web "
+    - regexps:
+        header:
+            - drweb_personal_office=
+    - regexps:
+        body:
+            - /avdesk/includes/system/templates/images/logo_en.png

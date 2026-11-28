@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- Cloodie HIS" || body="src=\"/design/common/his.logo.white.svg\" alt=\"HIS Logo" || body="href=\"/design/design/cloodie.css")
+- name: Cloodie-HIS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- Cloodie HIS
+    - regexps:
+        body:
+            - src="/design/common/his.logo.white.svg" alt="his logo
+    - regexps:
+        body:
+            - href="/design/design/cloodie.css

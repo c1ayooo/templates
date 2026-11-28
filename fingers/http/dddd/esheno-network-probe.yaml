@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="探针管理与测试系统-登录界面")
+- name: Esheno - Network Probe
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*探针管理与测试系统-登录界面

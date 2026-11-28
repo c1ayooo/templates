@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="//易企邮正式版发布")
+- name: 17mail-email
+  rule:
+    - regexps:
+        regexp:
+            - //易企邮正式版发布

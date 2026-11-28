@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DH-SD59230S")
+- name: dahua-DH-SD59230S
+  rule:
+    - regexps:
+        header:
+            - dh-sd59230s

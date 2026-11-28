@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location = \"/user/home.jsx\";" || body="href=\"/aisc/aisc.css")
+- name: StarAgent
+  rule:
+    - regexps:
+        body:
+            - window.location = "/user/home.jsx";
+    - regexps:
+        body:
+            - href="/aisc/aisc.css

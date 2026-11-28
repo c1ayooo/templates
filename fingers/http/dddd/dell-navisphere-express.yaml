@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="parent.main.location = urlNoNST + \"?nst=\" + top.menu.securityToken")
+- name: Dell-Navisphere-Express
+  rule:
+    - regexps:
+        body:
+            - parent.main.location = urlnonst + "?nst=" + top.menu.securitytoken

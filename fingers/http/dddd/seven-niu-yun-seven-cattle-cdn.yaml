@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="glb.clouddn.com" || body="glb.clouddn.com" || header="glb.qiniucdn.com" || body="glb.qiniucdn.com" || header="cdn.staticfile.org" || body="cdn.staticfile.org" || header="X-Qiniu-Zone")
+- name: Seven Niu Yun - Seven Cattle CDN
+  rule:
+    - regexps:
+        header:
+            - glb.clouddn.com
+    - regexps:
+        body:
+            - glb.clouddn.com
+    - regexps:
+        header:
+            - glb.qiniucdn.com
+    - regexps:
+        body:
+            - glb.qiniucdn.com
+    - regexps:
+        header:
+            - cdn.staticfile.org
+    - regexps:
+        body:
+            - cdn.staticfile.org
+    - regexps:
+        header:
+            - x-qiniu-zone

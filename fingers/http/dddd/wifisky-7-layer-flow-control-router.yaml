@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WIFISKY 7层流控路由器")
+- name: WiFisky-7 layer flow control router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WIFISKY 7层流控路由器

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Crearo Rtsp Server")
+- name: CREARO-streaming media server
+  rule:
+    - regexps:
+        header:
+            - 'server: crearo rtsp server'

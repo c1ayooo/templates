@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ToolJet - Dashboard")
+- name: ToolJet
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ToolJet - Dashboard

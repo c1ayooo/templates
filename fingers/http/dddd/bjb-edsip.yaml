@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EDSIP八爪鱼平台" || body="content=\"同辉EDS多媒体信息发布系统")
+- name: BJB-EDSIP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EDSIP八爪鱼平台
+    - regexps:
+        body:
+            - content="同辉eds多媒体信息发布系统

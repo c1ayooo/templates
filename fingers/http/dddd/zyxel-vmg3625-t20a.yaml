@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VMG3625-T20A")
+- name: ZyXEL-VMG3625-T20A
+  rule:
+    - regexps:
+        header:
+            - vmg3625-t20a

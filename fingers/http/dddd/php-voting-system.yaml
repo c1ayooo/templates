@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"QQ 7000719" || body="content=\"http://www.888072.com" || body="content=\"http://www.vote123.cn")
+- name: PHP voting system
+  rule:
+    - regexps:
+        body:
+            - content="qq 7000719
+    - regexps:
+        body:
+            - content="http://www.888072.com
+    - regexps:
+        body:
+            - content="http://www.vote123.cn

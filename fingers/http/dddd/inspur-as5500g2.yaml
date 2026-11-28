@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Inspur AS5500G2" || body="\"productName\": \"Inspur AS5500G2\",")
+- name: Inspur-AS5500G2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Inspur AS5500G2
+    - regexps:
+        body:
+            - '"productname": "inspur as5500g2",'

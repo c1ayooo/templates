@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR DGN2200v4" || banner="realm=\"NETGEAR DGN2200v4")
+- name: NETGEAR-DGN2200v4
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear dgn2200v4

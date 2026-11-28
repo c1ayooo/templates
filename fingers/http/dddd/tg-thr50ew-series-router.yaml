@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG-NET THR50EW series router")
+- name: TG-THR50EW-series-router
+  rule:
+    - regexps:
+        header:
+            - tg-net thr50ew series router

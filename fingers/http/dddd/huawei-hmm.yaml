@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"hmm_login_box_list" || title="HMM Web")
+- name: HuaWei-HMM
+  rule:
+    - regexps:
+        body:
+            - class="hmm_login_box_list
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HMM Web

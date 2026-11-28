@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SBG5500")
+- name: ZyXEL-SBG5500
+  rule:
+    - regexps:
+        header:
+            - sbg5500

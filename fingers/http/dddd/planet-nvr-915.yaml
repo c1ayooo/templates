@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR-915 login:" || header="realm=\"NVR-915")
+- name: Planet-NVR-915
+  rule:
+    - regexps:
+        header:
+            - 'nvr-915 login:'
+    - regexps:
+        header:
+            - realm="nvr-915

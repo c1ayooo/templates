@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG-NET RSC200W series router")
+- name: TG-RSC200W-series-router
+  rule:
+    - regexps:
+        header:
+            - tg-net rsc200w series router

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var lurl = \"VOS.shtml\"")
+- name: NexG-VForce
+  rule:
+    - regexps:
+        body:
+            - var lurl = "vos.shtml"

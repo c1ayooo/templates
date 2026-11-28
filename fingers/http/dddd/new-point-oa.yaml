@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="新点协同办公系统" || body="请安装新点")
+- name: New point OA
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*新点协同办公系统
+    - regexps:
+        body:
+            - 请安装新点

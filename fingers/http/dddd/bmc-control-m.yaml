@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="BMC Control-M Root CA" || title="Control-M Welcome Page")
+- name: bmc-Control-M
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Control-M Welcome Page

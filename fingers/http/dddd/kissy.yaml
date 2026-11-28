@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="KISSY.ready" || body="kissy-min.js" || body="kissy.js")
+- name: KISSY
+  rule:
+    - regexps:
+        body:
+            - kissy.ready
+    - regexps:
+        body:
+            - kissy-min.js
+    - regexps:
+        body:
+            - kissy.js

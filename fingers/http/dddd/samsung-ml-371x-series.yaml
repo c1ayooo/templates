@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Samsung ML-371x Series")
+- name: Samsung-ML-371x-Series
+  rule:
+    - regexps:
+        header:
+            - samsung ml-371x series

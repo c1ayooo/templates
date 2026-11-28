@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"http://code.54kefu.net/")
+- name: 54Kefu-customer service system
+  rule:
+    - regexps:
+        body:
+            - src="http://code.54kefu.net/

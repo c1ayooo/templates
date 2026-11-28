@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<friendlyName>客厅电视-DLNA<")
+- name: Media-Renderer
+  rule:
+    - regexps:
+        body:
+            - <friendlyname>客厅电视-dlna<

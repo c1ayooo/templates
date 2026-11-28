@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PostMaster Enterprise POP3 Server" || banner="PostMaster Enterprise SMTP" || title="PostMaster Enterprise ")
+- name: Postmaster-Enterprise- Mail System
+  rule:
+    - regexps:
+        header:
+            - postmaster enterprise pop3 server
+    - regexps:
+        header:
+            - postmaster enterprise smtp
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*PostMaster Enterprise '

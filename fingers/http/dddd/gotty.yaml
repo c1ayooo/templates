@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: GoTTY" || header="realm=\"GoTTY" || title=="GoTTY" || (banner="Server: GoTTY" && banner!="X-Generator: Drupal" && banner!="couchdb") || banner="realm=\"GoTTY")
+- name: GoTTY
+  rule:
+    - regexps:
+        header:
+            - 'server: gotty'
+    - regexps:
+        header:
+            - realm="gotty

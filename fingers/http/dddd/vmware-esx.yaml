@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"VMware ESXi" || title="ID_EESX_Welcome" || body="document.write(\"<title>\" + ID_EESX_Welcome + \"</title>\");" || cert="VMware, Inc, ou=VMware ESX" || (body="<meta http-equiv=\"refresh\" content=\"0;url='/ui'\"/>" && header="Content-Length: 258") || title="ID_ESX_Welcome" || body="content=\"VMware ESX " || body="document.write(ID_ESX_VIClientDesc);" || title="ID_VC_Welcome" || (b…
+- name: VMware-ESX
+  rule:
+    - regexps:
+        regexp:
+            - content="vmware esxi
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ID_EESX_Welcome
+    - regexps:
+        regexp:
+            - document\.write\("<title>" \+ id_eesx_welcome \+ "</title>"\);
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ID_ESX_Welcome
+    - regexps:
+        body:
+            - content="vmware esx
+    - regexps:
+        body:
+            - document.write(id_esx_viclientdesc);
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ID_VC_Welcome

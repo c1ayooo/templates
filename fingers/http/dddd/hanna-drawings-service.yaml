@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="HANNA图纸服务")
+- name: Hanna-drawings service
+  rule:
+    - regexps:
+        body:
+            - hanna图纸服务

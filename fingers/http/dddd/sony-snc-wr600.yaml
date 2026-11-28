@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SNC-WR600" || header="realm=\"SNC-WR600")
+- name: SONY-SNC-WR600
+  rule:
+    - regexps:
+        header:
+            - snc-wr600
+    - regexps:
+        regexp:
+            - realm="snc-wr600

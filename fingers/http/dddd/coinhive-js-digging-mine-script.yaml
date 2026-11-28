@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="var miner =" && body="miner.start") || body="CoinHive.Anonymous('" || body="/lib/coinhive.min.js" || body="new CryptoNoter.User" || body="Coin-hive.com/lib")
+- name: COINHIVE-JS digging mine script
+  rule:
+    - regexps:
+        body:
+            - coinhive.anonymous('
+    - regexps:
+        body:
+            - /lib/coinhive.min.js
+    - regexps:
+        body:
+            - new cryptonoter.user
+    - regexps:
+        body:
+            - coin-hive.com/lib

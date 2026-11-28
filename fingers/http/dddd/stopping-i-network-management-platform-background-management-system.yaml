@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"hWebSystemTitle\"")
+- name: Stopping - I. Network Management Platform Background Management System
+  rule:
+    - regexps:
+        body:
+            - id="hwebsystemtitle"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DS7700" || header="Server: DS67x0" || banner="Server: DS67x0")
+- name: Honeywell-DS7700
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DS7700
+    - regexps:
+        header:
+            - 'server: ds67x0'

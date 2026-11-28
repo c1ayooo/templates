@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Salia PLCC")
+- name: cPH2-Charging-Station
+  rule:
+    - regexps:
+        body:
+            - salia plcc

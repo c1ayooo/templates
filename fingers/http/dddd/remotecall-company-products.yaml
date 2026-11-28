@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RemoteCall 用户管理员" || (body="http://www.remotecall.com" && body="msg_abortService"))
+- name: RemoteCall-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RemoteCall 用户管理员

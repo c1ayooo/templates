@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/cust/ZoneGate-Image.jpg\"")
+- name: CISCO-Femtocell
+  rule:
+    - regexps:
+        body:
+            - src="/cust/zonegate-image.jpg"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="HTVOS.js" || (body="images/myjs.js" && body="MSHTML 8.00.6001.19298"))
+- name: Haitian Software - Haitian OA
+  rule:
+    - regexps:
+        body:
+            - htvos.js

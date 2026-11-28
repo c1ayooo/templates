@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR DGND3700" || banner="NETGEAR DGND3700" || body="var host_name=\"DGND3700\"" || body="content=\"DGND3700")
+- name: NETGEAR-DGND3700
+  rule:
+    - regexps:
+        regexp:
+            - netgear dgnd3700
+    - regexps:
+        body:
+            - var host_name="dgnd3700"
+    - regexps:
+        body:
+            - content="dgnd3700

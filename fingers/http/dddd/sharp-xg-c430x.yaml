@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="XG-C430X" || header="realm=\"XG-C430X" || banner="SHARP XG-C430X")
+- name: SHARP-XG-C430X
+  rule:
+    - regexps:
+        header:
+            - xg-c430x
+    - regexps:
+        regexp:
+            - realm="xg-c430x
+    - regexps:
+        regexp:
+            - sharp xg-c430x

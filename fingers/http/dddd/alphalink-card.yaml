@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AlphaLink Card")
+- name: AlphaLink-Card
+  rule:
+    - regexps:
+        header:
+            - alphalink card

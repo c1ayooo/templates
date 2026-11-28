@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Node-RED")
+- name: Node-RED-Admin
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Node-RED

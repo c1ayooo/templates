@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PHP探针-UPUPW绿色服务器平台")
+- name: PHP-UPUPW Green Server Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PHP探针-UPUPW绿色服务器平台

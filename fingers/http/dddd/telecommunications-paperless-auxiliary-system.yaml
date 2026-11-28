@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="佛山电信无纸化辅助系统")
+- name: Telecommunications paperless auxiliary system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*佛山电信无纸化辅助系统

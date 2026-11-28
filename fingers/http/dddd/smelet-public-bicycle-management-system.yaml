@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Skins/Bicycle/css/login.css\"")
+- name: Smelet-Public Bicycle Management System
+  rule:
+    - regexps:
+        body:
+            - href="/skins/bicycle/css/login.css"

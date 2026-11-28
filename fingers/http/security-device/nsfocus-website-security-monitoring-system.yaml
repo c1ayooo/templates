@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(stylesheet/nsfocus|nsfocus.png|/login_logo_wsm_zh_cn.png)"
+- name: NSFOCUS-Website-security-monitoring-system
+  rule:
+    - regexps:
+        regexp:
+            - (stylesheet/nsfocus|nsfocus.png|/login_logo_wsm_zh_cn.png)

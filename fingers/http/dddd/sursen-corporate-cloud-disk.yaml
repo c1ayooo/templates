@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360书生企业云盘" || body="<h1>欢迎使用360书生云盘！</h1>" || body="<p>Copyright@2016 pan.surdoc.net All Rights</p>")
+- name: SURSEN - corporate cloud disk
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360书生企业云盘
+    - regexps:
+        body:
+            - <h1>欢迎使用360书生云盘！</h1>
+    - regexps:
+        body:
+            - <p>copyright@2016 pan.surdoc.net all rights</p>

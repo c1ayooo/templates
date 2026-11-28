@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IBM System x3650" || cert="IBM System x3650")
+- name: IBM-x3650
+  rule:
+    - regexps:
+        header:
+            - ibm system x3650

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="汉码软件" || body="alt=\"汉码软件LOGO" || body="content=\"汉码软件")
+- name: Hassan Software - Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*汉码软件
+    - regexps:
+        regexp:
+            - alt="汉码软件logo
+    - regexps:
+        regexp:
+            - content="汉码软件

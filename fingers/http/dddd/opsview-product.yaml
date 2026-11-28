@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/images/opsview_logo_large.gif" || body="/images/OpsviewCommunityLogo-large.png" || body="Follow @opsview" || title="Opsview")
+- name: OpsView-product
+  rule:
+    - regexps:
+        body:
+            - /images/opsview_logo_large.gif
+    - regexps:
+        body:
+            - /images/opsviewcommunitylogo-large.png
+    - regexps:
+        body:
+            - follow @opsview
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Opsview

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco ACE" || banner="Cisco ACE" || header="ACE XML Gateway" || banner="ACE XML Gateway" || banner="ACE 4710")
+- name: Cisco-ACE
+  rule:
+    - regexps:
+        header:
+            - cisco ace
+    - regexps:
+        header:
+            - ace xml gateway
+    - regexps:
+        header:
+            - ace 4710

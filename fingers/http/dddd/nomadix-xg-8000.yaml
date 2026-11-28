@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="XG 8000" || header="realm=\"XG 8000" || title="XG 8000: Login")
+- name: NOMADIX-XG-8000
+  rule:
+    - regexps:
+        header:
+            - xg 8000
+    - regexps:
+        regexp:
+            - realm="xg 8000
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*XG 8000: Login'

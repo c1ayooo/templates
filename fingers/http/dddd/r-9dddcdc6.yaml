@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="360新天擎" || body="appid\":\"skylar6" || body="/task/index/detail?id={item.id}" || body="已过期或者未授权，购买请联系4008-136-360" || title="360天擎" || title="360天擎终端安全管理系统")
+- name: 奇安信-天擎
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360新天擎
+    - regexps:
+        body:
+            - appid":"skylar6
+    - regexps:
+        body:
+            - /task/index/detail?id={item.id}
+    - regexps:
+        body:
+            - 已过期或者未授权，购买请联系4008-136-360
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360天擎
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360天擎终端安全管理系统

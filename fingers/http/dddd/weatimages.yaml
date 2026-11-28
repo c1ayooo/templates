@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://nazarkin.name/projects/weatimages" || body="<meta name=\"Generator\" content=\"Weatimages\"/>" || body="<div align=\"center\" class=\"weatimages_toppest_navig\" style=\"text-decoration:underline;\">")
+- name: Weatimages
+  rule:
+    - regexps:
+        body:
+            - <a href="http://nazarkin.name/projects/weatimages
+    - regexps:
+        body:
+            - <meta name="generator" content="weatimages"/>
+    - regexps:
+        body:
+            - <div align="center" class="weatimages_toppest_navig" style="text-decoration:underline;">

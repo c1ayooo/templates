@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZurmoCRM - Sign in")
+- name: ZurmoCRM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZurmoCRM - Sign in

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="5WAN_5LAN_SSL_IPSec_VPN_Router")
+- name: 5WAN_5LAN_SSL_IPSec_VPN_Router
+  rule:
+    - regexps:
+        header:
+            - 5wan_5lan_ssl_ipsec_vpn_router

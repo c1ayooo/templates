@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<img src=\"images/enSilo_Logo.png")
+- name: FORTINET-enSilo
+  rule:
+    - regexps:
+        body:
+            - <img src="images/ensilo_logo.png

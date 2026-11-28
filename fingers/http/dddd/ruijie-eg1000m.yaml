@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EG1000M")
+- name: Ruijie-EG1000M
+  rule:
+    - regexps:
+        header:
+            - eg1000m

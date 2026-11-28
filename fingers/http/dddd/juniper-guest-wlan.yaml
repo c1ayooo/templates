@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Juniper Guest WLAN")
+- name: Juniper-Guest-WLAN
+  rule:
+    - regexps:
+        header:
+            - juniper guest wlan

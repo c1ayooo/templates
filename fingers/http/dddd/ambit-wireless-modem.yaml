@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ambit Wireless CableModem")
+- name: Ambit-Wireless-Modem
+  rule:
+    - regexps:
+        header:
+            - ambit wireless cablemodem

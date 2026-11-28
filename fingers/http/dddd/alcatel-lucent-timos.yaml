@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TiMOS")
+- name: Alcatel_Lucent-TiMOS
+  rule:
+    - regexps:
+        header:
+            - timos

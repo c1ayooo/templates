@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="VMware Appliance Management") || (title="VMware NSX" || (header="Server: NSX" && header!="Server: NSX LB") || body="/VMW_NSX_Logo-Black-Triangle-500w.png" || (banner="Server: NSX" && banner!="Server: NSX LB"))
+- name: vmware-NSX
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware NSX
+    - regexps:
+        body:
+            - /vmw_nsx_logo-black-triangle-500w.png

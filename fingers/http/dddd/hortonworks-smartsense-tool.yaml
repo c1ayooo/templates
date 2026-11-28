@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Hortonworks SmartSense Tool is loading..." || body="name=\"hstapp/config/environment\"")
+- name: Hortonworks-SmartSense-Tool
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hortonworks SmartSense Tool is loading\.\.\.
+    - regexps:
+        body:
+            - name="hstapp/config/environment"

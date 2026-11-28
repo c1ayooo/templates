@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Oraclecommercecloud" || body="id=\"oracle-cc" || banner="realm=\"Oraclecommercecloud")
+- name: Oracle-Commerce-Cloud
+  rule:
+    - regexps:
+        header:
+            - realm="oraclecommercecloud
+    - regexps:
+        body:
+            - id="oracle-cc

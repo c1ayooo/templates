@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="绿盟云激活" || body="/aurora_nsfocus.png")
+- name: NSFOCUS-Aurora Self Scan Agent
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*绿盟云激活
+    - regexps:
+        body:
+            - /aurora_nsfocus.png

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UCR11-v2")
+- name: Advantech-UCR11-v2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UCR11-v2

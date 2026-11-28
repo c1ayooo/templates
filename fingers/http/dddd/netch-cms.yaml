@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href='http://www.wqcms.com" || body="inc/wqcms.js" || body="style/wangqi/style.css")
+- name: Netch-CMS
+  rule:
+    - regexps:
+        body:
+            - powered by <a href='http://www.wqcms.com
+    - regexps:
+        body:
+            - inc/wqcms.js
+    - regexps:
+        regexp:
+            - style/wangqi/style\.css

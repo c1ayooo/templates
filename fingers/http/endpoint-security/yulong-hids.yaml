@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<h1>驭龙</h1>|<h2>yulong - a cool hids system.</h2>)"
+- name: yulong-HIDS
+  rule:
+    - regexps:
+        regexp:
+            - (<h1>驭龙</h1>|<h2>yulong - a cool hids system.</h2>)

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="songinfo.php" || body="Copyright Spacial Audio Solutions" || body="href=\"http://www.spacialaudio.com/products/sambroadcaster/\"" || body="<meta HTTP-equiv=\"REFRESH\" content=\"0;url=playing.html\">")
+- name: samPHPweb
+  rule:
+    - regexps:
+        body:
+            - songinfo.php
+    - regexps:
+        body:
+            - copyright spacial audio solutions
+    - regexps:
+        body:
+            - href="http://www.spacialaudio.com/products/sambroadcaster/"
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0;url=playing.html">

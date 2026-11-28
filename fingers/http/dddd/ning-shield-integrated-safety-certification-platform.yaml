@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"dynamicPasswordWithMobile\">")
+- name: Ning Shield - Integrated Safety Certification Platform
+  rule:
+    - regexps:
+        body:
+            - id="dynamicpasswordwithmobile">

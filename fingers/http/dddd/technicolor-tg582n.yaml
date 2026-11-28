@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var headertext = 'Technicolor&nbsp;TG582n'" || body="var headertext = 'Technicolor TG582n'" || cert="Technicolor TG582n")
+- name: Technicolor-TG582n
+  rule:
+    - regexps:
+        body:
+            - var headertext = 'technicolor&nbsp;tg582n'
+    - regexps:
+        body:
+            - var headertext = 'technicolor tg582n'

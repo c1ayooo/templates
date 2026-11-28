@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"img/by_web.png\"") || (title="互联世界" && title="物联未来-登录")
+- name: 中移铁通-禹路由
+  rule:
+    - regexps:
+        body:
+            - src="img/by_web.png"

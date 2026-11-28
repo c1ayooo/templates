@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Privoxy" || header="Proxy-Agent: Privoxy" || banner="Proxy-Agent: Privoxy")
+- name: Privoxy agent
+  rule:
+    - regexps:
+        regexp:
+            - privoxy
+    - regexps:
+        regexp:
+            - 'proxy-agent: privoxy'

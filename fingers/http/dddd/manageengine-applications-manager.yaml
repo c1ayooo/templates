@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/appmanager.js" || title="Applications Manager " || header="Cookie: JSESSIONID_APM_9090" || banner="Cookie: JSESSIONID_APM_9090")
+- name: ManageEngine-Applications-Manager
+  rule:
+    - regexps:
+        body:
+            - /appmanager.js
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Applications Manager '
+    - regexps:
+        regexp:
+            - 'cookie: jsessionid_apm_9090'

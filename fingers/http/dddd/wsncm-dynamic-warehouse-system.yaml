@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login\">WSNCM动态仓单系统")
+- name: WSNCM-dynamic warehouse system
+  rule:
+    - regexps:
+        body:
+            - class="login">wsncm动态仓单系统

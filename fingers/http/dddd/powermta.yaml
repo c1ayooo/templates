@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"PowerMTA" || (header="HTTP/1.0 403" && body="<html><body>Access denied.  Please consult the http-access directive in the User's Guide for more information.</body>") || banner="PowerMTA(TM)")
+- name: PowerMTA
+  rule:
+    - regexps:
+        header:
+            - basic realm="powermta
+    - regexps:
+        header:
+            - powermta(tm)

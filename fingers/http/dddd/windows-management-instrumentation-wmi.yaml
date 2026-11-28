@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WMI v3" || banner="Server: WMI v3" || header="Server: WMI v5" || banner="Server: WMI v5")
+- name: Windows-Management-Instrumentation（WMI）
+  rule:
+    - regexps:
+        header:
+            - 'server: wmi v3'
+    - regexps:
+        header:
+            - 'server: wmi v5'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="client/android/bin/LenovoBox.apk" || (title="云存储系统" && body="alt=\"联想企业网盘Android客户端下载\""))
+- name: Lenovo companies network disk
+  rule:
+    - regexps:
+        body:
+            - client/android/bin/lenovobox.apk

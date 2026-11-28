@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Eudemon 1000E" || banner="Eudemon1000E" || header="Huawei Eudemon1000E-N6")
+- name: 华为-Eudemon-1000E
+  rule:
+    - regexps:
+        header:
+            - eudemon 1000e
+    - regexps:
+        header:
+            - eudemon1000e
+    - regexps:
+        regexp:
+            - huawei eudemon1000e-n6

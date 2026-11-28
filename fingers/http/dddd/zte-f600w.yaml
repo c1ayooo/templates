@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="F600W" || banner="F600W")
+- name: ZTE-F600W
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*F600W
+    - regexps:
+        header:
+            - f600w

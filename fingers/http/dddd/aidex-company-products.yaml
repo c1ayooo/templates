@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: aidex" || (body="Powered by" && body="http://www.aidex.de/") || (banner="Server: aidex" && banner!="couchdb"))
+- name: AIDEX-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - 'server: aidex'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Q330" || banner="Server: Q330" || (body="name=\"PWR\" value=\"Turn on Baler Power" && body!="Server: couchdb"))
+- name: Quanterra-Q330
+  rule:
+    - regexps:
+        header:
+            - 'server: q330'

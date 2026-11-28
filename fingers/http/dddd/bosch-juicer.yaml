@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"MES3500" || banner="MES3500")
+- name: Bosch-juicer
+  rule:
+    - regexps:
+        regexp:
+            - basic realm="mes3500
+    - regexps:
+        header:
+            - mes3500

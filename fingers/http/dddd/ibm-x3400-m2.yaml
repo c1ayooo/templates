@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IBM System x3400 M2")
+- name: IBM-x3400-M2
+  rule:
+    - regexps:
+        header:
+            - ibm system x3400 m2

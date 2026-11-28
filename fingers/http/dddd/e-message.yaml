@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="emessage 管理界面")
+- name: 泛微-E-message
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*emessage 管理界面

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"RCP, 管理平台\"")
+- name: Ruijie- Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - content="rcp, 管理平台"

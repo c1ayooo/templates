@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Linksys RT31P2" || banner="realm=\"Linksys RT31P2")
+- name: LINKSYS-RT31P2
+  rule:
+    - regexps:
+        header:
+            - realm="linksys rt31p2

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR R6220" || banner="NETGEAR R6220" || title="NETGEAR Router R6220 ")
+- name: NETGEAR-R6220
+  rule:
+    - regexps:
+        regexp:
+            - netgear r6220
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*NETGEAR Router R6220 '

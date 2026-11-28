@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/web-data/img\"" || title="Dreambox WebControl")
+- name: open-Dreambox
+  rule:
+    - regexps:
+        body:
+            - src="/web-data/img"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Dreambox WebControl

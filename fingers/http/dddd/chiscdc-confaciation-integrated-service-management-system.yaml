@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"zwx-app-loading-sub-title\">初次加载会比较慢，请耐心等待</div>")
+- name: Chiscdc - Confaciation Integrated Service Management System
+  rule:
+    - regexps:
+        body:
+            - <div class="zwx-app-loading-sub-title">初次加载会比较慢，请耐心等待</div>

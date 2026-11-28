@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="黑盾运维安全网关(HD-SGS/V4.0)")
+- name: Strait Information - Black Shield Operation and Safety Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*黑盾运维安全网关\(HD-SGS/V4\.0\)

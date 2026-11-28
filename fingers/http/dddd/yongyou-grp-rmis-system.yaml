@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="用友GRP-RMIS系统" || body="meta http-equiv=\"GRP-RMIS" || body="href=\"clientfile/RmisUpdate.exe")
+- name: yongyou-GRP-RMIS system
+  rule:
+    - regexps:
+        body:
+            - meta http-equiv="grp-rmis
+    - regexps:
+        body:
+            - href="clientfile/rmisupdate.exe

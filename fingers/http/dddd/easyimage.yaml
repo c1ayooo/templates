@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EasyImage")
+- name: EasyImage-简单图床
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EasyImage

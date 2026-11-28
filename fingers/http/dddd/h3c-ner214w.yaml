@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NER214W系统管理")
+- name: H3C-NER214W
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NER214W系统管理

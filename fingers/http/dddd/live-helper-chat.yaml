@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Live Helper Chat") || (body="Live.Helper.Chat") || (body~="(?i)Copyright.\\(c\\).2019.Remigijus.Kiminas")
+- name: Live-Helper-Chat
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Live Helper Chat
+    - regexps:
+        body:
+            - live.helper.chat
+    - regexps:
+        regexp:
+            - (?i)Copyright.\(c\).2019.Remigijus.Kiminas

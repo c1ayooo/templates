@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="function onLoad() {             window.location.href = 'Login.html';         }")
+- name: Exploration management information system
+  rule:
+    - regexps:
+        body:
+            - function onload() {             window.location.href = 'login.html';         }

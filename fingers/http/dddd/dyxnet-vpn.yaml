@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DYXNET network")
+- name: DYXNET-VPN
+  rule:
+    - regexps:
+        header:
+            - dyxnet network

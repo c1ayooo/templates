@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="流媒体编码器专业版</span>")
+- name: Stream media encoder
+  rule:
+    - regexps:
+        body:
+            - 流媒体编码器专业版</span>

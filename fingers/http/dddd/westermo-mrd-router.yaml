@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Westermo MRD-" || banner="Westermo MRD-")
+- name: Westermo-MRD-Router
+  rule:
+    - regexps:
+        header:
+            - westermo mrd-

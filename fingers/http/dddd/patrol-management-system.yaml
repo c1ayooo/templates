@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementById(\"pcode\").src = \"/user/vcodes.action?ts=\"" || title=="巡检管理系统")
+- name: Patrol management system
+  rule:
+    - regexps:
+        regexp:
+            - document\.getelementbyid\("pcode"\)\.src = "/user/vcodes\.action\?ts="

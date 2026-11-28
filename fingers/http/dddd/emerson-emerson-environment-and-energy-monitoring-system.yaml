@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alert(\"网络断连或者IDU-S没有启动.")
+- name: Emerson - Emerson Environment and Energy Monitoring System
+  rule:
+    - regexps:
+        body:
+            - alert("网络断连或者idu-s没有启动.

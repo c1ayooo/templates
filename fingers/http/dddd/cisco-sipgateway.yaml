@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Cisco-SIPGateway" || header="Server: Cisco-SIPGateway")
+- name: CISCO-SIPGateway
+  rule:
+    - regexps:
+        header:
+            - 'server: cisco-sipgateway'

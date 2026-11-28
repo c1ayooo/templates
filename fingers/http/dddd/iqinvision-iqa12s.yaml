@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IQA12S")
+- name: IQinVision-IQA12S
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IQA12S

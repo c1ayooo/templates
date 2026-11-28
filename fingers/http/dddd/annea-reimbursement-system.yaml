@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"dSiteTitle\"" || (body="by:lin.zhibin" && (body="window.external.AddFavorite(location.href,document.title);" || body="安财")))
+- name: Annea-reimbursement system
+  rule:
+    - regexps:
+        body:
+            - <div id="dsitetitle"

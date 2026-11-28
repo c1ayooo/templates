@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Brother MFC-8510DN" || body="id=\"modelName\"><h1>MFC-8510DN")
+- name: Brother-8510dn printer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Brother MFC-8510DN
+    - regexps:
+        body:
+            - id="modelname"><h1>mfc-8510dn

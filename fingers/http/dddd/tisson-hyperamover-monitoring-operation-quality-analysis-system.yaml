@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="DLQAweb_deploy/WebResource.axd")
+- name: Tisson-Hyperamover Monitoring Operation Quality Analysis System
+  rule:
+    - regexps:
+        body:
+            - dlqaweb_deploy/webresource.axd

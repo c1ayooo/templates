@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="华阳检测仪器PMS设备巡检系统")
+- name: HMI-PMS equipment inspection system
+  rule:
+    - regexps:
+        body:
+            - 华阳检测仪器pms设备巡检系统

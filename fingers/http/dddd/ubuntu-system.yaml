@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ubuntu" || body="Welcome to nginx on Ubuntu!" || banner="x01ubuntu")
+- name: Ubuntu-system
+  rule:
+    - regexps:
+        header:
+            - ubuntu
+    - regexps:
+        body:
+            - welcome to nginx on ubuntu!
+    - regexps:
+        regexp:
+            - x01ubuntu

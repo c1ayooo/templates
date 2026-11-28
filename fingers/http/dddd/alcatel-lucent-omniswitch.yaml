@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Webview Logon Page" || body="document.write(errmsg==\"\"?\"&nbsp;\"" || (header="/web/content/login.html" && header="Agranat-EmWeb") || (banner="/web/content/login.html" && banner="Agranat-EmWeb"))
+- name: Alcatel_Lucent-Omniswitch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Webview Logon Page
+    - regexps:
+        body:
+            - document.write(errmsg==""?"&nbsp;"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AXIMCom Product" || body="href='style/AXIM/table.css'")
+- name: AXIMCom-Product
+  rule:
+    - regexps:
+        header:
+            - aximcom product
+    - regexps:
+        body:
+            - href='style/axim/table.css'

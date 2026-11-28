@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ACEmanager" || body="brander/ACEmanager.css" || body="redir=redir+\"/admin/AceManager\"")
+- name: SierraWireless-AirLinkManager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ACEmanager
+    - regexps:
+        body:
+            - brander/acemanager.css
+    - regexps:
+        body:
+            - redir=redir+"/admin/acemanager"

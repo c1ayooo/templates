@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HP-Web-JetAdmin" || banner="Server: HP-Web-JetAdmin" || title="HP Web Jetadmin")
+- name: HP-Web-JetAdmin
+  rule:
+    - regexps:
+        header:
+            - 'server: hp-web-jetadmin'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HP Web Jetadmin

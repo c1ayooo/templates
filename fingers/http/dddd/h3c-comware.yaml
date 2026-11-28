@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="ssh" && banner="COMWARE") || banner="H3C Comware")
+- name: H3C-Comware
+  rule:
+    - regexps:
+        header:
+            - h3c comware

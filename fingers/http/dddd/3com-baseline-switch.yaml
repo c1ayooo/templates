@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Baseline Switch" || banner="Baseline Switch ")
+- name: 3COM-Baseline-Switch
+  rule:
+    - regexps:
+        regexp:
+            - 3com baseline switch
+    - regexps:
+        header:
+            - baseline switch

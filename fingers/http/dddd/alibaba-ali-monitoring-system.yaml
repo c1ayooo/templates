@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="阿里集团监控系统" || (body="/monitor/css/monitor.css" && body="href=\"/monitor/monitoritem/monitorItemList.htm"))
+- name: Alibaba-Ali Monitoring System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*阿里集团监控系统

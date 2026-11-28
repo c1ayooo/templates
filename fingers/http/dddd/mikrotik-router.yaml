@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((((title="RouterOS" && body="mikrotik") || title="mikrotik routeros" || (title="Configuration" && body="RouterOS" && body="mikrotik")) && header!="drupal" && body!="<h2>Blog Comments</h2>" && body!="Server: couchdb" && header!="ReeCam IP Camera") || (banner="MikroTik RouterOS" || (protocol="snmp" && banner="RouterOS")))
+- name: MikroTik-Router
+  rule:
+    - regexps:
+        header:
+            - mikrotik routeros

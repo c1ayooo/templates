@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NetPilot" || body="/images/netpilot/favicon.ico" || body="href=\"/sys/images/tree.css\" title=\"NetPilot" || banner="NetPilot")
+- name: Netpilot-Company Products
+  rule:
+    - regexps:
+        header:
+            - netpilot
+    - regexps:
+        body:
+            - /images/netpilot/favicon.ico
+    - regexps:
+        body:
+            - href="/sys/images/tree.css" title="netpilot

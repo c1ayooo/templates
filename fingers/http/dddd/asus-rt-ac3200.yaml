@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RT-AC3200" || banner="RT-AC3200" || body="<div class=\"prod_madelName\">RT-AC3200" || body="class=\"prod_madelName\" style=\"margin-left:78px;\">RT-AC3200" || body="Capture(status_router.sys_model)</script></div>Asus RT-AC3200" || body="var product_name='RT-AC3200'" || banner="Asus RT-AC3200")
+- name: ASUS-RT-AC3200
+  rule:
+    - regexps:
+        header:
+            - rt-ac3200
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac3200
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-ac3200
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div>asus rt-ac3200
+    - regexps:
+        body:
+            - var product_name='rt-ac3200'
+    - regexps:
+        regexp:
+            - asus rt-ac3200

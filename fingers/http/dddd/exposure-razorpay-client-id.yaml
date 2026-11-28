@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="rzp_(live|test)_.{14}")
+- name: Exposure-Razorpay-Client-ID
+  rule:
+    - regexps:
+        regexp:
+            - rzp_(live|test)_.{14}

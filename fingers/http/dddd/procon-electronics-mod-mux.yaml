@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Procon Electronics Mod-Mux" || banner="Server: Procon Electronics Mod-Mux")
+- name: Procon-Electronics-Mod-Mux
+  rule:
+    - regexps:
+        header:
+            - 'server: procon electronics mod-mux'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: OnceAS-WebContainer" || body="class=\"STYLE8\">北京万里红科技股份有限公司</span>" || banner="Server: OnceAS-WebContainer")
+- name: Superred-Management System
+  rule:
+    - regexps:
+        header:
+            - 'server: onceas-webcontainer'
+    - regexps:
+        regexp:
+            - class="style8">北京万里红科技股份有限公司</span>

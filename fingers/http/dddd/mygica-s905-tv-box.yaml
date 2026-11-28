@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MyGica_S905 TV Box")
+- name: MyGica-S905-TV-Box
+  rule:
+    - regexps:
+        header:
+            - mygica_s905 tv box

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ecoband Networks")
+- name: ECOBAND-network products
+  rule:
+    - regexps:
+        header:
+            - ecoband networks

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/brands/guardian/favicon.ico\"")
+- name: Digital_guardian companies
+  rule:
+    - regexps:
+        body:
+            - href="/brands/guardian/favicon.ico"

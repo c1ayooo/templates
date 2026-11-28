@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="视云实战平台")
+- name: Netposa-Visual Cloud Battle Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*视云实战平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Blue Coat SG-S500")
+- name: BROADCOM-SG-S500
+  rule:
+    - regexps:
+        header:
+            - blue coat sg-s500

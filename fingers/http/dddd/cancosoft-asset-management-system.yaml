@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="佳克实物资产全生命周期的数据分析管理软件" || body="var path = \"/cassets\";")
+- name: CANCOSOFT-Asset Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*佳克实物资产全生命周期的数据分析管理软件
+    - regexps:
+        body:
+            - var path = "/cassets";

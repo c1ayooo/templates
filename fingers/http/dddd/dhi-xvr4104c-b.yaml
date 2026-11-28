@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DHI-XVR4104C-B")
+- name: DHI-XVR4104C-B
+  rule:
+    - regexps:
+        header:
+            - dhi-xvr4104c-b

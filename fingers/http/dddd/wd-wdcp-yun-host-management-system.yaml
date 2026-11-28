@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="href=\"http://www.wdlinux.cn/bbs/index.php" && body="linux云主机") || title="wdCP云主机管理系统" || header="Set-Cookie: wdcpsessionID" || banner="Set-Cookie: wdcpsessionID")
+- name: WD-WDCP Yun Host Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*wdCP云主机管理系统
+    - regexps:
+        header:
+            - 'set-cookie: wdcpsessionid'

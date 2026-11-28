@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: fastmirror" || (banner="Server: fastmirror" && banner!="couchdb"))
+- name: Fast-Mirror
+  rule:
+    - regexps:
+        header:
+            - 'server: fastmirror'

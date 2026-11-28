@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(copy_right = {cn : \"\", en |var opzoon_ver)"
+- name: beijinghuayu-SafeGateway
+  rule:
+    - regexps:
+        regexp:
+            - '(copy_right = {cn : "", en |var opzoon_ver)'

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="欢迎使用 SuperMap iServer 6R" || body="window.location.href=\"iserver\";" || body="id=\"copyright\"><a href=\"http://www.supermap.com.cn" || title="SuperMap iServer")
+- name: SuperMap-iServer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*欢迎使用 SuperMap iServer 6R
+    - regexps:
+        body:
+            - window.location.href="iserver";
+    - regexps:
+        body:
+            - id="copyright"><a href="http://www.supermap.com.cn
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SuperMap iServer

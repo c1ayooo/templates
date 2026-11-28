@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Eltex Router" || banner="realm=\"Eltex Router" || (protocol="snmp" && banner="Eltex Router"))
+- name: Eltex-Router
+  rule:
+    - regexps:
+        header:
+            - realm="eltex router

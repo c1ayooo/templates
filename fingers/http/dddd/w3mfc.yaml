@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: W3MFC" || (banner="server: W3MFC" && banner!="couchdb"))
+- name: W3MFC
+  rule:
+    - regexps:
+        header:
+            - 'server: w3mfc'

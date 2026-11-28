@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/netopen/theme/css/inFrame.css" || title="Huawei NetOpen System")
+- name: HuaWei-NetOpen
+  rule:
+    - regexps:
+        body:
+            - /netopen/theme/css/inframe.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Huawei NetOpen System

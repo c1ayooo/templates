@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/Integrats/GS.Sub.SystemManager/doLogin/json")
+- name: Tong Soft Network Technology - Cloud Education Platform
+  rule:
+    - regexps:
+        body:
+            - /integrats/gs.sub.systemmanager/dologin/json

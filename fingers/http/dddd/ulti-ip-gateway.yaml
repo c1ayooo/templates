@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ULTI IP Gateway" || banner="realm=\"ULTI IP Gateway")
+- name: ULTI-IP-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="ulti ip gateway

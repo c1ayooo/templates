@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="环境监控系统" && body=" var ierrorcode = args.ErrorCode") || title="计通机房环境监控系统")
+- name: Shenzhen Putong - Equipment Room Environmental Monitoring System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*计通机房环境监控系统

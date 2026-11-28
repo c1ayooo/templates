@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Verint Sign-in")
+- name: Verint-Workforce-Optimization
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Verint Sign-in

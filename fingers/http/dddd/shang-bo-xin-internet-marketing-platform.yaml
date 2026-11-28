@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/sunbox/assets/js/ace.min.js")
+- name: Shang Bo Xin - Internet Marketing Platform
+  rule:
+    - regexps:
+        body:
+            - /sunbox/assets/js/ace.min.js

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NEC NetworkPrinter500081")
+- name: NEC-NetworkPrinter500081
+  rule:
+    - regexps:
+        header:
+            - nec networkprinter500081

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NS3552-8P-2S Managed Switch")
+- name: NS3552-Switch
+  rule:
+    - regexps:
+        header:
+            - ns3552-8p-2s managed switch

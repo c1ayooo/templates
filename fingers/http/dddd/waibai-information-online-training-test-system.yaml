@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="连接中，请稍候" && header="index.html") || body="App_Image/PXSystem" || body="App_Image/System")
+- name: Waibai Information - Online Training Test System
+  rule:
+    - regexps:
+        body:
+            - app_image/pxsystem
+    - regexps:
+        body:
+            - app_image/system

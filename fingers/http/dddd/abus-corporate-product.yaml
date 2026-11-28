@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ABUS company products")
+- name: Abus-corporate product
+  rule:
+    - regexps:
+        header:
+            - abus company products

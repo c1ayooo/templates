@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="LGATE-902")
+- name: LGATE-902
+  rule:
+    - regexps:
+        body:
+            - lgate-902

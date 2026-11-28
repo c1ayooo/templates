@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"s8000/asp/style/dahua.css")
+- name: Real-time data statistics system
+  rule:
+    - regexps:
+        body:
+            - href="s8000/asp/style/dahua.css

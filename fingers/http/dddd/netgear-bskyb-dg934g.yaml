@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"BSkyB DG934G \"" || banner="realm=\"BSkyB DG934G \"")
+- name: NETGEAR-BSkyB-DG934G
+  rule:
+    - regexps:
+        header:
+            - realm="bskyb dg934g "

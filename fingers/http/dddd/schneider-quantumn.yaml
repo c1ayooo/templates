@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Schneider Electric Telecontrol - Industrial Web Control")
+- name: Schneider-Quantumn
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Schneider Electric Telecontrol - Industrial Web Control

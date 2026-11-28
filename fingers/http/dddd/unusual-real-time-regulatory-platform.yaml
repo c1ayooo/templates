@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var tips = objAccount.attr(\"tips\")")
+- name: Unusual real-time regulatory platform
+  rule:
+    - regexps:
+        body:
+            - var tips = objaccount.attr("tips")

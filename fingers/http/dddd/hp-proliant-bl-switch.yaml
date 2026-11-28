@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP ProLiant BL p-Class C-GbE2 Interconnect Switch")
+- name: HP-ProLiant-BL-Switch
+  rule:
+    - regexps:
+        header:
+            - hp proliant bl p-class c-gbe2 interconnect switch

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">CenturyLink&reg; Modem Configuration Actiontec M1000<")
+- name: CenturyLink-Actiontec-M1000
+  rule:
+    - regexps:
+        body:
+            - '>centurylink&reg; modem configuration actiontec m1000<'

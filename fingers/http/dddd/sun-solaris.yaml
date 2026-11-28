@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="login: Solaris 5.9 (SUN)" || banner="Sun Solaris" || header="Sun Solaris" || banner="sun_ssh" || banner="SunOS" || header="SunOS")
+- name: SUN-Solaris
+  rule:
+    - regexps:
+        header:
+            - 'login: solaris 5.9 (sun)'
+    - regexps:
+        header:
+            - sun solaris
+    - regexps:
+        header:
+            - sun_ssh
+    - regexps:
+        header:
+            - sunos

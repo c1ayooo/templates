@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Fabric OS" || banner="Fabric OS (tm)  Release")
+- name: Fabric-OS
+  rule:
+    - regexps:
+        header:
+            - fabric os
+    - regexps:
+        regexp:
+            - fabric os \(tm\)  release

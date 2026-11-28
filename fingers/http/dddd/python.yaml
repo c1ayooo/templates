@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="python" || header="Django" || banner="python" || banner="Django")
+- name: Python
+  rule:
+    - regexps:
+        regexp:
+            - python
+    - regexps:
+        header:
+            - django

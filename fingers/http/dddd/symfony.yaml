@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by symfony" || body="Powered by <a href=\"http://www.symfony-project.org/\">")
+- name: Symfony
+  rule:
+    - regexps:
+        body:
+            - powered by symfony
+    - regexps:
+        body:
+            - powered by <a href="http://www.symfony-project.org/">

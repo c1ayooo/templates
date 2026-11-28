@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="FNET HTTP - Freescale Embedded Web Server" || (banner="FNET HTTP - Freescale Embedded Web Server" && banner="Server: "))
+- name: FNET-HTTP-Freescale-Embedded-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: fnet http - freescale embedded web server'

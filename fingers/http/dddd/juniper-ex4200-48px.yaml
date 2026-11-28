@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ex4200-48px" || body="class=\"jweb-title uppercase\"> - ex4200-48px")
+- name: JUNIPer-EX4200-48px
+  rule:
+    - regexps:
+        regexp:
+            - ex4200-48px
+    - regexps:
+        regexp:
+            - class="jweb-title uppercase"> - ex4200-48px

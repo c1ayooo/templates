@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"ino-body\"")
+- name: INOERP-product
+  rule:
+    - regexps:
+        body:
+            - id="ino-body"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="USG20-VPN" || title="USG20-VPN")
+- name: ZyXEL-USG20-VPN
+  rule:
+    - regexps:
+        header:
+            - usg20-vpn
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*USG20-VPN

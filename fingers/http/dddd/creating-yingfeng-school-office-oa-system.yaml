@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background=\"OA/images/index/OAlogin.jpg\"")
+- name: Creating Yingfeng - School Office OA System
+  rule:
+    - regexps:
+        body:
+            - background="oa/images/index/oalogin.jpg"

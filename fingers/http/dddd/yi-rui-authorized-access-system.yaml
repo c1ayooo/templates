@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/authjsp/login.jsp" || body="FE0174BB-F093-42AF-AB20-7EC621D10488" || title="易瑞授权访问系统")
+- name: Yi Rui Authorized Access System
+  rule:
+    - regexps:
+        body:
+            - /authjsp/login.jsp
+    - regexps:
+        body:
+            - fe0174bb-f093-42af-ab20-7ec621d10488
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*易瑞授权访问系统

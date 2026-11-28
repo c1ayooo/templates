@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天宫一体化运营平台")
+- name: China Unicom - Tiangong Integrated Operation Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天宫一体化运营平台

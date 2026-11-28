@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Topsec TopAudit" || (body="TopAudit" && body="TA-W 登录系统"))
+- name: Tiandin-Topaudit
+  rule:
+    - regexps:
+        header:
+            - topsec topaudit

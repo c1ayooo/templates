@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HUGHES HT1200" || header="HUGHES HT1200")
+- name: HUGHES-HT-1200
+  rule:
+    - regexps:
+        header:
+            - hughes ht1200

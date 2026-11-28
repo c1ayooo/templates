@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!--警示提示处-->" || (body="<h1 class=\"logo\">安防综合管理平台</h1>" && ( body="杭州海康威视系统技术有限公司 版权所有" || body="serviceIP" ) ))
+- name: HikVision - Security Platform
+  rule:
+    - regexps:
+        body:
+            - <!--警示提示处-->

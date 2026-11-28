@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="majorsec")
+- name: Jiasi Safety - Falcon Host Security Response System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*majorsec

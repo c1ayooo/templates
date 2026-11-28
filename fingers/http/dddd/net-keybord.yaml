@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Net Keybord-Webs" || banner="server: Net Keybord-Webs")
+- name: Net-Keybord
+  rule:
+    - regexps:
+        header:
+            - net keybord-webs
+    - regexps:
+        regexp:
+            - 'server: net keybord-webs'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(id=\"js_title\">视频图像信息库</span>)"
+- name: dahua-VIID
+  rule:
+    - regexps:
+        regexp:
+            - (id="js_title">视频图像信息库</span>)

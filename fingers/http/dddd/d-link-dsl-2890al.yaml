@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Product Page : DSL-2890AL" || body="<a href=\"http://support.dlink.com\" target=\"_blank\">DSL-2890AL" || server="DSL-2890AL" || banner="DSL-2890AL")
+- name: D-Link-DSL-2890AL
+  rule:
+    - regexps:
+        body:
+            - 'product page : dsl-2890al'
+    - regexps:
+        body:
+            - <a href="http://support.dlink.com" target="_blank">dsl-2890al
+    - regexps:
+        regexp:
+            - 'server: dsl-2890al'
+    - regexps:
+        header:
+            - dsl-2890al

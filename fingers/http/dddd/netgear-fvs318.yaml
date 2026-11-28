@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FVS318" || (header="Netgear" && body="top.html"))
+- name: NETGEAR-FVS318
+  rule:
+    - regexps:
+        header:
+            - fvs318

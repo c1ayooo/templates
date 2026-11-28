@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(this.src='/style/images/rand.php?update=1')"
+- name: Topsec-TTopWAF
+  rule:
+    - regexps:
+        regexp:
+            - (this.src='/style/images/rand.php?update=1')

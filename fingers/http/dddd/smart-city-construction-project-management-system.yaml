@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"sitenametitle\">智慧城建项目管理系统</p")
+- name: Smart City Construction Project Management System
+  rule:
+    - regexps:
+        body:
+            - id="sitenametitle">智慧城建项目管理系统</p

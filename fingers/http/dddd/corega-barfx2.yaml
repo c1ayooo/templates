@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"CG-BAR FX2" || banner="CG-BAR FX2")
+- name: corega-BARFX2
+  rule:
+    - regexps:
+        regexp:
+            - realm="cg-bar fx2
+    - regexps:
+        header:
+            - cg-bar fx2

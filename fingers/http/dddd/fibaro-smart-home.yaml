@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Fibaro Home Center")
+- name: FIBARO - Smart Home
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Fibaro Home Center

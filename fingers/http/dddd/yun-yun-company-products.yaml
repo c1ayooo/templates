@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="技术支持：北京广通信达科技有限公司 <br />")
+- name: Yun Yun - Company Products
+  rule:
+    - regexps:
+        body:
+            - 技术支持：北京广通信达科技有限公司 <br />

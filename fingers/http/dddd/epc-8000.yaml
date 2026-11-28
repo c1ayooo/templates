@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EPC-8000 FTP server")
+- name: EPC-8000
+  rule:
+    - regexps:
+        header:
+            - epc-8000 ftp server

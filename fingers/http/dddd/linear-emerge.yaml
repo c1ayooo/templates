@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Linear eMerge") || (body="/emerge.ico")
+- name: Linear-eMerge
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Linear eMerge
+    - regexps:
+        body:
+            - /emerge.ico

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="OX253P")
+- name: OX253P
+  rule:
+    - regexps:
+        header:
+            - ox253p

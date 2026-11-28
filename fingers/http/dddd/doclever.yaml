@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="@click.prevent=\"login\" :loading=\"loginPending\"")
+- name: DOClever
+  rule:
+    - regexps:
+        body:
+            - '@click.prevent="login" :loading="loginpending"'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (path=".jsp") || (header="jsp" || header="Servlet" || header="JBoss" || header="JSESSIONID" || banner="jsp" || banner="Servlet" || banner="JBoss" || banner="JSESSIONID")
+- name: JSP
+  rule:
+    - regexps:
+        header:
+            - servlet
+    - regexps:
+        regexp:
+            - jboss
+    - regexps:
+        regexp:
+            - jsessionid

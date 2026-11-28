@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"loagin_title\">TENDA N60" || banner="tenda-N60" || header="realm=\"Tenda N60" || banner="realm=\"Tenda N60")
+- name: 腾达-N60
+  rule:
+    - regexps:
+        body:
+            - class="loagin_title">tenda n60
+    - regexps:
+        header:
+            - tenda-n60
+    - regexps:
+        header:
+            - realm="tenda n60

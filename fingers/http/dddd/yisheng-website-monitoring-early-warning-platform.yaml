@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="任子行网站监控预警平台")
+- name: Yisheng - Website Monitoring Early Warning Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*任子行网站监控预警平台

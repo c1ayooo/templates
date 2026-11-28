@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="全视通集成平台")
+- name: Zhuhai full vision - integrated platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*全视通集成平台

@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="H-ui.js" || body="H-ui.min.js" || body="html5shi.js" || body="/css/H-ui.min.css" || body="/css/H-ui.login.css" || body="/h-ui.admin/")
+- name: H_ui
+  rule:
+    - regexps:
+        body:
+            - h-ui.js
+    - regexps:
+        body:
+            - h-ui.min.js
+    - regexps:
+        body:
+            - html5shi.js
+    - regexps:
+        body:
+            - /css/h-ui.min.css
+    - regexps:
+        body:
+            - /css/h-ui.login.css
+    - regexps:
+        body:
+            - /h-ui.admin/

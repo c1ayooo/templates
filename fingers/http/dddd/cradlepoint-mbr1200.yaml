@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CradlePoint MBR1200 Gateway" || banner="CradlePoint MBR1200")
+- name: cradlepoint-MBR1200
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CradlePoint MBR1200 Gateway
+    - regexps:
+        regexp:
+            - cradlepoint mbr1200

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="明御综合日志审计")
+- name: Anheng Information - Ting Yu Comprehensive Log Audit
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*明御综合日志审计

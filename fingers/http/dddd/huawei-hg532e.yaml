@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HG532e")
+- name: HUAWEI-HG532e
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HG532e

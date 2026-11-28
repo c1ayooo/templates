@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="LANCOM L-321agn Wireless" || body="src=\"/images/prodimg.jpeg\" alt=\" LANCOM L-321agn Wireless" || server="LANCOM L-321agn Wireless" || title="LANCOM L-321agn Wireless")
+- name: LANCOM-L-321agn-Wireless
+  rule:
+    - regexps:
+        header:
+            - lancom l-321agn wireless
+    - regexps:
+        regexp:
+            - src="/images/prodimg\.jpeg" alt=" lancom l-321agn wireless
+    - regexps:
+        regexp:
+            - 'server: lancom l-321agn wireless'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LANCOM L-321agn Wireless

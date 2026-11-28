@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="images/guacamole-logo" || title="Guacamole Gateway" || (body="Guacamole - Clientless Remote Desktop" && body="scripts/guac-ui.js"))
+- name: APACHE-Guacamole
+  rule:
+    - regexps:
+        body:
+            - images/guacamole-logo
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Guacamole Gateway

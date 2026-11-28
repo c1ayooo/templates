@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="登录青铜器RDM</b></div>")
+- name: Bronze RDM-Company Products
+  rule:
+    - regexps:
+        body:
+            - 登录青铜器rdm</b></div>

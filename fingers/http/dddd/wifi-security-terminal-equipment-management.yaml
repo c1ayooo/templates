@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1>WIFI安全终端设备管理</h1>")
+- name: WiFi security terminal equipment management
+  rule:
+    - regexps:
+        body:
+            - <h1>wifi安全终端设备管理</h1>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Rogatkin's" || banner="Rogatkin's")
+- name: Miniature-JWS
+  rule:
+    - regexps:
+        header:
+            - rogatkin's

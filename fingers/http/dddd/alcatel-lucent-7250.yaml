@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Alcatel-Lucent 7250" || banner="realm=\"Alcatel-Lucent 7250")
+- name: Alcatel_Lucent-7250
+  rule:
+    - regexps:
+        header:
+            - realm="alcatel-lucent 7250

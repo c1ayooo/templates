@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZXV10-I508C")
+- name: ZTE-ZXV10-I508C
+  rule:
+    - regexps:
+        header:
+            - zxv10-i508c

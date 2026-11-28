@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG670" || ((body="var headertext = 'MediaAccess TG670 v2';" || body="var headertext = 'Technicolor TG670';") && title="home") || cert="Technicolor TG670")
+- name: technicolor-TG670
+  rule:
+    - regexps:
+        header:
+            - tg670

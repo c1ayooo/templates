@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-1800" || cert="PowerEdge-1800")
+- name: DELL-PowerEdge-1800
+  rule:
+    - regexps:
+        header:
+            - poweredge-1800

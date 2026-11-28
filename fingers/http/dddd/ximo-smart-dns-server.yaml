@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="西默智能DNS")
+- name: Ximo- Smart DNS Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*西默智能DNS

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/app_qjuserinfo/qjuserinfoadd.jsp" || body="/IMAGES/default/first/xtoa_logo.png" || body="src=\"SYSTEMFILES/JS/IAWebClientActivexCheck.js\"")
+- name: Inhpe-OA
+  rule:
+    - regexps:
+        regexp:
+            - /app_qjuserinfo/qjuserinfoadd\.jsp
+    - regexps:
+        regexp:
+            - /images/default/first/xtoa_logo\.png
+    - regexps:
+        body:
+            - src="systemfiles/js/iawebclientactivexcheck.js"

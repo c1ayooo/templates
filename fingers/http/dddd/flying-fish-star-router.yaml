@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"css/R1Login.css\"" || body="src=\"chinesehl.js\"")
+- name: Flying Fish Star - Router
+  rule:
+    - regexps:
+        body:
+            - href="css/r1login.css"
+    - regexps:
+        body:
+            - src="chinesehl.js"

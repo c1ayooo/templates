@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/minio/loader.css\"" || title="Minio Browser")
+- name: MINIO-Browser
+  rule:
+    - regexps:
+        regexp:
+            - href="/minio/loader\.css"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Minio Browser

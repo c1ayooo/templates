@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DDK-1700BC" || banner="DDK-1700BC")
+- name: IPX-DDK-1700BC
+  rule:
+    - regexps:
+        regexp:
+            - realm="ddk-1700bc
+    - regexps:
+        header:
+            - ddk-1700bc

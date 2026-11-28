@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="-----BEGIN PGP PRIVATE KEY BLOCK-----")
+- name: Exposure-PGP-私钥块
+  rule:
+    - regexps:
+        body:
+            - '-----begin pgp private key block-----'

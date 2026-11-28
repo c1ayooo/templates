@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR WNR2020" || body="var model=\"WNR2020\"" || title="NETGEAR Wireless Router WNR2020" || banner="NETGEAR WNR2020")
+- name: NETGEAR-WNR2020
+  rule:
+    - regexps:
+        regexp:
+            - netgear wnr2020
+    - regexps:
+        body:
+            - var model="wnr2020"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Wireless Router WNR2020

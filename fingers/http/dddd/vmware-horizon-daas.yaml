@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: VMware Horizon DaaS" || title="VMware Horizon DaaS" || banner="Server: VMware Horizon DaaS" || (cert="VMware" && cert="DaaS"))
+- name: VMware-Horizon-DaaS
+  rule:
+    - regexps:
+        header:
+            - 'server: vmware horizon daas'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Horizon DaaS

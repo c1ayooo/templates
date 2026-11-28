@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(id=\"cuocx\" classid=\"clsid:a7ff7a36-3eef-4139-bfc0-faeb4c8eba08)"
+- name: Kedacom-phoenix
+  rule:
+    - regexps:
+        regexp:
+            - (id="cuocx" classid="clsid:a7ff7a36-3eef-4139-bfc0-faeb4c8eba08)

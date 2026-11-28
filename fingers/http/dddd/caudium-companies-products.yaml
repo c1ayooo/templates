@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Caudium" || header="X-Got-Fish: Pike" || banner="X-Got-Fish: Pike")
+- name: Caudium companies products
+  rule:
+    - regexps:
+        header:
+            - caudium
+    - regexps:
+        header:
+            - 'x-got-fish: pike'

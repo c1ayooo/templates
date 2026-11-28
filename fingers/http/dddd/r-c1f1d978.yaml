@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="远程通CHANJET_Remote") || (body="<META HTTP-EQUIV=\"REFRESH\" CONTENT=\"0; URL=/GNRemote.dll?GNFunction=CheckLogin&ok=Web_sc/programs.gn&error=Web_sc/login.gn&Language=Web_sc")
+- name: 畅捷通-远程通
+  rule:
+    - regexps:
+        body:
+            - 远程通chanjet_remote
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0; url=/gnremote.dll?gnfunction=checklogin&ok=web_sc/programs.gn&error=web_sc/login.gn&language=web_sc

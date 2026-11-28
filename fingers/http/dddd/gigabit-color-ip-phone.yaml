@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Gigabit Color IP Phone" || banner="realm=\"Gigabit Color IP Phone")
+- name: Gigabit-Color-IP-Phone
+  rule:
+    - regexps:
+        header:
+            - realm="gigabit color ip phone

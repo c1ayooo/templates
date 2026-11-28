@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Dell 24 Port Gigabit Ethernet")
+- name: Dell-24port-Switch
+  rule:
+    - regexps:
+        header:
+            - dell 24 port gigabit ethernet

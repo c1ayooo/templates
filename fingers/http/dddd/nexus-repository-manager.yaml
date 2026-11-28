@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: nexus/" || banner="server: nexus/" || (body=" Nexus Repository Manager" && body="progressMessage('Initializing ...')"))
+- name: Nexus-Repository-Manager
+  rule:
+    - regexps:
+        header:
+            - 'server: nexus/'

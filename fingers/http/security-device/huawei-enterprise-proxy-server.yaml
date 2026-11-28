@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(huawei technologies co., ltd.|<form name=\"frmlogon\" id=\"frmlogon\" method=\"post\"  action=\"/operatorlogin\" onsubmit=\"return check()\">)"
+- name: HuaWei-Enterprise-proxy-server
+  rule:
+    - regexps:
+        regexp:
+            - (huawei technologies co., ltd.|<form name="frmlogon" id="frmlogon" method="post"  action="/operatorlogin" onsubmit="return check()">)

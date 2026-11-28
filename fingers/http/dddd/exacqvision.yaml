@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="exacqVision")
+- name: exacqVision-网络服务
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*exacqVision

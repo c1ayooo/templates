@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to the Dominion SX" || title="Raritan Dominion SX")
+- name: Raritan-Dominion-SX
+  rule:
+    - regexps:
+        regexp:
+            - welcome to the dominion sx
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Raritan Dominion SX

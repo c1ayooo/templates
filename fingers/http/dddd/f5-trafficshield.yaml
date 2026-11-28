@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="asinfo=" || banner="F5-TrafficShield" || header="asinfo=" || header="F5-TrafficShield")
+- name: F5-TrafficShield
+  rule:
+    - regexps:
+        header:
+            - asinfo=
+    - regexps:
+        header:
+            - f5-trafficshield

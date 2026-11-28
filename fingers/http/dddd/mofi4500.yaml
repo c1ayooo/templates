@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MOFI4500")
+- name: MOFI4500
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MOFI4500

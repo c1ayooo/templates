@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: eMule" || (title="eMule" && body!="<h2>Blog Comments</h2>") || (banner="Server: eMule" && banner!="couchdb"))
+- name: eMule
+  rule:
+    - regexps:
+        header:
+            - 'server: emule'

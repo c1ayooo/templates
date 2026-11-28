@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AppDirector with Cookie Persistency")
+- name: Radware-AppDirector
+  rule:
+    - regexps:
+        header:
+            - appdirector with cookie persistency

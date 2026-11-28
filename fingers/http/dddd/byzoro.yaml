@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PatrolFlow" || body="&nbsp;PatrolFlow 多业务安全网关" || title="Patflow--管理平台")
+- name: BYZORO-安全网关
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PatrolFlow
+    - regexps:
+        body:
+            - '&nbsp;patrolflow 多业务安全网关'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Patflow--管理平台

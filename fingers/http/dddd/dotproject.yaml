@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/images/dp_icon.gif")
+- name: dotproject
+  rule:
+    - regexps:
+        body:
+            - /images/dp_icon.gif

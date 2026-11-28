@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"more_info\":\"http://nms.versa.com/errors/4001\"")
+- name: Versa-Director-API-Endpoint
+  rule:
+    - regexps:
+        body:
+            - '"more_info":"http://nms.versa.com/errors/4001"'

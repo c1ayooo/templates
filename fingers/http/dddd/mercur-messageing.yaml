@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: MERCUR Messaging" || title="MERCUR Messaging 2005" || banner="Server: MERCUR Messaging")
+- name: mercur-Messageing
+  rule:
+    - regexps:
+        header:
+            - 'server: mercur messaging'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MERCUR Messaging 2005

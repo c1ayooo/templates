@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Lenel Remove Admin use LeftTop setup button")
+- name: lenel-video-management
+  rule:
+    - regexps:
+        body:
+            - lenel remove admin use lefttop setup button

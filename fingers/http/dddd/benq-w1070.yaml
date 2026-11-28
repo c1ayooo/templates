@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="W1070")
+- name: BenQ-W1070
+  rule:
+    - regexps:
+        header:
+            - w1070

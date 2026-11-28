@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="Powered By WSTMart" && header!="couchdb" && header!="drupal") || body="href=\"/wstmart/home/")
+- name: Shang Tao Software - WSTMART
+  rule:
+    - regexps:
+        body:
+            - href="/wstmart/home/

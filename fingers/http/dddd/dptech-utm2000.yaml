@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="DPTECH" && banner="UTM2000") || banner="DPTECH UTM2000")
+- name: DPtech-UTM2000
+  rule:
+    - regexps:
+        header:
+            - dptech utm2000

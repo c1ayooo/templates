@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR WNR614" || title="NETGEAR Router WNR614")
+- name: NETGEAR-WNR614
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear wnr614
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router WNR614

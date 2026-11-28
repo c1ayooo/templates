@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="VMS - Signalisation Ver-mac inc")
+- name: VER_MAC-Company Products
+  rule:
+    - regexps:
+        header:
+            - vms - signalisation ver-mac inc

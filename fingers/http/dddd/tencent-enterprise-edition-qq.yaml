@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://wpa.b.qq.com/cgi/wpa.php" || body="href=\"http://wpa.qq.com/")
+- name: Tencent - Enterprise Edition QQ
+  rule:
+    - regexps:
+        body:
+            - http://wpa.b.qq.com/cgi/wpa.php
+    - regexps:
+        body:
+            - href="http://wpa.qq.com/

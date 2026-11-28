@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Juniper Networks, Inc. mx960" || body="face=\"verdana\">MX960" || banner="Juniper_MX960" || banner="MX960_CE")
+- name: JUNIPer-mx960
+  rule:
+    - regexps:
+        header:
+            - juniper networks, inc. mx960
+    - regexps:
+        body:
+            - face="verdana">mx960
+    - regexps:
+        header:
+            - juniper_mx960
+    - regexps:
+        header:
+            - mx960_ce

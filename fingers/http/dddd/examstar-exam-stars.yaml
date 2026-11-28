@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/examstar_icon.ico" || body="<div class=\"content-bottom-text\">考试星为您提供方便、高效的考试服务</div>")
+- name: Examstar-Exam Stars
+  rule:
+    - regexps:
+        body:
+            - /examstar_icon.ico
+    - regexps:
+        body:
+            - <div class="content-bottom-text">考试星为您提供方便、高效的考试服务</div>

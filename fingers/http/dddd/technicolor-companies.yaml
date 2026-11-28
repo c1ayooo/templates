@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Technicolor" || banner="realm=\"Technicolor")
+- name: Technicolor companies
+  rule:
+    - regexps:
+        header:
+            - realm="technicolor

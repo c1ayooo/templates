@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR4104HS" || header="NVR4104HS")
+- name: 大华-DH-NVR4104HS
+  rule:
+    - regexps:
+        header:
+            - nvr4104hs

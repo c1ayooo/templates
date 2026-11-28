@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="G6 FTP Server" || banner="Gene6 FTP Server")
+- name: Gene6-FTP
+  rule:
+    - regexps:
+        header:
+            - g6 ftp server
+    - regexps:
+        header:
+            - gene6 ftp server

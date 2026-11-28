@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="css/ubnt-icon" || (body="/static/js/uv3.f52e5bd5bc905aef1f095e4e2c1299b3c2bae675.min.js" && body="NVR") || (cert="UniFi-Video Controller" && cert="R&D"))
+- name: UniFi-unified
+  rule:
+    - regexps:
+        body:
+            - css/ubnt-icon

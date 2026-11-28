@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="可以用window.self.location.href")
+- name: Tax system
+  rule:
+    - regexps:
+        body:
+            - 可以用window.self.location.href

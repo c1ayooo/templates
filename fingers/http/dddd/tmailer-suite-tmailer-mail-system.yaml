@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Tmailer" || body="content=\"Tmailer" || body="href=\"/tmailer/img/logo/favicon.ico")
+- name: TMAILER_SUITE-TMAILER Mail System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tmailer
+    - regexps:
+        regexp:
+            - content="tmailer
+    - regexps:
+        regexp:
+            - href="/tmailer/img/logo/favicon\.ico

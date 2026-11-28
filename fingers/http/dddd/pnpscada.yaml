@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to Plug and Play Scada" || title="Login - PnPSCADA" || body="style='font-family:arial;font-size:10px'>PNPSCADA ")
+- name: PnPSCADA
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Plug and Play Scada
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - PnPSCADA
+    - regexps:
+        body:
+            - style='font-family:arial;font-size:10px'>pnpscada

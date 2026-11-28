@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="e看牙云口腔")
+- name: LINKEDCARE-E Watching Tooth Yunkou Mali Clinics Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*e看牙云口腔

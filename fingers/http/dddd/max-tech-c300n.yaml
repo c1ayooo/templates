@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MAX-C300N")
+- name: Max_Tech-C300N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MAX-C300N

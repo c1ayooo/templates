@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta name=\"generator\" content=\"UBB.threads" || body="<a href=\"http://www.groupee.com/landing/goto.php?a=ubb.classic\">Powered by UBB.classic&trade")
+- name: UBB-Forum
+  rule:
+    - regexps:
+        body:
+            - <meta name="generator" content="ubb.threads
+    - regexps:
+        body:
+            - <a href="http://www.groupee.com/landing/goto.php?a=ubb.classic">powered by ubb.classic&trade

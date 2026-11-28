@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通营业无纸化系统" || body="//获取营业台席PC机 IP地址 MAC地址")
+- name: China Unicom - business paperless system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通营业无纸化系统
+    - regexps:
+        body:
+            - //获取营业台席pc机 ip地址 mac地址

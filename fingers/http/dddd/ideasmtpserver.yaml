@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="smtp" && banner="IdeaSmtpServer") || banner="ESMTP IdeaSmtpServer")
+- name: IdeaSmtpServer
+  rule:
+    - regexps:
+        header:
+            - esmtp ideasmtpserver

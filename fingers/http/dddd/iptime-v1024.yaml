@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"/images2/login_title.v1024.gif\"")
+- name: ipTIME-V1024
+  rule:
+    - regexps:
+        body:
+            - '"/images2/login_title.v1024.gif"'

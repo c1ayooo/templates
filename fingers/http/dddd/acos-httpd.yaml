@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ACOS HTTPD" || banner="Server: ACOS HTTPD")
+- name: ACOS-HTTPD
+  rule:
+    - regexps:
+        header:
+            - 'server: acos httpd'

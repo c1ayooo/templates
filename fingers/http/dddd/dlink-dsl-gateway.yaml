@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DSL Gateway" || banner="realm=\"DSL Gateway")
+- name: DLink-DSL-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="dsl gateway

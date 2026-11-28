@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://www.vcalendar.org\">VCalendar</a>" || body="<link href=\"Styles/Basic/Style.css\"")
+- name: VCalendar
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.vcalendar.org">vcalendar</a>
+    - regexps:
+        body:
+            - <link href="styles/basic/style.css"

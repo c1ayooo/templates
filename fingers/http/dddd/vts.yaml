@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: VTS" && header!="couchdb" && body!="Server: couchdb") || banner="Server: VTS" || (body="<head><title>Error Message</title><link rel=\"stylesheet\" href=\"/VTS.css\">" && header!="couchdb" && body!="Server: couchdb"))
+- name: VTS
+  rule:
+    - regexps:
+        header:
+            - 'server: vts'

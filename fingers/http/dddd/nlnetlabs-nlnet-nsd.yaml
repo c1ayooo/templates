@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"NSD\"" || banner="Basic realm=\"NSD\"" || banner="NSD Demo Server" || (protocol="dns" && banner="NSD"))
+- name: NLNETLABS-NLnet-NSD
+  rule:
+    - regexps:
+        header:
+            - basic realm="nsd"
+    - regexps:
+        header:
+            - nsd demo server

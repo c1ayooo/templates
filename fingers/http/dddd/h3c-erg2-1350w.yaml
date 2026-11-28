@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ERG2-1350W系统管理")
+- name: H3C-ERG2-1350W
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ERG2-1350W系统管理

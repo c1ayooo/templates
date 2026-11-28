@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Nagios XI" || body="Click the link below to get started using Nagios XI." || body="/nagiosxi/images/favicon.ico")
+- name: Nagios-XI
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Nagios XI
+    - regexps:
+        body:
+            - click the link below to get started using nagios xi.
+    - regexps:
+        body:
+            - /nagiosxi/images/favicon.ico

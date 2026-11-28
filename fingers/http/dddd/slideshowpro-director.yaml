@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"simple-footer\"><span>SlideShowPro Director" || body="</div> <!--close login-container--></body>")
+- name: SlideShowPro-Director
+  rule:
+    - regexps:
+        body:
+            - <div id="simple-footer"><span>slideshowpro director
+    - regexps:
+        body:
+            - </div> <!--close login-container--></body>

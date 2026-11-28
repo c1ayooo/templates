@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Xibo Digital Signage - Please Login") || (body="theme/default/img/xibologo.png")
+- name: Xibo-Digital-Signage
+  rule:
+    - regexps:
+        body:
+            - theme/default/img/xibologo.png

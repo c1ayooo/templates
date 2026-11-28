@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="script/Ent.base.js") || (title="浙大恩特") || (body="entsoft/LoginAction.entphone?method=logon")
+- name: 浙大恩特客户资源管理系统
+  rule:
+    - regexps:
+        body:
+            - script/ent.base.js
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*浙大恩特
+    - regexps:
+        body:
+            - entsoft/loginaction.entphone?method=logon

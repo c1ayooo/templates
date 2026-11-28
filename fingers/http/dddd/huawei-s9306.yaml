@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Quidway S9306" || server="S9306" || (banner="S9306" && banner="Server:") || banner="S9306")
+- name: HuaWei-S9306
+  rule:
+    - regexps:
+        regexp:
+            - quidway s9306
+    - regexps:
+        regexp:
+            - 'server: s9306'
+    - regexps:
+        header:
+            - s9306

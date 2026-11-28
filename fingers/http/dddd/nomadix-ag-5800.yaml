@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AG 5800" || title=="AG 5800: Login" || banner="AG 5800")
+- name: NOMADIX-AG-5800
+  rule:
+    - regexps:
+        regexp:
+            - realm="ag 5800
+    - regexps:
+        header:
+            - ag 5800

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Toshiba Cable Modem PCX3000" || header="Server: PCX3000" || banner="Server: PCX3000" || (body="<FONT color=\"#980040\">" && body!="Server: couchdb"))
+- name: Toshiba-Cable-Modem
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Toshiba Cable Modem PCX3000
+    - regexps:
+        header:
+            - 'server: pcx3000'

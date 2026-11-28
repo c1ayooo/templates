@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Leadsec ACM" || (body="asdf</div>-->" && body="txtmac"))
+- name: 网御星云-上网行为管理系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Leadsec ACM

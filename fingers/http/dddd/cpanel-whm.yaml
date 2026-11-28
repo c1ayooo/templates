@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="whostmgrsession" || banner="whostmgrsession" || (body="cPanel, Inc." && title=="WHM 登录"))
+- name: cpanel-WHM
+  rule:
+    - regexps:
+        header:
+            - whostmgrsession

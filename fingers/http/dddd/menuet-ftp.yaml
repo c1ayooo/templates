@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Menuet FTP Server")
+- name: Menuet-FTP
+  rule:
+    - regexps:
+        header:
+            - menuet ftp server

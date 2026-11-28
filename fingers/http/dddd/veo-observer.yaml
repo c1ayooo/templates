@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Veo Observer XT" || title="Veo Observer Web Client")
+- name: Veo-Observer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Veo Observer XT
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Veo Observer Web Client

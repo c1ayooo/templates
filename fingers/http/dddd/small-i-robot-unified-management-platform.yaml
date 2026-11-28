@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Author:lvzhaohua" || title="小i智能机器人统一管理平台")
+- name: Small I Robot - Unified Management Platform
+  rule:
+    - regexps:
+        body:
+            - author:lvzhaohua
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*小i智能机器人统一管理平台

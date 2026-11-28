@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="yuannian.css" || body="/image/logo/yuannian.gif")
+- name: First Year - Finance Software
+  rule:
+    - regexps:
+        body:
+            - yuannian.css
+    - regexps:
+        body:
+            - /image/logo/yuannian.gif

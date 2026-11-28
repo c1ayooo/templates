@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Systems Catalyst" || (banner="cisco IOS" && banner="Catalyst L3 Switch") || title="Cisco Catalyst Switch" || banner="Cisco Catalyst" || banner="Cisco IOS Software, Catalyst ")
+- name: Cisco-Catalyst switch
+  rule:
+    - regexps:
+        header:
+            - cisco systems catalyst
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Catalyst Switch
+    - regexps:
+        header:
+            - cisco catalyst
+    - regexps:
+        header:
+            - cisco ios software, catalyst

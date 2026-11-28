@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="NTP SNMP") || title="NTP TIME" || title="NTPServer" || protocol="ntp")
+- name: NTP server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NTP TIME
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NTPServer

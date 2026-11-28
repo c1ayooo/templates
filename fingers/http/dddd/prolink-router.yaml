@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<! Copyright (c) Realtek Semiconductor Corp." && title!="MMC Technology MW" && body!="TW-EAV510" && title="MAX-C300N") || body="<FRAME src=\"attention.htm\" name=\"attention\" frameborder=" || title="RFwell ADSL Router Status")
+- name: PROLiNK-Router
+  rule:
+    - regexps:
+        body:
+            - <frame src="attention.htm" name="attention" frameborder=
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RFwell ADSL Router Status

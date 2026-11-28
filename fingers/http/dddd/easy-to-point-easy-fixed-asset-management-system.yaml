@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="易点固定资产管理系统")
+- name: Easy to point easy - fixed asset management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*易点固定资产管理系统

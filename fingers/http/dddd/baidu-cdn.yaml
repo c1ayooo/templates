@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="apps.bdimg.com" || body="apps.bdimg.com" || header="libs.baidu.com" || body="libs.baidu.com")
+- name: Baidu-CDN
+  rule:
+    - regexps:
+        header:
+            - apps.bdimg.com
+    - regexps:
+        body:
+            - apps.bdimg.com
+    - regexps:
+        header:
+            - libs.baidu.com
+    - regexps:
+        body:
+            - libs.baidu.com

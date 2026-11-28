@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RICOH Maintenance Shell.")
+- name: RICOH-Maintenance
+  rule:
+    - regexps:
+        header:
+            - ricoh maintenance shell.

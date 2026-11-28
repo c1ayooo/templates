@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ER6300系统管理" || header="H3C ER6300" || banner="ER6300")
+- name: H3C-ER6300
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ER6300系统管理
+    - regexps:
+        regexp:
+            - h3c er6300
+    - regexps:
+        header:
+            - er6300

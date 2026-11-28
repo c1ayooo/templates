@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="PRINT_SERVER WEB" && body="<frame name=\"Banner\" scrolling=\"no\" noresize target=\"Inhalt\" src=\"head.htm\">") || banner="TRENDnet Print Server")
+- name: Trendnet-Print-Server
+  rule:
+    - regexps:
+        header:
+            - trendnet print server

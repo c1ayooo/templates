@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SNC-VM772R" || header="realm=\"SNC-VM772R")
+- name: SONY-SNC-VM772R
+  rule:
+    - regexps:
+        header:
+            - snc-vm772r
+    - regexps:
+        regexp:
+            - realm="snc-vm772r

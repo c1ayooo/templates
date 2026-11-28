@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="POWEREDGE-R940XA")
+- name: DELL-POWEREDGE-R940XA
+  rule:
+    - regexps:
+        header:
+            - poweredge-r940xa

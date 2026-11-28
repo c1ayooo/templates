@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var right = document.getElementById(\"irmMain\")")
+- name: Integrated office system
+  rule:
+    - regexps:
+        body:
+            - var right = document.getelementbyid("irmmain")

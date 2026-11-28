@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="LNMP一键安装包")
+- name: LNMP one-click installation package
+  rule:
+    - regexps:
+        body:
+            - lnmp一键安装包

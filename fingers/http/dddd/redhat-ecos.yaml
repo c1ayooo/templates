@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Red Hat eCos")
+- name: RedHat-eCos
+  rule:
+    - regexps:
+        regexp:
+            - red hat ecos

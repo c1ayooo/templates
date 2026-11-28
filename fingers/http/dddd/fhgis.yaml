@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onclick=\"goto('FHGis')\">")
+- name: FHGis
+  rule:
+    - regexps:
+        body:
+            - onclick="goto('fhgis')">

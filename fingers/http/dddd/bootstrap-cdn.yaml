@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="cdn.bootcss.com" || body="cdn.bootcss.com")
+- name: Bootstrap-CDN
+  rule:
+    - regexps:
+        header:
+            - cdn.bootcss.com
+    - regexps:
+        body:
+            - cdn.bootcss.com

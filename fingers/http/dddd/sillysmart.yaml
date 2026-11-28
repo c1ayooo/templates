@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var slsBuild")
+- name: SillySmart
+  rule:
+    - regexps:
+        body:
+            - var slsbuild

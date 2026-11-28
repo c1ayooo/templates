@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Router(NBR1300G)" || (banner="\\xf5_NBR1300G" && banner="Vendor: Ruijie General Operation System"))
+- name: Ruijie-NBR1300G
+  rule:
+    - regexps:
+        header:
+            - router(nbr1300g)

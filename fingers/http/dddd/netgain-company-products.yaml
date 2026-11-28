@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NetGain")
+- name: NETGAIN-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGain

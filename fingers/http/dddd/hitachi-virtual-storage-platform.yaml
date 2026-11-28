@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/cgiSmrySet/SmrySet.cgi/CLK\"")
+- name: Hitachi- Virtual Storage Platform
+  rule:
+    - regexps:
+        body:
+            - src="/cgismryset/smryset.cgi/clk"

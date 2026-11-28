@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/ws2004/Public/")
+- name: Su Ya Xing - Campus Management System
+  rule:
+    - regexps:
+        body:
+            - /ws2004/public/

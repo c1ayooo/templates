@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"cpe@zte.com")
+- name: ZTE-CPE
+  rule:
+    - regexps:
+        header:
+            - realm="cpe@zte.com

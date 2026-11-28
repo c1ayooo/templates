@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Dgraph Ratel Dashboard" || body="Dgraph browser is available for running separately using the dgraph-ratel binary" || banner="<title>Dgraph Ratel Dashboard</title>")
+- name: Dgraph-图数据库
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Dgraph Ratel Dashboard
+    - regexps:
+        body:
+            - dgraph browser is available for running separately using the dgraph-ratel binary
+    - regexps:
+        header:
+            - <title>dgraph ratel dashboard</title>

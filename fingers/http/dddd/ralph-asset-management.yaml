@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Ralph <strong>3</strong>")
+- name: RALPH-Asset Management
+  rule:
+    - regexps:
+        body:
+            - ralph <strong>3</strong>

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="powered by eqmail!" || body="href=\"eqmail.ico" || body="<frame src=\"/cgi-bin/eqwebmail?empty=1")
+- name: Mini Technology - EQMAIL
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*powered by eqmail!
+    - regexps:
+        regexp:
+            - href="eqmail\.ico
+    - regexps:
+        body:
+            - <frame src="/cgi-bin/eqwebmail?empty=1

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Alien Technology RFID Reader" || banner="Alien Technology : RFID Reader")
+- name: Alien-RFID-Reader
+  rule:
+    - regexps:
+        header:
+            - alien technology rfid reader
+    - regexps:
+        header:
+            - 'alien technology : rfid reader'

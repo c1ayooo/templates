@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="POS Codekop")
+- name: POS-Codekop
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*POS Codekop

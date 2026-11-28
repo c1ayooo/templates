@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="EAA益和应用接入系统")
+- name: EAA益和应用接入系统
+  rule:
+    - regexps:
+        body:
+            - eaa益和应用接入系统

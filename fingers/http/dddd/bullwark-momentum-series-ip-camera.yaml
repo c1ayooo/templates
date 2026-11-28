@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<img src=\"images/bullwark_nvr.png\"" || title="Bullwark Momentum Series")
+- name: Bullwark-Momentum Series IP Camera
+  rule:
+    - regexps:
+        body:
+            - <img src="images/bullwark_nvr.png"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Bullwark Momentum Series

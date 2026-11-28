@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Data-Origin: naxsi" || banner="X-Data-Origin: naxsi")
+- name: naxsi
+  rule:
+    - regexps:
+        regexp:
+            - 'x-data-origin: naxsi'

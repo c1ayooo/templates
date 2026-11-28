@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TomatoUSB-LINKSYS" || header="realm=\"TomatoUSB" || banner="realm=\"TomatoUSB-LINKSYS" || banner="realm=\"TomatoUSB")
+- name: TomatoUSB-LINKSYS
+  rule:
+    - regexps:
+        regexp:
+            - realm="tomatousb-linksys
+    - regexps:
+        header:
+            - realm="tomatousb

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"container_huanlegendtext\"")
+- name: Smart Community Integrated Management Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - class="container_huanlegendtext"

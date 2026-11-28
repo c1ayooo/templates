@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C SecPath ACG1000" || (body="src=\"./js/web_auth.js" && body="var is_mobi = is_mobile()" && body!="var msg1=\"username can not be empty\""))
+- name: H3C-SecPath-ACG1000
+  rule:
+    - regexps:
+        header:
+            - h3c secpath acg1000

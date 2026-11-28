@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"3G Wireless Gateway" || banner="realm=\"3G Wireless Gateway" || title="3G Wireless Gateway")
+- name: HUAWEI-3G-Wireless-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="3g wireless gateway
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*3G Wireless Gateway

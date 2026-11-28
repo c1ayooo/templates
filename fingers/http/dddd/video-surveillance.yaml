@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Basic realm=Camera Name" || header="Basic realm=Camera Name ")
+- name: Video Surveillance
+  rule:
+    - regexps:
+        header:
+            - basic realm=camera name

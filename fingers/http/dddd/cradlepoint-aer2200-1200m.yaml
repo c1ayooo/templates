@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: AER2200-1200M")
+- name: cradlepoint-AER2200-1200M
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: AER2200-1200M'

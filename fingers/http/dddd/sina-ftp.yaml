@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SINA FTPD")
+- name: Sina-FTP
+  rule:
+    - regexps:
+        header:
+            - sina ftpd

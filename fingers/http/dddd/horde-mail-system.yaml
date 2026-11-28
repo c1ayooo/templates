@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="IMP: Copyright 2001-2009 The Horde Project" || header="Horde3" || banner="Horde3")
+- name: HORDE- Mail System
+  rule:
+    - regexps:
+        body:
+            - 'imp: copyright 2001-2009 the horde project'
+    - regexps:
+        header:
+            - horde3

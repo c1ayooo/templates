@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/biradarserver/web/")
+- name: Bluepacific-network public opinion monitoring system
+  rule:
+    - regexps:
+        body:
+            - /biradarserver/web/

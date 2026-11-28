@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="WPB-5000 login:" || title=="AP配置" || body="window.location = \"./ap/login.html\";")
+- name: WPB-5000-AP
+  rule:
+    - regexps:
+        header:
+            - 'wpb-5000 login:'
+    - regexps:
+        body:
+            - window.location = "./ap/login.html";

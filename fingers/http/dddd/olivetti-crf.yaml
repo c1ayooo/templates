@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Olivetti CRF")
+- name: Olivetti-CRF
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Olivetti CRF

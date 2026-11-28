@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="al_sess=" || header="al_lb=" || banner="al_sess=" || banner="al_lb=")
+- name: InfoGuard-Airlock
+  rule:
+    - regexps:
+        header:
+            - al_sess=
+    - regexps:
+        header:
+            - al_lb=

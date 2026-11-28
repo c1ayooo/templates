@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"meeting movision\"" || body="document.title=\"登录-摩云视讯\"" || body="<!-- 科达视讯云 摩云视讯 电信有区别 -->")
+- name: Movision-Movie Yunxun Cloud
+  rule:
+    - regexps:
+        body:
+            - class="meeting movision"
+    - regexps:
+        body:
+            - document.title="登录-摩云视讯"
+    - regexps:
+        body:
+            - <!-- 科达视讯云 摩云视讯 电信有区别 -->

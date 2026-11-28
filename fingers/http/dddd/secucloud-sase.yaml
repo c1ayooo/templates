@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="content=\"Cloud-Security by Secucloud" && body="font-family:secucloud") || title="Secucloud SASE")
+- name: secucloud-SASE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Secucloud SASE

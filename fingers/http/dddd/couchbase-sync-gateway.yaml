@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Couchbase Sync Gateway")
+- name: Couchbase-Sync-Gateway
+  rule:
+    - regexps:
+        body:
+            - couchbase sync gateway

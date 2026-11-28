@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/supershell/login") || (body="Supershell - 登录")
+- name: Supershell
+  rule:
+    - regexps:
+        body:
+            - href="/supershell/login
+    - regexps:
+        body:
+            - supershell - 登录

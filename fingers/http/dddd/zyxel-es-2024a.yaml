@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ES-2024A" || banner="ES-2024A")
+- name: ZyXEL-ES-2024A
+  rule:
+    - regexps:
+        regexp:
+            - realm="es-2024a
+    - regexps:
+        header:
+            - es-2024a

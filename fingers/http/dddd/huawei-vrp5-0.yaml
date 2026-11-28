@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HUAWEI-VRP5.0")
+- name: HUAWEI-VRP5.0
+  rule:
+    - regexps:
+        header:
+            - huawei-vrp5.0

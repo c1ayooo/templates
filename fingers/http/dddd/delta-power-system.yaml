@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Delta Power System Controller")
+- name: Delta-Power-System
+  rule:
+    - regexps:
+        header:
+            - delta power system controller

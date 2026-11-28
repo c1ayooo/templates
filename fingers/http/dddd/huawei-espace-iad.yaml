@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<span id='lang' value='huawei_announce'></span>" && title="index_title") || banner="Huawei Integrated Access Software")
+- name: HuaWei-eSpace-IAD
+  rule:
+    - regexps:
+        header:
+            - huawei integrated access software

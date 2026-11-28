@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="SequoiaDB" || body=" onclick='toggle_tb_data(\"createcs\")" || body="class=\"btn btn-default\" onclick=\"updateconnect();\">")
+- name: SequoiaDB-True Database
+  rule:
+    - regexps:
+        body:
+            - onclick='toggle_tb_data("createcs")
+    - regexps:
+        body:
+            - class="btn btn-default" onclick="updateconnect();">

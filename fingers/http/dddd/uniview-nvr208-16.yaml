@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR208-16 login:")
+- name: uniview-NVR208-16
+  rule:
+    - regexps:
+        header:
+            - 'nvr208-16 login:'

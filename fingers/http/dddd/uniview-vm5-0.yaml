@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="VM5.0")
+- name: uniview-VM5.0
+  rule:
+    - regexps:
+        body:
+            - vm5.0

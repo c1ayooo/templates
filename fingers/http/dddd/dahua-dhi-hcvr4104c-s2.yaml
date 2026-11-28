@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DHI-HCVR4104C-S2")
+- name: dahua-dhi-HCVR4104C-S2
+  rule:
+    - regexps:
+        header:
+            - dhi-hcvr4104c-s2

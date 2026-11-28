@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N1524" || banner="Dell Networking N1524" || banner="Dell EMC Networking N1524")
+- name: DELL-N1524
+  rule:
+    - regexps:
+        body:
+            - class="login_server_default">n1524
+    - regexps:
+        header:
+            - dell networking n1524
+    - regexps:
+        header:
+            - dell emc networking n1524

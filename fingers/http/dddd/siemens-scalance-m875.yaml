@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SCALANCE M875" || cert="SCALANCE M875" || banner="realm=\"SCALANCE M875")
+- name: Siemens-SCALANCE-M875
+  rule:
+    - regexps:
+        header:
+            - realm="scalance m875

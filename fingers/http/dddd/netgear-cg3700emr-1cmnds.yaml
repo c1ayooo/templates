@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR CG3700EMR-1CMNDS" || banner="realm=\"NETGEAR CG3700EMR-1CMNDS")
+- name: NETGEAR-CG3700EMR-1CMNDS
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear cg3700emr-1cmnds

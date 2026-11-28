@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">PCT8132F")
+- name: DELL-PCT8132F
+  rule:
+    - regexps:
+        regexp:
+            - class="login_server_default">pct8132f

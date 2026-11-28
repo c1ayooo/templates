@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="吉大正元Web Connector" || body="location.href='/cgi-bin/CGIProxy.exe?action=start';")
+- name: Ji Datongyuan -Web-Connector
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*吉大正元Web Connector
+    - regexps:
+        body:
+            - location.href='/cgi-bin/cgiproxy.exe?action=start';

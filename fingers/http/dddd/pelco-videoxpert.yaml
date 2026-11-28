@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VideoXpert Admin Portal")
+- name: Pelco_VideoXpert
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VideoXpert Admin Portal

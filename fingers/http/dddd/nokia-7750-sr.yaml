@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Nokia 7750 SR")
+- name: NOKIA-7750-SR
+  rule:
+    - regexps:
+        header:
+            - nokia 7750 sr

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"PCS-G50 Web Control" || banner="realm=\"PCS-G50 Web Control")
+- name: PCS-G50-Web-Control
+  rule:
+    - regexps:
+        header:
+            - realm="pcs-g50 web control

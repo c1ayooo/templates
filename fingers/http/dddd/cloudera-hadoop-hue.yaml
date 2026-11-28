@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Hue - 欢迎使用 Hue") || (title="Hue - Welcome to Hue")
+- name: CLOUDERA-Hadoop-Hue
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hue - 欢迎使用 Hue
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hue - Welcome to Hue

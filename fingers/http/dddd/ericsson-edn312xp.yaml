@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ericsson EDN312xp")
+- name: Ericsson-EDN312xp
+  rule:
+    - regexps:
+        header:
+            - ericsson edn312xp

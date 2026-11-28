@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/wui/common/css/w7ovfont.css|typeof poppedwindow|client/jquery.client_wev8.js|/theme/ecology8/jquery/js/zdialog_wev8.js|ecology8/lang/weaver_lang_7_wev8.js)" || header ~= "(testbancookie)"
+- name: Weaver-OA
+  rule:
+    - regexps:
+        regexp:
+            - (/wui/common/css/w7ovfont.css|typeof poppedwindow|client/jquery.client_wev8.js|/theme/ecology8/jquery/js/zdialog_wev8.js|ecology8/lang/weaver_lang_7_wev8.js)
+    - regexps:
+        regexp:
+            - (testbancookie)

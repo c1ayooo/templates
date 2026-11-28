@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Neo4j" || body="ng-show=\"neo4j.enterpriseEdition" || body="play-topic=\"neo4j-sync" || body="{{ neo4j.version | neo4jDeveloperDoc }}/" || title="Neo4j")
+- name: Neo4j
+  rule:
+    - regexps:
+        body:
+            - content="neo4j
+    - regexps:
+        body:
+            - ng-show="neo4j.enterpriseedition
+    - regexps:
+        body:
+            - play-topic="neo4j-sync
+    - regexps:
+        body:
+            - '{{ neo4j.version | neo4jdeveloperdoc }}/'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Neo4j

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="教之初在线考试系统 - JiaoZhichu" || body="content=\"jiaozhichu" || body="href=\"/ksxt/h5/images/jiaozhichu.ico")
+- name: At the beginning of teaching - online test system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*教之初在线考试系统 - JiaoZhichu
+    - regexps:
+        regexp:
+            - content="jiaozhichu
+    - regexps:
+        regexp:
+            - href="/ksxt/h5/images/jiaozhichu\.ico

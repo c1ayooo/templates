@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url=general/ERP/LOGIN/" || body="content=\"单点CRM系统" || title=="客户关系管理-CRM")
+- name: Single point technology-CRM system
+  rule:
+    - regexps:
+        body:
+            - url=general/erp/login/
+    - regexps:
+        regexp:
+            - content="单点crm系统

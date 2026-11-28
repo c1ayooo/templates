@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="蓝鲸智云")
+- name: Blue Whale Cloud - Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*蓝鲸智云

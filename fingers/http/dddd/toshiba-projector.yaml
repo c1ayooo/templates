@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TOSHIBA-Projector" || banner="Server: TOSHIBA-Projector")
+- name: Toshiba-Projector
+  rule:
+    - regexps:
+        header:
+            - 'server: toshiba-projector'

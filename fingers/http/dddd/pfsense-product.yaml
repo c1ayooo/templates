@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="pfSense - Login") || ((banner="pfSense " && protocol="snmp") || body="https://www.pfsense.org/?gui=bootstrap" || body="Rubicon Communications, LLC (Netgate)" || body="<h4>Login to pfSense</h4>")
+- name: Pfsense- product
+  rule:
+    - regexps:
+        body:
+            - https://www.pfsense.org/?gui=bootstrap
+    - regexps:
+        body:
+            - rubicon communications, llc (netgate)
+    - regexps:
+        body:
+            - <h4>login to pfsense</h4>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/Scripts/EastSimUtility.js\"")
+- name: Oriental simulation - user unified landing platform
+  rule:
+    - regexps:
+        body:
+            - src="/scripts/eastsimutility.js"

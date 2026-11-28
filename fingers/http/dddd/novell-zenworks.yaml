@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/zenworks/js/dojo" || title="Novell ZENworks" || body="managementZoneName")
+- name: Novell-ZENworks
+  rule:
+    - regexps:
+        body:
+            - /zenworks/js/dojo
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Novell ZENworks
+    - regexps:
+        body:
+            - managementzonename

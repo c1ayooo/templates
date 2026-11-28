@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NETGEAR DGN2000" || header="NETGEAR DGN2000 ")
+- name: NETGEAR-DGN2000
+  rule:
+    - regexps:
+        regexp:
+            - netgear dgn2000

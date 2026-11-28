@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="MW4530R" || header="MAC1200R" || title="MERCURY 无线路由器" || banner="MW4530R" || banner="MAC1200R")
+- name: Mercury-router
+  rule:
+    - regexps:
+        header:
+            - mw4530r
+    - regexps:
+        header:
+            - mac1200r
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MERCURY 无线路由器

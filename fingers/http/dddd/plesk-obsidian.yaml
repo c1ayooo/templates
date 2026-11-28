@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="class=\"sid-plesk\">" && body="<meta name=\"plesk-build\"" && body="define('plesk-ui-library', window.PleskUiLibrary)") || title="Plesk Obsidian")
+- name: Plesk-Obsidian
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Plesk Obsidian

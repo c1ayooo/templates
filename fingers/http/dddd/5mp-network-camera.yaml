@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="5MP Network Camera")
+- name: 5MP-Network-Camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*5MP Network Camera

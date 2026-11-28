@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TransPort WR44RR")
+- name: DIGI-TransPort-WR44RR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TransPort WR44RR

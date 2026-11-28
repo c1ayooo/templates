@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Netgear EVG1500" || banner="realm=\"Netgear EVG1500")
+- name: NETGEAR-EVG1500
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear evg1500

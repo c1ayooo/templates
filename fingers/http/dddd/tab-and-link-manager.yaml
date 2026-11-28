@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"footer_copyright\" class=\"shade footer_copyright\">Powered by <a href=\"http://www.wolfshead-solutions.com/ws-products/product-1")
+- name: Tab-and-Link-Manager
+  rule:
+    - regexps:
+        body:
+            - <div id="footer_copyright" class="shade footer_copyright">powered by <a href="http://www.wolfshead-solutions.com/ws-products/product-1

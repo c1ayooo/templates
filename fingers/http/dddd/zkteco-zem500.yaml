@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZEM500 login:")
+- name: ZKTECO-ZEM500
+  rule:
+    - regexps:
+        header:
+            - 'zem500 login:'

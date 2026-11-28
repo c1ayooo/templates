@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FS728TPv2")
+- name: NETGEAR-FS728TPv2
+  rule:
+    - regexps:
+        header:
+            - fs728tpv2

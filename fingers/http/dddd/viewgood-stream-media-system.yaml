@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="fGetQuery" && body="VIEWGOOD" && body="location.href") || body="var webvirtualdiretory = 'VIEWGOOD';" || body="src='/VIEWGOOD/Pc/")
+- name: ViewGood-stream media system
+  rule:
+    - regexps:
+        body:
+            - var webvirtualdiretory = 'viewgood';
+    - regexps:
+        body:
+            - src='/viewgood/pc/

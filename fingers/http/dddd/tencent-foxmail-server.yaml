@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/images//FoxS_Logo.gif" || title="Foxmail Server" || banner="Aerofox Mail Server")
+- name: Tencent-Foxmail-Server
+  rule:
+    - regexps:
+        body:
+            - src="/images//foxs_logo.gif
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Foxmail Server
+    - regexps:
+        header:
+            - aerofox mail server

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WA3002-g1" || banner="realm=\"WA3002-g1")
+- name: UTSTARCOM-WA3002-g1
+  rule:
+    - regexps:
+        header:
+            - realm="wa3002-g1

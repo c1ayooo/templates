@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Loan Management System")
+- name: Loan-Management-System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Loan Management System

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Packeteer PacketShaper")
+- name: Symantec-Packeteer-PacketShaper
+  rule:
+    - regexps:
+        header:
+            - packeteer packetshaper

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR  WNR612v3" || banner="NETGEAR  WNR612v3")
+- name: NETGEAR-WNR612v3
+  rule:
+    - regexps:
+        regexp:
+            - netgear  wnr612v3

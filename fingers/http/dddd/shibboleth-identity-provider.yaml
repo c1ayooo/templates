@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Shibboleth Identity Provider")
+- name: Shibboleth-Identity-Provider
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Shibboleth Identity Provider

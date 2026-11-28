@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"formDoc\" action=\"/hz/sys/login/logined.jsp")
+- name: Huizhi Technology - Smart 2000 Design Institute Integrated Information Management System
+  rule:
+    - regexps:
+        body:
+            - name="formdoc" action="/hz/sys/login/logined.jsp

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="趋势科技威胁发现设备" || body="<span class=\"text_span\">启用 Javascript 以使用威胁发现设备。</span>")
+- name: Trend_micro-Threat Discovery Equipment
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*趋势科技威胁发现设备
+    - regexps:
+        body:
+            - <span class="text_span">启用 javascript 以使用威胁发现设备。</span>

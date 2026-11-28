@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"runeCRM.ico\"")
+- name: Su-CRM
+  rule:
+    - regexps:
+        body:
+            - href="runecrm.ico"

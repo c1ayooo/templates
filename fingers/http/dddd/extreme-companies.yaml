@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: ExtremeWare" || body="<frame src=\"extremetop") && body!="Server: couchdb") || banner="Vendor: Enterasys Networks" || banner="Server: ExtremeWare")
+- name: Extreme companies
+  rule:
+    - regexps:
+        header:
+            - 'vendor: enterasys networks'
+    - regexps:
+        regexp:
+            - 'server: extremeware'

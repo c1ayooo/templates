@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="蝙蝠在线考试系统" || body="博库医学在线考试系统，技术支持：杭州博库科技有限公司" || body="src=\"/resources/js/upScroll.js\"")
+- name: No scale - bat test system
+  rule:
+    - regexps:
+        body:
+            - 蝙蝠在线考试系统
+    - regexps:
+        regexp:
+            - 博库医学在线考试系统，技术支持：杭州博库科技有限公司
+    - regexps:
+        body:
+            - src="/resources/js/upscroll.js"

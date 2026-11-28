@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="登录 | CNS系统" || body="<!--p>CNS网络核心服务自动化开通平台系统. " || body="<span class=\"left\">CNS-APP ")
+- name: DCOM-CNS Network Core Service
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*登录 \| CNS系统
+    - regexps:
+        body:
+            - <!--p>cns网络核心服务自动化开通平台系统.
+    - regexps:
+        body:
+            - <span class="left">cns-app

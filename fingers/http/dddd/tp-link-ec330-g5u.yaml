@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var modelname=\"EC330-G5u\"")
+- name: TP_LINK-EC330-G5u
+  rule:
+    - regexps:
+        body:
+            - var modelname="ec330-g5u"

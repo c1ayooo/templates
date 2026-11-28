@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Sun-Java-System-Web" || (banner="server: Sun-Java-System-Web" && banner!="couchdb"))
+- name: Sun-Java-System-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: sun-java-system-web'

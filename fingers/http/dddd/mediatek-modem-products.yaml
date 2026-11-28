@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Modem (Administrator" || header="realm=\"ADSL Modem" || banner="realm=\"Modem (Administrator" || banner="realm=\"ADSL Modem")
+- name: Mediatek-modem products
+  rule:
+    - regexps:
+        header:
+            - realm="modem (administrator
+    - regexps:
+        header:
+            - realm="adsl modem

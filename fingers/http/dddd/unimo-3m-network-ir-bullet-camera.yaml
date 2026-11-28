@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="3M Network IR Bullet Camera")
+- name: UNIMO-3M-Network-IR-Bullet-Camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*3M Network IR Bullet Camera

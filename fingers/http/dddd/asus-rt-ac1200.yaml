@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RT-AC1200" || banner="RT-AC1200" || body="<div class=\"prod_madelName\">RT-AC1200" || body="class=\"prod_madelName\" style=\"margin-left:78px;\">RT-AC1200" || title="RT-AC1200")
+- name: ASUS-RT-AC1200
+  rule:
+    - regexps:
+        header:
+            - rt-ac1200
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac1200
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-ac1200
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RT-AC1200

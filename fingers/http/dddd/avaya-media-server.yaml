@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Element Manager" || body="src=\"/emlogin/")
+- name: Avaya-Media-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Element Manager
+    - regexps:
+        body:
+            - src="/emlogin/

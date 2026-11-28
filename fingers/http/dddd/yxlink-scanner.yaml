@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"铱迅漏洞扫描系统" || title="铱迅漏洞扫描系统" || cert="cn=nvs.yxlink.com")
+- name: YXLINK-scanner
+  rule:
+    - regexps:
+        regexp:
+            - content="铱迅漏洞扫描系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*铱迅漏洞扫描系统

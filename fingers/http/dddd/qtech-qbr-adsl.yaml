@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"QBR" || banner="realm=\"QBR")
+- name: QTECH-QBR-ADSL
+  rule:
+    - regexps:
+        header:
+            - realm="qbr

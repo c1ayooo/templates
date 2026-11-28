@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Be Angular | Bootstrap Admin Web App with AngularJS") || (body="//angular.bootstrap(document.body, main);" || body="href=\"htcss/login.css\"") || (body="ng-version=")
+- name: Angular
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Be Angular \| Bootstrap Admin Web App with AngularJS
+    - regexps:
+        body:
+            - //angular.bootstrap(document.body, main);
+    - regexps:
+        body:
+            - href="htcss/login.css"
+    - regexps:
+        body:
+            - ng-version=

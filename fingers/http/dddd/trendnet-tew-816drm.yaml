@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"uspw\">Login to the TEW-816DRM</td>")
+- name: TRENDnet-TEW-816DRM
+  rule:
+    - regexps:
+        body:
+            - id="uspw">login to the tew-816drm</td>

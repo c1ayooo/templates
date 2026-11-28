@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Mitel Communications Director")
+- name: Mitel-Communications-Director
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mitel Communications Director

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Residential ADSL Gateway")
+- name: Residential-ADSL-Gateway
+  rule:
+    - regexps:
+        header:
+            - residential adsl gateway

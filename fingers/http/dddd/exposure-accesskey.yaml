@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="AccessKey") || (body="access_key") || (body="access_token")
+- name: Exposure-AccessKey
+  rule:
+    - regexps:
+        body:
+            - accesskey
+    - regexps:
+        body:
+            - access_key
+    - regexps:
+        body:
+            - access_token

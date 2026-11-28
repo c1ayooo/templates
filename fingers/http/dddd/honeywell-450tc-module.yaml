@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="450TC1" || banner="450TC2")
+- name: Honeywell-450TC module
+  rule:
+    - regexps:
+        header:
+            - 450tc1
+    - regexps:
+        header:
+            - 450tc2

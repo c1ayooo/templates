@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Native OS : Windows 8.1" || banner="OS: Windows 8.1")
+- name: Windows-8.1
+  rule:
+    - regexps:
+        regexp:
+            - 'native os : windows 8\.1'
+    - regexps:
+        header:
+            - 'os: windows 8.1'

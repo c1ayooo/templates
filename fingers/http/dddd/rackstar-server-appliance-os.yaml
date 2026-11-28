@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="This server is powered by the RackStar Server Appliance OS" || banner="This server is powered by the RackStar Server Appliance OS")
+- name: RackStar-Server-Appliance-OS
+  rule:
+    - regexps:
+        header:
+            - this server is powered by the rackstar server appliance os

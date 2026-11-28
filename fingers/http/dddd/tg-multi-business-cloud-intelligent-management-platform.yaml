@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"index/image/multi_service.svg\"" || title="多业务云智能管理平台")
+- name: TG-multi-business cloud intelligent management platform
+  rule:
+    - regexps:
+        body:
+            - src="index/image/multi_service.svg"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*多业务云智能管理平台

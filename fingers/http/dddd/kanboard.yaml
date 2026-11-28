@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/?controller=UserAjaxController&amp;action=status") || (icon_hash="2056442365")
+- name: Kanboard
+  rule:
+    - regexps:
+        body:
+            - /?controller=userajaxcontroller&amp;action=status

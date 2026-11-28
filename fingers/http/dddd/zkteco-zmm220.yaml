@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="(ZMM220) for MIPS")
+- name: ZKTECO-ZMM220
+  rule:
+    - regexps:
+        header:
+            - (zmm220) for mips

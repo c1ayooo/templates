@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetMan") || (body="NetMan")
+- name: Riello companies products
+  rule:
+    - regexps:
+        header:
+            - netman
+    - regexps:
+        body:
+            - netman

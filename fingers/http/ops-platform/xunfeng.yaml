@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<a href=\"/filter\" class=\"logo\"><span>巡风</span></a>)"
+- name: xunfeng
+  rule:
+    - regexps:
+        regexp:
+            - (<a href="/filter" class="logo"><span>巡风</span></a>)

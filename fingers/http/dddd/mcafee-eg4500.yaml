@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EG4500/SMTP ")
+- name: McAfee_EG4500
+  rule:
+    - regexps:
+        header:
+            - eg4500/smtp

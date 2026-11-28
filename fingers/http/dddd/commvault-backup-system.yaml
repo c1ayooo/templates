@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="Redirecting to /webconsole" && header="Content-Length: 150") || title="Redirecting to /webconsole/")
+- name: Commvault-backup system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Redirecting to /webconsole/

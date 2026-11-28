@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Mitel")
+- name: Mitel
+  rule:
+    - regexps:
+        body:
+            - mitel

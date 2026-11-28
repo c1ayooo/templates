@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Ralink HTTPD" || (banner="Server: Ralink HTTPD" && banner!="couchdb"))
+- name: Ralink-HTTPD
+  rule:
+    - regexps:
+        header:
+            - 'server: ralink httpd'

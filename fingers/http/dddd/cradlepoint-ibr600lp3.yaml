@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="cplogin.model = \"IBR600LP3\";" || title="Login :: IBR600LP3")
+- name: cradlepoint-IBR600LP3
+  rule:
+    - regexps:
+        body:
+            - cplogin.model = "ibr600lp3";
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: IBR600LP3'

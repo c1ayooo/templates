@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DL385-G7")
+- name: HP-DL385-G7
+  rule:
+    - regexps:
+        header:
+            - dl385-g7

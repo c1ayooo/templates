@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Coship Electronics Wireless Route Module" || banner="realm=\"Coship Electronics Wireless Route Module")
+- name: Coship-router module
+  rule:
+    - regexps:
+        header:
+            - realm="coship electronics wireless route module

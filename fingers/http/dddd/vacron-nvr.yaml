@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DVR_NETRA" || body="name=\"vacron nvr login" || title="Vacron NVR" || body="<strong>VACRON</strong>")
+- name: Vacron-NVR
+  rule:
+    - regexps:
+        header:
+            - dvr_netra
+    - regexps:
+        body:
+            - name="vacron nvr login
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Vacron NVR
+    - regexps:
+        body:
+            - <strong>vacron</strong>

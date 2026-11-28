@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/login_logo_sas_h_zh_CN.png")
+- name: NSFOCUS-Fortress
+  rule:
+    - regexps:
+        body:
+            - /login_logo_sas_h_zh_cn.png

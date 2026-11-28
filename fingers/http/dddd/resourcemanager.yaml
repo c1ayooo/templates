@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="This is standby RM. Redirecting to the current active RM")
+- name: ResourceManager
+  rule:
+    - regexps:
+        body:
+            - this is standby rm. redirecting to the current active rm

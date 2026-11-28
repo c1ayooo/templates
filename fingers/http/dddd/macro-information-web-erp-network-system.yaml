@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location='/www/login.html'" || body="window.location = \"www/login.html")
+- name: Macro information -Web-ERP-network system
+  rule:
+    - regexps:
+        body:
+            - window.location='/www/login.html'
+    - regexps:
+        body:
+            - window.location = "www/login.html

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/img/headernav_separator.gif\"")
+- name: Western_Digital-MyBook
+  rule:
+    - regexps:
+        body:
+            - src="/img/headernav_separator.gif"

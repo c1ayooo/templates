@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(亿美满意通)"
+- name: Emay-B/S-SMS
+  rule:
+    - regexps:
+        regexp:
+            - (亿美满意通)

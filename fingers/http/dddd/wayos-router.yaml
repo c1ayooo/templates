@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WayOS 多WAN高性能路由器" || banner="realm=\"WayOS 多WAN高性能路由器")
+- name: WAYOS-Router
+  rule:
+    - regexps:
+        header:
+            - realm="wayos 多wan高性能路由器

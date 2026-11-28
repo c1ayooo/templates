@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"AChecker is a Web accessibility" || title="Checker : Web Accessibility Checker")
+- name: AChecker-Web-accessibility-evaluation-tool
+  rule:
+    - regexps:
+        body:
+            - content="achecker is a web accessibility
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Checker : Web Accessibility Checker'

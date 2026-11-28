@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RFS7000 Wireless" || banner="RFS7000")
+- name: Motorola-RFS7000
+  rule:
+    - regexps:
+        regexp:
+            - rfs7000 wireless
+    - regexps:
+        header:
+            - rfs7000

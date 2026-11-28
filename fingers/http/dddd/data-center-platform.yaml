@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jsp/dbjd/dbjk_list.jsp")
+- name: Data Center Platform
+  rule:
+    - regexps:
+        body:
+            - jsp/dbjd/dbjk_list.jsp

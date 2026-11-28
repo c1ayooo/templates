@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"hdBoardName\" value=\"SA520W\"" || (body="class=\"h3Login\">Small Business Pro" && cert="SA520W"))
+- name: Cisco-SA520W
+  rule:
+    - regexps:
+        body:
+            - id="hdboardname" value="sa520w"

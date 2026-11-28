@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"form-signin\" action=\"/a/chooseModule\"")
+- name: Operation and Maintenance Center Integrated Management System
+  rule:
+    - regexps:
+        body:
+            - class="form-signin" action="/a/choosemodule"

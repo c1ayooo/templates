@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TeveoLive HTTP Server" || banner="Server: TeveoLive HTTP Server")
+- name: TeveoLive-Video-Broadcast-Software
+  rule:
+    - regexps:
+        header:
+            - 'server: teveolive http server'

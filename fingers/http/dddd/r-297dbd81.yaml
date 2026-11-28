@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Antasys - Network Access Control System") || (title="汉塔科技 - 上网行为管理系统")
+- name: 汉塔科技上网行为管理系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Antasys - Network Access Control System
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*汉塔科技 - 上网行为管理系统

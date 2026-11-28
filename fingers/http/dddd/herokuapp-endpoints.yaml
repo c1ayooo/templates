@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="[a-z0-9.-]+.herokuapp.com")
+- name: Herokuapp-Endpoints
+  rule:
+    - regexps:
+        regexp:
+            - '[a-z0-9.-]+.herokuapp.com'

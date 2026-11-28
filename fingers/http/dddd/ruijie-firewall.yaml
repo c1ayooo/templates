@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="RG-WALL" && (body="4008 111 000" || body="ssl_index_next.html")) || banner="RG-WALL-")
+- name: Ruijie-firewall
+  rule:
+    - regexps:
+        header:
+            - rg-wall-

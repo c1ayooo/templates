@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<b>登录到红旗集群管理系统</b></td>")
+- name: Red Flag - Cluster Management System
+  rule:
+    - regexps:
+        regexp:
+            - <b>登录到红旗集群管理系统</b></td>

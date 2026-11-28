@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NSFOCUS NF" || body="/login_logo_nf_zh_CN.png")
+- name: NSFOCUS - Next Generation Firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NSFOCUS NF
+    - regexps:
+        body:
+            - /login_logo_nf_zh_cn.png

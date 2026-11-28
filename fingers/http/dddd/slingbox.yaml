@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="set-cookie: _sling_skey" || banner="set-cookie: _sling_skey")
+- name: SlingBox
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: _sling_skey'

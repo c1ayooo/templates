@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TV-IP651WI" || header="realm=\"TV-IP651WI" || body="(TV-IP651WI)</title>" || body="<modelName>TV-IP651WI</modelName>")
+- name: TRENDnet-TV-IP651WI
+  rule:
+    - regexps:
+        regexp:
+            - tv-ip651wi
+    - regexps:
+        regexp:
+            - realm="tv-ip651wi
+    - regexps:
+        body:
+            - (tv-ip651wi)</title>
+    - regexps:
+        regexp:
+            - <modelname>tv-ip651wi</modelname>

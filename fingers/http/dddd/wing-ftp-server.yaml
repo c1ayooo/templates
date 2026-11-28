@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Wing FTP Server" || banner="Server: Wing FTP Server" || body="/help_javascript.htm" || cert="Wing FTP Server")
+- name: Wing-FTP-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: wing ftp server'
+    - regexps:
+        body:
+            - /help_javascript.htm

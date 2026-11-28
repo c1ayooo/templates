@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HMC1" || body="rel=\"icon\" href=\"/hmc.png" || title="硬件管理控制台" || body="<frame src=\"/preloginmonitor/welcome.jsp\"/>")
+- name: IBM-HMC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HMC1
+    - regexps:
+        body:
+            - rel="icon" href="/hmc.png
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*硬件管理控制台
+    - regexps:
+        body:
+            - <frame src="/preloginmonitor/welcome.jsp"/>

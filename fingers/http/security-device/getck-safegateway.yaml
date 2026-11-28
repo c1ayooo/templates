@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(webui/images/basic/login/main_logo.gif|应用安全网关)"
+- name: getck-SafeGateway
+  rule:
+    - regexps:
+        regexp:
+            - (webui/images/basic/login/main_logo.gif|应用安全网关)

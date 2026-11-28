@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Sony Network Camera SNC-DH110T" || header="realm=\"Sony Network Camera SNC-DH110T")
+- name: SONY-SNC-DH110T
+  rule:
+    - regexps:
+        header:
+            - sony network camera snc-dh110t
+    - regexps:
+        regexp:
+            - realm="sony network camera snc-dh110t

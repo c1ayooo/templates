@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"jweb-title uppercase\"> - ex4500" || banner="EX4500")
+- name: JUNIPer-EX4500
+  rule:
+    - regexps:
+        body:
+            - class="jweb-title uppercase"> - ex4500
+    - regexps:
+        header:
+            - ex4500

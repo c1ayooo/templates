@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="P874S7_TR069_20180413")
+- name: ZyXEL-P874S7
+  rule:
+    - regexps:
+        header:
+            - p874s7_tr069_20180413

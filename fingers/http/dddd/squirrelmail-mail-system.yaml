@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SquirrelMail") || ((header="SQMSESSID" && header!="horde=") || title="SquirrelMail - Login" || body="function squirrelmail_loginpage_onload()")
+- name: Squirrelmail- Mail System
+  rule:
+    - regexps:
+        body:
+            - squirrelmail
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SquirrelMail - Login
+    - regexps:
+        regexp:
+            - function squirrelmail_loginpage_onload\(\)

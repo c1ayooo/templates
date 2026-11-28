@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/src/system/login.php")
+- name: Jinshan-Kinggate
+  rule:
+    - regexps:
+        body:
+            - /src/system/login.php

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR WNDR3300" || banner="NETGEAR WNDR3300" || banner="WNDR3300 login" || banner="Netgear WNDR3300")
+- name: NETGEAR-WNDR3300
+  rule:
+    - regexps:
+        regexp:
+            - netgear wndr3300
+    - regexps:
+        header:
+            - wndr3300 login

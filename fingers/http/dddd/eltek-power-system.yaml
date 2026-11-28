@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Eltek Power System FTP")
+- name: ELTEK-Power-System
+  rule:
+    - regexps:
+        header:
+            - eltek power system ftp

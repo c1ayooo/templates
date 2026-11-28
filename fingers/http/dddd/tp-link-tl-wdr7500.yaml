@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TP-LINK Wireless Dual Band Gigabit Router WDR7500" || header="realm=\"TP-LINK Wireless WDR7500" || header="realm=\"TP-LINK Wireless Dual Band Gigabit Router WDR7500" || banner="TP-LINK Wireless WDR7500")
+- name: TP_LINK-TL-WDR7500
+  rule:
+    - regexps:
+        regexp:
+            - tp-link wireless dual band gigabit router wdr7500
+    - regexps:
+        regexp:
+            - realm="tp-link wireless wdr7500
+    - regexps:
+        regexp:
+            - realm="tp-link wireless dual band gigabit router wdr7500
+    - regexps:
+        regexp:
+            - tp-link wireless wdr7500

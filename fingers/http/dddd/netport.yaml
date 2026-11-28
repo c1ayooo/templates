@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NetPort Software" || banner="Server: NetPort Software" || header="Power by NetPort" || banner="Power by NetPort")
+- name: NetPort
+  rule:
+    - regexps:
+        header:
+            - 'server: netport software'
+    - regexps:
+        header:
+            - power by netport

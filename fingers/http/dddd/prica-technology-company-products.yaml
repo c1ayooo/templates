@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onclick=\"return SetTheme('60year')")
+- name: Prica Technology - Company Products
+  rule:
+    - regexps:
+        body:
+            - onclick="return settheme('60year')

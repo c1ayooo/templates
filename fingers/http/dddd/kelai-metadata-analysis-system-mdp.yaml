@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="科来 版权所有 保留所有权利" && body="<div id=\"processtime\" time=\"0.000033\" >#PROCESSTIME</div>" && title="科来元数据分析系统（MDP)") || title="科来元数据分析系统")
+- name: Kelai - Metadata Analysis System (MDP)
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科来元数据分析系统

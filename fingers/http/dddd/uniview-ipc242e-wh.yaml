@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IPC242E-WH")
+- name: uniview-IPC242E-WH
+  rule:
+    - regexps:
+        header:
+            - ipc242e-wh

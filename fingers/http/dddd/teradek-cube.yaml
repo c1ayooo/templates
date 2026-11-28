@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="index.cs?header=0" || (body="Teradek"  && body="Administrative Console"))
+- name: TERADEK-CUBE
+  rule:
+    - regexps:
+        body:
+            - index.cs?header=0

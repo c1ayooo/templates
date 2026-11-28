@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by 协众OA" || body="admin@cnoa.cn" || body="Powered by CNOA.CN")
+- name: Searzer Software - Searzer OA
+  rule:
+    - regexps:
+        body:
+            - powered by 协众oa
+    - regexps:
+        body:
+            - admin@cnoa.cn
+    - regexps:
+        body:
+            - powered by cnoa.cn

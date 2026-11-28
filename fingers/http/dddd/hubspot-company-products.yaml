@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="js.hubspot.com/analytics")
+- name: Hubspot-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - js\.hubspot\.com/analytics

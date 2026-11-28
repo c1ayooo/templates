@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=JDownloader" || banner="realm=\"JDownloader" || header="realm=\"JDownloader")
+- name: JDOWNLOADER
+  rule:
+    - regexps:
+        header:
+            - realm=jdownloader
+    - regexps:
+        header:
+            - realm="jdownloader

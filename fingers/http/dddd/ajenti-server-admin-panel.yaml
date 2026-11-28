@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/ajenti:static/" || body="action=\"/ajenti:auth\"" || title="Ajenti")
+- name: Ajenti-Server-Admin-Panel
+  rule:
+    - regexps:
+        regexp:
+            - src="/ajenti:static/
+    - regexps:
+        regexp:
+            - action="/ajenti:auth"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Ajenti

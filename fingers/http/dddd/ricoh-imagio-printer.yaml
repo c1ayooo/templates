@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RICOH imagio ")
+- name: Ricoh-Imagio printer
+  rule:
+    - regexps:
+        header:
+            - ricoh imagio

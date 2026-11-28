@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/jeeSpringStatic/plugs/jquery/jquery" || header="com.jeespring.session.id")
+- name: JeeSpringCloud
+  rule:
+    - regexps:
+        regexp:
+            - /jeespringstatic/plugs/jquery/jquery
+    - regexps:
+        header:
+            - com.jeespring.session.id

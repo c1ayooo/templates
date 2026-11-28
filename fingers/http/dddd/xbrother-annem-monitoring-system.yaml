@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="if (!getCookie(\"X_GU_SID\"")
+- name: Xbrother-Annem Monitoring System
+  rule:
+    - regexps:
+        body:
+            - if (!getcookie("x_gu_sid"

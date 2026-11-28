@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<input id=\"p_pass\" class=\"int\" onfocus=\"this.value='';\" tabindex=\"2\" name=\"p_pass|href=\"/bncgi-bin/test.pl)"
+- name: Hikvision-Video-coding-device-access-gateway
+  rule:
+    - regexps:
+        regexp:
+            - (<input id="p_pass" class="int" onfocus="this.value='';" tabindex="2" name="p_pass|href="/bncgi-bin/test.pl)

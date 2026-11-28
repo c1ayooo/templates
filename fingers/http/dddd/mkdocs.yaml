@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MkDocs version") || (body="Built with MkDocs")
+- name: MkDocs
+  rule:
+    - regexps:
+        body:
+            - mkdocs version
+    - regexps:
+        body:
+            - built with mkdocs

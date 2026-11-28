@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="css/ocsreports.css" || title=="OCS Inventory")
+- name: OCS-Inventory-NG
+  rule:
+    - regexps:
+        body:
+            - css/ocsreports.css

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"floatL txt01\">Product Page: DSR-500" || banner="DSR-500" || body="Unified Services Router - DSR-500 </div>")
+- name: D_Link-DSR-500
+  rule:
+    - regexps:
+        body:
+            - '<div class="floatl txt01">product page: dsr-500'
+    - regexps:
+        header:
+            - dsr-500
+    - regexps:
+        body:
+            - unified services router - dsr-500 </div>

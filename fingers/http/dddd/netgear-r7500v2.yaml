@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR R7500v2" || header="realm=\"R7500v2" || (body="var mmc = {" && body="Netgear R7500v2") || banner="Netgear R7500v2" || banner="NETGEAR-R7500v2")
+- name: NETGEAR-R7500v2
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear r7500v2
+    - regexps:
+        header:
+            - realm="r7500v2
+    - regexps:
+        regexp:
+            - netgear r7500v2
+    - regexps:
+        regexp:
+            - netgear-r7500v2

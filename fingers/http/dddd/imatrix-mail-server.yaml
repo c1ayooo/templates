@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="matrix smtp server" || banner="Matrix Mail Server")
+- name: IMATRIX-mail server
+  rule:
+    - regexps:
+        header:
+            - matrix smtp server
+    - regexps:
+        header:
+            - matrix mail server

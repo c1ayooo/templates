@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Tpn,Vpn,内网安全,内网控制,主机防护\"")
+- name: ADT-access control and unified authentication
+  rule:
+    - regexps:
+        body:
+            - content="tpn,vpn,内网安全,内网控制,主机防护"

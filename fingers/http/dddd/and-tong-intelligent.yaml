@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/web/mainMenu/images/favicon.ico\">")
+- name: And Tong intelligent
+  rule:
+    - regexps:
+        body:
+            - href="/web/mainmenu/images/favicon.ico">

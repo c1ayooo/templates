@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Geutebruck G-Web" || body="content=\"Geutebrück G-Web\"")
+- name: Geutebruck
+  rule:
+    - regexps:
+        body:
+            - geutebruck g-web
+    - regexps:
+        body:
+            - content="geutebrück g-web"

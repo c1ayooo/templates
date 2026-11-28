@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="标准化一体运营管理平台")
+- name: Guofeng Software - Standardized Integration Operation Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*标准化一体运营管理平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="KubeView") || (icon_hash="-379154636")
+- name: KubeView
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KubeView

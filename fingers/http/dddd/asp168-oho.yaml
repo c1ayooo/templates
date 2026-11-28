@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="upload/moban/images/style.css" || body="default.php?mod=article&do=detail&tid")
+- name: ASP168-OHO
+  rule:
+    - regexps:
+        body:
+            - upload/moban/images/style.css
+    - regexps:
+        body:
+            - default.php?mod=article&do=detail&tid

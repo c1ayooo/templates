@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NewPostCom Software Platform Wlan AP")
+- name: NewPostCom-Wlan-AP
+  rule:
+    - regexps:
+        header:
+            - newpostcom software platform wlan ap

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Cisco XNC" || header="Server: Cisco XNC")
+- name: Cisco-XNC
+  rule:
+    - regexps:
+        header:
+            - 'server: cisco xnc'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="埃森诺网络服务质量检测系统 ")
+- name: Esheno - Network Service Quality Detection System
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*埃森诺网络服务质量检测系统 '

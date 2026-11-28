@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)<meta\\s+?name=\"?generator\"?\\s+?content=\"[^\"]+?\"")
+- name: Metatag-CMS
+  rule:
+    - regexps:
+        regexp:
+            - (?i)<meta\s+?name="?generator"?\s+?content="[^"]+?"

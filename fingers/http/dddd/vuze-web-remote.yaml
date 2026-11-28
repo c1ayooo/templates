@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Vuze - Vuze Web Remote\"" || banner="realm=\"Vuze - Vuze Web Remote\"" || title="Vuze Remote")
+- name: vuze-Web-Remote
+  rule:
+    - regexps:
+        header:
+            - realm="vuze - vuze web remote"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Vuze Remote

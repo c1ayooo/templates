@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/UploadFile/tts/tts.apk")
+- name: Evaluator management system
+  rule:
+    - regexps:
+        body:
+            - href="/uploadfile/tts/tts.apk

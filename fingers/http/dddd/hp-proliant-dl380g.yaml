@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PROLIANT-DL380G")
+- name: HP-PROLIANT-DL380G
+  rule:
+    - regexps:
+        header:
+            - proliant-dl380g

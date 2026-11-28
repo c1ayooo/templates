@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetComm Wireless Router" || (body="powered by netComm" && title="Login"))
+- name: CASA-wireless router
+  rule:
+    - regexps:
+        header:
+            - netcomm wireless router

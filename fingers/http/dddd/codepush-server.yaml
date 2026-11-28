@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"CodePush service is hotupdate services")
+- name: CodePush-server
+  rule:
+    - regexps:
+        body:
+            - content="codepush service is hotupdate services

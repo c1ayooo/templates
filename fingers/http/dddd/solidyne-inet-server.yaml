@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<META HTTP-equiv=\"refresh\" content=\"0; url=/hmi/\">" || title="Solidyne iNET Server" || body="<frame name=\"frLeft\" scrolling=\"NO\" id=\"frLeft\" src=\"QFrLeft.aspx\">")
+- name: Solidyne-iNET-Server
+  rule:
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0; url=/hmi/">
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Solidyne iNET Server
+    - regexps:
+        body:
+            - <frame name="frleft" scrolling="no" id="frleft" src="qfrleft.aspx">

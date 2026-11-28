@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"MallBuilder" || body="Powered by MallBuilder")
+- name: Shop_Builder-MallBuilder
+  rule:
+    - regexps:
+        regexp:
+            - content="mallbuilder
+    - regexps:
+        body:
+            - powered by mallbuilder

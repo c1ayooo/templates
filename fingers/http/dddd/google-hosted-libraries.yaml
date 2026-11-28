@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="ajax.googleapis.com/ajax/libs" || banner="ajax.googleapis.com/ajax/libs" || body="ajax.googleapis.com/ajax/libs")
+- name: Google-Hosted-Libraries
+  rule:
+    - regexps:
+        header:
+            - ajax.googleapis.com/ajax/libs
+    - regexps:
+        body:
+            - ajax.googleapis.com/ajax/libs

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="Policy Jump" && body="content=\"policyJump") || body="<frame src=\"emptyView4.html\" name=\"authTgtFrm\" noresize scrolling=\"no\">" || body="<frame src=\"emptyView4.html\" name=\"authTgtFrm\" id=\"authTgtFrm\" scrolling=\"no\">")
+- name: SONICWALL-Network-Security-Appliance
+  rule:
+    - regexps:
+        body:
+            - <frame src="emptyview4.html" name="authtgtfrm" noresize scrolling="no">
+    - regexps:
+        body:
+            - <frame src="emptyview4.html" name="authtgtfrm" id="authtgtfrm" scrolling="no">

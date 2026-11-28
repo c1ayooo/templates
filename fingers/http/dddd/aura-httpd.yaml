@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Sever: AuraHttpd" || banner="Sever: AuraHttpd")
+- name: Aura-Httpd
+  rule:
+    - regexps:
+        header:
+            - 'sever: aurahttpd'

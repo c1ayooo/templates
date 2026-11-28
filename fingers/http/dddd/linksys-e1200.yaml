@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="var mmc = {" && body="Linksys E1200") || header="Linksys E1200" || banner="Linksys E1200")
+- name: LINKSYS-E1200
+  rule:
+    - regexps:
+        header:
+            - linksys e1200

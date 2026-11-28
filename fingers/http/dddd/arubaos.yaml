@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="ArubaOS") || body="/screens/wms/wms.login")
+- name: ArubaOS
+  rule:
+    - regexps:
+        body:
+            - /screens/wms/wms.login

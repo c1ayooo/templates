@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(shpat_[a-fA-F0-9]{32})\\b")
+- name: Exposure-Shopify-Access-Token2
+  rule:
+    - regexps:
+        regexp:
+            - \b(shpat_[a-fA-F0-9]{32})\b

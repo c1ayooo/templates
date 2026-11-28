@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"lifetype" || body="title=\"Install LifeType")
+- name: LifeType
+  rule:
+    - regexps:
+        body:
+            - content="lifetype
+    - regexps:
+        body:
+            - title="install lifetype

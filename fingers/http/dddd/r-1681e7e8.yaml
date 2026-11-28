@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Index of /") || (body=" - /</title>") || (body="Directory listing for ") || (body="[To Parent Directory]") || (body="Directory: /")
+- name: 列目录
+  rule:
+    - regexps:
+        body:
+            - index of /
+    - regexps:
+        body:
+            - '- /</title>'
+    - regexps:
+        body:
+            - directory listing for
+    - regexps:
+        body:
+            - '[to parent directory]'
+    - regexps:
+        body:
+            - 'directory: /'

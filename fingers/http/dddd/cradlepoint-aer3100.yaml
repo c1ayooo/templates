@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: AER3100" || banner="AER3100")
+- name: cradlepoint-AER3100
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: AER3100'
+    - regexps:
+        header:
+            - aer3100

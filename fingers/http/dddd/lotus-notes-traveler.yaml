@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Lotus Notes Traveler" || banner="realm=\"Lotus Notes Traveler" || title="IBM Lotus Notes Traveler")
+- name: Lotus-Notes-Traveler
+  rule:
+    - regexps:
+        header:
+            - realm="lotus notes traveler
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IBM Lotus Notes Traveler

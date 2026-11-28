@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="showsubpage.jsp")
+- name: HANWei-Website Group Content Management System
+  rule:
+    - regexps:
+        body:
+            - showsubpage.jsp

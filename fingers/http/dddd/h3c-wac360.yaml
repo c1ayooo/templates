@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C WAC360")
+- name: H3C-WAC360
+  rule:
+    - regexps:
+        header:
+            - h3c wac360

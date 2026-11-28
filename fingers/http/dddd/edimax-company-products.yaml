@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EDIMAX Technology" || body="content=\"Edimax")
+- name: EdiMAX-Company Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EDIMAX Technology
+    - regexps:
+        body:
+            - content="edimax

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Epygi            <span class=\"product-name\">QXFXS24</span>")
+- name: epygi-QXFXS24
+  rule:
+    - regexps:
+        body:
+            - epygi            <span class="product-name">qxfxs24</span>

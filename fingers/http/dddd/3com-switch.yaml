@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Switch ")
+- name: 3Com-Switch
+  rule:
+    - regexps:
+        header:
+            - 3com switch

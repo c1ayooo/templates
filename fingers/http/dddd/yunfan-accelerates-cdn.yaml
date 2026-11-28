@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: YunFanCDN" || (banner="Server: YunFanCDN" && banner!="couchdb"))
+- name: Yunfan accelerates -CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: yunfancdn'

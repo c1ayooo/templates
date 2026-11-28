@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网康智能流量管理系统")
+- name: netentsec Technology - Intelligent Traffic Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网康智能流量管理系统

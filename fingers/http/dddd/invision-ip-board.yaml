@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ipb.vars")
+- name: Invision-IP.Board
+  rule:
+    - regexps:
+        body:
+            - ipb.vars

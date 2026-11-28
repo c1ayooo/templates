@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="FIBERHOME" && body="FIBERHOME Systems, Inc.") || body="scos_fx@fiberhome.com ")
+- name: FiberHome-公司产品
+  rule:
+    - regexps:
+        body:
+            - scos_fx@fiberhome.com

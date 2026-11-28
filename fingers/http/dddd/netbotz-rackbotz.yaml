@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetBotz RackBotz")
+- name: NetBotz-RackBotz
+  rule:
+    - regexps:
+        header:
+            - netbotz rackbotz

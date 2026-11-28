@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-1950" || cert="PowerEdge-1950" || body="POWEREDGE--1950/cgi-bin/sicweb.exe")
+- name: DELL-PowerEdge-1950
+  rule:
+    - regexps:
+        header:
+            - poweredge-1950
+    - regexps:
+        body:
+            - poweredge--1950/cgi-bin/sicweb.exe

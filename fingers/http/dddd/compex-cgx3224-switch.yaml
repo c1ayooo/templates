@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CGX3224 Switch")
+- name: Compex-CGX3224-Switch
+  rule:
+    - regexps:
+        header:
+            - cgx3224 switch

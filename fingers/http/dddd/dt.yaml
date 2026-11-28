@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="高清车牌识别摄像机" || (body="<h3 >系统升级</h3>" && body="action=\"sysupgrade.php"))
+- name: DT-高清车牌识别摄像机
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*高清车牌识别摄像机

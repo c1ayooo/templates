@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CX-UA 1116")
+- name: Memotec-CX-UA-1116
+  rule:
+    - regexps:
+        header:
+            - cx-ua 1116

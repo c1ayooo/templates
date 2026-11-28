@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Joyent" || header="Served-By: Joyent" || banner="realm=\"Joyent" || banner="Served-By: Joyent")
+- name: Joyent-Company Products
+  rule:
+    - regexps:
+        header:
+            - realm="joyent
+    - regexps:
+        header:
+            - 'served-by: joyent'

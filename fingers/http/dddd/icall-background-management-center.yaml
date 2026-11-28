@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ICALL后台管理中心" || body="var img_obj = document.getElementById('showing');")
+- name: ICALL-Background Management Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ICALL后台管理中心
+    - regexps:
+        body:
+            - var img_obj = document.getelementbyid('showing');

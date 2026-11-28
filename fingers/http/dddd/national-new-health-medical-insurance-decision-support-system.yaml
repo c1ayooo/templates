@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"source\" value=\"ClientBin/CISDASystem.xap\"")
+- name: National New Health - Medical Insurance Decision Support System
+  rule:
+    - regexps:
+        body:
+            - name="source" value="clientbin/cisdasystem.xap"

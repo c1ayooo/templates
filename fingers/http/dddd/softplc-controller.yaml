@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="syswww" || header="SoftPLC" || banner="syswww" || banner="SoftPLC")
+- name: SoftPLC-Controller
+  rule:
+    - regexps:
+        header:
+            - syswww
+    - regexps:
+        header:
+            - softplc

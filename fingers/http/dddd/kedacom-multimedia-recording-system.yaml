@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VRS2000" || body="reqmodpwddata={\"MsgID\":EV_VRS_REQ_MSG.EV_VRS_MOD_ACCOUNT" || (title=="VRS" && body="#menu-vrs"))
+- name: Kedacom-multimedia recording system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VRS2000
+    - regexps:
+        body:
+            - reqmodpwddata={"msgid":ev_vrs_req_msg.ev_vrs_mod_account

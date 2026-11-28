@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DTS运维平台" || body="window.appname = 'alidts';")
+- name: Alibaba-DTS operation and maintenance platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DTS运维平台
+    - regexps:
+        body:
+            - window.appname = 'alidts';

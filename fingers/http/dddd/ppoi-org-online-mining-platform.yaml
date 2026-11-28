@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/lib/projectpoi.min.js" || body="miner = new ProjectPoi.User")
+- name: Ppoi.org Online Mining Platform
+  rule:
+    - regexps:
+        body:
+            - /lib/projectpoi.min.js
+    - regexps:
+        body:
+            - miner = new projectpoi.user

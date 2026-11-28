@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="App_Themes/GDTheme/style/calendar.css" || body="onload=\"redirectToCloud();\"" || body="style=\"background: none; width: 96px;                                                                         border: none; height: 20px\" value=\"格式：xxxx.gdsy")
+- name: Information cloud platform
+  rule:
+    - regexps:
+        body:
+            - app_themes/gdtheme/style/calendar.css
+    - regexps:
+        body:
+            - onload="redirecttocloud();"
+    - regexps:
+        body:
+            - 'style="background: none; width: 96px;                                                                         border: none; height: 20px" value="格式：xxxx.gdsy'

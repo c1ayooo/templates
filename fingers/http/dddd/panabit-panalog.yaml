@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="id=\"codeno\"" && body="日志系统") || title="panalog") || (body="class=\"paui-login-logo")
+- name: Panabit-Panalog
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*panalog
+    - regexps:
+        body:
+            - class="paui-login-logo

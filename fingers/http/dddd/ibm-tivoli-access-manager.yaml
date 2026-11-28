@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!--- DO NOT TRANSLATE OR MODIFY any part of the hidden parameter(s) --->" || header="realm=\"Access Manager for e-business" || body="var warningstring = \"<B>WARNING:</B> To maintain your login session, make sure that your browser is configured to accept Cookies.\";" || title="Access Manager for e-business Login" || body="<!-- Copyright (C) 2000 Tivoli Systems, Inc. -->")
+- name: IBM-Tivoli-Access-Manager
+  rule:
+    - regexps:
+        body:
+            - <!--- do not translate or modify any part of the hidden parameter(s) --->
+    - regexps:
+        header:
+            - realm="access manager for e-business
+    - regexps:
+        body:
+            - var warningstring = "<b>warning:</b> to maintain your login session, make sure that your browser is configured to accept cookies.";
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Access Manager for e-business Login
+    - regexps:
+        body:
+            - <!-- copyright (c) 2000 tivoli systems, inc. -->

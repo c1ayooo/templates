@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="国人通信 - 集中无线控制器")
+- name: grentech - centralized wireless controller
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*国人通信 - 集中无线控制器

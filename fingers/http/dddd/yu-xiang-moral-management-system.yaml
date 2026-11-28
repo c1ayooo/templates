@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="余香经分管理系统")
+- name: Yu Xiang - Moral Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*余香经分管理系统

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<form onsubmit=\"sendinfo(); return false;\" name=\"LOGON" || body="src=\"/SIMSWeb/monitor.js" || title="SIMSWeb Loading....." || body="index.html\"><font color=\"black\" face=\"arial\">Loading SIMSWeb, please wait.....</font></a></h2>")
+- name: SIMSWeb
+  rule:
+    - regexps:
+        body:
+            - <form onsubmit="sendinfo(); return false;" name="logon
+    - regexps:
+        body:
+            - src="/simsweb/monitor.js
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SIMSWeb Loading\.\.\.\.\.
+    - regexps:
+        body:
+            - index.html"><font color="black" face="arial">loading simsweb, please wait.....</font></a></h2>

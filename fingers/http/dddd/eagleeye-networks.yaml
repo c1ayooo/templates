@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Eagle Eye Networks" || body="href=\"css/eagle.base_efafdad3.css" || header="X-Ee-Lb-Hostname: " || body="title=\"Eagle Eye Networks\">Eagle Eye Networks</a></h1>" || banner="X-Ee-Lb-Hostname: ")
+- name: EagleEye-Networks
+  rule:
+    - regexps:
+        body:
+            - href="css/eagle.base_efafdad3.css
+    - regexps:
+        header:
+            - 'x-ee-lb-hostname:'
+    - regexps:
+        body:
+            - title="eagle eye networks">eagle eye networks</a></h1>

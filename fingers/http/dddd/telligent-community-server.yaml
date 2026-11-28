@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="CommunityServer-LastVisitUpdated" || header="communityserver" || header="CommunityServer-UserCookie" || banner="CommunityServer-LastVisitUpdated" || banner="communityserver" || banner="CommunityServer-UserCookie")
+- name: Telligent-Community-Server
+  rule:
+    - regexps:
+        regexp:
+            - communityserver-lastvisitupdated
+    - regexps:
+        header:
+            - communityserver
+    - regexps:
+        regexp:
+            - communityserver-usercookie

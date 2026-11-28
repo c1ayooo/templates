@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="FreeIPA") || (path="/ipa/migration/index.html") || (path="/ipa/config/ssbrowser.html") || (path="/ipa/migration/migration.py")
+- name: FreeIPA-Identity-Management
+  rule:
+    - regexps:
+        body:
+            - freeipa

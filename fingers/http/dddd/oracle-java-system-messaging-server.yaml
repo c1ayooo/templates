@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="(Sun Java(tm) System Messaging Server")
+- name: Oracle-Java-System-Messaging-Server
+  rule:
+    - regexps:
+        header:
+            - (sun java(tm) system messaging server

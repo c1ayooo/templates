@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"/template/paody/images/)"
+- name: Maccms
+  rule:
+    - regexps:
+        regexp:
+            - (src="/template/paody/images/)

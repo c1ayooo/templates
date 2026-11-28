@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"ShopsN" || body="href=\"http://www.shopsn.net\">商城系统</a>&nbsp;提供技术支持" || body="<span>ShopsN全网开源<a style=\"padding: 0px\" href=\"http://www.shopsn.net")
+- name: ShopsN
+  rule:
+    - regexps:
+        body:
+            - content="shopsn
+    - regexps:
+        body:
+            - href="http://www.shopsn.net">商城系统</a>&nbsp;提供技术支持
+    - regexps:
+        body:
+            - '<span>shopsn全网开源<a style="padding: 0px" href="http://www.shopsn.net'

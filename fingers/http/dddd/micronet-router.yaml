@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SecureSOHO Web configuration" || banner="realm=\"SecureSOHO Web configuration")
+- name: Micronet-Router
+  rule:
+    - regexps:
+        header:
+            - realm="securesoho web configuration

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="POWEREDGE-R730XD" || header="POWEREDGE-R730XD")
+- name: DELL-POWEREDGE-R730XD
+  rule:
+    - regexps:
+        regexp:
+            - poweredge-r730xd

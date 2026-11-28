@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="cdn.aliyuncs.com" || body="cdn.aliyuncs.com")
+- name: Alibaba - Ali Cloud CDN
+  rule:
+    - regexps:
+        header:
+            - cdn.aliyuncs.com
+    - regexps:
+        body:
+            - cdn.aliyuncs.com

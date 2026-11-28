@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="op5 Monitor login" || body="/monitor/application/views/themes/default/css/default/common.css")
+- name: Op5-Monitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*op5 Monitor login
+    - regexps:
+        body:
+            - /monitor/application/views/themes/default/css/default/common.css

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SX-2000U2" || banner="SX-2000U2")
+- name: Silex-SX-2000U2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SX-2000U2
+    - regexps:
+        regexp:
+            - sx-2000u2

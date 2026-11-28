@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by the LISTSERV Email List Manager" || body="<title>Welcome to LISTSERV")
+- name: LISTSERV
+  rule:
+    - regexps:
+        body:
+            - powered by the listserv email list manager
+    - regexps:
+        body:
+            - <title>welcome to listserv

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="文件信息真伪验证")
+- name: Positive pulse education - self-service printing system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*文件信息真伪验证

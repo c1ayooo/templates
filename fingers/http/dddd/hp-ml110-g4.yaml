@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ml110-g4" || cert="ML110-G4")
+- name: HP-ML110-G4
+  rule:
+    - regexps:
+        header:
+            - ml110-g4

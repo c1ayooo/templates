@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="P-2601HN-F1" || banner="ZyXEL P-2601HN-F1")
+- name: ZyXEL-P-2601HN-F1
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*P-2601HN-F1
+    - regexps:
+        header:
+            - zyxel p-2601hn-f1

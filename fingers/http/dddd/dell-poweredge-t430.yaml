@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="poweredge-t430" || cert="poweredge-t430" || body="https://user-PowerEdge-T430:10000" || header="PowerEdge-T430")
+- name: DELL-PowerEdge-T430
+  rule:
+    - regexps:
+        header:
+            - poweredge-t430
+    - regexps:
+        body:
+            - https://user-poweredge-t430:10000

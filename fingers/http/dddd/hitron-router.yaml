@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="Hitron Technologies" && banner="Common Router") || banner="Hitron Common Router")
+- name: Hitron-Router
+  rule:
+    - regexps:
+        header:
+            - hitron common router

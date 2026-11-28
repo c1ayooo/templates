@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="X-UI Login")
+- name: X-UI
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*X-UI Login

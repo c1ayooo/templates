@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信WEB应用防火墙" || (title="Web User Login" && body="EvPNG.fix('div, ul, img, li, input'); //EvPNG.fix('PNGid1, PNGid2')"))
+- name: Tianrencin -Web application firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信WEB应用防火墙

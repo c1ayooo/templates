@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SCALANCE X Management" || body="href=\"/doc/XSpecial.css\"")
+- name: Siemens-SCALANCE-X
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SCALANCE X Management
+    - regexps:
+        body:
+            - href="/doc/xspecial.css"

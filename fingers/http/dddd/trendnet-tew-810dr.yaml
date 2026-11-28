@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="TEW-810DR pre-test")
+- name: TRENDnet-TEW-810DR
+  rule:
+    - regexps:
+        body:
+            - tew-810dr pre-test

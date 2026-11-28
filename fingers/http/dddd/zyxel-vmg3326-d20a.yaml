@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VMG3326-D20A")
+- name: ZyXEL-VMG3326-D20A
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMG3326-D20A

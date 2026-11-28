@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"common_footer1030_textFontLink\"")
+- name: Dingjie Software - Enterprise Mobile Navigation Software
+  rule:
+    - regexps:
+        body:
+            - class="common_footer1030_textfontlink"

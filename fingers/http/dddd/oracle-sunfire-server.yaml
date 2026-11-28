@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="Sun-Fire" && banner="Sun SNMP Agent") || banner="SUN FIRE ")
+- name: Oracle-Sunfire Server
+  rule:
+    - regexps:
+        header:
+            - sun fire

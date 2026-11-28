@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IPS-0008")
+- name: LevelOne-IPS-0008
+  rule:
+    - regexps:
+        header:
+            - ips-0008

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SINDOH ")
+- name: Sindoh-printer
+  rule:
+    - regexps:
+        header:
+            - sindoh

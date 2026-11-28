@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Primergy iRMC")
+- name: Primergy-iRMC
+  rule:
+    - regexps:
+        header:
+            - primergy irmc

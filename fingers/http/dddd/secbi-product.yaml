@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/secbiUtils.min.js")
+- name: Secbi-product
+  rule:
+    - regexps:
+        body:
+            - /secbiutils.min.js

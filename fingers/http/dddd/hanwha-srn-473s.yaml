@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="$.nvr.model_name=\"SRN-473S\"")
+- name: Hanwha-SRN-473S
+  rule:
+    - regexps:
+        body:
+            - $.nvr.model_name="srn-473s"

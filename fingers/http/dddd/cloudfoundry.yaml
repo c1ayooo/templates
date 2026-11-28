@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Vcap-Request-Id:") || (header="X-Cf-Routererror:")
+- name: Cloudfoundry
+  rule:
+    - regexps:
+        header:
+            - 'x-vcap-request-id:'
+    - regexps:
+        header:
+            - 'x-cf-routererror:'

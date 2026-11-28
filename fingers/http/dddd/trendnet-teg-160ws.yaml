@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TEG-160WS")
+- name: TRENDnet-TEG-160WS
+  rule:
+    - regexps:
+        header:
+            - teg-160ws

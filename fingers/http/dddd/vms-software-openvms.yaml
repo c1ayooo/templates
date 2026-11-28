@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="OpenVMS" && (banner="ssh" || banner=" Operating System")) || banner="OpenVMS (TM) VAX Operating System" || banner="OpenVMS Alpha OS")
+- name: VMS_Software-OpenVMS
+  rule:
+    - regexps:
+        header:
+            - openvms (tm) vax operating system
+    - regexps:
+        header:
+            - openvms alpha os

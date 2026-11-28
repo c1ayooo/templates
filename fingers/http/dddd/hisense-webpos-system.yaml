@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<legend><img src=\"../../Content/Images/Hisense.bmp\" style=\"height:20px; padding-left:-10px\"/>WebPos登录</legend>") || body="Content/Images/Hisense.bmp")
+- name: Hisense-WebPos system
+  rule:
+    - regexps:
+        regexp:
+            - <legend><img src="\.\./\.\./content/images/hisense\.bmp" style="height:20px; padding-left:-10px"/>webpos登录</legend>
+    - regexps:
+        body:
+            - content/images/hisense.bmp

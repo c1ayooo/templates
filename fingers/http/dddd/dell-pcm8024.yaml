@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">PCM8024")
+- name: DELL-PCM8024
+  rule:
+    - regexps:
+        body:
+            - class="login_server_default">pcm8024

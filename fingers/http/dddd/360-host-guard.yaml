@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Safe-Firewall" || banner="X-Safe-Firewall: zhuji.360.cn")
+- name: 360-host guard
+  rule:
+    - regexps:
+        header:
+            - x-safe-firewall
+    - regexps:
+        regexp:
+            - 'x-safe-firewall: zhuji\.360\.cn'

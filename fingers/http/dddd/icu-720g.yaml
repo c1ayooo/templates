@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: ICU-720G")
+- name: ICU-720G
+  rule:
+    - regexps:
+        header:
+            - 'server: icu-720g'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AirCam " || header="realm=\"AirCam " || header="realm=\"airlive bu-" || banner="realm=\"airlive bu-")
+- name: AirLive-Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - aircam
+    - regexps:
+        regexp:
+            - realm="aircam
+    - regexps:
+        header:
+            - realm="airlive bu-

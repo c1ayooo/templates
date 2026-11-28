@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerEdge-2950" || cert="PowerEdge-2950")
+- name: DELL-PowerEdge-2950
+  rule:
+    - regexps:
+        regexp:
+            - poweredge-2950

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="BioStar")
+- name: Suprema-BioStar
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*BioStar

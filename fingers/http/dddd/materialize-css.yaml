@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/materialize.css" || body="/materialize.min.css" || body="materialize/materialize" ||  body="materialize/css")
+- name: Materialize-CSS
+  rule:
+    - regexps:
+        body:
+            - /materialize.css
+    - regexps:
+        body:
+            - /materialize.min.css
+    - regexps:
+        body:
+            - materialize/materialize
+    - regexps:
+        body:
+            - materialize/css

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="H3C SR6602" || banner="SR6602")
+- name: H3C-SR6602
+  rule:
+    - regexps:
+        regexp:
+            - h3c sr6602
+    - regexps:
+        header:
+            - sr6602

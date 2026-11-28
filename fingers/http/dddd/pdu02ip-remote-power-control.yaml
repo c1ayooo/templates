@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PDU02IP Remote Power Control" || banner="PDU02IPSC Remote Power Control")
+- name: PDU02IP-Remote-Power-Control
+  rule:
+    - regexps:
+        header:
+            - pdu02ip remote power control
+    - regexps:
+        header:
+            - pdu02ipsc remote power control

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SMC Networks Web Interface")
+- name: SMC8024L2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SMC Networks Web Interface

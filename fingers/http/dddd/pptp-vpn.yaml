@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ppTp VPN" || banner="realm=\"ppTp VPN" || title=="ppTp VPN" || body="<span class=subt>ppTp VPN Server")
+- name: pptp-VPN
+  rule:
+    - regexps:
+        header:
+            - realm="pptp vpn
+    - regexps:
+        body:
+            - <span class=subt>pptp vpn server

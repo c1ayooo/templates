@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="XMall后台管理系统" || body="xmadmin.exirck.cn")
+- name: XMALL-background management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*XMall后台管理系统
+    - regexps:
+        regexp:
+            - xmadmin\.exirck\.cn

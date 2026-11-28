@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="mirth connect administrator")
+- name: NextGen-Mirth-Connect
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*mirth connect administrator

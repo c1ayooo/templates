@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="ajax.aspnetcdn.com/ajax" || banner="ajax.aspnetcdn.com/ajax" || body="ajax.aspnetcdn.com/ajax")
+- name: Microsoft-Ajax-CDN
+  rule:
+    - regexps:
+        header:
+            - ajax.aspnetcdn.com/ajax
+    - regexps:
+        body:
+            - ajax.aspnetcdn.com/ajax

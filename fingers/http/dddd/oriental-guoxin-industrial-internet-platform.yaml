@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="东方国信工业互联网平台")
+- name: Oriental Guoxin Industrial Internet Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*东方国信工业互联网平台

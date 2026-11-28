@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Command Line Interface for EPON System" || banner="OLT EPON E8PS")
+- name: cdata-OLTs
+  rule:
+    - regexps:
+        header:
+            - command line interface for epon system
+    - regexps:
+        header:
+            - olt epon e8ps

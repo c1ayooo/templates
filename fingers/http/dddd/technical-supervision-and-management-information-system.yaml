@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/EnterpriseServer/BZHGL/ADindex.htm")
+- name: Technical Supervision and Management Information System
+  rule:
+    - regexps:
+        body:
+            - /enterpriseserver/bzhgl/adindex.htm

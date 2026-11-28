@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Compact Router" || (protocol="snmp" && banner="Compact Router"))
+- name: Compact-Router
+  rule:
+    - regexps:
+        header:
+            - realm="compact router

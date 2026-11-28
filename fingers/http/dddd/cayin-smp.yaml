@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi-bin/wizard_index.cgi")
+- name: CAYIN-SMP
+  rule:
+    - regexps:
+        body:
+            - /cgi-bin/wizard_index.cgi

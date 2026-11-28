@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Muratec MFX" || title="MFX-")
+- name: Muratec-mfx printer
+  rule:
+    - regexps:
+        header:
+            - muratec mfx
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MFX-

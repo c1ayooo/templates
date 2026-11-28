@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sarix&trade;" || title="Spectra Enhanced" || body="/content/javascripts/scriptaculous.js?load=effects,slider,controls,dragdrop" || body="/content/javascripts/tooltip.js" || body="/content/javascripts/prototype.js" || body="function pegFooterToBottom")
+- name: Pelco-Sarix
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sarix&trade;
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Spectra Enhanced
+    - regexps:
+        body:
+            - /content/javascripts/scriptaculous.js?load=effects,slider,controls,dragdrop
+    - regexps:
+        body:
+            - /content/javascripts/tooltip.js
+    - regexps:
+        body:
+            - /content/javascripts/prototype.js
+    - regexps:
+        body:
+            - function pegfootertobottom

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: 410s05" || banner="Server: 410s05")
+- name: Leucotron-ISION
+  rule:
+    - regexps:
+        header:
+            - 'server: 410s05'

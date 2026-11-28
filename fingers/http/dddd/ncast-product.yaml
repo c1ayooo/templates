@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="广州盈可视电子科技有限公司（Ncast）" || body="content=\"盈可视Ncast")
+- name: NCAST-product
+  rule:
+    - regexps:
+        body:
+            - 广州盈可视电子科技有限公司（ncast）
+    - regexps:
+        body:
+            - content="盈可视ncast

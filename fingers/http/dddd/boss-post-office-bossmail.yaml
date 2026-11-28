@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span class=\"footer_t\">Powered by BossMail</span>" || body="href=\"http://apps.microsoft.com/windows/zh-cn/app/bossmail/24f4bdb3-1bca-467e-9dd9-15a5d278aec6" || banner="ESMTP Bossmail")
+- name: Boss Post Office - Bossmail
+  rule:
+    - regexps:
+        body:
+            - <span class="footer_t">powered by bossmail</span>
+    - regexps:
+        body:
+            - href="http://apps.microsoft.com/windows/zh-cn/app/bossmail/24f4bdb3-1bca-467e-9dd9-15a5d278aec6
+    - regexps:
+        header:
+            - esmtp bossmail

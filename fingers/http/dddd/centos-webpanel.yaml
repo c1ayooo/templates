@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CentOS WebPane") || (title="Login | Control WebPanel")
+- name: CentOS-WebPanel
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CentOS WebPane
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login \| Control WebPanel

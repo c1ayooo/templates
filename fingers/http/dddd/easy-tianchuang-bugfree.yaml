@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"logo\" alt=BugFree" || body="class=\"loginBgImage\" alt=\"BugFree" ||  title="BugFree" || body="name=\"BugUserPWD")
+- name: Easy, Tianchuang-Bugfree
+  rule:
+    - regexps:
+        regexp:
+            - id="logo" alt=bugfree
+    - regexps:
+        regexp:
+            - class="loginbgimage" alt="bugfree
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*BugFree
+    - regexps:
+        body:
+            - name="buguserpwd

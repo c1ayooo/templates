@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="var syslan = window.navigator.userLanguage;" && body!="Server: couchdb") || (header="Server: KEDACOM-Webs" && title!="Meeting ") || banner="KEDACOM login:" || banner="KEDACOM-pc" || (body="/kedacom.common.js" && body!="Server: couchdb") || (body="codebase=\"kdmv53.cab#version=" && body!="Server: couchdb") || header="kedacom-hs" || (body="top.location.href = \"login.htm?_=\"+new Date().get…
+- name: Kedacom-video surveillance
+  rule:
+    - regexps:
+        regexp:
+            - 'kedacom login:'
+    - regexps:
+        regexp:
+            - kedacom-pc
+    - regexps:
+        regexp:
+            - kedacom-hs

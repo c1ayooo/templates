@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.uniformserver.com\">" || body="<meta name=\"Description\" content=\"The Uniform Server 8.1.0-Coral.\" />" || body="<div id=\"divider\">Developed By <a href=\"http://www.uniformserver.com/\">The Uniform Server Development Team</a></div>")
+- name: Uniform-Server
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.uniformserver.com">
+    - regexps:
+        body:
+            - <meta name="description" content="the uniform server 8.1.0-coral." />
+    - regexps:
+        body:
+            - <div id="divider">developed by <a href="http://www.uniformserver.com/">the uniform server development team</a></div>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KX-NS1000" || cert="KX-NS1000")
+- name: Panasonic-KX-NS1000
+  rule:
+    - regexps:
+        header:
+            - kx-ns1000

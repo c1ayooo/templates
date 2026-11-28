@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/skin/frontend/" && body="BLANK_IMG") || body="Magento, Varien, E-commerce" || header="Redkiwi-Cloud" || banner="Redkiwi-Cloud")
+- name: Adobe-Magento
+  rule:
+    - regexps:
+        body:
+            - magento, varien, e-commerce
+    - regexps:
+        header:
+            - redkiwi-cloud

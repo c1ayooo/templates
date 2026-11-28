@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(锐捷网络有限公司 eg易网关|webchat.ruijie.com.cn|4008 111 000|www.ruijie.com.cn/service/know.aspx)"
+- name: Ruijie-EG
+  rule:
+    - regexps:
+        regexp:
+            - (锐捷网络有限公司 eg易网关|webchat.ruijie.com.cn|4008 111 000|www.ruijie.com.cn/service/know.aspx)

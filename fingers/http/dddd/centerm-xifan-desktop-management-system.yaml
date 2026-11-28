@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="new CT.ExtApp.AboutSystemWindow()")
+- name: Centerm-Xifan Desktop Management System
+  rule:
+    - regexps:
+        body:
+            - new ct.extapp.aboutsystemwindow()

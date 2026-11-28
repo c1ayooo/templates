@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DH-IVS-IF3004-V2")
+- name: dahua-DH-IVS-IF3004-V2
+  rule:
+    - regexps:
+        header:
+            - dh-ivs-if3004-v2

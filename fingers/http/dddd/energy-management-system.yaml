@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var wnd=window.open(\"/IPWeb/Login\",\"mes\")" || title="能源管理系统")
+- name: Energy management system
+  rule:
+    - regexps:
+        body:
+            - var wnd=window.open("/ipweb/login","mes")
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*能源管理系统

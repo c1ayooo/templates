@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="link.description = \"亿华软件\"")
+- name: EUESOFT - Attendance Software
+  rule:
+    - regexps:
+        body:
+            - link.description = "亿华软件"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="欢迎使用禅道集成运行环境" || body="<a id='zentaopro' href='/pro/'" || body="$('#zentaopro').addClass" || body="powered by <a href='http://www.zentao.net' target='_blank'>ZenTaoPMS" || body="Welcome to use zentao!" || body="href='/zentao/favicon.ico") && server!="360 web server" && body!="Server: Netvox Z206-Webs" && body!="Server: CPWS") || (body="/zentao/user-login")
+- name: 易软天创-禅道系统
+  rule:
+    - regexps:
+        body:
+            - /zentao/user-login

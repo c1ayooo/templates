@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HP StorageWorks" || (protocol="snmp" && banner="HP StorageWorks "))
+- name: HP-StorageWorks
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HP StorageWorks

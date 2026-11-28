@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nowrap>Canon PRO-100 series</td>")
+- name: Canon-PRO-100-series
+  rule:
+    - regexps:
+        body:
+            - nowrap>canon pro-100 series</td>

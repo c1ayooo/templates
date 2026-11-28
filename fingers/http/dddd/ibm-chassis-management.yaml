@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: IBM Chassis Management" || body=",\"chassis_name\":") && body!="couchdb") || banner="Server: IBM Chassis Management")
+- name: IBM-Chassis-management
+  rule:
+    - regexps:
+        header:
+            - 'server: ibm chassis management'

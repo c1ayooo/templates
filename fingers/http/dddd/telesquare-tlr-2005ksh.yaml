@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TLR-2005KSH" || banner="TLR-2005KSH login:")
+- name: TELESQUARE-TLR-2005KSH
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TLR-2005KSH
+    - regexps:
+        header:
+            - 'tlr-2005ksh login:'

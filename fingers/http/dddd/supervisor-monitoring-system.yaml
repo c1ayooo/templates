@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="images/supervisor.gif" || title="Supervisor Status")
+- name: Supervisor-monitoring system
+  rule:
+    - regexps:
+        body:
+            - images/supervisor.gif
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Supervisor Status

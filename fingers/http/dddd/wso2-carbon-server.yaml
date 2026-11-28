@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WSO2 Carbon Server" || banner="Server: WSO2 Carbon Server")
+- name: WSO2-Carbon-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: wso2 carbon server'

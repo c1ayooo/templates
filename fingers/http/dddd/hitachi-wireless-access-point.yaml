@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hitachi Cable Wireless Access Point")
+- name: Hitachi-Wireless-Access-Point
+  rule:
+    - regexps:
+        header:
+            - hitachi cable wireless access point

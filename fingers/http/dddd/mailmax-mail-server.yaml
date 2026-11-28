@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Mailmax" || title="Mailmax")
+- name: Mailmax-mail server
+  rule:
+    - regexps:
+        header:
+            - mailmax
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mailmax

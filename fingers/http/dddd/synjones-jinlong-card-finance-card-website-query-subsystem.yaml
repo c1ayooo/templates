@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="金龙卡金融化一卡通网站查询子系统" || body="location.href=\"homeLogin.action")
+- name: Synjones - Jinlong Card Finance Card Website Query Subsystem
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*金龙卡金融化一卡通网站查询子系统
+    - regexps:
+        regexp:
+            - location\.href="homelogin\.action

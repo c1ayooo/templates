@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C Switch S5120" || banner="H3C S5120")
+- name: H3C-S5120
+  rule:
+    - regexps:
+        header:
+            - h3c switch s5120
+    - regexps:
+        header:
+            - h3c s5120

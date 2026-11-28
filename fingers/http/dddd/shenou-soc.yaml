@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SOC http://www.shenou.com soc")
+- name: Shenou-SOC
+  rule:
+    - regexps:
+        header:
+            - soc http://www.shenou.com soc

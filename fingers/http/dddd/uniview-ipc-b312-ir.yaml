@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IPC-B312-IR")
+- name: uniview-IPC-B312-IR
+  rule:
+    - regexps:
+        header:
+            - ipc-b312-ir

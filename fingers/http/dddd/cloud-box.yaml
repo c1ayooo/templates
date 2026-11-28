@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ui/js/seaConfig.js" || body="ui/skins/black/style.css" || body="class=\"client-list dm-clear\">" || title="云盒子 -- 登录")
+- name: Cloud box
+  rule:
+    - regexps:
+        body:
+            - ui/js/seaconfig.js
+    - regexps:
+        body:
+            - ui/skins/black/style.css
+    - regexps:
+        body:
+            - class="client-list dm-clear">
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*云盒子 -- 登录

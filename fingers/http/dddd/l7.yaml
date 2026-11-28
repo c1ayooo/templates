@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="碧海威L7")
+- name: 碧海威-L7云路由
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*碧海威L7

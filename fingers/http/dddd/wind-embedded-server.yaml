@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WindRiver-WebServer" || banner="Server: WindRiver-WebServer")
+- name: WIND-embedded server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: windriver-webserver'

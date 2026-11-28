@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Server Backup Manager SE")
+- name: R1Soft-Server-Backup-Manager-SE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Server Backup Manager SE

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="MailSite Express" || body="<b>MailSite <em>Express" || body="onsubmit=\"OpenExpress(document.ExpressLogin)" || body="Rockliffe systems, Inc." || banner="MailSite POP3 Server" || banner="MailSite ESMTP Receiver")
+- name: mailsite-Express
+  rule:
+    - regexps:
+        body:
+            - <b>mailsite <em>express
+    - regexps:
+        body:
+            - onsubmit="openexpress(document.expresslogin)
+    - regexps:
+        body:
+            - rockliffe systems, inc.
+    - regexps:
+        header:
+            - mailsite pop3 server
+    - regexps:
+        header:
+            - mailsite esmtp receiver

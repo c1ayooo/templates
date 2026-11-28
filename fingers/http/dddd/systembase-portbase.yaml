@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"PortBase" || banner="realm=\"PortBase")
+- name: SystemBase-PortBase
+  rule:
+    - regexps:
+        header:
+            - realm="portbase

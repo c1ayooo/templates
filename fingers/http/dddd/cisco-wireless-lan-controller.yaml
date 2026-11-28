@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((((body="action=\"/main_login.html" && body="Cisco Systems" && body="onclick=\"loginAction()") || title=="Cisco Systems Login") && body!="Server: couchdb") || banner="CISCO_WLC")
+- name: Cisco-Wireless-LAN-Controller
+  rule:
+    - regexps:
+        header:
+            - cisco_wlc

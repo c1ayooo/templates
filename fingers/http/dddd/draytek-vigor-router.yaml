@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: VigorAccess Web Server" || banner="Server: VigorAccess Web Server" || header="realm=\"Login to Vigor" || banner="realm=\"Login to Vigor" || (title="Vigor Login Page" && body="DrayTek Corp. All Rights Reserved.") || header="realm=\"Login to the Router Web Configurator" || banner="Login to the Router Web Configurator" || cert="Vigor Router")
+- name: DrayTek-Vigor-Router
+  rule:
+    - regexps:
+        header:
+            - 'server: vigoraccess web server'
+    - regexps:
+        header:
+            - realm="login to vigor
+    - regexps:
+        regexp:
+            - realm="login to the router web configurator
+    - regexps:
+        header:
+            - login to the router web configurator

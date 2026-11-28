@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ispCP Omega a Virtual Hosting Control System" || header="Set-Cookie: ispCP" || banner="Set-Cookie: ispCP")
+- name: Ispcpomega-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ispCP Omega a Virtual Hosting Control System
+    - regexps:
+        header:
+            - 'set-cookie: ispcp'

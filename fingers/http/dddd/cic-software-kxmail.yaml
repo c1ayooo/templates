@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered By <a href=\"http://www.kxmail.net" || title="科信邮件系统" || body="/systemfunction.pack.js" || body="lo_computername")
+- name: CIC Software - KXMAIL
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.kxmail.net
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科信邮件系统
+    - regexps:
+        body:
+            - /systemfunction.pack.js
+    - regexps:
+        body:
+            - lo_computername

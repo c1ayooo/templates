@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="</a>登录cBSS系统</p>" || header="cookie_CBSS" || header="BSS_JSESSIONID" || body="<li>com.cbss.xss.filter.XSSFilter.doFilter" || header="BSS_FILESERV_JSESSIONID" || header="BSS_HM_JSESSIONID" || header="BSS_ACCTMANM_JSESSIONID" || banner="BSS_JSESSIONID" || banner="BSS_HM_JSESSIONID")
+- name: China Unicom-CBSS system
+  rule:
+    - regexps:
+        body:
+            - </a>登录cbss系统</p>
+    - regexps:
+        header:
+            - cookie_cbss
+    - regexps:
+        regexp:
+            - bss_jsessionid
+    - regexps:
+        body:
+            - <li>com.cbss.xss.filter.xssfilter.dofilter
+    - regexps:
+        regexp:
+            - bss_fileserv_jsessionid
+    - regexps:
+        regexp:
+            - bss_hm_jsessionid
+    - regexps:
+        regexp:
+            - bss_acctmanm_jsessionid

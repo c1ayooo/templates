@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ログイン | パシオン社内業務管理システム")
+- name: Pasion-internal business management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ログイン \| パシオン社内業務管理システム

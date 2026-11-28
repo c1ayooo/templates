@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="PLC Systems, Inc." || title="PLC Wireless Router" || body="lang_firmwareLogin")
+- name: ACME-PLC-Wireless-Router
+  rule:
+    - regexps:
+        body:
+            - plc systems, inc.
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PLC Wireless Router
+    - regexps:
+        body:
+            - lang_firmwarelogin

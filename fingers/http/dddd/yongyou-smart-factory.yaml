@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/modules/core/client/views/sideMenu.client.view.html")
+- name: yongyou - Smart Factory
+  rule:
+    - regexps:
+        body:
+            - /modules/core/client/views/sidemenu.client.view.html

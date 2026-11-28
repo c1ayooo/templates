@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/wnm/ssl/web/frame/login.html)"
+- name: H3C-Web-managerment-Home
+  rule:
+    - regexps:
+        regexp:
+            - (/wnm/ssl/web/frame/login.html)

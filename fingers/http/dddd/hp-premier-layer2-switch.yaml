@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Premier Layer2 Switch")
+- name: HP-Premier-Layer2-Switch
+  rule:
+    - regexps:
+        header:
+            - premier layer2 switch

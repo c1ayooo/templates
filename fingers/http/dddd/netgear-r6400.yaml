@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR R6400" || (body="var mmc = {" && body="Netgear R6400") || (body="content=\"R6400\"" && cert="NETGEAR") || banner="Netgear R6400" || banner="NETGEAR R6400")
+- name: NETGEAR-R6400
+  rule:
+    - regexps:
+        regexp:
+            - netgear r6400

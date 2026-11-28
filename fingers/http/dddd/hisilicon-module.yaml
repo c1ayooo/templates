@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((server="UPnP devices" && body="<manufacturer>Hisilicon Technologies") || banner="Server: Hisilicon Streaming Media Server")
+- name: Hisilicon-module
+  rule:
+    - regexps:
+        header:
+            - 'server: hisilicon streaming media server'

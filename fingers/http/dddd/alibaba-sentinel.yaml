@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sentinel Dashboard")
+- name: Alibaba-Sentinel
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sentinel Dashboard

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(北京网康科技有限公司|function getslotserialnumber(slotid))"
+- name: NETENTSEC-Internet-control-gateway
+  rule:
+    - regexps:
+        regexp:
+            - (北京网康科技有限公司|function getslotserialnumber(slotid))

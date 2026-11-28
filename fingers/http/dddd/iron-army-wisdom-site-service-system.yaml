@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.domain == \"eqs.jztj.net\"")
+- name: Iron Army - Wisdom Site Service System
+  rule:
+    - regexps:
+        body:
+            - document.domain == "eqs.jztj.net"

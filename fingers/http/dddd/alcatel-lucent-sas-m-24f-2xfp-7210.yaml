@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ALCATEL SAS-M 24F 2XFP 7210")
+- name: Alcatel_Lucent-SAS-M-24F-2XFP-7210
+  rule:
+    - regexps:
+        header:
+            - alcatel sas-m 24f 2xfp 7210

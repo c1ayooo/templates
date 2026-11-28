@@ -1,0 +1,34 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TP-LINK 300Mbps Wireless N Gigabit ADSL2+ Modem Router TD-W8970" || banner="0.6.0 1.2 v000c.0 Build 130201 Rel.54921n" || banner="0.6.0 2.1 v000c.0 Build 130415 Rel.34164n" || banner="0.6.0 2.12 v000c.0 Build 140613 Rel.31066n" || banner="0.6.0 2.13 v000c.0 Build 140919 Rel.52310n" || banner="0.6.0 2.8 v000c.0 Build 130828 Rel.38099n" || banner="0.6.0 2.9 v000c.0 Build 131114 Rel.33362n" …
+- name: TP-LINK-TD-W8970
+  rule:
+    - regexps:
+        regexp:
+            - tp-link 300mbps wireless n gigabit adsl2\+ modem router td-w8970
+    - regexps:
+        header:
+            - 0.6.0 1.2 v000c.0 build 130201 rel.54921n
+    - regexps:
+        header:
+            - 0.6.0 2.1 v000c.0 build 130415 rel.34164n
+    - regexps:
+        header:
+            - 0.6.0 2.12 v000c.0 build 140613 rel.31066n
+    - regexps:
+        header:
+            - 0.6.0 2.13 v000c.0 build 140919 rel.52310n
+    - regexps:
+        header:
+            - 0.6.0 2.8 v000c.0 build 130828 rel.38099n
+    - regexps:
+        header:
+            - 0.6.0 2.9 v000c.0 build 131114 rel.33362n
+    - regexps:
+        header:
+            - 0.9.1 0.1 v0035.0 build 141010 rel.53828n
+    - regexps:
+        header:
+            - 0.9.1 1.1 v0035.0 build 141212 rel.33999n
+    - regexps:
+        header:
+            - 0.9.1 1.2 v0035.0 build 150427 rel.63930n

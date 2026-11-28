@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var rssdiviframeid = 'rssDiv_IFrame'")
+- name: Full cost target management system
+  rule:
+    - regexps:
+        body:
+            - var rssdiviframeid = 'rssdiv_iframe'

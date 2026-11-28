@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(link href='./zxms80.css)"
+- name: ZTE-Super-Conference-Center
+  rule:
+    - regexps:
+        regexp:
+            - (link href='./zxms80.css)

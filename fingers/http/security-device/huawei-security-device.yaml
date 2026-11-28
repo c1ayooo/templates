@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(sweb-internal/resource/|sweb-internal/plat/login/login_new.js)"
+- name: HuaWei-Security-Device
+  rule:
+    - regexps:
+        regexp:
+            - (sweb-internal/resource/|sweb-internal/plat/login/login_new.js)

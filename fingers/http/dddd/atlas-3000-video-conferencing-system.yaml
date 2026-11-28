@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Aethra Video Communication system")
+- name: ATLAS-3000 video conferencing system
+  rule:
+    - regexps:
+        header:
+            - aethra video communication system

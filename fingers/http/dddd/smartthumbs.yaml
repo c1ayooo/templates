@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="POWERED BY <a href=\"http://www.smart-scripts.com\">SMART THUMBS</a>")
+- name: SmartThumbs
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.smart-scripts.com">smart thumbs</a>

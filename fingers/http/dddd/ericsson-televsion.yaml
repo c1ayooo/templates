@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ericsson Televsion")
+- name: Ericsson-Televsion
+  rule:
+    - regexps:
+        header:
+            - ericsson televsion

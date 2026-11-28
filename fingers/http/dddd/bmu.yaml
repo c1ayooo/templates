@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="版本： eSpace ECS")
+- name: BMU
+  rule:
+    - regexps:
+        body:
+            - 版本： espace ecs

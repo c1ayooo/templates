@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Canon imageRUNNER1133")
+- name: Canon-imageRUNNER1133
+  rule:
+    - regexps:
+        header:
+            - canon imagerunner1133

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(sheight*window.screen.deviceydpi)"
+- name: Yongyou-ism
+  rule:
+    - regexps:
+        regexp:
+            - (sheight*window.screen.deviceydpi)

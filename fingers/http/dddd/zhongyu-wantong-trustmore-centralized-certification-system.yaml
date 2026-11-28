@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"TrustMore 安全可信的应用授权平台\"" || header="Server: TrustMore Proxy" || banner="Server: TrustMore Proxy")
+- name: Zhongyu Wantong -TrustMore centralized certification system
+  rule:
+    - regexps:
+        body:
+            - alt="trustmore 安全可信的应用授权平台"
+    - regexps:
+        regexp:
+            - 'server: trustmore proxy'

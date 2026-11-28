@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Tapestry Application Framework" || body="content=\"Apache Tapestry Framework")
+- name: APACHE-Tapestry
+  rule:
+    - regexps:
+        regexp:
+            - content="tapestry application framework
+    - regexps:
+        regexp:
+            - content="apache tapestry framework

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/index.htm?page=" && body="images/login-logo.png" && body="www.ifw8.cn") || title="欢迎登录-蜂网互联")
+- name: 蜂网互联企业级路由器
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*欢迎登录-蜂网互联

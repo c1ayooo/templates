@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Opcache Control Panel")
+- name: Opcache-Control-Panel
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Opcache Control Panel

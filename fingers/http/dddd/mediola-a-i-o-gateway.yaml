@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="a.i.o. Gateway" || (banner="a.i.o. Gateway" && banner="Server: "))
+- name: mediola-a.i.o.-Gateway
+  rule:
+    - regexps:
+        header:
+            - 'server: a.i.o. gateway'

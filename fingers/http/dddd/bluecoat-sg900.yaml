@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Blue Coat SG900")
+- name: BlueCoat-SG900
+  rule:
+    - regexps:
+        header:
+            - blue coat sg900

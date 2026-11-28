@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://support.dlink.com.tw/\">DIR-655" || body="onclick=\"return jump_if();\">DIR-655" || banner="DIR-655")
+- name: D-Link-DIR-655
+  rule:
+    - regexps:
+        body:
+            - <a href="http://support.dlink.com.tw/">dir-655
+    - regexps:
+        body:
+            - onclick="return jump_if();">dir-655
+    - regexps:
+        header:
+            - dir-655

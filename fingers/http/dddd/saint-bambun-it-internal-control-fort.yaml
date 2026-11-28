@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IT内控堡垒主机")
+- name: Saint Bambun-IT internal control fort
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IT内控堡垒主机

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Letv Live" || banner="Server: Letv Live")
+- name: Le-TV
+  rule:
+    - regexps:
+        header:
+            - 'server: letv live'

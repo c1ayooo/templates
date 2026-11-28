@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ES116VL" || body="ES116VL" || banner="ES116VL")
+- name: FXC-ES116VL
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ES116VL
+    - regexps:
+        body:
+            - es116vl
+    - regexps:
+        header:
+            - es116vl

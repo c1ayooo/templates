@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="佰仕佳CMS集群管理系统" || body="/resource/images/CMS.ico")
+- name: bsjgroup -CMS cluster management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*佰仕佳CMS集群管理系统
+    - regexps:
+        body:
+            - /resource/images/cms.ico

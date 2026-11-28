@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="佛山电信网络攻击智能检测系统")
+- name: Telecom network attack intelligent detection system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*佛山电信网络攻击智能检测系统

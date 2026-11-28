@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ethernet Blade Switch for HP" || (header="realm=\"Ethernet Blade Switch for HP") || banner="HP PC Blade Switch")
+- name: HP-Blade-Switch
+  rule:
+    - regexps:
+        header:
+            - ethernet blade switch for hp
+    - regexps:
+        regexp:
+            - realm="ethernet blade switch for hp
+    - regexps:
+        header:
+            - hp pc blade switch

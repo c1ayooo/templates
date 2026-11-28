@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Allied Telesis AT-")
+- name: Allied_telesis-AT switch
+  rule:
+    - regexps:
+        header:
+            - allied telesis at-

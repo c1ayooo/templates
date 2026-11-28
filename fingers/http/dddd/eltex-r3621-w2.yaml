@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ELTEK R3621-W2")
+- name: Eltex-R3621-W2
+  rule:
+    - regexps:
+        header:
+            - eltek r3621-w2

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="4WAN_8LAN_SSL_IPSec_VPN_Router")
+- name: QNO-4WAN_8LAN_SSL_IPSec_VPN_Router
+  rule:
+    - regexps:
+        header:
+            - 4wan_8lan_ssl_ipsec_vpn_router

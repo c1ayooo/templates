@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="hesk_javascript.js" || body="hesk_style.css" || body="Powered by <a href=\"http://www.hesk.com" || body="Powered by <a href=\"https://www.hesk.com")
+- name: HESK-product
+  rule:
+    - regexps:
+        body:
+            - hesk_javascript.js
+    - regexps:
+        body:
+            - hesk_style.css
+    - regexps:
+        regexp:
+            - powered by <a href="http://www\.hesk\.com
+    - regexps:
+        regexp:
+            - powered by <a href="https://www\.hesk\.com

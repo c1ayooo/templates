@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="var openmrscontextpath = '/openmrs';" || body="var openmrs_context_path = 'openmrs';") && (body="/openmrs/images/openmrs-favicon.png" || body="xmlns:openmrs=")) || title="Partners In Health: OpenMRS" || (body="src=\"openmrs.js" && title="OpenMRS"))
+- name: OpenMRS
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Partners In Health: OpenMRS'

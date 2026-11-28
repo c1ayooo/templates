@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Powered by Monstra") || (icon_hash="419828698")
+- name: Monstra-CMS
+  rule:
+    - regexps:
+        body:
+            - content="powered by monstra

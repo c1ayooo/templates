@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"亿邮大容量电子邮件系统，反垃圾邮件网关)"
+- name: Eyou-Anti-Spam-Mailbox-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (content="亿邮大容量电子邮件系统，反垃圾邮件网关)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<label>打开M18 App， 扫描二维码</label>")
+- name: MULTIABNLE-M18
+  rule:
+    - regexps:
+        body:
+            - <label>打开m18 app， 扫描二维码</label>

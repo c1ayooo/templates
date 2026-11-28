@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KYOCERA Document Solutions Printing System")
+- name: KYOCERA-Document-Solutions-Printing-System
+  rule:
+    - regexps:
+        header:
+            - kyocera document solutions printing system

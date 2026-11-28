@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="vectra.base.css")
+- name: Vectra companies products
+  rule:
+    - regexps:
+        body:
+            - vectra.base.css

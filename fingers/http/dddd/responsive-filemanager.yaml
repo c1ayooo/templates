@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Responsive filemanager") || (body="Responsivefilemanager")
+- name: Responsive-Filemanager
+  rule:
+    - regexps:
+        body:
+            - responsive filemanager
+    - regexps:
+        body:
+            - responsivefilemanager

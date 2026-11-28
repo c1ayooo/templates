@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FWX120")
+- name: Yamaha-FWX120
+  rule:
+    - regexps:
+        header:
+            - fwx120

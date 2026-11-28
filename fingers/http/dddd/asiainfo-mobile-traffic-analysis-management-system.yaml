@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通移动流量分析管理系统" || body="var url = getContextName() + \"?service=ajaxDirect/1/")
+- name: AsiaInfo- Mobile Traffic Analysis Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通移动流量分析管理系统
+    - regexps:
+        body:
+            - var url = getcontextname() + "?service=ajaxdirect/1/

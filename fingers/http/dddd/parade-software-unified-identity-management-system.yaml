@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- <title>派拉统一身份管理系统</title> -->" || title="派拉统一身份管理系统")
+- name: Parade Software - Unified Identity Management System
+  rule:
+    - regexps:
+        regexp:
+            - <!-- <title>派拉统一身份管理系统</title> -->
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*派拉统一身份管理系统

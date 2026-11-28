@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DL360-G5" || cert="DL360-G5")
+- name: HP-DL360-G5
+  rule:
+    - regexps:
+        header:
+            - dl360-g5

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kiwi TCMS - Login") || (icon_hash="-1909533337")
+- name: Kiwi-TCMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kiwi TCMS - Login

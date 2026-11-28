@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FWN1000B")
+- name: Fortinet-FWN1000B
+  rule:
+    - regexps:
+        header:
+            - fwn1000b

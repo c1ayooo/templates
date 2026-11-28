@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"fs728tpImage spacer50Percent topAlign rightHAlign\"" || title="NetGear FS728TP")
+- name: NETGEAR-FS728TP
+  rule:
+    - regexps:
+        body:
+            - class="fs728tpimage spacer50percent topalign righthalign"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGear FS728TP

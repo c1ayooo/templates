@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome toVMG3926-B10B" || banner="VMG3926-B10B")
+- name: ZyXEL-VMG3926-B10B
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome toVMG3926-B10B
+    - regexps:
+        header:
+            - vmg3926-b10b

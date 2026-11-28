@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"new_style/placeholderfriend.js\"")
+- name: Petrochemical Yingke -SSL-VPN-Remote Access System
+  rule:
+    - regexps:
+        body:
+            - src="new_style/placeholderfriend.js"

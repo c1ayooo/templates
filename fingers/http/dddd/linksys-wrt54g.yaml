@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="WRT54G" || banner="WRT54G" || header="Linksys WRT54G" || header="LINKSYS-WRT54g" || header="WRT54G-linksys" || header="Corbett WRT54G" || (body="var mmc = {" && body="Linksys WRT54G") || title="LinksysWRT54G")
+- name: LINKSYS-WRT54G
+  rule:
+    - regexps:
+        header:
+            - wrt54g
+    - regexps:
+        regexp:
+            - linksys wrt54g
+    - regexps:
+        regexp:
+            - linksys-wrt54g
+    - regexps:
+        regexp:
+            - wrt54g-linksys
+    - regexps:
+        regexp:
+            - corbett wrt54g
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LinksysWRT54G

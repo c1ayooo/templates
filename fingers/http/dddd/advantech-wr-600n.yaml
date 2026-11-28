@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WR-600N" || banner="realm=\"WR-600N")
+- name: ADVANTECH-WR-600N
+  rule:
+    - regexps:
+        header:
+            - realm="wr-600n

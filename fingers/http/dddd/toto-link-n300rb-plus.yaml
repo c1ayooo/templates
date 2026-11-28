@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TOTOLINK N300RB-Plus")
+- name: TOTO_LINK-N300RB-Plus
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TOTOLINK N300RB-Plus

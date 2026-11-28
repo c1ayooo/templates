@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="QBR-1041WUv2S" || title="QBR-1041WUv2S" || banner="QBR-1041WUv2S")
+- name: MTC-QBR-1041WUv2S
+  rule:
+    - regexps:
+        header:
+            - qbr-1041wuv2s
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*QBR-1041WUv2S

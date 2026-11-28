@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: UPortal2800" || banner="Server: UPortal2800")
+- name: HUAWEI-UPortal2800
+  rule:
+    - regexps:
+        header:
+            - 'server: uportal2800'

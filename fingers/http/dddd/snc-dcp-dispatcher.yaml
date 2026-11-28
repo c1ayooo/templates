@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SNC-DCP Dispatcher")
+- name: SNC_DCP-Dispatcher
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SNC-DCP Dispatcher

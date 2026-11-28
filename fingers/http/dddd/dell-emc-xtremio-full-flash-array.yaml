@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="XtremIO - download" || body="<h1>XtremIO Management Application</h1>")
+- name: Dell-EMC-Xtremio-full flash array
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*XtremIO - download
+    - regexps:
+        regexp:
+            - <h1>xtremio management application</h1>

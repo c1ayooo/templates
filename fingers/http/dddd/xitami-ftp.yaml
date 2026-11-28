@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Xitami FTP server")
+- name: Xitami-FTP
+  rule:
+    - regexps:
+        header:
+            - xitami ftp server

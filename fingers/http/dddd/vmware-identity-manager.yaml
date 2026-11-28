@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VMware Identity Manager" || (body="/cfg/help/getHelpLink" && body="<h2>VMware Identity Manager Portal"))
+- name: VMware-Identity-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Identity Manager

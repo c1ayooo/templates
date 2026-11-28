@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"减压塔 ")
+- name: APC Performance Evaluation System
+  rule:
+    - regexps:
+        body:
+            - value="减压塔

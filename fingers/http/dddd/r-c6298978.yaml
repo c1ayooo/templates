@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="百腾客户系统-登录")
+- name: 百腾客户系统
+  rule:
+    - regexps:
+        body:
+            - 百腾客户系统-登录

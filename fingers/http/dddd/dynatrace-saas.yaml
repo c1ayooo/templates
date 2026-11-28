@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Login - Dynatrace") || (icon_hash="1828614783") || (header="dynatracelabs.com") || (cert="test.sso-dev.dynatracelabs.com")
+- name: Dynatrace-SAAS
+  rule:
+    - regexps:
+        body:
+            - login - dynatrace
+    - regexps:
+        header:
+            - dynatracelabs.com

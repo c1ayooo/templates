@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"webnew/static/css/examMng/core.css")
+- name: Numbers full link monitoring and intelligent diagnostic system
+  rule:
+    - regexps:
+        body:
+            - href="webnew/static/css/exammng/core.css

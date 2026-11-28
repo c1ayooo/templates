@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="SERVER: 300M Wireless N Router FW313R" || banner="300M Wireless N Router FW313R" || title=="FW313R")
+- name: FAST-300M-Wireless-N-Router-FW313R
+  rule:
+    - regexps:
+        regexp:
+            - 'server: 300m wireless n router fw313r'
+    - regexps:
+        header:
+            - 300m wireless n router fw313r

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="dzz/system/scripts/jquery.jstree.min.js" || body="dzz/scripts/dzz_min.js" || body="<a href=\"http://www.dzzoffice.com\"" || body="misc.php?mod=sendmail")
+- name: DzzOffice- product
+  rule:
+    - regexps:
+        regexp:
+            - dzz/system/scripts/jquery\.jstree\.min\.js
+    - regexps:
+        body:
+            - dzz/scripts/dzz_min.js
+    - regexps:
+        body:
+            - <a href="http://www.dzzoffice.com"
+    - regexps:
+        body:
+            - misc.php?mod=sendmail

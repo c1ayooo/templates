@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="yeswiki-search") || (body="yeswiki-base")
+- name: YesWiki
+  rule:
+    - regexps:
+        body:
+            - yeswiki-search
+    - regexps:
+        body:
+            - yeswiki-base

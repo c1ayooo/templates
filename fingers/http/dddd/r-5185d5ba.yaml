@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sugon RAID Manager")
+- name: 中科曙光-服务器
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sugon RAID Manager

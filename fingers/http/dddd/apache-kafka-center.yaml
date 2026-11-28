@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kafka Center")
+- name: Apache-Kafka-Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kafka Center

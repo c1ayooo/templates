@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Lenovo LJ3900DN")
+- name: Lenovo-LJ3900DN
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Lenovo LJ3900DN

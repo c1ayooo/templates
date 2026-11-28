@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Microsoft Exchange 2016 POP3 server")
+- name: Microsoft-Exchange-2016-POP3-server
+  rule:
+    - regexps:
+        regexp:
+            - microsoft exchange 2016 pop3 server

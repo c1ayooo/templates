@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="I620-G20")
+- name: Zhongke Dawang-I620-G20
+  rule:
+    - regexps:
+        header:
+            - i620-g20

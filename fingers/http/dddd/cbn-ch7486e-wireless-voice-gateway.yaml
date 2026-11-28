@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CH7486E Wireless Voice Gateway")
+- name: cbn-CH7486E-Wireless-Voice-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CH7486E Wireless Voice Gateway

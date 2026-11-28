@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SIMATIC NET IT-CP" || body="/home/siemens.gif" || body="Server Information</TITLE></HEAD>" || body="<TABLE border=2><TR><TD><B>Device-Name: </B></TD><TD>")
+- name: Siemens-SIMATIC-NET
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SIMATIC NET IT-CP
+    - regexps:
+        body:
+            - /home/siemens.gif
+    - regexps:
+        body:
+            - server information</title></head>
+    - regexps:
+        body:
+            - '<table border=2><tr><td><b>device-name: </b></td><td>'

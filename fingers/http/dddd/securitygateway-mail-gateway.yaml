@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ESMTP SecurityGateway")
+- name: SecurityGateway- Mail Gateway
+  rule:
+    - regexps:
+        header:
+            - esmtp securitygateway

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VMware HCX" || (cert="hcx.local" && cert="VMware") || (banner="/hybridity/ui/hcx-client/index.html" && banner="Location"))
+- name: VMware-HCX
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware HCX

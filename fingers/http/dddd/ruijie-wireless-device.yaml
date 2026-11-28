@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var apmainpage = 'ap/main.htm")
+- name: Ruijie-wireless device
+  rule:
+    - regexps:
+        body:
+            - var apmainpage = 'ap/main.htm

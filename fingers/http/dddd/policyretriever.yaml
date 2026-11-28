@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PolicyRetriever " || body="class=\"heading1\">PolicyRetriever Service</P>")
+- name: PolicyRetriever
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*PolicyRetriever '
+    - regexps:
+        body:
+            - class="heading1">policyretriever service</p>

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- AdviserLogicCli" || body="navigator.serviceWorker.register('/AdviserlogicCache.js')")
+- name: AdviserLogicCli
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- AdviserLogicCli
+    - regexps:
+        body:
+            - navigator.serviceworker.register('/adviserlogiccache.js')

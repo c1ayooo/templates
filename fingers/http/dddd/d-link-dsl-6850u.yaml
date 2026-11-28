@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DSL-6850U" || banner="DSL-6850U")
+- name: D-Link-DSL-6850U
+  rule:
+    - regexps:
+        regexp:
+            - realm="dsl-6850u
+    - regexps:
+        header:
+            - dsl-6850u

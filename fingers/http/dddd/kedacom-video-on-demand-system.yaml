@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科达视频点播系统" || (body="<param name=\"ConPwd\" value=\"kdc\">" && body="clsid:da6a00a4-fa81-43ad-a686-ff8ad342395e"))
+- name: Kedacom-video on demand system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科达视频点播系统

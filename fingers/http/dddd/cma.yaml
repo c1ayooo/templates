@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CMA客诉管理系统手机端")
+- name: CMA客诉管理系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CMA客诉管理系统手机端

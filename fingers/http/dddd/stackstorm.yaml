@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="StackStorm Web UI") || (icon_hash="-1105655963") || (cert="StackStorm")
+- name: StackStorm
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*StackStorm Web UI

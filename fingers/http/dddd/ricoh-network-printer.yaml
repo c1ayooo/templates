@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="RICOH Network Printer" || banner="RICOH Network Scanner") || banner="infotec MP " || banner="RICOH MP " || banner="RICOH Pro " || banner="RICOH SP " || (((body="setTimeout('window.location=\"main.asp?lang=" && body="document.cookie=cookie_name + \"=\" + Language + \"; expires=") || (title="Web Image Monitor" && header="cookieonoffchecker=")) && body!="Server: couchdb"))
+- name: Ricoh-Network-Printer
+  rule:
+    - regexps:
+        header:
+            - ricoh network printer
+    - regexps:
+        header:
+            - ricoh network scanner
+    - regexps:
+        header:
+            - infotec mp
+    - regexps:
+        header:
+            - ricoh mp
+    - regexps:
+        header:
+            - ricoh pro
+    - regexps:
+        header:
+            - ricoh sp

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Bandwidth Quality Analysis" || banner="Cisco Bandwidth Quality Manager")
+- name: Cisco-Bandwidth-Quality
+  rule:
+    - regexps:
+        header:
+            - cisco bandwidth quality analysis
+    - regexps:
+        header:
+            - cisco bandwidth quality manager

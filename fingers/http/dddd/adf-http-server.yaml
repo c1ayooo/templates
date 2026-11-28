@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: adf_http_server" || banner="Server: adf_http_server")
+- name: adf_http_server
+  rule:
+    - regexps:
+        header:
+            - 'server: adf_http_server'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="正在使用腾讯QQ帐号登录消防联网系统")
+- name: Citec - Construction Fire Protection Networking Detection System
+  rule:
+    - regexps:
+        body:
+            - 正在使用腾讯qq帐号登录消防联网系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(nvr4104hs)"
+- name: Dahua-DH-NVR4104HS
+  rule:
+    - regexps:
+        regexp:
+            - (nvr4104hs)

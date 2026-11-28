@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OpenVPN Monitor")
+- name: OpenVPN-Monitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OpenVPN Monitor

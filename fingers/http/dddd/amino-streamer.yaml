@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="rtsp" && banner="Server: Amino streamer ") || banner="Amino streamer")
+- name: Amino-streamer
+  rule:
+    - regexps:
+        header:
+            - amino streamer

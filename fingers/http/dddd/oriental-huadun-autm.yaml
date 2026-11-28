@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"HUADUN Network Security Technology Co.,Ltd\"")
+- name: Oriental Huadun-Autm
+  rule:
+    - regexps:
+        body:
+            - content="huadun network security technology co.,ltd"

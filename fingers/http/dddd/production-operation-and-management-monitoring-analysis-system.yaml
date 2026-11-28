@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"ibSynchronization\"")
+- name: Production operation and management monitoring analysis system
+  rule:
+    - regexps:
+        body:
+            - name="ibsynchronization"

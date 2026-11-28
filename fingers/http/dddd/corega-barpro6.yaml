@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="CG-BARPRO6" || banner="CG-BARPRO6")
+- name: corega-BARPRO6
+  rule:
+    - regexps:
+        header:
+            - cg-barpro6

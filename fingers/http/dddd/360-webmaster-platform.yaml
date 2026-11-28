@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="360-site-verification")
+- name: 360-webmaster platform
+  rule:
+    - regexps:
+        body:
+            - 360-site-verification

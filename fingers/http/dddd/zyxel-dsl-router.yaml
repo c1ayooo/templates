@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ZyXEL DSL Router" || banner="realm=\"ZyXEL DSL Router")
+- name: ZyXEL-DSL-Router
+  rule:
+    - regexps:
+        header:
+            - realm="zyxel dsl router

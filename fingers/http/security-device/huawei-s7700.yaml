@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(s7700)"
+- name: HUAWEI-S7700
+  rule:
+    - regexps:
+        regexp:
+            - (s7700)

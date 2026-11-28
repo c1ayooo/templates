@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="COMHIGHER Serial IO Server" || title="ComHigher Web Configuration")
+- name: Kanghai era - serial server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*COMHIGHER Serial IO Server
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ComHigher Web Configuration

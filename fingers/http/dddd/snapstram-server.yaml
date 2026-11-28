@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: SnapStream" || banner="Server: SnapStream")
+- name: SnapStram-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: snapstream'

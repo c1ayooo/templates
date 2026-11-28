@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="Caddy")
+- name: apilayer-Caddy
+  rule:
+    - regexps:
+        header:
+            - 'server: caddy'

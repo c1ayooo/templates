@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SurgeFTP")
+- name: SurgeFTP
+  rule:
+    - regexps:
+        header:
+            - surgeftp

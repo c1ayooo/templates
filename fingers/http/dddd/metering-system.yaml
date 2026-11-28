@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"userNameICCardId" || body="/Czjlpt/KnowledgeArt/Defaut.aspx")
+- name: Metering system
+  rule:
+    - regexps:
+        body:
+            - id="usernameiccardid
+    - regexps:
+        body:
+            - /czjlpt/knowledgeart/defaut.aspx

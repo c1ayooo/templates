@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="LUM_SESSION" || banner="LUM_SESSION")
+- name: URLOS-LUM server management
+  rule:
+    - regexps:
+        header:
+            - lum_session

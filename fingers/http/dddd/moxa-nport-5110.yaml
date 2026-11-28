@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner=" : NPort 5110" || banner="NP5110")
+- name: MOXA-NPort-5110
+  rule:
+    - regexps:
+        header:
+            - ': nport 5110'
+    - regexps:
+        header:
+            - np5110

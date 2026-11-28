@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="OnlineQuery/QueryList.aspx" || title="浪潮政务" || body="LangChao.ECGAP.OutPortal")
+- name: INSPUR- Government Affairs
+  rule:
+    - regexps:
+        body:
+            - onlinequery/querylist.aspx
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*浪潮政务
+    - regexps:
+        body:
+            - langchao.ecgap.outportal

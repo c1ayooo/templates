@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="placeholder=\"这里输入域账户")
+- name: ERP Comprehensive Report Management System
+  rule:
+    - regexps:
+        body:
+            - placeholder="这里输入域账户

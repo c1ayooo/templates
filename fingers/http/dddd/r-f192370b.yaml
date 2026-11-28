@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="微擎 - 公众平台自助引擎" || title="Powered by WE7.CC" || body="class=\"copyright\">Powered by <a href=\"http://www.we7.cc\"><b>微擎</b>" || body="onsubmit=\"return formcheck();\" class=\"we7-form\">" || body="content=\"微擎,微信" || body="Powered by WE7.CC")
+- name: 微擎-公众号管理系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*微擎 - 公众平台自助引擎
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by WE7\.CC
+    - regexps:
+        body:
+            - class="copyright">powered by <a href="http://www.we7.cc"><b>微擎</b>
+    - regexps:
+        body:
+            - onsubmit="return formcheck();" class="we7-form">
+    - regexps:
+        body:
+            - content="微擎,微信
+    - regexps:
+        regexp:
+            - powered by we7\.cc

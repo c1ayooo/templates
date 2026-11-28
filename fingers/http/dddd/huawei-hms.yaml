@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="HMS Download Service" || banner="Server: HMS Download Service")
+- name: HuaWei-HMS
+  rule:
+    - regexps:
+        header:
+            - hms download service
+    - regexps:
+        regexp:
+            - 'server: hms download service'

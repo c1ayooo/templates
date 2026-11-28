@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Catalyst 4500 L3 Switch")
+- name: Cisco-Catalyst-4500
+  rule:
+    - regexps:
+        header:
+            - catalyst 4500 l3 switch

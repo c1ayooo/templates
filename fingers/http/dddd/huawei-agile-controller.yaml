@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Agile Controller Login")
+- name: HuaWei-Agile-Controller
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Agile Controller Login

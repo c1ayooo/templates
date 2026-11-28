@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"VMware Server is virtual" || title="VMware Server 2")
+- name: vmware-Server-2
+  rule:
+    - regexps:
+        body:
+            - content="vmware server is virtual
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Server 2

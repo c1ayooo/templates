@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Xfinity" || body="/reset-meyer-1.0.min.css")
+- name: Xfinity companies products
+  rule:
+    - regexps:
+        body:
+            - /reset-meyer-1.0.min.css

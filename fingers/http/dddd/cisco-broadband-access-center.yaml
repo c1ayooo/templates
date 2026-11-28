@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Cisco_CCSP_CWMP_TCPCR" || banner="realm=\"Cisco_CCSP_CWMP_TCPCR")
+- name: Cisco-Broadband-Access-Center
+  rule:
+    - regexps:
+        header:
+            - realm="cisco_ccsp_cwmp_tcpcr

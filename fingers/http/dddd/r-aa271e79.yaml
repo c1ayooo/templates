@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信日志收集与分析系统" || title="网络卫士日志收集与分析系统")
+- name: 天融信-日志收集与分析系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信日志收集与分析系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网络卫士日志收集与分析系统

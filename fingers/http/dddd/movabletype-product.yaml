@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Movable Type version" || body="content=\"Movable Type" || body="rel=\"generator\">Movable Type")
+- name: MovableType- product
+  rule:
+    - regexps:
+        body:
+            - movable type version
+    - regexps:
+        body:
+            - content="movable type
+    - regexps:
+        body:
+            - rel="generator">movable type

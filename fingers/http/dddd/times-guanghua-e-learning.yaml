@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="method=\"post\" action=\"/eln3_asp/login.do")
+- name: Times Guanghua - E-Learning
+  rule:
+    - regexps:
+        body:
+            - method="post" action="/eln3_asp/login.do

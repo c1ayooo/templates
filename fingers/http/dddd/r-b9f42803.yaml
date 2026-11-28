@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/WPMS/asset/common/js/jsencrypt.min.js\"") || (body="/WPMS/asset/lib/gridster/")
+- name: 大华智慧园区管理系统
+  rule:
+    - regexps:
+        body:
+            - src="/wpms/asset/common/js/jsencrypt.min.js"
+    - regexps:
+        body:
+            - /wpms/asset/lib/gridster/

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TP-LINK SMB TL-ER6520G" || banner="TP-LINK_SMB_TL-ER6520G")
+- name: TP_LINK-SMB-TL-ER6520G
+  rule:
+    - regexps:
+        regexp:
+            - 'server: tp-link smb tl-er6520g'
+    - regexps:
+        regexp:
+            - tp-link_smb_tl-er6520g

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="优酷土豆路由宝")
+- name: Youku-routed treasure
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*优酷土豆路由宝

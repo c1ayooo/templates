@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"promisecActiveX\"")
+- name: Promisec-terminal security
+  rule:
+    - regexps:
+        body:
+            - name="promisecactivex"

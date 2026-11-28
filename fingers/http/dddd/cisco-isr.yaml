@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, ISR " || banner="Cisco IOS Software [Denali], ISR")
+- name: Cisco-ISR
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, isr
+    - regexps:
+        header:
+            - cisco ios software [denali], isr

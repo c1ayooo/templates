@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MiVoice MX-ONE Provisioning Manager")
+- name: Mitel-MX-One Multimedia Communication Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MiVoice MX-ONE Provisioning Manager

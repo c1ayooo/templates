@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h2>NSOC大数据分析系统</h2>" || body="src=\"/nfw/static/framework/images/views.png" || body="<b>NSOC云安全解决方案")
+- name: NSOC-big data analysis system
+  rule:
+    - regexps:
+        body:
+            - <h2>nsoc大数据分析系统</h2>
+    - regexps:
+        body:
+            - src="/nfw/static/framework/images/views.png
+    - regexps:
+        body:
+            - <b>nsoc云安全解决方案

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(server: face-webs)"
+- name: HIKVISION-VideoCload
+  rule:
+    - regexps:
+        regexp:
+            - '(server: face-webs)'

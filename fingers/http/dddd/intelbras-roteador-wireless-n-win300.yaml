@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Roteador Wireless N WIN 300")
+- name: Intelbras-Roteador-Wireless-N-WIN300
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Roteador Wireless N WIN 300

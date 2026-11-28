@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WNVR3000-PC")
+- name: Cathexis-WNVR3000-PC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WNVR3000-PC

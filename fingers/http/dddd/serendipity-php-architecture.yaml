@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="x-serendipity-contentlang" || header="x-blog: serendipity" || header="x-serendipity-interfacelang" || banner="x-serendipity-contentlang" || banner="x-blog: serendipity" || banner="x-serendipity-interfacelang" || body="serendipity_editor.js")
+- name: Serendipity-PHP architecture
+  rule:
+    - regexps:
+        header:
+            - x-serendipity-contentlang
+    - regexps:
+        header:
+            - 'x-blog: serendipity'
+    - regexps:
+        header:
+            - x-serendipity-interfacelang
+    - regexps:
+        body:
+            - serendipity_editor.js

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="<TITLE>SpeedStream Router Management Interface</TITLE>" || body="Siemens Subscriber Networks -->") && body!="Server: couchdb") || banner="Siemens Subscriber Networks " || banner="SpeedStream ")
+- name: Siemens-SpeedStream-Router
+  rule:
+    - regexps:
+        header:
+            - siemens subscriber networks
+    - regexps:
+        header:
+            - speedstream

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com SuperStack")
+- name: H3C-3Com-SuperStack
+  rule:
+    - regexps:
+        header:
+            - 3com superstack

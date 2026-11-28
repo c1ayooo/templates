@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Harbin synjones electronic" || body="document.FormPostds.action=\"xxsearch.action" || body="/shouyeziti.css")
+- name: Synjones - Campus Card Management System
+  rule:
+    - regexps:
+        body:
+            - harbin synjones electronic
+    - regexps:
+        regexp:
+            - document\.formpostds\.action="xxsearch\.action
+    - regexps:
+        body:
+            - /shouyeziti.css

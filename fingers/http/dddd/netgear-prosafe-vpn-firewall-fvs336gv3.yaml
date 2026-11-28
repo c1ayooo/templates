@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FVS336GV3" || body="Gigabit Dual WAN SSL VPN Firewall FVS336Gv3</div>")
+- name: NETGEAR-ProSafe-VPN-Firewall-FVS336GV3
+  rule:
+    - regexps:
+        header:
+            - fvs336gv3
+    - regexps:
+        body:
+            - gigabit dual wan ssl vpn firewall fvs336gv3</div>

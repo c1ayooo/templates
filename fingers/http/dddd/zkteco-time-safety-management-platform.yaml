@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZKECO 时间&安全管理平台")
+- name: ZKTECO-Time Safety Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZKECO 时间&安全管理平台

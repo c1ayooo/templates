@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://stat.xiaonaodai.com/stat.php")
+- name: Small head
+  rule:
+    - regexps:
+        body:
+            - http://stat.xiaonaodai.com/stat.php

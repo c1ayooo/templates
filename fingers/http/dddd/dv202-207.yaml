@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: DV202-207" || banner="Server: DV202-207")
+- name: DV202-207
+  rule:
+    - regexps:
+        header:
+            - 'server: dv202-207'

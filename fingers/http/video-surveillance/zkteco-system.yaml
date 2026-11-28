@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"m-btn  zkgreen rnd\")"
+- name: ZKTECO-System
+  rule:
+    - regexps:
+        regexp:
+            - (class="m-btn  zkgreen rnd")

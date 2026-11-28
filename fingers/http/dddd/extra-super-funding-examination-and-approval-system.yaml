@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"Amy/WebOS/JpManager.js\"")
+- name: Extra super-funding examination and approval system
+  rule:
+    - regexps:
+        body:
+            - src="amy/webos/jpmanager.js"

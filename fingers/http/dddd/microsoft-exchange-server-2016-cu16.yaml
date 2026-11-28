@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/owa/auth/15.1.1979")
+- name: Microsoft-Exchange-Server-2016-CU16
+  rule:
+    - regexps:
+        regexp:
+            - href="/owa/auth/15\.1\.1979

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Environmental Monitor by RLE Technologies")
+- name: RLE-Environmental-Monitor
+  rule:
+    - regexps:
+        header:
+            - environmental monitor by rle technologies

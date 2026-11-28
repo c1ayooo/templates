@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Education Area Management Support System : AMSS++" || body="/statics/js/mdo-angular-cryptography.js")
+- name: Bridge5asia-AMSS
+  rule:
+    - regexps:
+        body:
+            - 'education area management support system : amss++'
+    - regexps:
+        body:
+            - /statics/js/mdo-angular-cryptography.js

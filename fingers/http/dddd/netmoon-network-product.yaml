@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Web Configuration" || body="id=\"res_copy_id\">Netmoon Technology" || body="css/nmn_common.css" || (title=="WEB configuration" && body="res[i].copy=res[i].copy3;" && body="Technology Development Co., Ltd"))
+- name: NetMoon-Network Product
+  rule:
+    - regexps:
+        body:
+            - id="res_copy_id">netmoon technology
+    - regexps:
+        body:
+            - css/nmn_common.css

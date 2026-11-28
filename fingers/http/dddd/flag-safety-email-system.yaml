@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/qzmail/index.php")
+- name: Flag - Safety email system
+  rule:
+    - regexps:
+        body:
+            - /qzmail/index.php

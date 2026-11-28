@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="www-authenticate realm=\"Wowza Media Systems" || body="<html><head><title>Wowza Media Server" || (protocol="rtsp" && (banner="Wowza Streaming Engine" || banner="Wowza Media Server")) || banner="Wowza Media Server")
+- name: Wowza-Media-Server
+  rule:
+    - regexps:
+        regexp:
+            - www-authenticate realm="wowza media systems
+    - regexps:
+        body:
+            - <html><head><title>wowza media server
+    - regexps:
+        header:
+            - wowza media server

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: iRMC S4 Webserver" || banner="Server: iRMC S4 Webserver")
+- name: FUJITSU-iRMC-S4-Webserver
+  rule:
+    - regexps:
+        header:
+            - 'server: irmc s4 webserver'

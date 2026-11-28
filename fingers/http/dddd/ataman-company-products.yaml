@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ataman TCP Remote Logon Services" || banner="Ataman Telnetd Server")
+- name: ATAMAN-Company Products
+  rule:
+    - regexps:
+        header:
+            - ataman tcp remote logon services
+    - regexps:
+        header:
+            - ataman telnetd server

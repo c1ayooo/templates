@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kafka Consumer Offset Monitor" || body="css/cluster-viz.css")
+- name: KafkaOffsetMonitor
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kafka Consumer Offset Monitor
+    - regexps:
+        body:
+            - css/cluster-viz.css

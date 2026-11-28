@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="baidu-site-verification")
+- name: Baidu- webmaster platform
+  rule:
+    - regexps:
+        body:
+            - baidu-site-verification

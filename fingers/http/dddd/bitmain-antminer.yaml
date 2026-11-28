@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"antminer" || banner="realm=\"antminer" || title="Antminer Monitor")
+- name: BITMAIN-antminer
+  rule:
+    - regexps:
+        header:
+            - realm="antminer
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Antminer Monitor

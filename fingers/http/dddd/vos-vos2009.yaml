@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"VOS2009, VoIP, VoIP运营支撑系统, 软交换\"")
+- name: VOS-VOS2009
+  rule:
+    - regexps:
+        body:
+            - content="vos2009, voip, voip运营支撑系统, 软交换"

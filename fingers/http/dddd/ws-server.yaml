@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="WebSocket servers index.html")
+- name: WS-server
+  rule:
+    - regexps:
+        body:
+            - websocket servers index.html

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Flatnux CMS") || (header="Set-Cookie: secid=" || header="Set-Cookie: fnuser=")
+- name: Flatnux-CMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Flatnux CMS
+    - regexps:
+        header:
+            - 'set-cookie: secid='
+    - regexps:
+        header:
+            - 'set-cookie: fnuser='

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/IP/AAA/IPWeb")
+- name: Import and export logistics system
+  rule:
+    - regexps:
+        body:
+            - /ip/aaa/ipweb

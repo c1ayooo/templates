@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信安全管理")
+- name: Heavenly Letter - Safety Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信安全管理

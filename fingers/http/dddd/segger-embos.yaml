@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: embOS/IP" || banner="Server: embOS/IP" || banner="Welcome to embOS/IP")
+- name: SEGGER-embOS
+  rule:
+    - regexps:
+        header:
+            - 'server: embos/ip'
+    - regexps:
+        header:
+            - welcome to embos/ip

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HUAWEI 智能呼叫中心")
+- name: Huawei- Smart Call Center
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HUAWEI 智能呼叫中心

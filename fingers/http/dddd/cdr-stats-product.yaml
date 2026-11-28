@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CDR-Stats | Customer Interface" || body="/static/cdr-stats/js/jquery")
+- name: CDR_STATS-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CDR-Stats \| Customer Interface
+    - regexps:
+        regexp:
+            - /static/cdr-stats/js/jquery

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TOTOLINK N151RT" || header="realm=\"TOTOLINK N151RT" || banner="realm=\"TOTOLINK N151RT" || banner="realm=\"TOTOLINK N151RT")
+- name: TOTO_LINK-N151RT
+  rule:
+    - regexps:
+        header:
+            - realm="totolink n151rt

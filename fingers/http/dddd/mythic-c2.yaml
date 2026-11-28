@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Mythic") || (cert="Mythic")
+- name: Mythic-C2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mythic

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NetWare Server" || body="code=\"NWSHealth.class" || body="<B>Novell NetWare" || banner="Novell NetWare" || banner="Server: NetWare HTTP Stack" || header="Server: NetWare HTTP Stack")
+- name: Novell-NetWare
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetWare Server
+    - regexps:
+        body:
+            - code="nwshealth.class
+    - regexps:
+        body:
+            - <b>novell netware
+    - regexps:
+        header:
+            - novell netware
+    - regexps:
+        header:
+            - 'server: netware http stack'

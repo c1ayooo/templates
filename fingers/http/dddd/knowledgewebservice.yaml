@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="KnowledgeWebService Service")
+- name: KnowledgeWebService
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KnowledgeWebService Service

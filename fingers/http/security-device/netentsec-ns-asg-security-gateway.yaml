@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(400-678-3600|client/thickbox.css|/commonplugin/softkeyboard.js|id=\"slotserialnumber\")"
+- name: Netentsec-NS-ASG-Security-gateway
+  rule:
+    - regexps:
+        regexp:
+            - (400-678-3600|client/thickbox.css|/commonplugin/softkeyboard.js|id="slotserialnumber")

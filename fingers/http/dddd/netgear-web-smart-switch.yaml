@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NETGEAR Web Smart Switch")
+- name: NETGEAR-Web-Smart-Switch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Web Smart Switch

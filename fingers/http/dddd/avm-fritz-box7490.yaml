@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="FRITZ!Box7490")
+- name: AVM-FRITZ!Box7490
+  rule:
+    - regexps:
+        regexp:
+            - fritz!box7490

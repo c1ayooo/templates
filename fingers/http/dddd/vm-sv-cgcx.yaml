@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"Common/js/PanJFCommon.js")
+- name: vm-sv-cgcx
+  rule:
+    - regexps:
+        body:
+            - src="common/js/panjfcommon.js

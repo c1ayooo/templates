@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<font>兰眼下一代威胁感知系统</font>" || body="/Skin/Admin/Img/login/laneye.png")
+- name: Lancome Technology - Lan Eye Threat Perception System
+  rule:
+    - regexps:
+        body:
+            - <font>兰眼下一代威胁感知系统</font>
+    - regexps:
+        body:
+            - /skin/admin/img/login/laneye.png

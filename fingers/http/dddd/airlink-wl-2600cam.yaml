@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WL-2600CAM" || banner="realm=\"WL-2600CAM")
+- name: AirLink-WL-2600CAM
+  rule:
+    - regexps:
+        header:
+            - realm="wl-2600cam

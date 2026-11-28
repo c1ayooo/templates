@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=" <span>平台采用最新图像化展现技术")
+- name: Video monitoring management platform
+  rule:
+    - regexps:
+        body:
+            - <span>平台采用最新图像化展现技术

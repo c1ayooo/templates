@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco IronPort" || banner="Basic realm=\"Cisco IronPort")
+- name: Cisco-IronPort
+  rule:
+    - regexps:
+        header:
+            - cisco ironport
+    - regexps:
+        regexp:
+            - basic realm="cisco ironport

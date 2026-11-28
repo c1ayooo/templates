@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="$.nvr.model_name=\"XRN-1610\"" || banner="XRN-1610")
+- name: Hanwha-XRN-1610
+  rule:
+    - regexps:
+        body:
+            - $.nvr.model_name="xrn-1610"
+    - regexps:
+        header:
+            - xrn-1610

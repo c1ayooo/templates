@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="frame name=\"showMyPCFrame\"" || header="X-Powered-By: RealPresence Resource Platform" || banner="Welcome to ViewStation")
+- name: Polycom-ViewStation
+  rule:
+    - regexps:
+        body:
+            - frame name="showmypcframe"
+    - regexps:
+        header:
+            - 'x-powered-by: realpresence resource platform'
+    - regexps:
+        header:
+            - welcome to viewstation

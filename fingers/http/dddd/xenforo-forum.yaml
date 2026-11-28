@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<html id=\"XenForo\"") || (body="<html id=\"XF\"")
+- name: XenForo-Forum
+  rule:
+    - regexps:
+        body:
+            - <html id="xenforo"
+    - regexps:
+        body:
+            - <html id="xf"

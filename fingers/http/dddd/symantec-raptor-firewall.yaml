@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Simple, Secure Web Server" || banner="Server: Simple, Secure Web Server")
+- name: Symantec-Raptor-Firewall
+  rule:
+    - regexps:
+        header:
+            - 'server: simple, secure web server'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"/portal/common/js/commonvar.js)"
+- name: Hikvision-iVMS-8700
+  rule:
+    - regexps:
+        regexp:
+            - (src="/portal/common/js/commonvar.js)

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="JSON.parse(xhr.response).EasyDarwin.Body") || (title="EasyCVR")
+- name: EasyCVR
+  rule:
+    - regexps:
+        body:
+            - json.parse(xhr.response).easydarwin.body
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EasyCVR

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="cisco-IOS/12.2")
+- name: Cisco-IOS-12.2
+  rule:
+    - regexps:
+        header:
+            - 'server: cisco-ios/12.2'

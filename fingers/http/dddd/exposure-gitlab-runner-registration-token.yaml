@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(GR1348941[0-9a-zA-Z_-]{20})(?:\\b|$)")
+- name: Exposure-GitLab-Runner-Registration-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(GR1348941[0-9a-zA-Z_-]{20})(?:\b|$)

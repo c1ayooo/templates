@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="style=\"background: url(/pictures/img_bg_horizon.png) repeat-x\"")
+- name: EnGenius-wifi
+  rule:
+    - regexps:
+        body:
+            - 'style="background: url(/pictures/img_bg_horizon.png) repeat-x"'

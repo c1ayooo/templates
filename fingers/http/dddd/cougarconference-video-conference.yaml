@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Cougar" || banner="Server: Cougar")
+- name: CougarConference- Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - 'server: cougar'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="application/views/img/logo_wavetop.png")
+- name: Wavetop-days disaster software
+  rule:
+    - regexps:
+        body:
+            - application/views/img/logo_wavetop.png

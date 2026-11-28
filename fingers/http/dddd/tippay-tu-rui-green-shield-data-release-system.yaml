@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="绿盾信息安全系统管理")
+- name: TipPay - Tu Rui Green Shield Data Release System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*绿盾信息安全系统管理

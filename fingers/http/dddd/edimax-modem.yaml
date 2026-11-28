@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AR-7182WnA" || header="realm=\"AR-7186WnA" || header="realm=\"AR-7188WnA" || header="realm=\"AR-7286WnA" || header="realm=\"AR-7286WnB" || banner="realm=\"AR-7182WnA" || banner="realm=\"AR-7186WnA" || banner="realm=\"AR-7188WnA" || banner="realm=\"AR-7286WnA" || banner="realm=\"AR-7286WnB")
+- name: EDIMAX-Modem
+  rule:
+    - regexps:
+        header:
+            - realm="ar-7182wna
+    - regexps:
+        header:
+            - realm="ar-7186wna
+    - regexps:
+        header:
+            - realm="ar-7188wna
+    - regexps:
+        header:
+            - realm="ar-7286wna
+    - regexps:
+        header:
+            - realm="ar-7286wnb

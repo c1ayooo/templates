@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Mesos" || body="href=\"/static/css/mesos.css" || body="<img src=\"/static/img/mesos_logo.png\" alt=\"Apache Mesos\">")
+- name: Apache Mesos
+  rule:
+    - regexps:
+        body:
+            - href="/static/css/mesos.css
+    - regexps:
+        body:
+            - <img src="/static/img/mesos_logo.png" alt="apache mesos">

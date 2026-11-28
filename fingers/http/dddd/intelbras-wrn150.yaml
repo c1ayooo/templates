@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WRN150" || title="Roteador Wireless N WRN150" || banner="realm=\"WRN150")
+- name: intelbras-WRN150
+  rule:
+    - regexps:
+        header:
+            - realm="wrn150
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Roteador Wireless N WRN150

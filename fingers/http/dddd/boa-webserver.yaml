@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Boa" || banner="Server: Boa")
+- name: Boa-WebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: boa'

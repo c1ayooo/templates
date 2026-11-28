@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Werkzeug" || body="<p>You should be redirected automatically to target URL:" || banner="Server: Werkzeug")
+- name: Werkzeug
+  rule:
+    - regexps:
+        header:
+            - 'server: werkzeug'
+    - regexps:
+        body:
+            - '<p>you should be redirected automatically to target url:'

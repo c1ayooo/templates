@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Opengear Management Console")
+- name: Opengear-Management-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Opengear Management Console

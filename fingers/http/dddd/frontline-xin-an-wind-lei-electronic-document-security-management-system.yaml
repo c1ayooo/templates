@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="前沿风雷电子文档安全管理系统" || title="前沿文档安全管理软件" || (body="href=\"/drm/template/css/login.css\"" && body="action=\"/drm/login.do\"") || body="src=\"/drm/encjs/Barrett.js\"")
+- name: Frontline Xin'an-Wind Lei Electronic Document Security Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*前沿风雷电子文档安全管理系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*前沿文档安全管理软件
+    - regexps:
+        body:
+            - src="/drm/encjs/barrett.js"

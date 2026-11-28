@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/hytConfWatch/jump.jsp" || (protocol="http" && banner="/hytConfWatch/jump.jsp"))
+- name: China Telecom-Huiyitong
+  rule:
+    - regexps:
+        header:
+            - /hytconfwatch/jump.jsp

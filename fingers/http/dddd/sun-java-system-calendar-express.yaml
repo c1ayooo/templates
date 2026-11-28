@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Sun Java[tm] System Calendar Express" || body="<img src=\"imx/login-logo.gif\" width=\"186\" height=\"79\" alt=\"Sun Microsystems, Inc.\">")
+- name: Sun-Java-System-Calendar-Express
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sun Java\[tm\] System Calendar Express
+    - regexps:
+        body:
+            - <img src="imx/login-logo.gif" width="186" height="79" alt="sun microsystems, inc.">

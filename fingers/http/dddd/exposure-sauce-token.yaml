@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)sauce.{0,50}\\b([a-f0-9-]{36})\\b")
+- name: Exposure-Sauce-Token
+  rule:
+    - regexps:
+        regexp:
+            - (?i)sauce.{0,50}\b([a-f0-9-]{36})\b

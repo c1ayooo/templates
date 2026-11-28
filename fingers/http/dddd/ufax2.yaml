@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UFax2传真机用户登陆" || body="php/front_php/user_login.php")
+- name: UFax2-产品
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UFax2传真机用户登陆
+    - regexps:
+        body:
+            - php/front_php/user_login.php

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var model = \"TEW-755AP\"")
+- name: TRENDnet-TEW-755AP
+  rule:
+    - regexps:
+        body:
+            - var model = "tew-755ap"

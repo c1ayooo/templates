@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"Camera Life" || body="This site is powered by Camera Life")
+- name: Camera_life-product
+  rule:
+    - regexps:
+        body:
+            - content="camera life
+    - regexps:
+        body:
+            - this site is powered by camera life

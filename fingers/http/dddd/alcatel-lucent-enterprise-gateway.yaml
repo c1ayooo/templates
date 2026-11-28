@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="欢迎登陆Alcatel-Lucent企业网关<p></p>请输入用户名和密码，3次出错将被锁定<p>" || (title="欢迎登陆网页配置界面" && body="Alcatel-Lucent"))
+- name: Alcatel_lucent - Enterprise Gateway
+  rule:
+    - regexps:
+        body:
+            - 欢迎登陆alcatel-lucent企业网关<p></p>请输入用户名和密码，3次出错将被锁定<p>

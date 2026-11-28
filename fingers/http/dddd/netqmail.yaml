@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="netqmail home page: http://qmail.org/netqmail")
+- name: netqmail
+  rule:
+    - regexps:
+        header:
+            - 'netqmail home page: http://qmail.org/netqmail'

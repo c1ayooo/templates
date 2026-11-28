@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="libs.useso.com" || body="libs.useso.com")
+- name: Qianxin - website guards commonly used front-end public library
+  rule:
+    - regexps:
+        header:
+            - libs.useso.com
+    - regexps:
+        body:
+            - libs.useso.com

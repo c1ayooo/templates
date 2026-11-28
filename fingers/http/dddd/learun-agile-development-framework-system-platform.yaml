@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"力软敏捷开发框架，是一个Web可视化开发平台")
+- name: Learun-agile development framework system platform
+  rule:
+    - regexps:
+        body:
+            - content="力软敏捷开发框架，是一个web可视化开发平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: addUPI Server" || banner="Server: addUPI Server")
+- name: ADCON-addUPI-Server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: addupi server'

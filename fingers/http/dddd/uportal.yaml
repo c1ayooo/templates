@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Uportal-Version: uPortal_rel" || body="alt=\"Powered by uPortal")
+- name: uPortal
+  rule:
+    - regexps:
+        header:
+            - 'uportal-version: uportal_rel'
+    - regexps:
+        body:
+            - alt="powered by uportal

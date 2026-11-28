@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"./webui/js/jquerylib/jquery-1.7.2.min.js\")"
+- name: HIKVISION-SG
+  rule:
+    - regexps:
+        regexp:
+            - (src="./webui/js/jquerylib/jquery-1.7.2.min.js")

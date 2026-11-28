@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title=\"Powered by Pixelpost" || body="Powered by <a href=\"http://www.pixelpost.org" || body="title=\"Pixelpost - ")
+- name: Pixelpost
+  rule:
+    - regexps:
+        body:
+            - title="powered by pixelpost
+    - regexps:
+        body:
+            - powered by <a href="http://www.pixelpost.org
+    - regexps:
+        body:
+            - title="pixelpost -

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="server: Abyss" && header!="couchdb" && header!="drupal") || (banner="server: Abyss" && banner!="couchdb" && banner!="drupal")) || (title="Welcome to Abyss Web Server")
+- name: Abyss-Web-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Abyss Web Server

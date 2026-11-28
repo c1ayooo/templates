@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OPMS管理系统" || (body="903561702@qq.com" && body="opms") || body="OPMS管理系统,织蝶-企业应用系统为您的企业保驾护航")
+- name: Weaving Cloud-IPMS Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OPMS管理系统
+    - regexps:
+        regexp:
+            - opms管理系统,织蝶-企业应用系统为您的企业保驾护航

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/tpl/Home/weimeng/common/css/")
+- name: Tianfeiyun - micro gate
+  rule:
+    - regexps:
+        body:
+            - /tpl/home/weimeng/common/css/

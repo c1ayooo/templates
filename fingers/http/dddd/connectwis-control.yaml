@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ConnectWise Control Remote Support Software")
+- name: ConnectWis-Control
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ConnectWise Control Remote Support Software

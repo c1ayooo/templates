@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="apache" && server="Tomcat" && server="Jboss") || (header="uc-httpd 1.0.0" && server="JBoss-5.0") || (server="Apache,Tomcat,Jboss,weblogic,phpstudy,struts") || (body="<h2>My Resource</h2>" && body="<h2>Blog Comments</h2>") || (banner="apache" && banner="Tomcat" && banner="Jboss") || (banner="uc-httpd 1.0.0" && banner="JBoss-5.0") || (banner="Apache,Tomcat,Jboss,weblogic,phpstudy,struts")
+- name: honey jar
+  rule:
+    - regexps:
+        regexp:
+            - 'server: apache,tomcat,jboss,weblogic,phpstudy,struts'
+    - regexps:
+        regexp:
+            - apache,tomcat,jboss,weblogic,phpstudy,struts

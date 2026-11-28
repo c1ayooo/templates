@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ARRIS D5 Universal EdgeQAM")
+- name: ARRIS-D5-Universal-EdgeQAM
+  rule:
+    - regexps:
+        header:
+            - arris d5 universal edgeqam

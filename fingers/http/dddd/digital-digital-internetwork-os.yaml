@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Digital China Internetwork Operating System" || banner="Digital China Networks Limited Internetwork Operating System" || banner="Digitalchina Internetwork Operating System")
+- name: Digital Digital - Internetwork-OS
+  rule:
+    - regexps:
+        header:
+            - digital china internetwork operating system
+    - regexps:
+        header:
+            - digital china networks limited internetwork operating system
+    - regexps:
+        header:
+            - digitalchina internetwork operating system

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Coship Electronics Embedded Web Server" || (banner="Server: Coship Electronics Embedded Web Server" && banner!="couchdb"))
+- name: Coship-Electronics-Embedded-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: coship electronics embedded web server'

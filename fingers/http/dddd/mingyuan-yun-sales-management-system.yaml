@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"明源售楼管理系统V5.0\"" || body="<img id=\"erp\" src=\"/_imgs/login/zs_erp.png")
+- name: Mingyuan Yun - Sales Management System
+  rule:
+    - regexps:
+        regexp:
+            - value="明源售楼管理系统v5\.0"
+    - regexps:
+        body:
+            - <img id="erp" src="/_imgs/login/zs_erp.png

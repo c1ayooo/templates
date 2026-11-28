@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<B>DCRS-7604E</B>")
+- name: DCN-DCRS-7604E
+  rule:
+    - regexps:
+        body:
+            - <b>dcrs-7604e</b>

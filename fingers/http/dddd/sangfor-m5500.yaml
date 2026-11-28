@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"M5500-SC" || body="value=\"M5500-Q")
+- name: SANGFOR-M5500
+  rule:
+    - regexps:
+        body:
+            - value="m5500-sc
+    - regexps:
+        body:
+            - value="m5500-q

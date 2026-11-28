@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="w2000 Microsoft FTP")
+- name: BenQ-W2000
+  rule:
+    - regexps:
+        header:
+            - w2000 microsoft ftp

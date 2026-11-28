@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Koala Web Server" || banner="Server: Koala Web Server")
+- name: Koala-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: koala web server'

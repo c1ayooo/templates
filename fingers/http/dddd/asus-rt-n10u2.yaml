@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RT-N10U2" || banner="realm=\"RT-N10U2")
+- name: ASUS-RT-N10U2
+  rule:
+    - regexps:
+        regexp:
+            - realm="rt-n10u2

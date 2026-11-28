@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="V2 Conference" || body="<frame src=\"../conference/currentConfAction.do" || body="src=\"content.jsp\"")
+- name: V2-video conference
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*V2 Conference
+    - regexps:
+        body:
+            - <frame src="../conference/currentconfaction.do
+    - regexps:
+        body:
+            - src="content.jsp"

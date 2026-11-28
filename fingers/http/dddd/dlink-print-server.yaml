@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="D-Link DP-" || header="realm=\"DP-302")
+- name: DLink-Print-Server
+  rule:
+    - regexps:
+        header:
+            - d-link dp-
+    - regexps:
+        header:
+            - realm="dp-302

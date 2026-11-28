@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Oracle_WebDb_Listener" || (banner="Server: Oracle_WebDb_Listener" && banner!="X-Generator: Drupal " && banner!="boa") || header="/WebDB/WEBDB.home")
+- name: Oracle-WebDb
+  rule:
+    - regexps:
+        header:
+            - 'server: oracle_webdb_listener'
+    - regexps:
+        header:
+            - /webdb/webdb.home

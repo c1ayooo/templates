@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DV102FB")
+- name: DAVOLINK-DV102FB
+  rule:
+    - regexps:
+        header:
+            - dv102fb

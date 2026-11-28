@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"adminlogin\" action=\"/cgi-bin/ManageAccount\">" || title="紫光防火墙" || body="<B><NOBR>紫光防火墙")
+- name: Ziku Group - Violet Firewall
+  rule:
+    - regexps:
+        body:
+            - name="adminlogin" action="/cgi-bin/manageaccount">
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*紫光防火墙
+    - regexps:
+        regexp:
+            - <b><nobr>紫光防火墙

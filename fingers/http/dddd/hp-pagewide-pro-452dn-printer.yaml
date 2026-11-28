@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HP PageWide Pro 452dn Printer" || banner="Server: HP PageWide Pro 452dn Printer")
+- name: HP-PageWide-Pro-452dn-Printer
+  rule:
+    - regexps:
+        header:
+            - 'server: hp pagewide pro 452dn printer'

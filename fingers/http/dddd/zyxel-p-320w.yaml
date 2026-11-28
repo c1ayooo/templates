@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to ZyXEL P-320W" || (body="P-320W" && body="loginPassword.value = \"ZyXEL ZyWALL Series\"") || title="ZyXEL P-320W")
+- name: ZyXEL-P-320W
+  rule:
+    - regexps:
+        body:
+            - welcome to zyxel p-320w
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL P-320W

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Rpdata 查询系统")
+- name: Kedacom-rpdata-query system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Rpdata 查询系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProductName/RH2288H V3")
+- name: HUAWEI-RH2288H-V3
+  rule:
+    - regexps:
+        header:
+            - productname/rh2288h v3

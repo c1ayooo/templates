@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SGR-W500")
+- name: grentech - SGR-W500
+  rule:
+    - regexps:
+        header:
+            - sgr-w500

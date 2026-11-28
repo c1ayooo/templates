@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.6.0 0.7 v003e.0 Build 140928 Rel.38569n" || banner="0.8.0 1.1 v003e.0 Build 150730 Rel.62022n" || banner="0.8.0 1.2 v003e.0 Build 150921 Rel.39523n" || banner="1.4.0 0.8.0 v003e.0 Build 160216 Rel.55536n" || banner="1.4.0 0.8.0 v003e.0 Build 160216 Rel.55536n")
+- name: TP-LINK-Archer-D2
+  rule:
+    - regexps:
+        header:
+            - 0.6.0 0.7 v003e.0 build 140928 rel.38569n
+    - regexps:
+        header:
+            - 0.8.0 1.1 v003e.0 build 150730 rel.62022n
+    - regexps:
+        header:
+            - 0.8.0 1.2 v003e.0 build 150921 rel.39523n
+    - regexps:
+        header:
+            - 1.4.0 0.8.0 v003e.0 build 160216 rel.55536n

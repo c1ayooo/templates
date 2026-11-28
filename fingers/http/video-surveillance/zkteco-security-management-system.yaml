@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(百傲瑞达|src='/login/images/zksecurity.png'|id=\"password_hidden\"|class=\"login-finger-btn disabled\"|$(\".copyright\").text(\"copyright ? \" + server_current_year + \" zkteco co., ltd. all rights reserved\");)"
+- name: ZKTECO-Security-Management-System
+  rule:
+    - regexps:
+        regexp:
+            - (百傲瑞达|src='/login/images/zksecurity.png'|id="password_hidden"|class="login-finger-btn disabled"|$(".copyright").text("copyright ? " + server_current_year + " zkteco co., ltd. all rights reserved");)

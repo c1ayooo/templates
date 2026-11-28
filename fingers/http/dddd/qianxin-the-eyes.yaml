@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="360天眼" && body!="/index.bundle.872998a4.js") || body="src=\"/static/img/skyeye-logo-big.png\">")
+- name: Qianxin - the eyes
+  rule:
+    - regexps:
+        body:
+            - src="/static/img/skyeye-logo-big.png">

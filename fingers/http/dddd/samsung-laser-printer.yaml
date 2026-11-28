@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HP HTTP Server; Samsung" || banner=" HP HTTP Server; Samsung" || banner="Samsung SL" || header="Samsung M332x" || banner="Samsung CLX-" || banner="Samsung SCX" || banner="Samsung CLP-")
+- name: Samsung-laser printer
+  rule:
+    - regexps:
+        regexp:
+            - 'server: hp http server; samsung'
+    - regexps:
+        regexp:
+            - hp http server; samsung
+    - regexps:
+        header:
+            - samsung sl
+    - regexps:
+        header:
+            - samsung m332x
+    - regexps:
+        header:
+            - samsung clx-
+    - regexps:
+        header:
+            - samsung scx
+    - regexps:
+        header:
+            - samsung clp-

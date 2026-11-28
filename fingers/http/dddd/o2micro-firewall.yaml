@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: O2micro" || header="Set-Cookie: cgisessid=01010011111100000000111110010011;" || banner="Server: O2micro" || banner="Set-Cookie: cgisessid=01010011111100000000111110010011;")
+- name: O2Micro-Firewall
+  rule:
+    - regexps:
+        header:
+            - 'server: o2micro'
+    - regexps:
+        regexp:
+            - 'set-cookie: cgisessid=01010011111100000000111110010011;'

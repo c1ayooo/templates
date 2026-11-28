@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="http-equiv=\"refresh\" content=\"0; url=/cgi-bin/luci\"" && header="Tx-Server: MiXr" && title!="小米路由器" && header!="Micgi") || title="迈外迪商业Wi-Fi设备管理后台")
+- name: Mai Did-commercial Wi-Fi equipment
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*迈外迪商业Wi-Fi设备管理后台

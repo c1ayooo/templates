@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/deviceexpert.js" || title="ManageEngine Password Manager" || body="Password Manager Pro does not allow" || (body="SelectPasswordPolicy" && body="ChangePasswordPolicy"))
+- name: ManageEngine-DeviceExpert
+  rule:
+    - regexps:
+        body:
+            - /deviceexpert.js
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine Password Manager
+    - regexps:
+        body:
+            - password manager pro does not allow

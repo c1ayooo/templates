@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SRG3250" || header="HUAWEI SRG3250")
+- name: HuaWei-SRG3250
+  rule:
+    - regexps:
+        header:
+            - srg3250
+    - regexps:
+        regexp:
+            - huawei srg3250

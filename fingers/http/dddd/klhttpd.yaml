@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: klhttpd" || banner="Server: klhttpd")
+- name: klhttpd
+  rule:
+    - regexps:
+        header:
+            - 'server: klhttpd'

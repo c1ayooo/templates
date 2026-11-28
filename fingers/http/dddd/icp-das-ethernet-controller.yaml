@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: 7188E" || banner="Server: 7188E" || title="7188E3")
+- name: ICP_DAS-Ethernet controller
+  rule:
+    - regexps:
+        header:
+            - 'server: 7188e'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*7188E3

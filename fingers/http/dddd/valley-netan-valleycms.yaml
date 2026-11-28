@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"viewCmsCac.do" || body="href=\"/viewCmsCac.do")
+- name: Valley Netan - ValleyCMS
+  rule:
+    - regexps:
+        body:
+            - href="viewcmscac.do
+    - regexps:
+        body:
+            - href="/viewcmscac.do

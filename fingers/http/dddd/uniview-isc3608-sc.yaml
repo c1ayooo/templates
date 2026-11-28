@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ISC3608-SC")
+- name: uniview-ISC3608-SC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ISC3608-SC

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by Megvii 本产品由旷视®提供智能技术支持")
+- name: MEGVII-company products
+  rule:
+    - regexps:
+        body:
+            - powered by megvii 本产品由旷视®提供智能技术支持

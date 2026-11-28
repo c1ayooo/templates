@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="eClass Integrated Platform 2.5")
+- name: EClass-Integrated-Platform-2.5
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*eClass Integrated Platform 2\.5

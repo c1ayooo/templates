@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="FAST " && header="router") || (banner="FAST " && banner="router") || title="FAST 无线路由器" || (body="<a href=\"http://www.fastcom.com.cn\"><img src=\"../img/login/logo.gif" && body!="Server: couchdb"))
+- name: FAST-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FAST 无线路由器

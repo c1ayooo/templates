@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Prestige 650HW" || banner="Prestige 650HW")
+- name: ZyXEL-Prestige-650HW
+  rule:
+    - regexps:
+        header:
+            - prestige 650hw

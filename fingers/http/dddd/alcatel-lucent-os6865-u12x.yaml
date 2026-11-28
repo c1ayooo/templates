@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span>Device OS6865-U12X")
+- name: Alcatel_Lucent-OS6865-U12X
+  rule:
+    - regexps:
+        body:
+            - <span>device os6865-u12x

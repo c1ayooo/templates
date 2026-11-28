@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NETGEAR WAC510")
+- name: NETGEAR-WAC510
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR WAC510

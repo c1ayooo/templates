@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Planet ADN-4101" || header="realm=\"ADN-4101" || banner="ADN-4101")
+- name: PLANET-ADN-4101
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Planet ADN-4101
+    - regexps:
+        regexp:
+            - realm="adn-4101
+    - regexps:
+        header:
+            - adn-4101

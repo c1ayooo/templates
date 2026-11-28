@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Virtual Access ")
+- name: VRITUAL_ACCESS-公司产品
+  rule:
+    - regexps:
+        header:
+            - virtual access

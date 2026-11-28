@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="/ui/redirectlogin/login.html")
+- name: BTXA-desensitizing system
+  rule:
+    - regexps:
+        header:
+            - /ui/redirectlogin/login.html

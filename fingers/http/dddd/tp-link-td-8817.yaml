@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TD-8817" || banner="realm=\"TD-8817")
+- name: TP_LINK-TD-8817
+  rule:
+    - regexps:
+        header:
+            - realm="td-8817

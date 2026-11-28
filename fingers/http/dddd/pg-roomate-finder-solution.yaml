@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by PG Roomate Finder Solution" || body="Powered by <a href=\"http://www.realtysoft.pro")
+- name: PG-Roomate-Finder-Solution
+  rule:
+    - regexps:
+        body:
+            - powered by pg roomate finder solution
+    - regexps:
+        body:
+            - powered by <a href="http://www.realtysoft.pro

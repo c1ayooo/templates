@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: dnion" || header="fastcdn.com" || banner="server: DNION" || (header="Server: DnionOS" && header!="couchdb" && header!="drupal") || (banner="Server: DnionOS" && banner!="couchdb" && banner!="drupal"))
+- name: Dnion-CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: dnion'
+    - regexps:
+        header:
+            - fastcdn.com

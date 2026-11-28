@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.rainier.net.cn/\">北京润尼尔网络科技有限公司")
+- name: Runnier - Network Product
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.rainier.net.cn/">北京润尼尔网络科技有限公司

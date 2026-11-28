@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Modbus Bridge" || header="Modbus Bridge")
+- name: Lantronix-Modbus-Bridge
+  rule:
+    - regexps:
+        header:
+            - modbus bridge

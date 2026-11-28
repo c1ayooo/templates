@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SANGFOR上网优化管理")
+- name: SangFor- Internet optimization management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SANGFOR上网优化管理

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Oracle Communications Messaging Server" || banner="Oracle Communications Messaging Exchange Server")
+- name: Oracle-Messaging-Server
+  rule:
+    - regexps:
+        header:
+            - oracle communications messaging server
+    - regexps:
+        header:
+            - oracle communications messaging exchange server

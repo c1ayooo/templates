@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="cmailserver" || (title="Mail Server WebMail - " && body="<font size=2>Username ( Contatto Email )</font>") || title="CMailServer " || (body="<img src=\"images/webmail.gif" && body="<input type=checkbox name=\"SaveUserPass"))
+- name: CMailServer
+  rule:
+    - regexps:
+        header:
+            - cmailserver
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*CMailServer '

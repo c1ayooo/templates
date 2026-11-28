@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var model = \"TEW-823DRU\"" || banner="TEW-823DRU")
+- name: TRENDnet-TEW-823DRU
+  rule:
+    - regexps:
+        body:
+            - var model = "tew-823dru"
+    - regexps:
+        header:
+            - tew-823dru

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Huawei HONET UA5000")
+- name: HUAWEI-HONET-UA5000
+  rule:
+    - regexps:
+        header:
+            - huawei honet ua5000

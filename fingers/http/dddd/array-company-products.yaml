@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Array Networks WebUI" || banner="realm=\"Array Networks WebUI")
+- name: Array-Company Products
+  rule:
+    - regexps:
+        header:
+            - realm="array networks webui

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ZTC ZM400-200dpi ZPL</H1>")
+- name: ZEBRA-ZM400-200dpi-ZPL
+  rule:
+    - regexps:
+        body:
+            - ztc zm400-200dpi zpl</h1>

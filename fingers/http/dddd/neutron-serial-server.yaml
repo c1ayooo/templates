@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中新创科 Web 管理器" || title="串口服务器 Web 管理器")
+- name: Neutron-serial server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中新创科 Web 管理器
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*串口服务器 Web 管理器

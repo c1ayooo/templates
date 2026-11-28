@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="_T(pg_login.user)")
+- name: PIX_LINK-WiFi-Repeater
+  rule:
+    - regexps:
+        body:
+            - _t(pg_login.user)

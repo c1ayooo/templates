@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="JDDBA 1.0")
+- name: Polar Database Audit System
+  rule:
+    - regexps:
+        body:
+            - jddba 1.0

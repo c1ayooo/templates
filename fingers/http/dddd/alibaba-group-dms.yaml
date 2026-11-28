@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Copyright &copy;  DMS  All Rights Reserved （Alibaba 数据管理产品）")
+- name: Alibaba-Group-DMS
+  rule:
+    - regexps:
+        body:
+            - copyright &copy;  dms  all rights reserved （alibaba 数据管理产品）

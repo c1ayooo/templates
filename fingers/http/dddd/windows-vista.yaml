@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Native OS : Windows Vista " || server="Windows Vista")
+- name: Windows-Vista
+  rule:
+    - regexps:
+        header:
+            - 'native os : windows vista'
+    - regexps:
+        header:
+            - 'server: windows vista'

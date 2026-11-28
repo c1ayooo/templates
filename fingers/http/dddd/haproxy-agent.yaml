@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"HAProxy Statistics" || (banner="HAProxy on top of other infrastructure" && banner="Server:") || (banner="HTTP/1.0 504 Gateway Time-out" && banner="Cache-Control: no-cache" && banner="Connection: close" && banner="Content-Type: text/html") || banner="HAProxy: service ready." || (body="The server didn't respond in time." && header="HTTP/1.0 504 Gateway Time-out" && header="Cache-Con…
+- name: Haproxy-agent
+  rule:
+    - regexps:
+        regexp:
+            - realm="haproxy statistics
+    - regexps:
+        header:
+            - 'haproxy: service ready.'

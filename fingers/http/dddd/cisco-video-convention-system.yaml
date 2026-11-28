@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TANDBERG Codec" || (banner="Cisco Codec " && banner="TANDBERG") || ((title="TANDBERG" || body="<frame src=\"framemiddle.htm\" name=\"No Name\" noresize marginheight=\"0\">" || title="Cisco Codec") && body!="Server: couchdb"))
+- name: Cisco- Video Convention System
+  rule:
+    - regexps:
+        header:
+            - tandberg codec

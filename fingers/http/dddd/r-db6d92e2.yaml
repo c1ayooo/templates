@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((((body="stylesheet/nsfocus" || body="nsfocus.png") && (title="网站安全监测系统" || title="WSM" || header="Server: WSM" || body="/login_logo_wsm_zh_CN.png")) && body!="Server: couchdb") || banner="Server: WSM")
+- name: 绿盟-网站安全监控系统
+  rule:
+    - regexps:
+        header:
+            - 'server: wsm'

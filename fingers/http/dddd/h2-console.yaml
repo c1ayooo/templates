@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="H2 Console")
+- name: H2-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*H2 Console

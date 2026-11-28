@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="dropbear_2013.60" || banner="dropbear" || banner="dropbear_0.46")
+- name: dropbear
+  rule:
+    - regexps:
+        regexp:
+            - dropbear_2013\.60
+    - regexps:
+        header:
+            - dropbear
+    - regexps:
+        regexp:
+            - dropbear_0\.46

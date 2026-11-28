@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var defaultfilename = \"SNP-6321H\"")
+- name: Hanwha-SNP-6321H
+  rule:
+    - regexps:
+        body:
+            - var defaultfilename = "snp-6321h"

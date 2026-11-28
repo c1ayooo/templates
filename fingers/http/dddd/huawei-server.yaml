@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: Huawei-BMC" || title="iMana&nbsp;200 Login" || (body="src=\"custom/logo.gif\"" && body="control/images/about.gif")) && body!="couchdb") || banner="Server: Huawei-BMC")
+- name: Huawei- server
+  rule:
+    - regexps:
+        header:
+            - 'server: huawei-bmc'

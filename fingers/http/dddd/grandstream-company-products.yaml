@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Grandstream" || title="Grandstream Device Configuration" || banner="Server: Grandstream")
+- name: Grandstream-Company products
+  rule:
+    - regexps:
+        header:
+            - grandstream
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Grandstream Device Configuration
+    - regexps:
+        regexp:
+            - 'server: grandstream'

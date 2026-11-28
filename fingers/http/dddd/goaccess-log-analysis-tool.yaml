@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="by <a href=\"https://goaccess.io/\">GoAccess</a>")
+- name: GoAccess-Log Analysis Tool
+  rule:
+    - regexps:
+        body:
+            - by <a href="https://goaccess.io/">goaccess</a>

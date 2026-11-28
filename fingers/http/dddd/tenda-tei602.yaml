@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var sys_target = \"TEI602\"")
+- name: Tenda-TEI602
+  rule:
+    - regexps:
+        body:
+            - var sys_target = "tei602"

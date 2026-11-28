@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TK-F3188Ex")
+- name: TK-F3188Ex
+  rule:
+    - regexps:
+        header:
+            - tk-f3188ex

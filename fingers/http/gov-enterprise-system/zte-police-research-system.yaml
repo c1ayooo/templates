@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(深圳市中兴信息技术有限公司版权所有|src=\"img/gonanlogo.jpg)"
+- name: ZTE-Police-research-system
+  rule:
+    - regexps:
+        regexp:
+            - (深圳市中兴信息技术有限公司版权所有|src="img/gonanlogo.jpg)

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"/puridiom/system/header.jsp" || body="src=\"/puridiom/system/processing.jsp" || title="Puridiom, Enabling Self-Service Procurement")
+- name: Puridiom
+  rule:
+    - regexps:
+        body:
+            - content="/puridiom/system/header.jsp
+    - regexps:
+        body:
+            - src="/puridiom/system/processing.jsp
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Puridiom, Enabling Self-Service Procurement

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PRICOM H-260U " || (banner="H-260U" && banner="silex technology, Inc."))
+- name: PRICOM-H-260U
+  rule:
+    - regexps:
+        header:
+            - pricom h-260u

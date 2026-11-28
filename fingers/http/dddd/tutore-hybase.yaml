@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TRS Hybase管理台" || body="href=\"#\">TRS Hybase</a>")
+- name: Tutore-Hybase
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TRS Hybase管理台
+    - regexps:
+        body:
+            - href="#">trs hybase</a>

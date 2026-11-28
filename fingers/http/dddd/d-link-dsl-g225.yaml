@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DSL-G225" || banner="DSL-G225")
+- name: D_Link-DSL-G225
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DSL-G225
+    - regexps:
+        header:
+            - dsl-g225

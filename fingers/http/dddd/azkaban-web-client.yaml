@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Azkaban Web Client")
+- name: Azkaban-Web-Client
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Azkaban Web Client

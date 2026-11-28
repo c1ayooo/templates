@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IQEYE: Live Images" || body="content=\"Brian Lau, IQinVision" || body="loc = \"iqeyevid.html" || banner="Server: IQinVision Embedded" || (banner="IQinVision " && banner="Version"))
+- name: Vicon-video surveillance
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*IQEYE: Live Images'
+    - regexps:
+        body:
+            - content="brian lau, iqinvision
+    - regexps:
+        body:
+            - loc = "iqeyevid.html
+    - regexps:
+        regexp:
+            - 'server: iqinvision embedded'

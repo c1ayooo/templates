@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="EGG流量管理系统")
+- name: EGG traffic management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EGG流量管理系统

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="深圳市中兴信息技术有限公司版权所有" || body="src=\"img/GonAnLogo.jpg")
+- name: ZTE-alarm research
+  rule:
+    - regexps:
+        body:
+            - 深圳市中兴信息技术有限公司版权所有
+    - regexps:
+        body:
+            - src="img/gonanlogo.jpg

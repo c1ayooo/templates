@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jira.webresources" || header="atlassian.xsrf.token" || body="ams-build-number" || title="System Dashboard - " || (body="content=\"JIRA" &&  header!="boa" && body!="Server: Boa") || banner="atlassian.xsrf.token")
+- name: ATLASSIAN-JIRA
+  rule:
+    - regexps:
+        body:
+            - jira.webresources
+    - regexps:
+        header:
+            - atlassian.xsrf.token
+    - regexps:
+        body:
+            - ams-build-number
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*System Dashboard - '

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://www.softbizscripts.com/classified-ads-plus-script-features.php")
+- name: Softbiz-Online-Classifieds
+  rule:
+    - regexps:
+        body:
+            - http://www.softbizscripts.com/classified-ads-plus-script-features.php

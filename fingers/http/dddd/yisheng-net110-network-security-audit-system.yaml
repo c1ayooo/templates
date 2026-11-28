@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="NET110网络安全审计系统" || body="simplemodal.1.4.1.min.js")
+- name: Yisheng -Net110 network security audit system
+  rule:
+    - regexps:
+        body:
+            - net110网络安全审计系统
+    - regexps:
+        body:
+            - simplemodal.1.4.1.min.js

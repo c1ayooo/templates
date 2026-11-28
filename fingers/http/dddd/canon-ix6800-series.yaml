@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nowrap>Canon iX6800 series</td>")
+- name: Canon-iX6800-series
+  rule:
+    - regexps:
+        body:
+            - nowrap>canon ix6800 series</td>

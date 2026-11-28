@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="FIRMWAREVER" && body="engeniusrouter") || (body="/logo_engenius.png"))
+- name: EnGenius-无线路由器
+  rule:
+    - regexps:
+        body:
+            - /logo_engenius.png

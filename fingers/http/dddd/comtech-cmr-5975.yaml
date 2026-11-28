@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CMR-5975")
+- name: Comtech-CMR-5975
+  rule:
+    - regexps:
+        header:
+            - cmr-5975

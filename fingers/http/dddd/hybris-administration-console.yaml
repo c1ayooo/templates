@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="hybris administration console") || (title="Hybris")
+- name: Hybris-Administration-Console
+  rule:
+    - regexps:
+        body:
+            - hybris administration console
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hybris

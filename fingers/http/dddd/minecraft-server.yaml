@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Minecraft" || title="MineOS Admin Page" || title="Minecraft Server" || banner="realm=\"Minecraft")
+- name: Minecraft-Server
+  rule:
+    - regexps:
+        header:
+            - realm="minecraft
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MineOS Admin Page
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Minecraft Server

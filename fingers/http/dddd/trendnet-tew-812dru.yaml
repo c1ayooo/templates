@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TEW-812DRU" || title="TEW-812DRU" || banner="realm=\"TEW-812DRU")
+- name: TRENDnet-TEW-812DRU
+  rule:
+    - regexps:
+        header:
+            - realm="tew-812dru
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TEW-812DRU

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Stulz GmbH Klimatechnik" || banner="Server: Stulz GmbH Klimatechnik" || title="WIB 8000" || (body="<img src=\"logo.png\" alt=\"Stulz GmbH Klimatechnik" && body!="Server: couchdb"))
+- name: Stulz-Klimatechnik
+  rule:
+    - regexps:
+        header:
+            - 'server: stulz gmbh klimatechnik'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WIB 8000

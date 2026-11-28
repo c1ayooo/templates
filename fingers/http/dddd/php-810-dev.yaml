@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="PHP/8.1.0-dev")
+- name: PHP-810-dev
+  rule:
+    - regexps:
+        header:
+            - php/8.1.0-dev

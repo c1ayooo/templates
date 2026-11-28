@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="GWC Home" || body="Welcome to GeoWebCache version" || body="<a href=\"http://geowebcache.org\">GeoWebCache</a>")
+- name: GeoWebCache
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GWC Home
+    - regexps:
+        body:
+            - welcome to geowebcache version
+    - regexps:
+        body:
+            - <a href="http://geowebcache.org">geowebcache</a>

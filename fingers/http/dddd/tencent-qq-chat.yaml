@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="tencent://message/")
+- name: Tencent-QQ chat
+  rule:
+    - regexps:
+        body:
+            - tencent://message/

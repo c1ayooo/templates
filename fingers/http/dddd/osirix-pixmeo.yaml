@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span>RadOne PACS</span>")
+- name: OSIRIX-Pixmeo
+  rule:
+    - regexps:
+        body:
+            - <span>radone pacs</span>

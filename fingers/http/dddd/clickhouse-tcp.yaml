@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="is for clickhouse-client program")
+- name: ClickHouse-TCP
+  rule:
+    - regexps:
+        body:
+            - is for clickhouse-client program

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: yealink embed httpd" || (banner="Server: yealink embed httpd" && banner!="couchdb" && banner!="drupal"))
+- name: Yealink- Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - 'server: yealink embed httpd'

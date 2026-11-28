@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="::: ACEmanager :::" || header="Sierra Wireless Inc, Embedded Server" || (body="Sierra Wireless, Inc." && body="ACEmanager") || banner="Sierra Wireless Inc, Embedded Server")
+- name: Sierra-ADSL
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*::: ACEmanager :::'
+    - regexps:
+        header:
+            - sierra wireless inc, embedded server

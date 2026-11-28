@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Serial Server" || banner="realm=\"Serial Server" || (protocol="telnet" && banner="Welcome to serial server"))
+- name: Common-Serial-Server
+  rule:
+    - regexps:
+        header:
+            - realm="serial server

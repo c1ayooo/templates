@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="syngo.via Start Page" || body="class=\"backgr\" src=\"syngo-Installation_1024x768.png")
+- name: SIEMENS-SYNGO.VIA Medical Image Processing Software
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*syngo\.via Start Page
+    - regexps:
+        body:
+            - class="backgr" src="syngo-installation_1024x768.png

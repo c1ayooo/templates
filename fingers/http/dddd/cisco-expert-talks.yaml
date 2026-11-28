@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco Expert Talks" || banner="Cisco Expert Talks" || header="CISCO-CX20" || header="Cisco-SX80")
+- name: Cisco-Expert-Talks
+  rule:
+    - regexps:
+        header:
+            - cisco expert talks
+    - regexps:
+        header:
+            - cisco-cx20
+    - regexps:
+        header:
+            - cisco-sx80

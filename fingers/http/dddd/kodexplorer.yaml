@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="KodExplorer" || body="/common/loading_simple.gif")
+- name: KodExplorer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*KodExplorer
+    - regexps:
+        body:
+            - /common/loading_simple.gif

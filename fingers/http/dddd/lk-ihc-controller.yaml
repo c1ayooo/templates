@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LK IHC controller forside" || body="/images/bg_image_LK.jpg")
+- name: LK-IHC-Controller
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LK IHC controller forside
+    - regexps:
+        body:
+            - /images/bg_image_lk.jpg

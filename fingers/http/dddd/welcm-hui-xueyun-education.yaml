@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ctl00_ContentPlaceHolder1_dltTopVideos" || header="SchoolCopyRight" || banner="SchoolCopyRight")
+- name: Welcm - Hui Xueyun Education
+  rule:
+    - regexps:
+        body:
+            - ctl00_contentplaceholder1_dlttopvideos
+    - regexps:
+        header:
+            - schoolcopyright

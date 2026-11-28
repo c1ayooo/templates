@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/public/vendor/monaco/vs/loader.js")
+- name: Cloud Wisdom - DODP
+  rule:
+    - regexps:
+        body:
+            - /public/vendor/monaco/vs/loader.js

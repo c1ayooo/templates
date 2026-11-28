@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="bodyEl.appendChild(document.getElementById(\"Button2\"));" && body="src=\"/Scripts/miniui/miniui.js\"") || (body="window.location=\"AAA/IPWeb/Login/index\""))
+- name: Centralized integrated system
+  rule:
+    - regexps:
+        body:
+            - window.location="aaa/ipweb/login/index"

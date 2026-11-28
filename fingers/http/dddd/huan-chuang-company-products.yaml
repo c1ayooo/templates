@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/cgi-bin/snmpManager.cgi?cgimodule=login\"")
+- name: Huan Chuang-Company Products
+  rule:
+    - regexps:
+        body:
+            - src="/cgi-bin/snmpmanager.cgi?cgimodule=login"

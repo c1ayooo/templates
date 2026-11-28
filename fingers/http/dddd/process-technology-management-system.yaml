@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="filter: progid:DXImageTransform.Microsoft.AlphaImageLoader(sizingmethod='scale',src='images2/body_top1.jpg')")
+- name: Process technology management system
+  rule:
+    - regexps:
+        body:
+            - 'filter: progid:dximagetransform.microsoft.alphaimageloader(sizingmethod=''scale'',src=''images2/body_top1.jpg'')'

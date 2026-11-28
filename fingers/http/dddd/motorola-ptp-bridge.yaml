@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Motorola PTP")
+- name: Motorola-PTP Bridge
+  rule:
+    - regexps:
+        header:
+            - motorola ptp

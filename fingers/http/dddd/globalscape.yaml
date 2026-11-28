@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="GlobalSCAPE" && banner="ssh")|| banner="GlobalSCAPE Secure FTP" || banner="Server: GlobalSCAPE-Secure Server" || banner="GlobalSCAPE Secure EFT" || banner="GlobalSCAPE EFT" || banner="Server: GlobalSCAPE-EFTServer" || banner="GlobalSCAPE Enhanced File Transfer Server" || banner="GlobalSCAPE Secure SFTP" || header="Server: GlobalSCAPE-Secure Server" || header="Server: GlobalSCAPE-EFTServe…
+- name: globalscape-公司产品
+  rule:
+    - regexps:
+        header:
+            - globalscape secure ftp
+    - regexps:
+        header:
+            - 'server: globalscape-secure server'
+    - regexps:
+        header:
+            - globalscape secure eft
+    - regexps:
+        header:
+            - globalscape eft
+    - regexps:
+        header:
+            - 'server: globalscape-eftserver'
+    - regexps:
+        header:
+            - globalscape enhanced file transfer server
+    - regexps:
+        header:
+            - globalscape secure sftp

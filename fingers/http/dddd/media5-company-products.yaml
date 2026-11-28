@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Mediatrix " || banner="realm=\"Mediatrix" || header="realm=\"Mediatrix")
+- name: Media5-Company products
+  rule:
+    - regexps:
+        header:
+            - mediatrix
+    - regexps:
+        regexp:
+            - realm="mediatrix

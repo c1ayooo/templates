@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"http://gate.looyu.com/")
+- name: Mero-MS
+  rule:
+    - regexps:
+        regexp:
+            - src="http://gate\.looyu\.com/

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ispamclient = false" || body="/cspm/cleanSession.jsp")
+- name: BROADCOM-CA-PAM
+  rule:
+    - regexps:
+        body:
+            - ispamclient = false
+    - regexps:
+        body:
+            - /cspm/cleansession.jsp

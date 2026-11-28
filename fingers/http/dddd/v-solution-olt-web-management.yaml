@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OLT Web Management Interface")
+- name: V-SOLUTION-OLT-Web-Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OLT Web Management Interface

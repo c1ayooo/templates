@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="凡诺" || body="www.pcfinal.cn" || body="/plus/laydate/laydate.js")
+- name: phpecms
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*凡诺
+    - regexps:
+        body:
+            - www.pcfinal.cn
+    - regexps:
+        body:
+            - /plus/laydate/laydate.js

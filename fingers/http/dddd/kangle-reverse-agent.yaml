@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="kangle" || banner="Server: kangle" || title="welcome use kangle")
+- name: Kangle-reverse agent
+  rule:
+    - regexps:
+        regexp:
+            - kangle
+    - regexps:
+        regexp:
+            - 'server: kangle'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*welcome use kangle

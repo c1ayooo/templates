@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to Rapid Browser" || body="<!-- ### Bullet table ### -->" || body="images/login_button.gif\" alt=\"Login to Rapid Browser")
+- name: RAPID-Browser
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Rapid Browser
+    - regexps:
+        body:
+            - '<!-- ### bullet table ### -->'
+    - regexps:
+        body:
+            - images/login_button.gif" alt="login to rapid browser

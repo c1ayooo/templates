@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(>多用户在线管理可能导致不可预知错误)"
+- name: sansec-SJJ1012
+  rule:
+    - regexps:
+        regexp:
+            - (>多用户在线管理可能导致不可预知错误)

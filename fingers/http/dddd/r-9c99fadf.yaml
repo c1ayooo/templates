@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="明御安全网关")
+- name: 安恒信息-明御安全网关
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*明御安全网关

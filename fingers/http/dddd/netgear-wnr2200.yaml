@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR wnr2200" || (body="var mmc = {" && body="Netgear WNR2200") || banner="Netgear WNR2200" || banner="NETGEAR-WNR2200")
+- name: NETGEAR-wnr2200
+  rule:
+    - regexps:
+        regexp:
+            - netgear wnr2200
+    - regexps:
+        regexp:
+            - netgear-wnr2200

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"index_link_list_name\">" || body="yun_topLogin a.yun_More" || body="yun_index.css" || title="Powered by PHPYun" || (body="$(this).removeClass('dn'" && body="phpyun"))
+- name: PHP Cloud System - CMS
+  rule:
+    - regexps:
+        body:
+            - <div class="index_link_list_name">
+    - regexps:
+        body:
+            - yun_toplogin a.yun_more
+    - regexps:
+        body:
+            - yun_index.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by PHPYun

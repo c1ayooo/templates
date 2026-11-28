@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProLiant 5500")
+- name: HP-Compaq-ProLiant-5500
+  rule:
+    - regexps:
+        header:
+            - proliant 5500

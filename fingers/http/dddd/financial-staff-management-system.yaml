@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"login_hrm.aspx?returnurl=%2flogin_hrm.aspx\"")
+- name: Financial staff management system
+  rule:
+    - regexps:
+        body:
+            - action="login_hrm.aspx?returnurl=%2flogin_hrm.aspx"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IPSAN1016管理系统")
+- name: Netposa-IPSAN1016
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IPSAN1016管理系统

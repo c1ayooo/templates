@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Amp-Cloud" || banner="Amp-Cloud")
+- name: Cisco-AMP
+  rule:
+    - regexps:
+        header:
+            - amp-cloud

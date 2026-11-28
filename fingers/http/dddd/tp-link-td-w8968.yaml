@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TP-LINK TD-W8968" || title="TD-W8968" || ((banner="TP-LINK TD-W8968" || banner="0.6.0 1.1 v0005.0 Build 120926 Rel.27100n" || banner="0.6.0 1.4 v0019.0 Build 130812 Rel.55657n" || banner="0.6.0 1.7 v0019.0 Build 131011 Rel.50940n" || banner="1.0.5 Build 140821 Rel.52209" || banner="1.0.5 Build 150504 Rel.57027" || banner="1.0.5 Build 150512 Rel.42337" || banner="TD-W8968") && banner!="cou…
+- name: TP-LINK-TD-W8968
+  rule:
+    - regexps:
+        regexp:
+            - tp-link td-w8968
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TD-W8968

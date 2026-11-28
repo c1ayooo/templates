@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"iBall Baton " || banner="realm=\"iBall Baton " || title="iBall Baton")
+- name: iball-Baton
+  rule:
+    - regexps:
+        header:
+            - realm="iball baton
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iBall Baton

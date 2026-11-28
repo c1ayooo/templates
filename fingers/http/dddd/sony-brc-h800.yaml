@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="BRC-H800" || header="realm=\"BRC-H800")
+- name: SONY-BRC-H800
+  rule:
+    - regexps:
+        header:
+            - brc-h800
+    - regexps:
+        regexp:
+            - realm="brc-h800

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RAID700")
+- name: VSP
+  rule:
+    - regexps:
+        header:
+            - raid700

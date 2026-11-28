@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="OP-EONU 92001Z</font></div>")
+- name: ZTE-OP-EONU-92001Z
+  rule:
+    - regexps:
+        body:
+            - op-eonu 92001z</font></div>

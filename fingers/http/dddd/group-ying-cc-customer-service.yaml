@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<script src=\"http://kefu.qycn.com/")
+- name: Group Ying -CC customer service
+  rule:
+    - regexps:
+        body:
+            - <script src="http://kefu.qycn.com/

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KIVI TV")
+- name: KIVI-TV
+  rule:
+    - regexps:
+        header:
+            - kivi tv

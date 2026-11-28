@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">Star Network &amp; Promotion LTD" || body=">Star Network and Promotion LTD" || body="<a href=\"http://www.s4u.co.il " || body="<a href=\"http://www.starltd.net")
+- name: StarNetwork companies
+  rule:
+    - regexps:
+        body:
+            - '>star network &amp; promotion ltd'
+    - regexps:
+        body:
+            - '>star network and promotion ltd'
+    - regexps:
+        body:
+            - <a href="http://www.s4u.co.il
+    - regexps:
+        body:
+            - <a href="http://www.starltd.net

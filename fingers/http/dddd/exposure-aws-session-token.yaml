@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)(?:aws.?session|aws.?session.?token|aws.?token)[\"'`]?\\s{0,30}(?::|=>|=)\\s{0,30}[\"'`]?([a-z0-9/+=]{16,200})[^a-z0-9/+=]")
+- name: Exposure-AWS-Session-Token
+  rule:
+    - regexps:
+        regexp:
+            - (?i)(?:aws.?session|aws.?session.?token|aws.?token)["'`]?\s{0,30}(?::|=>|=)\s{0,30}["'`]?([a-z0-9/+=]{16,200})[^a-z0-9/+=]

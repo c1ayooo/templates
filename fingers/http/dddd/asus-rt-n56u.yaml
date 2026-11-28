@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RT-N56U" || banner="RT-N56U" || body="<div class=\"prod_madelName\">RT-N56U" || body="class=\"prod_madelName\" style=\"margin-left:78px;\">RT-N56U" || body="var product_name='RT-N56U'" || title="RT-N56U Wireless Router")
+- name: ASUS-RT-N56U
+  rule:
+    - regexps:
+        regexp:
+            - realm="rt-n56u
+    - regexps:
+        header:
+            - rt-n56u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-n56u
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-n56u
+    - regexps:
+        body:
+            - var product_name='rt-n56u'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RT-N56U Wireless Router

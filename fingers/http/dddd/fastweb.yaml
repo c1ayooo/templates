@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Fw-Via: " || header="Server: FastWeb" || banner="Server: FastWeb")
+- name: Fastweb
+  rule:
+    - regexps:
+        regexp:
+            - 'fw-via:'
+    - regexps:
+        header:
+            - 'server: fastweb'

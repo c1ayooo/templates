@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="modelName>VihomeMediaServer")
+- name: Huawei - glory box
+  rule:
+    - regexps:
+        body:
+            - modelname>vihomemediaserver

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RT-AC86U" || body="<div class=\"prod_madelName\">RT-AC86U" || title="ASUS Wireless Router RT-AC86U" || cert="RT-AC86U")
+- name: ASUS-RT-AC86U
+  rule:
+    - regexps:
+        header:
+            - rt-ac86u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac86u
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ASUS Wireless Router RT-AC86U

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CE6810-48S4Q-EI")
+- name: HUAWEI-CE6810-48S4Q-EI
+  rule:
+    - regexps:
+        header:
+            - ce6810-48s4q-ei

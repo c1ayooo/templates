@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: SiTsessionID=" || body="<div class='windowtitle'>SiT! - Login</div>" || body="content=\"SiT! Support Incident Tracker" || banner="Set-Cookie: SiTsessionID=")
+- name: Support-Incident-Tracker
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: sitsessionid='
+    - regexps:
+        body:
+            - <div class='windowtitle'>sit! - login</div>
+    - regexps:
+        body:
+            - content="sit! support incident tracker

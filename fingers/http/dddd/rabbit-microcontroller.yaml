@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Z-World Rabbit" || (banner="Server: Z-World Rabbit" && banner!="couchdb"))
+- name: Rabbit-Microcontroller
+  rule:
+    - regexps:
+        header:
+            - 'server: z-world rabbit'

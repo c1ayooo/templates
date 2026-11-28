@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Schneider-WEB" || banner="Server: Schneider-WEB")
+- name: Schneider-WEB
+  rule:
+    - regexps:
+        header:
+            - schneider-web
+    - regexps:
+        regexp:
+            - 'server: schneider-web'

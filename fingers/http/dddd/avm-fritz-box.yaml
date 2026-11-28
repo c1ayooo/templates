@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="FRITZ!Box" && (body="var gNbc" || body="<frameset id=\"frame_set")) || banner="AVM FRITZ!Box" || banner="FRITZ!Box " || banner="FRITZ!Box")
+- name: AVM-FRITZ!Box
+  rule:
+    - regexps:
+        regexp:
+            - avm fritz!box
+    - regexps:
+        header:
+            - fritz!box

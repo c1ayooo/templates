@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="\"owned_by\":\"tensorrt_llm\"" || body="\"owned_by\": \"tensorrt_llm\"")
+- name: tensorrt-llm
+  rule:
+    - regexps:
+        body:
+            - '"owned_by":"tensorrt_llm"'
+    - regexps:
+        body:
+            - '"owned_by": "tensorrt_llm"'

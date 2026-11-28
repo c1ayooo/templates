@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"Content/pmgcjs/img/button-tongyidenglu.png\"")
+- name: Engineering construction management information system
+  rule:
+    - regexps:
+        body:
+            - src="content/pmgcjs/img/button-tongyidenglu.png"

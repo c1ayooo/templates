@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="G100_DVR_user_manual")
+- name: KEDACOM-DVR接入网关
+  rule:
+    - regexps:
+        body:
+            - g100_dvr_user_manual

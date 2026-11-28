@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="NetFlow Analyzer" && body="ZOHO") || title="ManageEngine NetFlow" || body="href=\"/netflow/css/netflow.css" || title="ManageEngine Analytics Plus")
+- name: ZOHO-流量管理
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine NetFlow
+    - regexps:
+        body:
+            - href="/netflow/css/netflow.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine Analytics Plus

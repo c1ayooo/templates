@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"modelname\">EMG3425-Q10A<" || banner="EMG3425-Q10A" || title="ZyXEL EMG3425-Q10A")
+- name: ZyXEL-EMG3425-Q10A
+  rule:
+    - regexps:
+        body:
+            - class="modelname">emg3425-q10a<
+    - regexps:
+        header:
+            - emg3425-q10a
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL EMG3425-Q10A

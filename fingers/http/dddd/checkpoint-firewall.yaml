@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Checkpoint Firewall" || banner="Server: Checkpoint Firewall" || (banner="CheckPoint" && banner="FireWall"))
+- name: Checkpoint-Firewall
+  rule:
+    - regexps:
+        header:
+            - 'server: checkpoint firewall'

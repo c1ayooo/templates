@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var modelname=\"VN020-F3\"")
+- name: TP_LINK-VN020-F3
+  rule:
+    - regexps:
+        body:
+            - var modelname="vn020-f3"

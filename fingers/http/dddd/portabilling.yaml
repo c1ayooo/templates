@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PortaBilling -- New Installation")
+- name: PortaBilling
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PortaBilling -- New Installation

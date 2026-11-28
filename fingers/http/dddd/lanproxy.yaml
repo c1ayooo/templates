@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="i18nLanguage" && title=="登录") || (body="LanProxy")
+- name: LanProxy
+  rule:
+    - regexps:
+        body:
+            - lanproxy

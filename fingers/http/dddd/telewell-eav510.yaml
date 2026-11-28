@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TW-EAV510" || title="TW-EAV510" || banner="TW-EAV510")
+- name: TeleWell-EAV510
+  rule:
+    - regexps:
+        header:
+            - tw-eav510
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TW-EAV510

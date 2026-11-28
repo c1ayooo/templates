@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Nacos") || (body="href=\"console-ui/public/img/nacos-logo.png")
+- name: Alibaba-Nacos
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Nacos
+    - regexps:
+        body:
+            - href="console-ui/public/img/nacos-logo.png

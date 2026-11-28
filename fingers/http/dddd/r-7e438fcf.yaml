@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="action=\"/app/structure/departments.php" && body="id=\"formError\"") || title="指挥调度管理平台")
+- name: 指挥调度管理平台
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*指挥调度管理平台

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="816588900") || (body="ShardingSphere ElasticJob")
+- name: ShardingSphere ElasticJob
+  rule:
+    - regexps:
+        body:
+            - shardingsphere elasticjob

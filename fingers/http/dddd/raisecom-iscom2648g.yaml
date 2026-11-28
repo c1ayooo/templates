@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="color=\"#000000\">ISCOM2648G")
+- name: RAISECOM-ISCOM2648G
+  rule:
+    - regexps:
+        body:
+            - color="#000000">iscom2648g

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Broadband Firewall Router")
+- name: Linksys-Broadband-Firewall-Router
+  rule:
+    - regexps:
+        header:
+            - broadband firewall router

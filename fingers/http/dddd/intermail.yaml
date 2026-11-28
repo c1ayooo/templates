@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="InterMail SPOP3 server" || banner="InterMail POP3 server" || banner="ESMTP server (InterMail" || banner="IMAP4 server (InterMail")
+- name: InterMail
+  rule:
+    - regexps:
+        header:
+            - intermail spop3 server
+    - regexps:
+        header:
+            - intermail pop3 server
+    - regexps:
+        header:
+            - esmtp server (intermail
+    - regexps:
+        header:
+            - imap4 server (intermail

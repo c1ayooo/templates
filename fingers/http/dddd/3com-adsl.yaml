@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Wireless" || banner="3COM: AP8760: ")
+- name: 3Com-ADSL
+  rule:
+    - regexps:
+        header:
+            - 3com wireless
+    - regexps:
+        header:
+            - '3com: ap8760:'

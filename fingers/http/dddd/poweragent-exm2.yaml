@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PowerAgent eXM2" || banner="PowerAgent eXM2HP")
+- name: PowerAgent-eXM2
+  rule:
+    - regexps:
+        regexp:
+            - poweragent exm2
+    - regexps:
+        regexp:
+            - poweragent exm2hp

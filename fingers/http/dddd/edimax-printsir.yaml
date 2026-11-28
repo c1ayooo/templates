@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<frame src=\"printsir.htm")
+- name: EDIMAX-PrintSir
+  rule:
+    - regexps:
+        body:
+            - <frame src="printsir.htm

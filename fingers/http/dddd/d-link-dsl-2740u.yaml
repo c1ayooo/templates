@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DSL-2740U" || title=="DSL-2740U")
+- name: D_Link-DSL-2740U
+  rule:
+    - regexps:
+        header:
+            - dsl-2740u

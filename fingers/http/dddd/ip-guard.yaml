@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IP-guard") || (body="<script src=\"static/js/consoleObj.js") || (header="Location: ipg")
+- name: IP-Guard
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IP-guard
+    - regexps:
+        body:
+            - <script src="static/js/consoleobj.js
+    - regexps:
+        header:
+            - 'location: ipg'

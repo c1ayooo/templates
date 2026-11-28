@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="OneFS" || body="href=\"/onefs/styles/onefs.css" || header="Server: OneFS Platform") && body!="Server: couchdb") || (banner="Server: OneFS Platform" || (protocol="snmp" && banner="Isilon OneFS ")))
+- name: EMC-OneFS
+  rule:
+    - regexps:
+        header:
+            - 'server: onefs platform'

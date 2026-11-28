@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="JetStream 24-Port Gigabit L2 Managed Switch")
+- name: TP-LINK-JetStream-24-Port-Switch
+  rule:
+    - regexps:
+        header:
+            - jetstream 24-port gigabit l2 managed switch

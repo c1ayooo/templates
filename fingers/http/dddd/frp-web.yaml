@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="frps dashboard") || (body="The server is powered by <a href=\"https://github.com/fatedier/frp")
+- name: FRP-Web
+  rule:
+    - regexps:
+        body:
+            - the server is powered by <a href="https://github.com/fatedier/frp

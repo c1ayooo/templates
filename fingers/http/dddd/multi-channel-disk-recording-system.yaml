@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"WebRecClient1" || title="Multi-channel disk recording system")
+- name: Multi-channel-disk-recording-system
+  rule:
+    - regexps:
+        body:
+            - id="webrecclient1
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Multi-channel disk recording system

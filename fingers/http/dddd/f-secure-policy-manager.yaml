@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="F-Secure Policy Manager")
+- name: F-Secure Policy Manager
+  rule:
+    - regexps:
+        body:
+            - f-secure policy manager

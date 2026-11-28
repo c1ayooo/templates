@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=SPH200D" || banner="realm=\"SPH200D" || header="realm=\"SPH200D")
+- name: NETGEAR-SPH200D
+  rule:
+    - regexps:
+        header:
+            - realm=sph200d
+    - regexps:
+        header:
+            - realm="sph200d

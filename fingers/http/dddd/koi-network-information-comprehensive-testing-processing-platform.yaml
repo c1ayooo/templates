@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科来网络信息综合检测处理平台" || body="<meta name=\"colasoft\"" || body="科来网络信息综合检测处理平台")
+- name: Koi - Network Information Comprehensive Testing Processing Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科来网络信息综合检测处理平台
+    - regexps:
+        body:
+            - <meta name="colasoft"
+    - regexps:
+        body:
+            - 科来网络信息综合检测处理平台

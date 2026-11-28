@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"sdkjs/uftttsdk2.js\"")
+- name: Liuhe Future - Campus Network Intelligent Management System
+  rule:
+    - regexps:
+        body:
+            - src="sdkjs/uftttsdk2.js"

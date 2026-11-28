@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: HW9303" || banner="HW9303")
+- name: HUAWEI-HW9303
+  rule:
+    - regexps:
+        regexp:
+            - 'server: hw9303'
+    - regexps:
+        header:
+            - hw9303

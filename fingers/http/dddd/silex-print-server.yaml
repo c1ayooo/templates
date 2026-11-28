@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="silex_logo.gif" && body!="server: couchdb") || header="Server: silex Web Admin" || banner="Server: silex Web Admin")
+- name: Silex-Print-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: silex web admin'

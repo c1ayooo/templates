@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProCurve Secure Router")
+- name: HP-ProCurve-Secure-Router
+  rule:
+    - regexps:
+        header:
+            - procurve secure router

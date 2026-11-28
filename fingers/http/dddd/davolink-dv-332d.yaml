@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DV-332D")
+- name: DAVOLINK-DV-332D
+  rule:
+    - regexps:
+        header:
+            - dv-332d

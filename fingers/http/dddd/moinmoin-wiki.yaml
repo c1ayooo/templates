@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://moinmo.in/\" title=\"This site uses the MoinMoin Wiki software.\">MoinMoin Powered</a>") || (body="<a href=\"http://moinmo.in/Python\" title=\"MoinMoin is written in Python.\">Python Powered</a>")
+- name: MoinMoin-Wiki
+  rule:
+    - regexps:
+        body:
+            - <a href="http://moinmo.in/" title="this site uses the moinmoin wiki software.">moinmoin powered</a>
+    - regexps:
+        body:
+            - <a href="http://moinmo.in/python" title="moinmoin is written in python.">python powered</a>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NP6610")
+- name: Moxa-NP6610
+  rule:
+    - regexps:
+        header:
+            - np6610

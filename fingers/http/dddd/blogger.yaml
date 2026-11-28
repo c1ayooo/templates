@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content='blogger" || body="Powered by Blogger")
+- name: Blogger
+  rule:
+    - regexps:
+        body:
+            - content='blogger
+    - regexps:
+        body:
+            - powered by blogger

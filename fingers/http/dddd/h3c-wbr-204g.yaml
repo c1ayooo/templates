@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HUAWEI-3COM WBR-204g" || header="HUAWEI-3COM WBR-204g")
+- name: H3C-WBR-204g
+  rule:
+    - regexps:
+        header:
+            - huawei-3com wbr-204g

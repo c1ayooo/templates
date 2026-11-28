@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span class=\"medium\" >本设备支持FAT模式（FAT模式下可单独工作）")
+- name: HUAWEI-AP5030DN
+  rule:
+    - regexps:
+        body:
+            - <span class="medium" >本设备支持fat模式（fat模式下可单独工作）

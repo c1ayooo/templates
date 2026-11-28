@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="IE设置(隐患管理系统专用).reg")
+- name: Hidden danger management system
+  rule:
+    - regexps:
+        body:
+            - ie设置(隐患管理系统专用).reg

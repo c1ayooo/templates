@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DHI-XVR5216A")
+- name: dahua-DHI-XVR5216A
+  rule:
+    - regexps:
+        header:
+            - dhi-xvr5216a

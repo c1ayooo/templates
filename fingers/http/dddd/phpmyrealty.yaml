@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- Main Content table : stop -->" || body="Powered by <a href=\"http://www.phpmyrealty.com")
+- name: phpMyRealty
+  rule:
+    - regexps:
+        body:
+            - '<!-- main content table : stop -->'
+    - regexps:
+        body:
+            - powered by <a href="http://www.phpmyrealty.com

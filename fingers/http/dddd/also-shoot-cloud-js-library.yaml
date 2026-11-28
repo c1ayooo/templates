@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="b0.upaiyun.com" || body="b0.upaiyun.com")
+- name: Also shoot cloud-JS library
+  rule:
+    - regexps:
+        header:
+            - b0.upaiyun.com
+    - regexps:
+        body:
+            - b0.upaiyun.com

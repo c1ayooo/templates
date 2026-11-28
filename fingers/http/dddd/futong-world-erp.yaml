@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1>富通天下ERP</h1>")
+- name: Futong World -ERP
+  rule:
+    - regexps:
+        body:
+            - <h1>富通天下erp</h1>

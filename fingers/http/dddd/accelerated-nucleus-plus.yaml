@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Operation System: Nucleus PLUS")
+- name: Accelerated-Nucleus-PLUS
+  rule:
+    - regexps:
+        header:
+            - 'operation system: nucleus plus'

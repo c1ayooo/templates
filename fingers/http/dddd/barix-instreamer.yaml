@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Barix Instreamer Snr:" || banner="Barix Streaming Client" || banner="BARIX Instreamer")
+- name: Barix-Instreamer
+  rule:
+    - regexps:
+        regexp:
+            - 'barix instreamer snr:'
+    - regexps:
+        header:
+            - barix streaming client
+    - regexps:
+        header:
+            - barix instreamer

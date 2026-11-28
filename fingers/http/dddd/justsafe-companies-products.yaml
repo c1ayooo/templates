@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="密聊后台管理系统" || body="嘉兴嘉赛信息技术有限公司. All Rights Reserved.")
+- name: Justsafe companies products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*密聊后台管理系统
+    - regexps:
+        body:
+            - 嘉兴嘉赛信息技术有限公司. all rights reserved.

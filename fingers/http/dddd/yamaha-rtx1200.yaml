@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RTX1200")
+- name: YAMAHA-RTX1200
+  rule:
+    - regexps:
+        header:
+            - rtx1200

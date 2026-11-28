@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Magnolia") || (body="Magnolia is a registered trademark")
+- name: Magnolia-CMS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Magnolia
+    - regexps:
+        body:
+            - magnolia is a registered trademark

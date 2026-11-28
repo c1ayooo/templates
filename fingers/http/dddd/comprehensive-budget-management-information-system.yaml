@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"Cmb_Skin\" class=\"easyui-combobox\"")
+- name: Comprehensive budget management information system
+  rule:
+    - regexps:
+        body:
+            - id="cmb_skin" class="easyui-combobox"

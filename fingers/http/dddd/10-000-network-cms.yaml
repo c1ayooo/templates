@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="css/css_whir.css")
+- name: 10,000 network -CMS
+  rule:
+    - regexps:
+        body:
+            - css/css_whir.css

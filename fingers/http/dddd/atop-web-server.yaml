@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: ATOP Web Server" || banner="server: ATOP Web Server")
+- name: ATOP-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: atop web server'

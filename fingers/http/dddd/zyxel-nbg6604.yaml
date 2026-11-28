@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NBG6604" || title="NBG6604")
+- name: ZyXEL-NBG6604
+  rule:
+    - regexps:
+        header:
+            - nbg6604
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NBG6604

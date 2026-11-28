@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"dcn-utm-web-management|/script/dcn_common.js|src=\"/function/classes/class.checkcode.php|/dcn_ui.css|web management|'www.dcnetworks.com.cn')"
+- name: DCN-Router
+  rule:
+    - regexps:
+        regexp:
+            - (content="dcn-utm-web-management|/script/dcn_common.js|src="/function/classes/class.checkcode.php|/dcn_ui.css|web management|'www.dcnetworks.com.cn')

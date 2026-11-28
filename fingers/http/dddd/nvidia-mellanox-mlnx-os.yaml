@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div style='display: none;' id=\"setStatusIconStateDiv\"></div>" || title="Mellanox" || (body="/mlx-default.css"  && body="'/admin/launch?script=") || body="url=/admin/launch?script=")
+- name: NVIDIA-Mellanox-MLNX-OS
+  rule:
+    - regexps:
+        body:
+            - '<div style=''display: none;'' id="setstatusiconstatediv"></div>'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mellanox
+    - regexps:
+        body:
+            - url=/admin/launch?script=

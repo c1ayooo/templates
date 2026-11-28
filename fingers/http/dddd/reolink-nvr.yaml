@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a id=\"preview_play_balancestream\">Balanced" || title=="Reolink")
+- name: reolink-NVR
+  rule:
+    - regexps:
+        body:
+            - <a id="preview_play_balancestream">balanced

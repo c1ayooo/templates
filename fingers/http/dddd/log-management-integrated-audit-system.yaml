@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url(/ad/media/pixmaps/login/loginzhuangtai-err.png)" || title="日志管理综合审计系统")
+- name: Log Management Integrated Audit System
+  rule:
+    - regexps:
+        body:
+            - url(/ad/media/pixmaps/login/loginzhuangtai-err.png)
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*日志管理综合审计系统

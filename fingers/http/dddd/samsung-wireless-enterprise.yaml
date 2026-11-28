@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1>Wireless Enterprise Manager</h1>")
+- name: SAMSUNG-Wireless-Enterprise
+  rule:
+    - regexps:
+        body:
+            - <h1>wireless enterprise manager</h1>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"cisco_meeting_application\">")
+- name: CISCO-Meeting-App
+  rule:
+    - regexps:
+        regexp:
+            - <div id="cisco_meeting_application">

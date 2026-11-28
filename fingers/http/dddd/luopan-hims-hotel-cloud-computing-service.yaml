@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="GB_ROOT_DIR" && body="maincontent.css") || body="HIMS酒店云计算服务")
+- name: Luopan-Hims-Hotel Cloud Computing Service
+  rule:
+    - regexps:
+        body:
+            - hims酒店云计算服务

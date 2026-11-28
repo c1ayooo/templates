@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Meraki MR16")
+- name: CISCO-Meraki-MR16
+  rule:
+    - regexps:
+        regexp:
+            - meraki mr16

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WatchGuard AP102")
+- name: GuardSite-WatchGuard-AP102
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WatchGuard AP102

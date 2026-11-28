@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Copyright &copy;2013 - VNPT Technology" || title="iGate" || (banner="iGate" && banner="wireless") || (banner="iGate" && banner="GPON"))
+- name: VNPT-Technology-iGate
+  rule:
+    - regexps:
+        body:
+            - copyright &copy;2013 - vnpt technology
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iGate

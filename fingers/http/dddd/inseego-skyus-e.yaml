@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"img/Skyus_E_fpos.png\"")
+- name: inseego-Skyus-E
+  rule:
+    - regexps:
+        body:
+            - src="img/skyus_e_fpos.png"

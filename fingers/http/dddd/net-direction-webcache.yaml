@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="广州高度软件有限公司版权所有")
+- name: Net Direction --webcache
+  rule:
+    - regexps:
+        body:
+            - 广州高度软件有限公司版权所有

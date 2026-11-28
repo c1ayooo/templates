@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/login/cwp_theme/original/img/ico/favicon.ico\"" || body="src=\"/login/cwp_theme/original/img/new_logo_small.png\"")
+- name: CWP- Virtual Host Control Panel
+  rule:
+    - regexps:
+        regexp:
+            - href="/login/cwp_theme/original/img/ico/favicon\.ico"
+    - regexps:
+        body:
+            - src="/login/cwp_theme/original/img/new_logo_small.png"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PlexPy - Login" || body="alt=\"PlexPy\"")
+- name: Tautulli-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PlexPy - Login
+    - regexps:
+        body:
+            - alt="plexpy"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"style2012/style1/Scripts/expressInstall.swf\"")
+- name: VictorySoft-developed new well design management system
+  rule:
+    - regexps:
+        body:
+            - value="style2012/style1/scripts/expressinstall.swf"

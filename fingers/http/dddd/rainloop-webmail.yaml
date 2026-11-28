@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: RainLoop" || banner="Server: RainLoop")
+- name: RAINLOOP-WebMail
+  rule:
+    - regexps:
+        header:
+            - 'server: rainloop'

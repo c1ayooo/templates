@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MW325R")
+- name: MERCUSYS-MW325R
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MW325R

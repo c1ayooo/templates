@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HG 1500")
+- name: Siemens-HG-1500
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HG 1500

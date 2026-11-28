@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(default_target=\"/cgi-bin/login.cgi?action=log&fro=self|var check_login_key|/static/es5_shim/es5-sham.js)"
+- name: Sangfor-Application-Delivery
+  rule:
+    - regexps:
+        regexp:
+            - (default_target="/cgi-bin/login.cgi?action=log&fro=self|var check_login_key|/static/es5_shim/es5-sham.js)

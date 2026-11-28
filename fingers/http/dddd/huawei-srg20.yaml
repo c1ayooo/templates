@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SRG20")
+- name: HuaWei-SRG20
+  rule:
+    - regexps:
+        header:
+            - srg20

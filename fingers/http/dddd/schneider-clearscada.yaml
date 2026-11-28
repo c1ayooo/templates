@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ClearSCADA" || banner="Server: ClearSCADA" || (body="<Page title=\"ClearSCADA" && body!="Server: couchdb") || banner="ClearSCADA")
+- name: Schneider-ClearSCADA
+  rule:
+    - regexps:
+        regexp:
+            - 'server: clearscada'
+    - regexps:
+        header:
+            - clearscada

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="智测云平台")
+- name: AsiaInfo-Intelligent Measurement Cloud Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*智测云平台

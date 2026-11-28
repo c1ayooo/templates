@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Rowisoft skyBlue" || banner="Server: Rowisoft skyBlue")
+- name: Rowisoft-skyBlue
+  rule:
+    - regexps:
+        header:
+            - 'server: rowisoft skyblue'

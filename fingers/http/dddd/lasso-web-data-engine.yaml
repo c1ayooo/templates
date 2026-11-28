@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Lasso" || banner="Server: Lasso")
+- name: Lasso-Web-Data-Engine
+  rule:
+    - regexps:
+        header:
+            - 'server: lasso'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"whichLogin.jsp\"")
+- name: ZXTD-management system
+  rule:
+    - regexps:
+        body:
+            - action="whichlogin.jsp"

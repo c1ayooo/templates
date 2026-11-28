@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(maipu)"
+- name: MAiPU-Config
+  rule:
+    - regexps:
+        regexp:
+            - (maipu)

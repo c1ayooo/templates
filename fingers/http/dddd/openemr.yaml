@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Set-Cookie: OpenEMR=" || body="<frame src=\"/interface/login/filler.php" || title="OpenEMR login") && body!="Server: couchdb") || (banner="Location: interface/login/login.php?site=default"))
+- name: OpenEMR
+  rule:
+    - regexps:
+        header:
+            - 'location: interface/login/login.php?site=default'

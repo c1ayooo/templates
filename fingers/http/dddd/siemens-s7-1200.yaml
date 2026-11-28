@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="6ES7 214" || banner="6ES7 212" || banner="6ES7 215" || banner="6ES7 211" || banner="6ES7 212" || banner="6ES7 214" || banner="6ES7 215")
+- name: SIEMENS-S7-1200
+  rule:
+    - regexps:
+        header:
+            - 6es7 214
+    - regexps:
+        header:
+            - 6es7 212
+    - regexps:
+        header:
+            - 6es7 215
+    - regexps:
+        header:
+            - 6es7 211

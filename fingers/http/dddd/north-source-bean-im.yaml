@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="连豆豆官网" || body="<h3>连豆豆PC客户端 </h3>" || body="href=\"http://im.vrv.cn/server-securitycenter/password/goRetrieval.vrv" || body="class=\"loginusername\" value=\"\" placeholder=\"连豆豆账号/邮箱/手机号" || title="信源豆豆官网" || body="class=\"wj-text wj-title\">下载信源豆豆</p>")
+- name: North Source - Bean IM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*连豆豆官网
+    - regexps:
+        body:
+            - <h3>连豆豆pc客户端 </h3>
+    - regexps:
+        body:
+            - href="http://im.vrv.cn/server-securitycenter/password/goretrieval.vrv
+    - regexps:
+        body:
+            - class="loginusername" value="" placeholder="连豆豆账号/邮箱/手机号
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*信源豆豆官网
+    - regexps:
+        body:
+            - class="wj-text wj-title">下载信源豆豆</p>

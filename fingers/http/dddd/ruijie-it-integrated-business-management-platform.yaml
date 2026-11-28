@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var logincookiename = 'RIIL_ID'")
+- name: Ruijie-IT integrated business management platform
+  rule:
+    - regexps:
+        body:
+            - var logincookiename = 'riil_id'

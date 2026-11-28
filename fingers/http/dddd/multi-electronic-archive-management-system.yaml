@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">多可电子档案管理系统</div")
+- name: Multi-electronic archive management system
+  rule:
+    - regexps:
+        body:
+            - '>多可电子档案管理系统</div'

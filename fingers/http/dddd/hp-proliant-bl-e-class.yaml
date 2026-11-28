@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ProLiant BL e-Class")
+- name: HP-ProLiant-BL-e-Class
+  rule:
+    - regexps:
+        header:
+            - proliant bl e-class

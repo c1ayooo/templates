@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SIDSA EtherTV IPTV Card")
+- name: SIDSA-EtherTV-IPTV-Card
+  rule:
+    - regexps:
+        header:
+            - sidsa ethertv iptv card

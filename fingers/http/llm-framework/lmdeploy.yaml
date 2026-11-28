@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="LMDeploy API Server - Swagger UI")
+- name: lmdeploy
+  rule:
+    - regexps:
+        body:
+            - lmdeploy api server - swagger ui

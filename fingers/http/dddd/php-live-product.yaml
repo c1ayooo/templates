@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Knowledge BASE (FAQ)" || body="Powered by <a href='http://www.phplivesupport.com/")
+- name: PHP_LIVE- Product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Knowledge BASE \(FAQ\)
+    - regexps:
+        body:
+            - powered by <a href='http://www.phplivesupport.com/

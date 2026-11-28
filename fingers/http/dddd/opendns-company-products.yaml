@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: OpenDNS" || banner="Server: OpenDNS")
+- name: OpenDNS-Company Products
+  rule:
+    - regexps:
+        header:
+            - 'server: opendns'

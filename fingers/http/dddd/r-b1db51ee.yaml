@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="火绒终端安全控制中心" || banner="HuorongESS")
+- name: 火绒安全-终端安全控制中心
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*火绒终端安全控制中心
+    - regexps:
+        header:
+            - huorongess

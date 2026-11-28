@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"ceph-none-found\" rv-hide=\"rbd_pools")
+- name: Ceph
+  rule:
+    - regexps:
+        body:
+            - class="ceph-none-found" rv-hide="rbd_pools

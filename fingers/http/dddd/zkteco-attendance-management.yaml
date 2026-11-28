@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZKNet考勤管理系统" || body="onclick=\"showState(gettext('Forgotten password')) " || (body="zknet" && body="ZKSoftware Inc.") || body="Web考勤管理系统")
+- name: ZKTECO - Attendance Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZKNet考勤管理系统
+    - regexps:
+        body:
+            - onclick="showstate(gettext('forgotten password'))
+    - regexps:
+        body:
+            - web考勤管理系统

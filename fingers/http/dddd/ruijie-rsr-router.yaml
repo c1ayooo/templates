@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"foot_login\">Ruijie Networks RSR Router" || header="Server: RG/Device 10.x" || banner="Server: RG/Device 10.x")
+- name: Ruijie-RSR-Router
+  rule:
+    - regexps:
+        body:
+            - class="foot_login">ruijie networks rsr router
+    - regexps:
+        header:
+            - 'server: rg/device 10.x'

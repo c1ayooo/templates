@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="\"Videoconferencing Device\"") || title="Polycom RMX" || header="Server: Viavideo-Web" || (title="Polycom" && body="kAllowDirectHTMLFileAccess") || (title="Polycom" && body="src='app/util/proxy/configfqnames.js") || (body="<iframe src=\"\" name=\"contentFrame\" scrolling=\"auto\" class=\"content\" id=\"contentFrame\" frameborder=\"no\">" && body="document.title = sysNa…
+- name: poly-视频会议
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Polycom RMX
+    - regexps:
+        header:
+            - 'server: viavideo-web'
+    - regexps:
+        header:
+            - polycom hdx
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Polycom\? RealPresence\? Media Suite

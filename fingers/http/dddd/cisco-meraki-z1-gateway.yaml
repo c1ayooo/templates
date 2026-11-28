@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Meraki Z1 Cloud Managed Teleworker Gateway")
+- name: Cisco-Meraki-Z1-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - meraki z1 cloud managed teleworker gateway

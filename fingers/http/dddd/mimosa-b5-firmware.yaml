@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Mimosa B5 Firmware")
+- name: Mimosa-B5-Firmware
+  rule:
+    - regexps:
+        header:
+            - mimosa b5 firmware

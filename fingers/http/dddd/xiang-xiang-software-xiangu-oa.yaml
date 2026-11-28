@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="obj.src = \"CreateCheckCode.aspx?id\"+strMath;" || body="name=\"Button1\" value=\"\" onclick=\"javascript:return checkfrom();\" id=\"Button1\" class=\"loginBtn\" />")
+- name: Xiang Xiang Software - Xiangu OA
+  rule:
+    - regexps:
+        body:
+            - obj.src = "createcheckcode.aspx?id"+strmath;
+    - regexps:
+        body:
+            - name="button1" value="" onclick="javascript:return checkfrom();" id="button1" class="loginbtn" />

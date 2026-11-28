@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="AnyBackup" && body="id=\"topMask\"") || body="svr ('local/common/init_flag')" || title=="AnyBackup")
+- name: Eisoo-AnyBackup
+  rule:
+    - regexps:
+        body:
+            - svr ('local/common/init_flag')

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="javax.faces.resource") || (body="javax.faces.ViewState") || (body="primefaces") || (body="richfaces")
+- name: JavaServer-Faces
+  rule:
+    - regexps:
+        body:
+            - javax.faces.resource
+    - regexps:
+        body:
+            - javax.faces.viewstate
+    - regexps:
+        regexp:
+            - primefaces
+    - regexps:
+        body:
+            - richfaces

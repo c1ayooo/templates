@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DRC自动化接入平台" || body="<span class=\"blue bolder\">DRC</span>")
+- name: DRC Automation Access Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DRC自动化接入平台
+    - regexps:
+        body:
+            - <span class="blue bolder">drc</span>

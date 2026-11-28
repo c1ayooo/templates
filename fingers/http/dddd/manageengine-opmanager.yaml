@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ManageEngine OpManager" || body="The Complete Network Monitoring Software from ManageEngine" || body="<a href=\"http://www.manageengine.com/products/opmanager/index.html\" target=" || title="opmanager")
+- name: ManageEngine-OpManager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine OpManager
+    - regexps:
+        body:
+            - the complete network monitoring software from manageengine
+    - regexps:
+        body:
+            - <a href="http://www.manageengine.com/products/opmanager/index.html" target=
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*opmanager

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR XWN5001" || title="NETGEAR PLC AP XWN5001" || banner="NETGEAR XWN5001")
+- name: NETGEAR-XWN5001
+  rule:
+    - regexps:
+        regexp:
+            - netgear xwn5001
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR PLC AP XWN5001

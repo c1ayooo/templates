@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"status\":404,\"error\":\"Not Found\"" && body="timestamp") || (server="SpringBoot") || (body="Whitelabel Error Page") || (status="500" && body="\"status\":999") || (icon_hash="116323821")
+- name: vmware-SpringBoot-Framework
+  rule:
+    - regexps:
+        header:
+            - 'server: springboot'
+    - regexps:
+        body:
+            - whitelabel error page

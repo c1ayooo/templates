@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Phusion_Passenger" || banner="Phusion Passenger")
+- name: Passenger
+  rule:
+    - regexps:
+        regexp:
+            - phusion_passenger
+    - regexps:
+        regexp:
+            - phusion passenger

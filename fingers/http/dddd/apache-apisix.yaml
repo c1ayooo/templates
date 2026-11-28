@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="APISIX") || (title="Apache APISIX")
+- name: Apache-APISIX
+  rule:
+    - regexps:
+        header:
+            - 'server: apisix'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Apache APISIX

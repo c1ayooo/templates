@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VMware Site Recovery Manager")
+- name: VMware-Site-Recovery-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VMware Site Recovery Manager

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="GURNV5")
+- name: NetComm-GURNV5
+  rule:
+    - regexps:
+        header:
+            - gurnv5

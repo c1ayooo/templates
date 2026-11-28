@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Fat-Free Framework" || banner="Fat-Free Framework")
+- name: FAT_FREE_FRAMEWORK-Framework
+  rule:
+    - regexps:
+        header:
+            - fat-free framework

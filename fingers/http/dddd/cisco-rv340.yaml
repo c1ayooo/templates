@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Cisco RV340" || banner="CISCO RV340" || cert="RV340")
+- name: CISCO-RV340
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco RV340
+    - regexps:
+        header:
+            - cisco rv340

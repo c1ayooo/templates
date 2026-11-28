@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG-NET SR7010 series router")
+- name: TG-SR7010-series-router
+  rule:
+    - regexps:
+        header:
+            - tg-net sr7010 series router

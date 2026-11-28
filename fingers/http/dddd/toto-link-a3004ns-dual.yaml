@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src =\"/images2/login_back_za3nd.ch.gif\"")
+- name: TOTO_LINK-A3004NS-Dual
+  rule:
+    - regexps:
+        body:
+            - src ="/images2/login_back_za3nd.ch.gif"

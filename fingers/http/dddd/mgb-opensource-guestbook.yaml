@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"MGB OpenSource Guestbook" || body="title=\"MGB Homepage")
+- name: MGB-OpenSource-Guestbook
+  rule:
+    - regexps:
+        body:
+            - content="mgb opensource guestbook
+    - regexps:
+        body:
+            - title="mgb homepage

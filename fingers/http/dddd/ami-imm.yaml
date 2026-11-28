@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title=="IMM" && body="ami.com") || body="<frame src=\"page/blank.html\" id=\"FRAMETREE\" name=\"frameTree\" scrolling=\"auto\" noresize=\"false\"></frame>")
+- name: AMI-IMM
+  rule:
+    - regexps:
+        body:
+            - <frame src="page/blank.html" id="frametree" name="frametree" scrolling="auto" noresize="false"></frame>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/login_logo_sg_zh_CN.png")
+- name: NSFOCUS-SG安全网关
+  rule:
+    - regexps:
+        body:
+            - /login_logo_sg_zh_cn.png

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Spring GW" || banner="realm=\"Spring GW")
+- name: Spring-GW
+  rule:
+    - regexps:
+        header:
+            - realm="spring gw

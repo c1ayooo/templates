@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Welcome to RADVISION" || body="/icm/image/login/Network_Manager-radvision.jpg" || body="window.location=\"login/AeLogin.php\";")
+- name: Aethra-Radvision Video Conference
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to RADVISION
+    - regexps:
+        body:
+            - /icm/image/login/network_manager-radvision.jpg
+    - regexps:
+        body:
+            - window.location="login/aelogin.php";

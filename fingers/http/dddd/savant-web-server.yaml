@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Savant" || header="realm=\"Savant" || banner="Server: Savant" || banner="realm=\"Savant")
+- name: SAVANT-web server
+  rule:
+    - regexps:
+        header:
+            - 'server: savant'
+    - regexps:
+        header:
+            - realm="savant

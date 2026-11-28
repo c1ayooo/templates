@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Huawei VRP " || (protocol="ssh" && banner="-VRP-") || banner="HUAWEI-VRP3.1")
+- name: HuaWei-VRP
+  rule:
+    - regexps:
+        header:
+            - huawei vrp
+    - regexps:
+        header:
+            - huawei-vrp3.1

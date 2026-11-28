@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<title>\"+xModel+\" Default Web Pages</title>\"")
+- name: Extron-DMP device
+  rule:
+    - regexps:
+        body:
+            - <title>"+xmodel+" default web pages</title>"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Logitech Media Server" || banner="Logitech Media Server" || title="Logitech Media Server")
+- name: Logitech-Media-Server
+  rule:
+    - regexps:
+        header:
+            - logitech media server
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Logitech Media Server

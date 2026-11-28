@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"img/logo-inverse.png\" alt=\"tenda logo\")"
+- name: Tenda-WiFi
+  rule:
+    - regexps:
+        regexp:
+            - (src="img/logo-inverse.png" alt="tenda logo")

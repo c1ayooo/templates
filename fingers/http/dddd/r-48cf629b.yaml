@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="SANGFOR") || (body="arr[count++] = '%' + ('0'+(parseInt(str.substr(i, 2), 16)^key[i/2%32]).toString(16)).toUpperCase().slice(-2);" || banner="OpenSSH_x.ypn Sangforx")
+- name: 深信服公司-产品
+  rule:
+    - regexps:
+        body:
+            - arr[count++] = '%' + ('0'+(parseint(str.substr(i, 2), 16)^key[i/2%32]).tostring(16)).touppercase().slice(-2);
+    - regexps:
+        regexp:
+            - openssh_x\.ypn sangforx

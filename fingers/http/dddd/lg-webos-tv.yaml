@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<friendlyName>LG webOS TV</friendlyName>" || body="<friendlyName>[LG] webOS TV ")
+- name: LG-webOS-TV
+  rule:
+    - regexps:
+        body:
+            - <friendlyname>lg webos tv</friendlyname>
+    - regexps:
+        body:
+            - <friendlyname>[lg] webos tv

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(webui/images/ruijie|锐捷)"
+- name: Ruijie-NGFW
+  rule:
+    - regexps:
+        regexp:
+            - (webui/images/ruijie|锐捷)

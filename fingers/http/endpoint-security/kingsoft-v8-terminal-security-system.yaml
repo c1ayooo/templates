@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(class=\"anouncetext\">为了更好的保障企业内网的安全，公司决定从即日起全面部署金山企业安全终端防护优化系统|href=\"mobiletools/android/net.ejinshan.avclient.apk)"
+- name: kingsoft-V8+-Terminal-security-system
+  rule:
+    - regexps:
+        regexp:
+            - (class="anouncetext">为了更好的保障企业内网的安全，公司决定从即日起全面部署金山企业安全终端防护优化系统|href="mobiletools/android/net.ejinshan.avclient.apk)

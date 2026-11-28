@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TG-NET RE500 series router")
+- name: TG-RE500-series-router
+  rule:
+    - regexps:
+        header:
+            - tg-net re500 series router

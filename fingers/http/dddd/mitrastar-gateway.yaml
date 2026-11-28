@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MitraStar Gateway")
+- name: MitraStar-Gateway
+  rule:
+    - regexps:
+        header:
+            - mitrastar gateway

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="U-Tech Roteador Wi-fi" || body="Copyright U-tech do Brasil")
+- name: Utech-router
+  rule:
+    - regexps:
+        body:
+            - u-tech roteador wi-fi
+    - regexps:
+        body:
+            - copyright u-tech do brasil

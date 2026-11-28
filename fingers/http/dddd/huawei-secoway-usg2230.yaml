@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Secoway USG2230" && header="Set-Cookie") || banner="Secoway USG2230")
+- name: HUAWEI-Secoway-USG2230
+  rule:
+    - regexps:
+        regexp:
+            - secoway usg2230

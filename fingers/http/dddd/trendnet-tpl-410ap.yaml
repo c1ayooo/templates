@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Login to the TPL-410AP</td>")
+- name: TRENDnet-TPL-410AP
+  rule:
+    - regexps:
+        body:
+            - login to the tpl-410ap</td>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DHI-XVR5104C")
+- name: dahua-DHI-XVR5104C
+  rule:
+    - regexps:
+        header:
+            - dhi-xvr5104c

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: FIAMM ONVIF" || (body="FIAMM. All Rights Reserved." && body="vb.htm?authority3=")) && body!="Server: couchdb") || banner="Server: FIAMM ONVIF")
+- name: China electricity - camera
+  rule:
+    - regexps:
+        header:
+            - 'server: fiamm onvif'

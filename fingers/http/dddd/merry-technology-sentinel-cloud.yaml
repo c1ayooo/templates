@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="哨兵云" || body="src: url(/static/fonts/LcdD.eot) format(\"truetype\"), url(/static/fonts/LcdD.TTF) format(\"truetype\");")
+- name: Merry Technology - Sentinel Cloud
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*哨兵云
+    - regexps:
+        body:
+            - 'src: url(/static/fonts/lcdd.eot) format("truetype"), url(/static/fonts/lcdd.ttf) format("truetype");'

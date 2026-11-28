@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco TelePresence ")
+- name: CISCO-TelePresence视频会议
+  rule:
+    - regexps:
+        header:
+            - cisco telepresence

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="THUS plc" || body="Copyright (C) 2003 Thus plc" || body="<img src=\"thuslogo.gif\" width=")
+- name: THUS-plc
+  rule:
+    - regexps:
+        header:
+            - thus plc
+    - regexps:
+        body:
+            - copyright (c) 2003 thus plc
+    - regexps:
+        body:
+            - <img src="thuslogo.gif" width=

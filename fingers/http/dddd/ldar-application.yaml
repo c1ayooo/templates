@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location=\"ldar/home/index\";")
+- name: LDAR application
+  rule:
+    - regexps:
+        body:
+            - window.location="ldar/home/index";

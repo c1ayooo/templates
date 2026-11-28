@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DIR-100" || header=" realm=\"DIR-100\"" || banner="DIR-100")
+- name: D_Link-DIR-100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DIR-100
+    - regexps:
+        regexp:
+            - realm="dir-100"
+    - regexps:
+        header:
+            - dir-100

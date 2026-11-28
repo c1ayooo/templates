@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="eG Innovations, Inc.") || (body="eG Innovations, Inc. All Rights Reserved")
+- name: eG-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*eG Innovations, Inc\.
+    - regexps:
+        body:
+            - eg innovations, inc. all rights reserved

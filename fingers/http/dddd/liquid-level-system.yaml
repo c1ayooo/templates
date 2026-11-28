@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"bf_daily_stationshiftinfo\"" || title="石化液位仪系统")
+- name: Liquid level system
+  rule:
+    - regexps:
+        body:
+            - id="bf_daily_stationshiftinfo"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*石化液位仪系统

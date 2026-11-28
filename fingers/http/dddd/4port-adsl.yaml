@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="4 Port ADSL IAD" || banner="4 Port ADSL IAD")
+- name: 4Port-ADSL
+  rule:
+    - regexps:
+        header:
+            - 4 port adsl iad

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PiAware Skyview" || body="alt=\"PiAware SkyView\"")
+- name: PiAware-Skyview
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PiAware Skyview
+    - regexps:
+        body:
+            - alt="piaware skyview"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"智睿软件" || body="Zhirui.js")
+- name: Zhirui
+  rule:
+    - regexps:
+        body:
+            - content="智睿软件
+    - regexps:
+        body:
+            - zhirui.js

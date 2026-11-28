@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SpaceLogic C-Bus Home") || (body="SpaceLogic C-Bus Home")
+- name: SpaceLogic-C-Bus
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SpaceLogic C-Bus Home
+    - regexps:
+        body:
+            - spacelogic c-bus home

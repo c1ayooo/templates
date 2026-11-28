@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="FlexiServer" && body="www.nchsoftware.com") || body="<html><head><title>FlexiServer</title>" || banner="<title>FlexiServer</title>")
+- name: NCH-FlexiServer
+  rule:
+    - regexps:
+        body:
+            - <html><head><title>flexiserver</title>
+    - regexps:
+        header:
+            - <title>flexiserver</title>

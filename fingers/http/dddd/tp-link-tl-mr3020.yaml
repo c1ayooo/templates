@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TL-MR3020" || body="devname = \"Wireless Router TL-MR3020" || body="var modelname=\"TL-MR3020\"" || banner="MR3020" || header="realm=\"TP-LINK Portable Wireless N 3G/4G Router MR3020" || header="realm=\"TP-LINK Portable Wireless N 3G Router MR3020")
+- name: TP-LINK-TL-MR3020
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TL-MR3020
+    - regexps:
+        regexp:
+            - devname = "wireless router tl-mr3020
+    - regexps:
+        body:
+            - var modelname="tl-mr3020"
+    - regexps:
+        header:
+            - mr3020
+    - regexps:
+        regexp:
+            - realm="tp-link portable wireless n 3g/4g router mr3020
+    - regexps:
+        regexp:
+            - realm="tp-link portable wireless n 3g router mr3020

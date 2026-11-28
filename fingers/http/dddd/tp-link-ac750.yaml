@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="if (url.indexOf(\"tplinklogin.net\")" && body="AC750") || header="realm=\"TP-LINK AC750" || banner="realm=\"TP-LINK AC750" || body="var modeldesc=\"AC750 Wireless Dual Band Router\"" || (body="var modelname=\"Archer C20\"" && body="AC750"))
+- name: TP_LINK-AC750
+  rule:
+    - regexps:
+        regexp:
+            - realm="tp-link ac750
+    - regexps:
+        body:
+            - var modeldesc="ac750 wireless dual band router"

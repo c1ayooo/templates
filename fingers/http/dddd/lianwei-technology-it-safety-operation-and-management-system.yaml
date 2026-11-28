@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="联软IT安全运维管理系统" || body="action=\"/manager/loginController.htm?act=login")
+- name: Lianwei Technology-IT Safety Operation and Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*联软IT安全运维管理系统
+    - regexps:
+        body:
+            - action="/manager/logincontroller.htm?act=login

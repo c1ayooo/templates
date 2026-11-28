@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nowrap width=\"#\"> Canon MX700 series</td>")
+- name: Canon-MX700-series
+  rule:
+    - regexps:
+        body:
+            - nowrap width="#"> canon mx700 series</td>

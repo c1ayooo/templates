@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="SolarWinds" && title="SolarWinds") || title="SolarWinds Network Management" || body="SolarWinds.css")
+- name: SolarWinds - Traffic Management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SolarWinds Network Management
+    - regexps:
+        regexp:
+            - solarwinds\.css

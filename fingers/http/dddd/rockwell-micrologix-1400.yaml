@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="MicroLogix 1400" || body="<font face=\"helvetica\" size=6>MicroLogix 1400 ")
+- name: Rockwell-MicroLogix-1400
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MicroLogix 1400
+    - regexps:
+        body:
+            - <font face="helvetica" size=6>micrologix 1400

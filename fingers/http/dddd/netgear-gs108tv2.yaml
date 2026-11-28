@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="GS108Tv2")
+- name: NETGEAR-GS108Tv2
+  rule:
+    - regexps:
+        header:
+            - gs108tv2

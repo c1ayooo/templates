@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"https://www.ioa.cn/Official/Download.html\" target=\"_blank\">爱办公APP</a>" || body="id=\"foot_version\">厦门容能科技有限公司")
+- name: Love office-OA
+  rule:
+    - regexps:
+        body:
+            - <a href="https://www.ioa.cn/official/download.html" target="_blank">爱办公app</a>
+    - regexps:
+        body:
+            - id="foot_version">厦门容能科技有限公司

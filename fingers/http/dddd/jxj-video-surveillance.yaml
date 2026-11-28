@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="classid=\"clsid:A90F043B-7FA7-44CD-99AE-F058629CF7AA\" codebase='JAVOleDe.CAB#version")
+- name: JXJ-video surveillance
+  rule:
+    - regexps:
+        body:
+            - classid="clsid:a90f043b-7fa7-44cd-99ae-f058629cf7aa" codebase='javolede.cab#version

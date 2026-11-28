@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="碉堡堡垒机")
+- name: Bunker Fortress - Product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*碉堡堡垒机

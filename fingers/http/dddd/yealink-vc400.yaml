@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="span id=\"devtype\">VC400")
+- name: Yealink-VC400
+  rule:
+    - regexps:
+        body:
+            - span id="devtype">vc400

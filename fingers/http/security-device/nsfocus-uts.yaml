@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/uts_v2/webstatic/)"
+- name: NSFOCUS-UTS
+  rule:
+    - regexps:
+        regexp:
+            - (/uts_v2/webstatic/)

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: openconf=" || body="Powered by <a href=\"http://www.OpenConf.org" || body="src=\"openconf.js?" || banner="Set-Cookie: openconf=")
+- name: OpenConf
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: openconf='
+    - regexps:
+        body:
+            - powered by <a href="http://www.openconf.org
+    - regexps:
+        body:
+            - src="openconf.js?

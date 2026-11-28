@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="11g Wireless Broadband Router")
+- name: LevelOne-11g-Wireless-Router
+  rule:
+    - regexps:
+        header:
+            - 11g wireless broadband router

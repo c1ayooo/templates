@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Atlassian Bamboo" || (title="Bamboo" && title=" Build dashboard") || (body="window.BAMBOO" && body="docs.atlassian.com") || (body="content=\"Bamboo" && body="docs.atlassian.com"))
+- name: Atlassian-Bamboo
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Atlassian Bamboo

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="BHClientcer: \"/Modules/Web/Common/data/BHClient.cer")
+- name: BH-rotation device status monitoring system
+  rule:
+    - regexps:
+        body:
+            - 'bhclientcer: "/modules/web/common/data/bhclient.cer'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://www.cisco.com/go/cn/cvr100w\"" || cert="CVR100W")
+- name: CISCO-CVR100W
+  rule:
+    - regexps:
+        regexp:
+            - href="http://www\.cisco\.com/go/cn/cvr100w"

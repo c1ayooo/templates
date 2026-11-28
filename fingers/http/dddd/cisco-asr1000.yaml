@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, ASR1000 Software")
+- name: CISCO-ASR1000
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, asr1000 software

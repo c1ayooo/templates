@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- This is all just a super-duper redirect to the Welcome page" || title="Home - Novell Open Enterprise Server" || (body="href=\"http://www.novell.com/products/openenterpriseserver" && body!="<h3>Micro Focus Open Enterprise Server"))
+- name: Novell-Open-Enterprise-Server
+  rule:
+    - regexps:
+        body:
+            - <!-- this is all just a super-duper redirect to the welcome page
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Home - Novell Open Enterprise Server

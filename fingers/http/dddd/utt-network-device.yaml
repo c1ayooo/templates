@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"utt-inline-block\" src=\"./images/login_btmlogo.png\"")
+- name: UTT-network device
+  rule:
+    - regexps:
+        body:
+            - class="utt-inline-block" src="./images/login_btmlogo.png"

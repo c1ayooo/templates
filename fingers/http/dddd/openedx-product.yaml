@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"footer-openedx" || body="class=\"footer-about-openedx" || body="alt=\"Powered by Open edX")
+- name: Openedx-product
+  rule:
+    - regexps:
+        body:
+            - id="footer-openedx
+    - regexps:
+        body:
+            - class="footer-about-openedx
+    - regexps:
+        body:
+            - alt="powered by open edx

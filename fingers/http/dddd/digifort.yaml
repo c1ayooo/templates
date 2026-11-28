@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"digifort" || body="href=\"http://www.digifort.jp/\"><img src=\"/user_data/packages/digifort_pc/img/common/logo.gif" || header="realm=\"Digifort HTTP " || header="realm=\"Serveur Digifort HTTP" || banner="realm=\"Digifort HTTP " || banner="realm=\"Serveur Digifort HTTP")
+- name: Digifort
+  rule:
+    - regexps:
+        body:
+            - content="digifort
+    - regexps:
+        body:
+            - href="http://www.digifort.jp/"><img src="/user_data/packages/digifort_pc/img/common/logo.gif
+    - regexps:
+        header:
+            - realm="digifort http
+    - regexps:
+        header:
+            - realm="serveur digifort http

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="earcms" || body="/static/index/propeller.svg" || body="/static/index/plane.svg" || body="/images/propeller.svg")
+- name: EearCMS
+  rule:
+    - regexps:
+        body:
+            - earcms
+    - regexps:
+        body:
+            - /static/index/propeller.svg
+    - regexps:
+        body:
+            - /static/index/plane.svg
+    - regexps:
+        body:
+            - /images/propeller.svg

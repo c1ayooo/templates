@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"InfiNet" || header="Server: WANFlex HTTP Daemon" || banner="Server: WANFlex HTTP Daemon")
+- name: Infinet-Wireless-Router
+  rule:
+    - regexps:
+        body:
+            - content="infinet
+    - regexps:
+        regexp:
+            - 'server: wanflex http daemon'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Reliance 4 Control Server" || banner="realm\"Reliance 4 Control Server")
+- name: Reliance-4-Control-Server
+  rule:
+    - regexps:
+        header:
+            - realm="reliance 4 control server
+    - regexps:
+        header:
+            - realm"reliance 4 control server

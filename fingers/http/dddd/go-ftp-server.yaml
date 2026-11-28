@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Go FTP Server")
+- name: Go-FTP-Server
+  rule:
+    - regexps:
+        header:
+            - go ftp server

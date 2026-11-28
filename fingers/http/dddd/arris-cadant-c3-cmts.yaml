@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cadant C3 CMTS")
+- name: ARRIS-Cadant-C3-CMTS
+  rule:
+    - regexps:
+        header:
+            - cadant c3 cmts

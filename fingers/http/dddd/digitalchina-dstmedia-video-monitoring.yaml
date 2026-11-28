@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"dstmedia Authentication" || banner="realm=\"dstmedia Authentication")
+- name: digitalchina-DSTMEDIA-Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - realm="dstmedia authentication

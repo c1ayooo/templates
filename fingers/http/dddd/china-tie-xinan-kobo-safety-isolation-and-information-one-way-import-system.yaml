@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="科博安全隔离与信息单向导入系统</span>" || title="科博安全隔离与信息交换系统" || body="page/downloadLinuxClient.is.run")
+- name: China Tie Xinan - Kobo Safety Isolation and Information One-way Import System
+  rule:
+    - regexps:
+        body:
+            - 科博安全隔离与信息单向导入系统</span>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科博安全隔离与信息交换系统
+    - regexps:
+        body:
+            - page/downloadlinuxclient.is.run

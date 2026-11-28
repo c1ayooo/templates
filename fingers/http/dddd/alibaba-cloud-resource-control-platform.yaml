@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1 class=\"white\">云资源管控平台</h1>")
+- name: Alibaba-Cloud Resource Control Platform
+  rule:
+    - regexps:
+        body:
+            - <h1 class="white">云资源管控平台</h1>

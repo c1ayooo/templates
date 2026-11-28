@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Netgear Prosafe Click Switch")
+- name: NETGEAR-Prosafe-Click-Switch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Netgear Prosafe Click Switch

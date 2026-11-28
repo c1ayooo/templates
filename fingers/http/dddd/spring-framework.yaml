@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="org.springframework.web.servlet.i18n.CookieLocaleResolver.locale=" || banner="org.springframework.web.servlet.i18n.CookieLocaleResolver.locale=")
+- name: Spring-Framework
+  rule:
+    - regexps:
+        regexp:
+            - org\.springframework\.web\.servlet\.i18n\.cookielocaleresolver\.locale=

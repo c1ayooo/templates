@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="pathname = pathName.replace(/esm_loginMain.htm/i,\"main.htm\");")
+- name: Mitel-web products
+  rule:
+    - regexps:
+        body:
+            - pathname = pathname.replace(/esm_loginmain.htm/i,"main.htm");

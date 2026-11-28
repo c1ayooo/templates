@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SHARP MX-")
+- name: Sharp-MX printer
+  rule:
+    - regexps:
+        header:
+            - sharp mx-

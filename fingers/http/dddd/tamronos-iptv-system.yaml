@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TamronOS IPTV系统")
+- name: Tamronos-IPTV system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TamronOS IPTV系统

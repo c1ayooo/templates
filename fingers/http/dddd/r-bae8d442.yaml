@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="明御运维审计") || (body="明御" && body="运维审计与风险控制系统")
+- name: 安恒信息-明御运维审计与风险控制系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*明御运维审计

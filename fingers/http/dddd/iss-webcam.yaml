@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WEB interface of Inspector")
+- name: ISS-webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WEB interface of Inspector

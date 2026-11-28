@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(client/android/bin/lenovobox.apk|alt=\"联想企业网盘android客户端下载\")"
+- name: Lenovo-Enterprise-Network-Disk
+  rule:
+    - regexps:
+        regexp:
+            - (client/android/bin/lenovobox.apk|alt="联想企业网盘android客户端下载")

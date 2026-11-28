@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CacheCloud系统" || body="alert(\"系统不存在该用户名，请确认该用户申请了cachecloud权限!\");")
+- name: CacheCloud-system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CacheCloud系统
+    - regexps:
+        body:
+            - alert("系统不存在该用户名，请确认该用户申请了cachecloud权限!");

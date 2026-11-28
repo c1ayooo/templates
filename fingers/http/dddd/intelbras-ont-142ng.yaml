@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ONT142NG" || (banner="ONT142NG" && banner="Intelbras") || banner="realm=\"ONT142NG")
+- name: intelbras-ONT-142NG
+  rule:
+    - regexps:
+        header:
+            - realm="ont142ng

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"Lotus iNotes Login Screen" || title="IBM Lotus iNotes")
+- name: IBM-Lotus-iNotes
+  rule:
+    - regexps:
+        body:
+            - alt="lotus inotes login screen
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IBM Lotus iNotes

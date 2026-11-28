@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ZTC 105SLPlus-203dpi ZPL</H1>")
+- name: ZEBRA-105SLPlus-203dpi-ZPL
+  rule:
+    - regexps:
+        body:
+            - ztc 105slplus-203dpi zpl</h1>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: CBA750B")
+- name: cradlepoint-CBA750B
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: CBA750B'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="USG2250" || header="USG2250")
+- name: HUAWEI-USG2250
+  rule:
+    - regexps:
+        header:
+            - usg2250

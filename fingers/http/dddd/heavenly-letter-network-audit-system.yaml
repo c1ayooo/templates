@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onclick=\"dlg_download()" || title="天融信网络审计系统")
+- name: Heavenly Letter - Network Audit System
+  rule:
+    - regexps:
+        body:
+            - onclick="dlg_download()
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信网络审计系统

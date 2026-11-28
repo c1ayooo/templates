@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PRIMERGY-tx200")
+- name: FUJITSU-PRIMERGY-tx200
+  rule:
+    - regexps:
+        header:
+            - primergy-tx200

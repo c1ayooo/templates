@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(onkeydown=\"return cms.util.keydownpermit)"
+- name: HIKVISION-iVMS7200
+  rule:
+    - regexps:
+        regexp:
+            - (onkeydown="return cms.util.keydownpermit)

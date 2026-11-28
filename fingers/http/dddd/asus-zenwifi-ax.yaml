@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"prod_madelName\">ZenWiFi AX")
+- name: ASUS-ZenWiFi-AX
+  rule:
+    - regexps:
+        body:
+            - class="prod_madelname">zenwifi ax

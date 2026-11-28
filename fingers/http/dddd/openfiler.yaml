@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://www.openfiler.com/\">Openfiler" || body="</strong>Openfiler NAS/SAN Appliance")
+- name: Openfiler
+  rule:
+    - regexps:
+        body:
+            - href="http://www.openfiler.com/">openfiler
+    - regexps:
+        body:
+            - </strong>openfiler nas/san appliance

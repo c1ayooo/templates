@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<frame src=\"gLogon.htm\"/>" || title="360 Vision Technology")
+- name: 360VISION-Video Monitoring
+  rule:
+    - regexps:
+        body:
+            - <frame src="glogon.htm"/>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360 Vision Technology

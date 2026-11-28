@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="GlassFish Server Open Source Edition  3.0.1")
+- name: Oracle-GlassFish-Server-OSE-3.0.1
+  rule:
+    - regexps:
+        regexp:
+            - 'server: glassfish server open source edition  3\.0\.1'

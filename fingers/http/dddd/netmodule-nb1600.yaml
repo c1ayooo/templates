@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NB1600" || (body="content=\"NetModule AG, Switzerland\"" && body="NB1600 NetModule Router<br>") || title="NB1600 Web Manager")
+- name: NetModule-NB1600
+  rule:
+    - regexps:
+        header:
+            - nb1600
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NB1600 Web Manager

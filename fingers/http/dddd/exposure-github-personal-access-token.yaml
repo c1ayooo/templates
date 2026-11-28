@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(ghp_[a-zA-Z0-9]{36})\\b")
+- name: Exposure-GitHub-Personal-Access-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(ghp_[a-zA-Z0-9]{36})\b

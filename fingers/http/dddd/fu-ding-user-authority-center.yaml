@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/Images/SinopecLogo.png\"")
+- name: Fu Ding - User Authority Center
+  rule:
+    - regexps:
+        body:
+            - src="/images/sinopeclogo.png"

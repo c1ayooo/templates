@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="/Images/Siemens_Firmenmarke.gif" || header="Simatic HMI" || body="Hint:<br> When the devicename contains an underscore ( _ ) some browsers have a bug that makes it impossible to log in.<br> One possible solution may be to use the IP address of the device instead of the name, or to use another browser." || body="<META HTTP-equiv=\"refresh\" content=\"0;url=/www/start.html\">") && body!="Se…
+- name: Siemens-SIMATIC-HMI
+  rule:
+    - regexps:
+        header:
+            - simatic hmi

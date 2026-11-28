@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nowrap>Canon MG6100 series</td>")
+- name: Canon-MG6100-series
+  rule:
+    - regexps:
+        body:
+            - nowrap>canon mg6100 series</td>

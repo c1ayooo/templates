@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/house5-style1/")
+- name: House5 Real Estate System
+  rule:
+    - regexps:
+        body:
+            - /house5-style1/

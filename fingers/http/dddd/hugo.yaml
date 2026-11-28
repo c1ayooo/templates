@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta name=generator content=\"Hugo")
+- name: Hugo
+  rule:
+    - regexps:
+        body:
+            - <meta name=generator content="hugo

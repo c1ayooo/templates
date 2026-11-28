@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="meta_config['ModelName'] = 'I-040GW'")
+- name: China Telecom -i-040GW
+  rule:
+    - regexps:
+        body:
+            - meta_config['modelname'] = 'i-040gw'

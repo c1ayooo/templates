@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Ruby on Rails" || body="content=\"Ruby on Rails " || body="alt=\"Ruby on Rails\" " || (body="/users/sign_in" && body="type=\"hidden\" name=\"authenticity_token" && body="href=\"/assets/"))
+- name: RAILS-Framework
+  rule:
+    - regexps:
+        body:
+            - content="ruby on rails
+    - regexps:
+        body:
+            - alt="ruby on rails"

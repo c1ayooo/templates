@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SuperWebMailer") || (body="content=\"SuperWebMailer")
+- name: SuperWebMailer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SuperWebMailer
+    - regexps:
+        body:
+            - content="superwebmailer

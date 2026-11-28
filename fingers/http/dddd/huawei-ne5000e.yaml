@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HUAWEI NE5000E")
+- name: HUAWEI-NE5000E
+  rule:
+    - regexps:
+        header:
+            - huawei ne5000e

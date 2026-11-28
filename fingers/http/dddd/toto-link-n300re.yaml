@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TOTOLINK N300RE" || header="realm=\"N300RE" || banner="realm=\"N300RE")
+- name: TOTO_LINK-N300RE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TOTOLINK N300RE
+    - regexps:
+        header:
+            - realm="n300re

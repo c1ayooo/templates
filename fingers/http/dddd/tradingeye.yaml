@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"dpivision.com Ltd\" />" || body="id=\"credits\"><a href=\"http://www.tradingeye.com/\">powered by Tradingeye</a>")
+- name: Tradingeye
+  rule:
+    - regexps:
+        body:
+            - content="dpivision.com ltd" />
+    - regexps:
+        body:
+            - id="credits"><a href="http://www.tradingeye.com/">powered by tradingeye</a>

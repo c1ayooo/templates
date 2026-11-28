@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: H264DVR " || title="H264DVR")
+- name: H264DVR
+  rule:
+    - regexps:
+        header:
+            - 'server: h264dvr'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*H264DVR

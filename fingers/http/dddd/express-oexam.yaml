@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="oExam" || body="}else if(type===\"examCard\"){")
+- name: Express -Oexam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*oExam
+    - regexps:
+        body:
+            - '}else if(type==="examcard"){'

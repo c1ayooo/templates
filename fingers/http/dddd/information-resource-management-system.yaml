@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="browser==\"Microsoft Interet Explorer\"")
+- name: Information Resource Management System
+  rule:
+    - regexps:
+        body:
+            - browser=="microsoft interet explorer"

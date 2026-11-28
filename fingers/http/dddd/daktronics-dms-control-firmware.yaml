@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Daktronics, Inc. VFC-3000" || banner="Daktronics, Inc. VFC")
+- name: Daktronics-DMS-Control Firmware
+  rule:
+    - regexps:
+        regexp:
+            - daktronics, inc\. vfc-3000
+    - regexps:
+        header:
+            - daktronics, inc. vfc

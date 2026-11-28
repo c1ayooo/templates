@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<html><head><title>Error</title></head><body>Your request produced an error.</body></html>")
+- name: ThoughtConduit
+  rule:
+    - regexps:
+        body:
+            - <html><head><title>error</title></head><body>your request produced an error.</body></html>

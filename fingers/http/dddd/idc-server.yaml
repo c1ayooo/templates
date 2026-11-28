@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Location: https://54.79.99.238:2087/" || header="Link: ; rel=\"https://api.w.org/\", ; rel=shortlink" || header="Location: https://35.183.123.252:80/" || header="Location: https://www.xczimi.com/" || header="Set-Cookie: ASP.net_sessionid=tjrshwv3w1sp0n4pbjvw0w0v; path=/; HttpOnly; samesite=Lax" || header="Location: https://13.236.211.161/" || header="Location: https://www.belleproperty.co…
+- name: IDC_server
+  rule:
+    - regexps:
+        header:
+            - 'location: https://54.79.99.238:2087/'
+    - regexps:
+        header:
+            - 'link: ; rel="https://api.w.org/", ; rel=shortlink'
+    - regexps:
+        header:
+            - 'location: https://35.183.123.252:80/'
+    - regexps:
+        header:
+            - 'location: https://www.xczimi.com/'
+    - regexps:
+        regexp:
+            - 'set-cookie: asp\.net_sessionid=tjrshwv3w1sp0n4pbjvw0w0v; path=/; httponly; samesite=lax'
+    - regexps:
+        header:
+            - 'location: https://13.236.211.161/'
+    - regexps:
+        header:
+            - 'location: https://www.belleproperty.com/lane-cove/'

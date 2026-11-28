@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hikvision Digital Technology Co., Ltd.") || (icon_hash="999357577") || (cert="cluster_manager")
+- name: HikVision-Company Products
+  rule:
+    - regexps:
+        header:
+            - hikvision digital technology co., ltd.

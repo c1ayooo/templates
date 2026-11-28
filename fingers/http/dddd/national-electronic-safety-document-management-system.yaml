@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="</span>国迈安全私有云部. <span>All Rights Reserved" || body="国迈安全私有云部 All Rights Reserved")
+- name: National Electronic Safety Document Management System
+  rule:
+    - regexps:
+        body:
+            - </span>国迈安全私有云部. <span>all rights reserved
+    - regexps:
+        body:
+            - 国迈安全私有云部 all rights reserved

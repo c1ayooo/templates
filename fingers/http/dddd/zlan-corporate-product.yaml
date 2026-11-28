@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://www.zlmcu.com\">ZLAN")
+- name: ZLAN-corporate product
+  rule:
+    - regexps:
+        body:
+            - href="http://www.zlmcu.com">zlan

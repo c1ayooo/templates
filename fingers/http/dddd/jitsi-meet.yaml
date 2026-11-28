@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Jitsi Meet")
+- name: Jitsi-Meet
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Jitsi Meet

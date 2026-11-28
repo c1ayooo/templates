@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="xpaper智慧全媒体数字报" || body="src=\"template/paper/")
+- name: XPAPER - Full Media Digital Newspaper
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*xpaper智慧全媒体数字报
+    - regexps:
+        body:
+            - src="template/paper/

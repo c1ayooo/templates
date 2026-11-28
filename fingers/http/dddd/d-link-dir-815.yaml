@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: DIR-815 web server" || banner="Server: DIR-815 web server" || (banner="DIR-815" && banner!="couchdb" && banner!="drupal") || body="target=\"_blank\">DIR-815</a>" || body="<div class='model'>DIR-815</div>" || body="content=\"DIR-815\"" || body="class='title'>DIR-815/AC")
+- name: D_Link-DIR-815
+  rule:
+    - regexps:
+        header:
+            - 'server: dir-815 web server'
+    - regexps:
+        body:
+            - target="_blank">dir-815</a>
+    - regexps:
+        body:
+            - <div class='model'>dir-815</div>
+    - regexps:
+        body:
+            - content="dir-815"
+    - regexps:
+        body:
+            - class='title'>dir-815/ac

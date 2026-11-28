@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="-1053531639") || (icon_hash="-1086395444") || (icon_hash="186362384") || (icon_hash="2033952700") || (body="Versa Networks")
+- name: Versa-Networks
+  rule:
+    - regexps:
+        body:
+            - versa networks

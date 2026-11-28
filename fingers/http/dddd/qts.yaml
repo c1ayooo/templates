@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Native OS :QTS")
+- name: QTS
+  rule:
+    - regexps:
+        header:
+            - native os :qts

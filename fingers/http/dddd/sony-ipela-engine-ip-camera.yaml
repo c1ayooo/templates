@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/command/inquiry.cgi")
+- name: Sony-IPELA-Engine-IP-Camera
+  rule:
+    - regexps:
+        body:
+            - /command/inquiry.cgi

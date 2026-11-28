@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.replace('/bin/hdnet.dll/login')")
+- name: Heading-e-commerce platform
+  rule:
+    - regexps:
+        body:
+            - window.location.replace('/bin/hdnet.dll/login')

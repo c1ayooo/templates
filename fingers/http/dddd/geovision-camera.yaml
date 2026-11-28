@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="GeoVision" || body="GeoVision Inc. - Video Server" || body="GeoVision Inc. - IP Camera" || protocol="geovision-mobile")
+- name: GeoVision-camera
+  rule:
+    - regexps:
+        header:
+            - geovision
+    - regexps:
+        body:
+            - geovision inc. - video server
+    - regexps:
+        body:
+            - geovision inc. - ip camera

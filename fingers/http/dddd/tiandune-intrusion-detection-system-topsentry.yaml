@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天融信入侵检测系统TopSentry" || body="天融信入侵检测系统TopSentry")
+- name: Tiandune - Intrusion Detection System TOPSENTRY
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天融信入侵检测系统TopSentry
+    - regexps:
+        regexp:
+            - 天融信入侵检测系统topsentry

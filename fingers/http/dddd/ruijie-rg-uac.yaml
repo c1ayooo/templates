@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="RG-UAC登录页面" || body="src='images/free_login.png'")
+- name: Ruijie-RG-UAC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*RG-UAC登录页面
+    - regexps:
+        body:
+            - src='images/free_login.png'

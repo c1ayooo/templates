@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="开源团主机管理系统" || body="content=\"开源团主机管理系统")
+- name: Open Source Master Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*开源团主机管理系统
+    - regexps:
+        body:
+            - content="开源团主机管理系统

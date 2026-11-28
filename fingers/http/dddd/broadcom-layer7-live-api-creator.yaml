@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var restrooturl ='/cspm/rest/'" || title="Layer7 Live API Creator")
+- name: BROADCOM-Layer7-Live-API-Creator
+  rule:
+    - regexps:
+        body:
+            - var restrooturl ='/cspm/rest/'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Layer7 Live API Creator

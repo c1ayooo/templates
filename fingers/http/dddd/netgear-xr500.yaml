@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR XR500" || body="href=\"/npg/xr500\"" || body="var host_name = \"XR500\"" || banner="NETGEAR-XR500" || banner="realm=\"NETGEAR XR500")
+- name: NETGEAR-XR500
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear xr500
+    - regexps:
+        body:
+            - href="/npg/xr500"
+    - regexps:
+        body:
+            - var host_name = "xr500"
+    - regexps:
+        regexp:
+            - netgear-xr500

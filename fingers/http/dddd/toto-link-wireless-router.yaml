@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="TOTOLINK" || title="TOTOLINK Corp. | WIRELESS ROUTER")
+- name: TOTO_LINK-WIRELESS-ROUTER
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TOTOLINK Corp\. \| WIRELESS ROUTER

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="target=\"_blank\">Open Blog")
+- name: Open-Blog
+  rule:
+    - regexps:
+        body:
+            - target="_blank">open blog

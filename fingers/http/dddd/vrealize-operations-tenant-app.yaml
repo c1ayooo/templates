@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="vRealize Operations Tenant App")
+- name: vRealize-Operations-Tenant-App
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*vRealize Operations Tenant App

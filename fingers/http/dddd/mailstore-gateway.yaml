@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MailStore Gateway")
+- name: MAILSTORE-Gateway
+  rule:
+    - regexps:
+        header:
+            - mailstore gateway

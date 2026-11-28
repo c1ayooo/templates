@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Consul by HashiCorp" || (body="/ui/assets/consul-ui" && body="consul-ui/config/environment") || (body="consulHost" && body="consul instance" && body="www.consul.io")) || (body="HashiCorp Boundary") || (body="<meta name=\"vault/config/environment\"")
+- name: Consul-HashiCorp
+  rule:
+    - regexps:
+        body:
+            - hashicorp boundary
+    - regexps:
+        body:
+            - <meta name="vault/config/environment"

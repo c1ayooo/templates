@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)twilio.{0,20}\\b(sk[a-f0-9]{32})\\b")
+- name: Exposure-Twilio-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - (?i)twilio.{0,20}\b(sk[a-f0-9]{32})\b

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IQeye711" || banner="IQinVision IQeye711")
+- name: IQinVision-IQeye711
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IQeye711
+    - regexps:
+        header:
+            - iqinvision iqeye711

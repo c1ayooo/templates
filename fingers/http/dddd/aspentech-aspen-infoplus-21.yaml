@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/AspenCUI/CSS/AppStyles.js")
+- name: aspentech-ASPEN-InfoPlus.21
+  rule:
+    - regexps:
+        body:
+            - src="/aspencui/css/appstyles.js

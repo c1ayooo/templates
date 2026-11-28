@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Cosminexus HTTP Server" || banner="Server: Cosminexus HTTP Server")
+- name: HITACHI-Cosminexus
+  rule:
+    - regexps:
+        header:
+            - 'server: cosminexus http server'

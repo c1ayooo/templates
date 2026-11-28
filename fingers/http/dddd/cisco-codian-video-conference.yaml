@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="rtsp" && banner="Server: Codian MCU ") || banner="Codian IP " || banner="Codian ISDN " || banner="Codian MCU " || title="Codian MCU" || banner="Codian MSE ")
+- name: Cisco-Codian Video Conference
+  rule:
+    - regexps:
+        header:
+            - codian ip
+    - regexps:
+        header:
+            - codian isdn
+    - regexps:
+        header:
+            - codian mcu
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Codian MCU
+    - regexps:
+        header:
+            - codian mse

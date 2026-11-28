@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h1>Available Projects</h1>" || body="wiki/TracGuide" || header="trac_session" || banner="trac_session" || body="Powered by Trac")
+- name: TRAC-product
+  rule:
+    - regexps:
+        body:
+            - <h1>available projects</h1>
+    - regexps:
+        body:
+            - wiki/tracguide
+    - regexps:
+        header:
+            - trac_session
+    - regexps:
+        body:
+            - powered by trac

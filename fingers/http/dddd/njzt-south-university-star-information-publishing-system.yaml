@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var pubnewsarray" || body="<title>南大之星信息发布系统 ")
+- name: NJZT-South University Star Information Publishing System
+  rule:
+    - regexps:
+        body:
+            - var pubnewsarray
+    - regexps:
+        body:
+            - <title>南大之星信息发布系统

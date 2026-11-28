@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.taskfreak.com\">TaskFreak")
+- name: TaskFreak
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.taskfreak.com">taskfreak

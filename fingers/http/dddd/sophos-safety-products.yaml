@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Via: HTTP/1.1 forward.http.proxy:3128" && (title="Blocked site" || body="<span class='logoSophosFooterFont'>Protected by</span>" || body="<td align='center'><img id='footerimage' name='footerimage' src='data:image/jpeg;base64")) || (title="Sophos")
+- name: Sophos-Safety Products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sophos

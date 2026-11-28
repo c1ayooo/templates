@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Model: Vigor2960" || body="src=\"V2960/excanvas.js" || title=="Vigor 2960")
+- name: DrayTek-Vigor2960
+  rule:
+    - regexps:
+        header:
+            - 'model: vigor2960'
+    - regexps:
+        body:
+            - src="v2960/excanvas.js

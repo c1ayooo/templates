@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(glptt-[0-9a-f]{40})\\b")
+- name: Exposure-GitLab-Pipeline-Trigger-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(glptt-[0-9a-f]{40})\b

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NuCom 11N Wireless Router")
+- name: NuCom-11N-Wireless-Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NuCom 11N Wireless Router

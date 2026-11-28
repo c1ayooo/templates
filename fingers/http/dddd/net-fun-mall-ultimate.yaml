@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: dmwh%5Fuser" || banner="Set-Cookie: dmwh%5Fuser" || (body="class.asp?lx=tejia" && body="images/cnhww_css.css" && body="Wq_StranJF.js"))
+- name: Net Fun Mall - Ultimate
+  rule:
+    - regexps:
+        regexp:
+            - 'set-cookie: dmwh%5fuser'

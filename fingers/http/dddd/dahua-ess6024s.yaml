@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Linux ESS6024S")
+- name: Dahua-ESS6024S
+  rule:
+    - regexps:
+        header:
+            - linux ess6024s

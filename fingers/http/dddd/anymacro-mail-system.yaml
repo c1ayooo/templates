@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="LOGIN_KEY" || body="document.aa.F_email" || body="AnyWebApp" || banner="ESMTP AnyMacro")
+- name: Anymacro-mail system
+  rule:
+    - regexps:
+        header:
+            - login_key
+    - regexps:
+        body:
+            - document.aa.f_email
+    - regexps:
+        body:
+            - anywebapp
+    - regexps:
+        header:
+            - esmtp anymacro

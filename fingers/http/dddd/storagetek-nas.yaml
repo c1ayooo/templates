@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: StorageTek-HTTPD" || banner="Server: StorageTek-HTTPD" || title="Sun StorageTek NAS OS Web Admin")
+- name: StorageTek-NAS
+  rule:
+    - regexps:
+        header:
+            - 'server: storagetek-httpd'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Sun StorageTek NAS OS Web Admin

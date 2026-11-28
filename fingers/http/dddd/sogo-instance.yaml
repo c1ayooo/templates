@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SOGo") || (body="content=\"SOGo Web Interface\"") || (body="sg-default=\"SOGo")
+- name: SOGo-Instance
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SOGo
+    - regexps:
+        body:
+            - content="sogo web interface"
+    - regexps:
+        body:
+            - sg-default="sogo

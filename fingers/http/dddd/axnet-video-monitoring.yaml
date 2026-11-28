@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="clsid:4AADB758-F0B9-48DC-945B-F4C4F2ACCD42" || body="codebase=\"../axnet.cab")
+- name: AxNet-Video Monitoring
+  rule:
+    - regexps:
+        body:
+            - clsid:4aadb758-f0b9-48dc-945b-f4c4f2accd42
+    - regexps:
+        body:
+            - codebase="../axnet.cab

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Redis Exporter")
+- name: Redis-Exporter
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Redis Exporter

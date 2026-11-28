@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TD-W8151N" || banner="realm=\"TD-W8151N")
+- name: TP_LINK-TD-W8151N
+  rule:
+    - regexps:
+        header:
+            - realm="td-w8151n

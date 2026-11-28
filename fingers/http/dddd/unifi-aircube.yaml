@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"main.90b93d4e91.css\"" || body="href=\"main.3bd1a14e0b.css\"" || body="href=\"main.c3c0eeb2ed.css\"" || title="AirCube Dashboard")
+- name: UNIFI-airCube
+  rule:
+    - regexps:
+        body:
+            - href="main.90b93d4e91.css"
+    - regexps:
+        body:
+            - href="main.3bd1a14e0b.css"
+    - regexps:
+        body:
+            - href="main.c3c0eeb2ed.css"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AirCube Dashboard

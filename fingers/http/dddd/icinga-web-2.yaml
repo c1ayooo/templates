@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Icinga Web 2 Login")
+- name: Icinga-Web-2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Icinga Web 2 Login

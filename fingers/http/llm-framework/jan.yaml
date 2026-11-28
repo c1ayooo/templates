@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="\"title\": \"Jan API Server Endpoints\"")
+- name: jan
+  rule:
+    - regexps:
+        body:
+            - '"title": "jan api server endpoints"'

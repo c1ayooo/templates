@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(realm=\"nvr516)"
+- name: uniview-NVR516
+  rule:
+    - regexps:
+        regexp:
+            - (realm="nvr516)

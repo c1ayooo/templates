@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="secgate 3600" || (protocol="snmp" && banner="SecOS ") || ((body="css/lsec/login.css" || body="src=\"?g=login_captcha") && body!="content=\"上海斐讯数据通信技术有限公司\"") || banner="SecGate3600" || body="var __permission = \"360网神防火墙系统NSG" || body="var __permission = \"360网神防火墙系统\"" || body="var __permission = \"网神防火墙\"" || body="var __p…
+- name: 网神SecGate防火墙
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*secgate 3600
+    - regexps:
+        header:
+            - secgate3600
+    - regexps:
+        regexp:
+            - var __permission = "360网神防火墙系统nsg
+    - regexps:
+        regexp:
+            - var __permission = "360网神防火墙系统"
+    - regexps:
+        regexp:
+            - var __permission = "网神防火墙"
+    - regexps:
+        regexp:
+            - var __permission = "网神secgate3600 防火墙"

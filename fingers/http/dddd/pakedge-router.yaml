@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PakedgeRouter" || (banner="Pakedge" && banner="router") || title="Pakedge Router")
+- name: Pakedge-Router
+  rule:
+    - regexps:
+        header:
+            - pakedgerouter
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Pakedge Router

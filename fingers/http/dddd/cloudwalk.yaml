@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="cloudwalk配置文件助手")
+- name: 云从科技-cloudwalk监控中心
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*cloudwalk配置文件助手

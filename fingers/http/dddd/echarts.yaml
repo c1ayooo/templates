@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="charts.init" || body="echarts.min.js" || body="content=\"ECharts" || body="/echartsHome.css" || body="echarts-all.js" || body="echarts-all.min.js")
+- name: Echarts
+  rule:
+    - regexps:
+        body:
+            - charts.init
+    - regexps:
+        body:
+            - echarts.min.js
+    - regexps:
+        body:
+            - content="echarts
+    - regexps:
+        body:
+            - /echartshome.css
+    - regexps:
+        body:
+            - echarts-all.js
+    - regexps:
+        body:
+            - echarts-all.min.js

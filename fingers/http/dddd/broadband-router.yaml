@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Broadband Router" || banner="Internet Broadband Router" || (title="Broadband Router" && title!="I-O DATA Wireless Broadband Router"))
+- name: Broadband-Router
+  rule:
+    - regexps:
+        header:
+            - realm="broadband router
+    - regexps:
+        header:
+            - internet broadband router

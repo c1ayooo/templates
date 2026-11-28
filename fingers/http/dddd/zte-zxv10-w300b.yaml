@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ZXV10 W300B" || banner="realm=\"ZXV10 W300B" || body="<modelName>ZXV10 W300B</modelName>")
+- name: ZTE-ZXV10-W300B
+  rule:
+    - regexps:
+        regexp:
+            - realm="zxv10 w300b
+    - regexps:
+        body:
+            - <modelname>zxv10 w300b</modelname>

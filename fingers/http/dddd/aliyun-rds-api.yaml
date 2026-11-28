@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ALIYUN RDS API" || body="href=\"system!stat.jspa")
+- name: ALIYUN-RDS-API
+  rule:
+    - regexps:
+        body:
+            - href="system!stat.jspa

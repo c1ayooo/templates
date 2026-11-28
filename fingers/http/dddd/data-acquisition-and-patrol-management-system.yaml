@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onload=\"javascript:location.replace('/SinoProbe')\"")
+- name: Data Acquisition and Patrol Management System
+  rule:
+    - regexps:
+        body:
+            - onload="javascript:location.replace('/sinoprobe')"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AP Router New Generation" || banner="APRouter login:")
+- name: APRouter-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AP Router New Generation
+    - regexps:
+        header:
+            - 'aprouter login:'

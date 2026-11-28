@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="DTR244DG")
+- name: D_Link-DTR244DG
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DTR244DG

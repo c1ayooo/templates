@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="亚信安全&trade; 深度威胁发现设备")
+- name: AsiaInfo - Deep Threat Discovery Equipment
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*亚信安全&trade; 深度威胁发现设备

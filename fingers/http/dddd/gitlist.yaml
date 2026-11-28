@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="GitList") || (icon_hash="363098331")
+- name: GitList
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*GitList

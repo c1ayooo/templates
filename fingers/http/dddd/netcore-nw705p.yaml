@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NW705P" || header="realm=\"Netcore NW705P" || header="realm=\"NetcoreNW705P" || banner="realm=\"NW705P" || banner="realm=\"Netcore NW705P" || banner="realm=\"NetcoreNW705P")
+- name: netcore-NW705P
+  rule:
+    - regexps:
+        header:
+            - realm="nw705p
+    - regexps:
+        regexp:
+            - realm="netcore nw705p
+    - regexps:
+        regexp:
+            - realm="netcorenw705p

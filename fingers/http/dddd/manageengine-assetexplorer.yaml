@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ManageEngine AssetExplorer" || body="class=\"footerf2\">ManageEngine AssetExplorer")
+- name: ManageEngine-AssetExplorer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ManageEngine AssetExplorer
+    - regexps:
+        body:
+            - class="footerf2">manageengine assetexplorer

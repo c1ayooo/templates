@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SolarView Compact") || (icon_hash="-244067125")
+- name: SolarView-Compact
+  rule:
+    - regexps:
+        body:
+            - solarview compact

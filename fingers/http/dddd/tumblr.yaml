@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="x-tumblr-user" || body="<meta name=\"tumblr-theme\" content=" || body="<!-- BEGIN TUMBLR CODE --><iframe src=\"http://assets.tumblr.com/iframe.html" || banner="x-tumblr-user")
+- name: Tumblr
+  rule:
+    - regexps:
+        header:
+            - x-tumblr-user
+    - regexps:
+        body:
+            - <meta name="tumblr-theme" content=
+    - regexps:
+        body:
+            - <!-- begin tumblr code --><iframe src="http://assets.tumblr.com/iframe.html

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(huawei eudemon1000e-n6)"
+- name: HUAWEI-Eudemon1000E
+  rule:
+    - regexps:
+        regexp:
+            - (huawei eudemon1000e-n6)

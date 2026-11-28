@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<frame name=\"hidden\" src=\"xmlloader.asp?type=portal" || body="title=\"Hidden\" src=\"xmlloader.asp?type=portal")
+- name: Pivotal-CRM
+  rule:
+    - regexps:
+        body:
+            - <frame name="hidden" src="xmlloader.asp?type=portal
+    - regexps:
+        body:
+            - title="hidden" src="xmlloader.asp?type=portal

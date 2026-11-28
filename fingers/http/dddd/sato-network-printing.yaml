@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SATO Network Printing" || body="Welcome to SATO Network Printing</legend>" || banner="SATO Network Printing ")
+- name: SATO-Network-Printing
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SATO Network Printing
+    - regexps:
+        body:
+            - welcome to sato network printing</legend>
+    - regexps:
+        header:
+            - sato network printing

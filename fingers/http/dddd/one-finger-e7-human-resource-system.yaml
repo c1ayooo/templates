@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"Hidden_IsBiaoZhun\"")
+- name: One finger-E7 human resource system
+  rule:
+    - regexps:
+        body:
+            - name="hidden_isbiaozhun"

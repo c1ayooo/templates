@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NimPlant C2 Server")
+- name: NimPlant-C2
+  rule:
+    - regexps:
+        header:
+            - nimplant c2 server

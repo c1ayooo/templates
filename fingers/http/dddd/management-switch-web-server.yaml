@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Management Switch Web Server" || (banner="Server: Management Switch Web Server" && banner!="couchdb"))
+- name: Management-Switch-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: management switch web server'

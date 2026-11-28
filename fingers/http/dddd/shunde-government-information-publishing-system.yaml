@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="for=\"ctl00_CPH_L_login_UserName\">CRM帐号")
+- name: Shunde Government Information Publishing System
+  rule:
+    - regexps:
+        body:
+            - for="ctl00_cph_l_login_username">crm帐号

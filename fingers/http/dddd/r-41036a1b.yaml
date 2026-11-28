@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi/maincgi.cgi" && body="login_wrap1") || ((header="Server: TOPSEC" && header!="couchdb" && body!="content=\"JnSec Web UI\"") || cert="Topsec Network Security Technology" || header="Server: topsecos" || banner="Server: topsecos" || banner="Beijing Topsec Network Security Technology Co.,Ltd")
+- name: 天融信-公司产品
+  rule:
+    - regexps:
+        header:
+            - 'server: topsecos'
+    - regexps:
+        header:
+            - beijing topsec network security technology co.,ltd

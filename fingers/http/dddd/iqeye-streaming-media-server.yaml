@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: IQinVision")
+- name: IQEYE-streaming media server
+  rule:
+    - regexps:
+        header:
+            - 'server: iqinvision'

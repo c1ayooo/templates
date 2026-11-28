@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NAM Web Manager" || body="NAM Traffic Analyzer</SPAN>")
+- name: Cisco-NAM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NAM Web Manager
+    - regexps:
+        body:
+            - nam traffic analyzer</span>

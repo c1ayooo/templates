@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C Neocean Series Storage")
+- name: H3c-neocean storage
+  rule:
+    - regexps:
+        header:
+            - h3c neocean series storage

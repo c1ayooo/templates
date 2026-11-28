@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RUIJIE-CPE" || banner="realm=\"RUIJIE-CPE")
+- name: Ruijie-CPE
+  rule:
+    - regexps:
+        header:
+            - realm="ruijie-cpe

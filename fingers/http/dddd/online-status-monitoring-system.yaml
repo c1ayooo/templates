@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="yxck/html/js/public.js")
+- name: Online status monitoring system
+  rule:
+    - regexps:
+        body:
+            - yxck/html/js/public.js

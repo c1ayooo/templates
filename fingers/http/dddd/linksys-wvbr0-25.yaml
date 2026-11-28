@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Model sku = WVBR0-25" || banner="WVBR0-25 Model Region Code" || title="linksys WVBR0-25")
+- name: Linksys-WVBR0-25
+  rule:
+    - regexps:
+        body:
+            - model sku = wvbr0-25
+    - regexps:
+        header:
+            - wvbr0-25 model region code
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*linksys WVBR0-25

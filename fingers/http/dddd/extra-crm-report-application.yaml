@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/css/vendors~index.acfeb.css\"")
+- name: Extra-CRM report application
+  rule:
+    - regexps:
+        body:
+            - href="/css/vendors~index.acfeb.css"

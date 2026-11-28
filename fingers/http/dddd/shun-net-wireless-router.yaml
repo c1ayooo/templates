@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="顺网无线" || (body="/cgi-bin/sw_login.cgi" && body="document.form1.submit()"))
+- name: Shun Net Wireless - Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*顺网无线

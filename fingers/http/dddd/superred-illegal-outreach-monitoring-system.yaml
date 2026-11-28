@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="<body onload=\"forward_To_Logon()\">" && body="window.location='login.action';") || body="欢迎登录违规外联平台")
+- name: SuperRED - illegal outreach monitoring system
+  rule:
+    - regexps:
+        body:
+            - 欢迎登录违规外联平台

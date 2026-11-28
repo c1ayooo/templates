@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"InfraStruXure" || banner="realm=\"InfraStruXure")
+- name: APC-InfraStruxure
+  rule:
+    - regexps:
+        header:
+            - realm="infrastruxure

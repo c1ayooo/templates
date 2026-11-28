@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(meta http-equiv=\"grp-rmis|href=\"clientfile/rmisupdate.exe)"
+- name: yonyou-RMIS
+  rule:
+    - regexps:
+        regexp:
+            - (meta http-equiv="grp-rmis|href="clientfile/rmisupdate.exe)

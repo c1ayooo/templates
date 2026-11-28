@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.alert(\"请输入内部编号或者二代身份证号！\")")
+- name: Employee salary query system
+  rule:
+    - regexps:
+        body:
+            - window.alert("请输入内部编号或者二代身份证号！")

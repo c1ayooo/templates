@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id='cgm' style='background-image")
+- name: Ding Soft Technology -CGM
+  rule:
+    - regexps:
+        body:
+            - id='cgm' style='background-image

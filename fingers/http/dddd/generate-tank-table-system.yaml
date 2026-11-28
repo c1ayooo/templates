@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="value=\"生成罐容表\"")
+- name: Generate tank table system
+  rule:
+    - regexps:
+        body:
+            - value="生成罐容表"

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco ASA" || header="Adaptive Security Appliance HTTP" || banner="Cisco Adaptive Security Appliance")
+- name: Cisco-ASA
+  rule:
+    - regexps:
+        header:
+            - cisco asa
+    - regexps:
+        header:
+            - adaptive security appliance http
+    - regexps:
+        header:
+            - cisco adaptive security appliance

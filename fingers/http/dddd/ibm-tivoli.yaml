@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="Tivoli NetView uses an Open Source web server" || body="banner/tivoli/tv_ICbanner.html"))
+- name: IBM-Tivoli
+  rule:
+    - regexps:
+        body:
+            - tivoli netview uses an open source web server
+    - regexps:
+        body:
+            - banner/tivoli/tv_icbanner.html

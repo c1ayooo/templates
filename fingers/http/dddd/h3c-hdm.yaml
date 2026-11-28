@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/video_record.jnlp" && body="<iframe frameborder=\"0\" class=\"framelayout\" src=\"./page/blank.html\" name=\"mainFrame\" id=\"MAINFRAME") || header="Server: H3C-HDM" || banner="Server: H3C-HDM")
+- name: H3C-HDM
+  rule:
+    - regexps:
+        header:
+            - 'server: h3c-hdm'

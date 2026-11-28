@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RT-AX88U" || banner="realm=\"RT-AX88U" || body="<div class=\"prod_madelName\">RT-AX88U</div>" || body="var product_name='RT-AX88U'" || body="\"model_name\":\"RT-AX88U\"")
+- name: ASUS-RT-AX88U
+  rule:
+    - regexps:
+        header:
+            - realm="rt-ax88u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ax88u</div>
+    - regexps:
+        body:
+            - var product_name='rt-ax88u'
+    - regexps:
+        body:
+            - '"model_name":"rt-ax88u"'

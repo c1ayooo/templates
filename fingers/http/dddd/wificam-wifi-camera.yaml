@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WIFICAM" || banner="realm=\"WIFICAM")
+- name: WIFICAM-WIFI camera
+  rule:
+    - regexps:
+        header:
+            - realm="wificam

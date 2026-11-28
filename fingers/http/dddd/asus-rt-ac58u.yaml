@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RT-AC58U" || body="<div class=\"prod_madelName\">RT-AC58U")
+- name: ASUS-RT-AC58U
+  rule:
+    - regexps:
+        header:
+            - rt-ac58u
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac58u

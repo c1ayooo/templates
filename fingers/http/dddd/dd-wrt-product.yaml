@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="style/pwc/ddwrt.css" || header="Basic realm=\"DD-WRT" || header="Server: DD-WRT" || banner="Basic realm=\"DD-WRT" || banner="Server: DD-WRT")
+- name: DD_WRT-product
+  rule:
+    - regexps:
+        body:
+            - style/pwc/ddwrt.css
+    - regexps:
+        header:
+            - basic realm="dd-wrt
+    - regexps:
+        header:
+            - 'server: dd-wrt'

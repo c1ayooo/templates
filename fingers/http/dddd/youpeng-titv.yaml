@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: voole_cdn1.0" || banner="Server: voole_cdn1.0")
+- name: Youpeng - TITV
+  rule:
+    - regexps:
+        header:
+            - 'server: voole_cdn1.0'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="RV042G" || cert="RV042G")
+- name: CISCO-RV042G
+  rule:
+    - regexps:
+        header:
+            - rv042g

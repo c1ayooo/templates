@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: baishancloud-nginx" || (banner="Server: baishancloud-nginx" && banner!="couchdb"))
+- name: Bai Mountain Cloud Technology - Bai Mountain Cloud
+  rule:
+    - regexps:
+        regexp:
+            - 'server: baishancloud-nginx'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="省属高校国有资产管理信息系统")
+- name: 共创软件-国有资产管理信息系统
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*省属高校国有资产管理信息系统

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"/images2/login_title.tq204.gif\"" || body="\"/images/login_back_tq204.gif\"")
+- name: ipTIME-Q204
+  rule:
+    - regexps:
+        body:
+            - '"/images2/login_title.tq204.gif"'
+    - regexps:
+        body:
+            - '"/images/login_back_tq204.gif"'

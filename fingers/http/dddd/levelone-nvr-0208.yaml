@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR-0208" || header="realm=\"NVR-0208")
+- name: LevelOne_NVR-0208
+  rule:
+    - regexps:
+        header:
+            - nvr-0208
+    - regexps:
+        regexp:
+            - realm="nvr-0208

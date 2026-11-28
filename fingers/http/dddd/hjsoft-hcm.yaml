@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/general/sys/hjaxmanage.js") || ((title="人力资源信息管理系统" && body="src=\"/images/hcm/copyright.gif\"") || body="src=\"/images/hcm/themes/default/login/login_banner2.png?v=12334\"" || body="src=\"/general/sys/hjaxmanage.js\"")
+- name: HJSoft-HCM
+  rule:
+    - regexps:
+        body:
+            - /general/sys/hjaxmanage.js
+    - regexps:
+        body:
+            - src="/images/hcm/themes/default/login/login_banner2.png?v=12334"
+    - regexps:
+        regexp:
+            - src="/general/sys/hjaxmanage\.js"

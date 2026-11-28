@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="WebPA OS" || title="Web-PA Login" || body="<td align=\"right\"><div id=\"inst_logo\"><img src=")
+- name: WebPA
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WebPA OS
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Web-PA Login
+    - regexps:
+        body:
+            - <td align="right"><div id="inst_logo"><img src=

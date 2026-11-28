@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelName>AMI MegaRAC SPX</modelName>")
+- name: AMI-MegaRAC-SPX
+  rule:
+    - regexps:
+        body:
+            - <modelname>ami megarac spx</modelname>

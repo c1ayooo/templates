@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HUAWEI SYNLOCK BITS")
+- name: HUAWEI-SYNLOCK-BITS
+  rule:
+    - regexps:
+        header:
+            - huawei synlock bits

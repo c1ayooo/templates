@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="plugins/wbb/Barrett.js")
+- name: Maintenance insurance - product
+  rule:
+    - regexps:
+        body:
+            - plugins/wbb/barrett.js

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Crestron Webserver" || banner="Crestron Webserver")
+- name: Crestron-Electronics-Crestron-Webserver
+  rule:
+    - regexps:
+        regexp:
+            - 'server: crestron webserver'
+    - regexps:
+        header:
+            - crestron webserver

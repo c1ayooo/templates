@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/opennms/login.jsp" || banner="/opennms/login.jsp" || body="/css/gwt-asset.css" || body="OpenNMS® is a registered trademark of" || title="opennms web console" || body="/opennms/index.jsp")
+- name: OpenNMS-product
+  rule:
+    - regexps:
+        header:
+            - /opennms/login.jsp
+    - regexps:
+        body:
+            - /css/gwt-asset.css
+    - regexps:
+        body:
+            - opennms® is a registered trademark of
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*opennms web console
+    - regexps:
+        regexp:
+            - /opennms/index\.jsp

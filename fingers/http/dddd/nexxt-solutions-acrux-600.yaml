@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Dual-Band 2T2R 11N Router Acrux 600")
+- name: Nexxt_Solutions-Acrux-600
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Dual-Band 2T2R 11N Router Acrux 600

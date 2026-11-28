@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: CMX Systems WebServer" || banner="Server: CMX Systems WebServer")
+- name: CMX-Systems-WebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: cmx systems webserver'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Duoke Web Server" || banner="Server: Duoke Web Server")
+- name: Duoke-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: duoke web server'

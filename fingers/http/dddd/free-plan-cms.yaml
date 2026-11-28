@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by zychr.com" || title="Powered by zychr.com")
+- name: Free plan-CMS
+  rule:
+    - regexps:
+        body:
+            - powered by zychr.com
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Powered by zychr\.com

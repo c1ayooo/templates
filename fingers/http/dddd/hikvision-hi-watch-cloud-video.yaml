@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="嗨看云视频</p>")
+- name: HIKVISION-Hi Watch Cloud Video
+  rule:
+    - regexps:
+        body:
+            - 嗨看云视频</p>

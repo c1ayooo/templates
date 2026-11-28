@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"H3C BR204+\"" || banner="Basic realm=\"H3C BR204+\"")
+- name: H3C-BR204+
+  rule:
+    - regexps:
+        header:
+            - basic realm="h3c br204+"

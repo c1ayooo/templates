@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="loginTitle\">Welcome to &#72;&#50;&#54;&#56;&#65;. Please login")
+- name: ZTE-ZXHN-H268A
+  rule:
+    - regexps:
+        body:
+            - logintitle">welcome to &#72;&#50;&#54;&#56;&#65;. please login

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="3Com Corporation Web Interface" && body="content=\"3Com IntelliJack NJ2000\"") || banner="3Com-NJ2000")
+- name: 3Com-NJ2000
+  rule:
+    - regexps:
+        header:
+            - 3com-nj2000

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((cert="firepower" && cert="Cisco Systems, Inc") || title="Cisco Firepower")
+- name: CISCO-Firepower
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Firepower

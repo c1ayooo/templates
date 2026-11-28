@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Rundeck") || (body="alt=\"Rundeck\"") || (body="/assets/rundeck")
+- name: Rundeck
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Rundeck
+    - regexps:
+        body:
+            - alt="rundeck"
+    - regexps:
+        body:
+            - /assets/rundeck

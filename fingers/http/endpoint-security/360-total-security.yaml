@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(x-safe-firewall)"
+- name: 360-Total-Security
+  rule:
+    - regexps:
+        regexp:
+            - (x-safe-firewall)

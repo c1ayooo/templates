@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="powered by Contrexx" || body="content=\"Contrexx")
+- name: cloudrexx-CMS
+  rule:
+    - regexps:
+        body:
+            - powered by contrexx
+    - regexps:
+        body:
+            - content="contrexx

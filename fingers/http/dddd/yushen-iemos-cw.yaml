@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var id = document.getElementById(\"TxtYHMM\").value")
+- name: Yushen -ieMOS_CW
+  rule:
+    - regexps:
+        body:
+            - var id = document.getelementbyid("txtyhmm").value

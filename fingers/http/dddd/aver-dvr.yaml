@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var isexist = Get_Cookie(\"OCX\")")
+- name: AVer-DVR
+  rule:
+    - regexps:
+        body:
+            - var isexist = get_cookie("ocx")

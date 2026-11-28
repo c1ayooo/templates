@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网站立体监控系统" || body="<div id=\"logo-websoc\" class=\"png-bg\"></div>")
+- name: Know Chuangyu -Websoc
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网站立体监控系统
+    - regexps:
+        body:
+            - <div id="logo-websoc" class="png-bg"></div>

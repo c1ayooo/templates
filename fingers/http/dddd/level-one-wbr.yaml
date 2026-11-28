@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LevelOne WBR-" || header="realm=\"LevelOne WBR" || banner="realm=\"LevelOne WBR")
+- name: level_one-WBR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LevelOne WBR-
+    - regexps:
+        header:
+            - realm="levelone wbr

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Micro Focus Open Enterprise Server" || body="<h3>Micro Focus Open Enterprise Server 提供市场中的最佳网络、文件和打印服务。</h3>")
+- name: Micro-Focus-Open-Enterprise-Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Micro Focus Open Enterprise Server
+    - regexps:
+        body:
+            - <h3>micro focus open enterprise server 提供市场中的最佳网络、文件和打印服务。</h3>

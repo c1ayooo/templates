@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="oozie-console" || body="href=\"/oozie\">Oozie Console")
+- name: APACHE-Oozie-Web-Console
+  rule:
+    - regexps:
+        body:
+            - oozie-console
+    - regexps:
+        body:
+            - href="/oozie">oozie console

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Phoenix-Contact" || (banner="Server: Phoenix-Contact" && banner!="couchdb") || header="Server: powered by SpiderControl" || banner="Server: powered by SpiderControl")
+- name: Phoenix-Contact-Device
+  rule:
+    - regexps:
+        header:
+            - 'server: phoenix-contact'
+    - regexps:
+        header:
+            - 'server: powered by spidercontrol'

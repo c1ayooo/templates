@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TAS-Tech IPCam" || (banner="Server: TAS-Tech IPCam" && banner!="couchdb"))
+- name: EasyN-TAS-Tech-IPCam
+  rule:
+    - regexps:
+        regexp:
+            - 'server: tas-tech ipcam'

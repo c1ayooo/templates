@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"McAfee Cloud Web Protection" || banner="realm=\"McAfee Cloud Web Protection")
+- name: McAfee-Cloud-Protection
+  rule:
+    - regexps:
+        header:
+            - realm="mcafee cloud web protection

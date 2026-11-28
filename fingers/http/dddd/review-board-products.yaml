@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/static/rb/images/delete" || header="rbsessionid" || banner="rbsessionid")
+- name: Review_board- Products
+  rule:
+    - regexps:
+        body:
+            - /static/rb/images/delete
+    - regexps:
+        header:
+            - rbsessionid

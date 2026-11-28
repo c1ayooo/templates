@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/corrosion/charts/water-pid.jsp" || body="href=\"/corrosion/charts/ph.jsp\"")
+- name: Creatsoft-Corrosion Monitoring and Management Decision System
+  rule:
+    - regexps:
+        body:
+            - href="/corrosion/charts/water-pid.jsp
+    - regexps:
+        body:
+            - href="/corrosion/charts/ph.jsp"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="菲尔教学管理ERP" || body="MM_preloadImages('images/bt/bt_login_b.gif")
+- name: Phil Software - Teaching Management ERP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*菲尔教学管理ERP
+    - regexps:
+        body:
+            - mm_preloadimages('images/bt/bt_login_b.gif

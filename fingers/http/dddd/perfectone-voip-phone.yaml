@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="color=\"#FFFFFF\"><b>Login VoIP" || body="onload=\"JavaScript:document.loginform.user.focus()")
+- name: Perfectone-VOIP-Phone
+  rule:
+    - regexps:
+        body:
+            - color="#ffffff"><b>login voip
+    - regexps:
+        body:
+            - onload="javascript:document.loginform.user.focus()

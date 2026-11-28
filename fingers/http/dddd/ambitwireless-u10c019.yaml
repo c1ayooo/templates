@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MODEL: U10C019")
+- name: AmbitWireless-U10C019
+  rule:
+    - regexps:
+        header:
+            - 'model: u10c019'

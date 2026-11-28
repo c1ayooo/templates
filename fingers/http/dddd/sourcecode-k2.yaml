@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementById(\"RedirectForm\").action = \"../MxWorkspace/Login.aspx" || body="document.getElementById(\"RedirectForm\").action = \"../Workspace/default.aspx")
+- name: SourceCode-K2
+  rule:
+    - regexps:
+        regexp:
+            - document\.getelementbyid\("redirectform"\)\.action = "\.\./mxworkspace/login\.aspx
+    - regexps:
+        regexp:
+            - document\.getelementbyid\("redirectform"\)\.action = "\.\./workspace/default\.aspx

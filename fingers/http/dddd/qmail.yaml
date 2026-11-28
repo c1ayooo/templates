@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="qmail home page: http://pobox.com/~djb/qmail.html" || (banner="qmail-ldap" && (protocol="smtp" || protocol="imap")) || banner="Welcome to Qmail Toaster" || banner="ESMTP qmail" || banner="Qmail ESMTP" || banner="Qmail SMTP Server" || banner="QMail 5.1")
+- name: qmail
+  rule:
+    - regexps:
+        header:
+            - 'qmail home page: http://pobox.com/~djb/qmail.html'
+    - regexps:
+        header:
+            - welcome to qmail toaster
+    - regexps:
+        header:
+            - esmtp qmail
+    - regexps:
+        header:
+            - qmail esmtp
+    - regexps:
+        header:
+            - qmail smtp server
+    - regexps:
+        header:
+            - qmail 5.1

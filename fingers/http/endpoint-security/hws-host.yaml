@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content=\"护卫神·主机大师 前台管理登录\")"
+- name: hws-Host
+  rule:
+    - regexps:
+        regexp:
+            - (content="护卫神·主机大师 前台管理登录")

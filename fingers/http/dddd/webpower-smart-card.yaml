@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="WebPower Smart II Card")
+- name: WebPower-Smart-Card
+  rule:
+    - regexps:
+        header:
+            - webpower smart ii card

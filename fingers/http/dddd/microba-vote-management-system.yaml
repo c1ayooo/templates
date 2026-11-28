@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="31cms2016投票管理系统" || body="content=\"微平台投票系统" || body="content=\"微平台投票管理系统" || body="<a href=\"http://www.cdrbp.cn\">微信数字投票")
+- name: Microba Vote Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*31cms2016投票管理系统
+    - regexps:
+        body:
+            - content="微平台投票系统
+    - regexps:
+        body:
+            - content="微平台投票管理系统
+    - regexps:
+        body:
+            - <a href="http://www.cdrbp.cn">微信数字投票

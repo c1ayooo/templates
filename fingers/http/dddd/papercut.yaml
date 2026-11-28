@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PaperCut") || (body="content=\"PaperCut\"")
+- name: PaperCut
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PaperCut
+    - regexps:
+        body:
+            - content="papercut"

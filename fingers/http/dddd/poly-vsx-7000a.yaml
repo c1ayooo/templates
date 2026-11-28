@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="VSX 7000A" || banner="VSX 7000A")
+- name: poly-VSX-7000A
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*VSX 7000A
+    - regexps:
+        header:
+            - vsx 7000a

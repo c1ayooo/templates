@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="BDCOM(tm) ") || banner="BDCOM Router")
+- name: Boda Communication - Router
+  rule:
+    - regexps:
+        header:
+            - bdcom router

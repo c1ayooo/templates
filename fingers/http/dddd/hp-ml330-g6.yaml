@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ML330-G6" || cert="ML330-G6" || body="servername=\"ProLiant ML330 G6")
+- name: HP-ML330-G6
+  rule:
+    - regexps:
+        header:
+            - ml330-g6
+    - regexps:
+        body:
+            - servername="proliant ml330 g6

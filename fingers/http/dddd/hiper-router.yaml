@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HiPER ROUTER" || header="HiPER Router")
+- name: HiPER-ROUTER
+  rule:
+    - regexps:
+        header:
+            - hiper router

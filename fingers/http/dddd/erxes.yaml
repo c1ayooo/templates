@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="erxes")
+- name: Erxes
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*erxes

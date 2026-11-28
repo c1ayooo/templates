@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="OSBRiDGE 5XLi")
+- name: OSBRiDGE-5XLi
+  rule:
+    - regexps:
+        header:
+            - osbridge 5xli

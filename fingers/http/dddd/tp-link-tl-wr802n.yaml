@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="if (url.indexOf(\"tplinklogin.net\")" && body="TL-WR802N") || title="TL-WR802N")
+- name: TP_LINK-TL-WR802N
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TL-WR802N

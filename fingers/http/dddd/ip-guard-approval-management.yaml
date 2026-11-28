@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="onchange=\"Is_Empty('#TxtUserName','#lblEmptyName')")
+- name: IP_GUARD-Approval Management
+  rule:
+    - regexps:
+        body:
+            - onchange="is_empty('#txtusername','#lblemptyname')

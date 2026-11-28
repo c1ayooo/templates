@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"product\">Roteador ACtion RF 1200")
+- name: intelbras-Roteador-RF-1200
+  rule:
+    - regexps:
+        body:
+            - id="product">roteador action rf 1200

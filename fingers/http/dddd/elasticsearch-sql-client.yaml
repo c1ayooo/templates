@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Elasticsearch-sql client" || body="elasticsearchSqlApp")
+- name: Elasticsearch-SQL-Client
+  rule:
+    - regexps:
+        body:
+            - elasticsearchsqlapp

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ceph" || header="realm=\"ceph-mgr")
+- name: Ceph file system
+  rule:
+    - regexps:
+        header:
+            - ceph
+    - regexps:
+        regexp:
+            - realm="ceph-mgr

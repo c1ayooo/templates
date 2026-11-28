@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var defaultfilename = \"SPE-400\"")
+- name: Hanwha-SPE-400
+  rule:
+    - regexps:
+        body:
+            - var defaultfilename = "spe-400"

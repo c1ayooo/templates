@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TP-Link TL-WR1043ND" || (body="var mmc = {" && body="TP-Link TL-WR1043ND") || header="TL-WR1043ND" || banner="TP-Link TL-WR1043ND")
+- name: TP_LINK-TL-WR1043ND
+  rule:
+    - regexps:
+        regexp:
+            - tp-link tl-wr1043nd
+    - regexps:
+        header:
+            - tl-wr1043nd

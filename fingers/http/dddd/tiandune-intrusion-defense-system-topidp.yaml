@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="天融信入侵防御系统TopIDP")
+- name: Tiandune - Intrusion Defense System TOPIDP
+  rule:
+    - regexps:
+        regexp:
+            - 天融信入侵防御系统topidp

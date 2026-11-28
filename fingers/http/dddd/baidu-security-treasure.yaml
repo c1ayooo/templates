@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By-Anquanbao" || banner="X-Powered-By-Anquanbao")
+- name: Baidu-security treasure
+  rule:
+    - regexps:
+        header:
+            - x-powered-by-anquanbao

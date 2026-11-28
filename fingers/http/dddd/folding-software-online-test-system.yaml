@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="fpexam" || body="href=\"http://www.fangpage.com\" target=\"_blank" || body="href=\"http://fpexam.fangpage.com\" target=" || body="/sites/exam/statics/css/login.css")
+- name: Folding software - online test system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*fpexam
+    - regexps:
+        body:
+            - href="http://www.fangpage.com" target="_blank
+    - regexps:
+        body:
+            - href="http://fpexam.fangpage.com" target=
+    - regexps:
+        body:
+            - /sites/exam/statics/css/login.css

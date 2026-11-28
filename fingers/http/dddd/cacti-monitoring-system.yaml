@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Set-Cookie: cacti=" || title="Login to Cacti" || body="/plugins/jqueryskin/include/login.css" || header="Cacti Access" || banner="Set-Cookie: cacti=" || banner="Cacti Access")
+- name: CACTI-monitoring system
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: cacti='
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login to Cacti
+    - regexps:
+        regexp:
+            - /plugins/jqueryskin/include/login\.css
+    - regexps:
+        header:
+            - cacti access

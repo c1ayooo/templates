@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MACBOOK-AIR" || banner="MACBOOKAIR" ||  header="macbook-air")
+- name: MacbookAIR
+  rule:
+    - regexps:
+        header:
+            - macbook-air
+    - regexps:
+        header:
+            - macbookair

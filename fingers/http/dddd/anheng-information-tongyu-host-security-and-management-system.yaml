@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=./static/css/app.edb681c84a53277f9336fc297ebca96e.css")
+- name: Anheng Information - Tongyu host security and management system
+  rule:
+    - regexps:
+        body:
+            - href=./static/css/app.edb681c84a53277f9336fc297ebca96e.css

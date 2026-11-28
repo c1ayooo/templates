@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ZTC GK420t</H1>")
+- name: ZEBRA-GK420t
+  rule:
+    - regexps:
+        body:
+            - ztc gk420t</h1>

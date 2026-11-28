@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title='cms系统，首选蝉知cms" || body="chanzhi.js" || header="Set-Cookie: frontsid" || banner="Set-Cookie: frontsid" || body="poweredBy'><a href='http://www.chanzhi.org")
+- name: Easy to enter the sky - seek CMS
+  rule:
+    - regexps:
+        body:
+            - title='cms系统，首选蝉知cms
+    - regexps:
+        body:
+            - chanzhi.js
+    - regexps:
+        header:
+            - 'set-cookie: frontsid'
+    - regexps:
+        regexp:
+            - poweredby'><a href='http://www\.chanzhi\.org

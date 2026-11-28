@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Barracuda SSL VPN" || title="Barracuda SSL VPN")
+- name: Barracuda-SSL-VPN
+  rule:
+    - regexps:
+        header:
+            - barracuda ssl vpn
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Barracuda SSL VPN

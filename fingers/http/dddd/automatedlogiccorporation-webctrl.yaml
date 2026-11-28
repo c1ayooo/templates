@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/_common/lvl5/about/eula.jsp\"")
+- name: AutomatedLogicCorporation-WebCTRL
+  rule:
+    - regexps:
+        body:
+            - href="/_common/lvl5/about/eula.jsp"

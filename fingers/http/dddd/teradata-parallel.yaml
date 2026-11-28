@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var currentmode ='fitToWindowOnLoad")
+- name: teradata-Parallel
+  rule:
+    - regexps:
+        body:
+            - var currentmode ='fittowindowonload

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="C2900 Software (C2900" || banner="Cisco IOS Software, C2900")
+- name: CISCO-C2900
+  rule:
+    - regexps:
+        header:
+            - c2900 software (c2900
+    - regexps:
+        header:
+            - cisco ios software, c2900

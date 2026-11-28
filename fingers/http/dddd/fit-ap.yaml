@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((server="WLAN" && body="tit1.innerhtml='Current mode: Fit';") || title="配置FIT AP" || title="配置出厂FIT AP")
+- name: FIT-AP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*配置FIT AP
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*配置出厂FIT AP

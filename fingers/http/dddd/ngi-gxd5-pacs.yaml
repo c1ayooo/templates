@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"passwordWrapper\" class=\"fieldWrapper\">")
+- name: NGI-GXD5-Pacs
+  rule:
+    - regexps:
+        body:
+            - <div id="passwordwrapper" class="fieldwrapper">

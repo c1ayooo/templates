@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="X-Confluence-" && header!="TP-LINK Router UPnP") || (banner="X-Confluence-" && banner!="TP-LINK Router UPnP") || (body="name=\"confluence-base-url\"" && body="id=\"com-atlassian-confluence") || title="Atlassian Confluence")
+- name: ATLASSIAN-Confluence
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Atlassian Confluence

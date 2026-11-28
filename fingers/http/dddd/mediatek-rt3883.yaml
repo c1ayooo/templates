@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="rt3883")
+- name: MEDIATEK-RT3883
+  rule:
+    - regexps:
+        header:
+            - rt3883

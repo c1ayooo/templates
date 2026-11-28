@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Vitogate 300")
+- name: Vitogate-300
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Vitogate 300

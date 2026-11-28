@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="JeecgBoot 企业级低代码平台") || (body="LoginController.do") || (body="window._CONFIG['imgDomainURL'] = 'http://localhost:8080/jeecg-boot/" || title="Jeecg-Boot 企业级快速开发平台" || title="Jeecg 快速开发平台" || body="'http://fileview.jeecg.com/onlinePreview'")
+- name: Jeecg-Boot
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*JeecgBoot 企业级低代码平台
+    - regexps:
+        body:
+            - logincontroller.do
+    - regexps:
+        regexp:
+            - window\._config\['imgdomainurl'\] = 'http://localhost:8080/jeecg-boot/
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Jeecg-Boot 企业级快速开发平台
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Jeecg 快速开发平台
+    - regexps:
+        regexp:
+            - '''http://fileview\.jeecg\.com/onlinepreview'''

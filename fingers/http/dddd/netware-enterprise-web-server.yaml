@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: NetWare-Enterprise-Web-Server" || banner="Server: NetWare-Enterprise-Web-Server")
+- name: NetWare-Enterprise-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: netware-enterprise-web-server'

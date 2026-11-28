@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="华控智加智能运维平台")
+- name: China control Zhijia - Intelligent Operation and Maintenance Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*华控智加智能运维平台

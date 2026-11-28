@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"PythonSelect" || body="for=\"Dealer_Radiuss_Dealer_Zip")
+- name: phpDealerLocator
+  rule:
+    - regexps:
+        body:
+            - class="pythonselect
+    - regexps:
+        body:
+            - for="dealer_radiuss_dealer_zip

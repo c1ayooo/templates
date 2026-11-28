@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="JAMES SMTP Server" || banner="JAMES POP3 Server" || banner="Apache JAMES awesome SMTP Server" || banner="Email Server (Apache JAMES)")
+- name: JAMES-Mail-Server
+  rule:
+    - regexps:
+        header:
+            - james smtp server
+    - regexps:
+        header:
+            - james pop3 server
+    - regexps:
+        header:
+            - apache james awesome smtp server
+    - regexps:
+        header:
+            - email server (apache james)

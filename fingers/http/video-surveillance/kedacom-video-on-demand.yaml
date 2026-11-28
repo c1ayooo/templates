@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<param name=\"conpwd\" value=\"kdc\">|clsid:da6a00a4-fa81-43ad-a686-ff8ad342395e)"
+- name: Kedacom-Video-On-Demand
+  rule:
+    - regexps:
+        regexp:
+            - (<param name="conpwd" value="kdc">|clsid:da6a00a4-fa81-43ad-a686-ff8ad342395e)

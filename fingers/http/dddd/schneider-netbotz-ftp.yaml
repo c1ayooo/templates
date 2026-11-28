@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetBotz FTP")
+- name: Schneider-NetBotz-FTP
+  rule:
+    - regexps:
+        header:
+            - netbotz ftp

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="updateLoginPswd.php" && body="PassroedEle" && body!="下一代防火墙") || title="惠尔顿上网行为管理" || body="classid=\"clsid:81BE1F16-9D88-48CC-8D3E-CB8E37B71FEE")
+- name: Windon - Internet Behavior Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*惠尔顿上网行为管理
+    - regexps:
+        body:
+            - classid="clsid:81be1f16-9d88-48cc-8d3e-cb8e37b71fee

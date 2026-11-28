@@ -1,0 +1,28 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="RT-AC68U" || banner="RT-AC68U" || body="var product_name='RT-AC68U'" || body="Capture(status_router.sys_model)</script></div>Asus RT-AC68U" || body="Capture(status_router.sys_model)</script></div> Asus RT-AC68U&nbsp;" || body="<div class=\"prod_madelName\">RT-AC68U" || body="class=\"prod_madelName\">JRS Eco 100 on Asus RT-AC68U</div>" || body="class=\"prod_madelName\" style=\"margin-left:…
+- name: ASUS-RT-AC68U
+  rule:
+    - regexps:
+        header:
+            - rt-ac68u
+    - regexps:
+        body:
+            - var product_name='rt-ac68u'
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div>asus rt-ac68u
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div> asus rt-ac68u&nbsp;
+    - regexps:
+        body:
+            - <div class="prod_madelname">rt-ac68u
+    - regexps:
+        body:
+            - class="prod_madelname">jrs eco 100 on asus rt-ac68u</div>
+    - regexps:
+        body:
+            - class="prod_madelname" style="margin-left:78px;">rt-ac68u
+    - regexps:
+        regexp:
+            - asus rt-ac68u

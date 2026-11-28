@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=" href=\"/newImages/login/logo_icon.ico")
+- name: Petrified Yingke - Logistics Management System
+  rule:
+    - regexps:
+        body:
+            - href="/newimages/login/logo_icon.ico

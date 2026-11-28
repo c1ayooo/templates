@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="EasyReport-A Sample and Easy to Use Web Reporting System")
+- name: EasyReport
+  rule:
+    - regexps:
+        body:
+            - easyreport-a sample and easy to use web reporting system

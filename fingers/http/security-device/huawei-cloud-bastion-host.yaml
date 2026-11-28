@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(id=mtokenplugin width=0 height=0 style=\"position: absolute;left: 0px; top: 0px\"|type=application/x-xtx-axhost)"
+- name: HuaWei-Cloud-Bastion-Host
+  rule:
+    - regexps:
+        regexp:
+            - '(id=mtokenplugin width=0 height=0 style="position: absolute;left: 0px; top: 0px"|type=application/x-xtx-axhost)'

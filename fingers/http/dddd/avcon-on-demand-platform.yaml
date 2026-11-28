@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AVCON-点播管理平台" || body="<form action=\"./avcon.action\" method")
+- name: AVCON-on-demand platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AVCON-点播管理平台
+    - regexps:
+        regexp:
+            - <form action="\./avcon\.action" method

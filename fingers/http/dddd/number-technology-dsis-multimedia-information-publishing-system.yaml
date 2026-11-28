@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="欢迎使用多媒体发布系统" || body="content=\"数游DSIS多媒体信息发布系统" || title="数游DS-IS数字标牌软件")
+- name: Number Technology - DSIS Multimedia Information Publishing System
+  rule:
+    - regexps:
+        body:
+            - content="数游dsis多媒体信息发布系统
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*数游DS-IS数字标牌软件

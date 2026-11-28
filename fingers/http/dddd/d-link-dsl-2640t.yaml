@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DSL-2640T" || banner="DSL-2640T")
+- name: D_Link-DSL-2640T
+  rule:
+    - regexps:
+        regexp:
+            - realm="dsl-2640t
+    - regexps:
+        header:
+            - dsl-2640t

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(modelname>vihomemediaserver)"
+- name: HUAWEI-honorBox
+  rule:
+    - regexps:
+        regexp:
+            - (modelname>vihomemediaserver)

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://www.hnjycy.com\" target=\"_blank\">沃科网<" || title="异网同显系统")
+- name: Warke.com is similar to the system
+  rule:
+    - regexps:
+        regexp:
+            - href="http://www\.hnjycy\.com" target="_blank">沃科网<
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*异网同显系统

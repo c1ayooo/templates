@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Windows XP" || banner="Native OS : Windows 5.1")
+- name: WindowsXP
+  rule:
+    - regexps:
+        header:
+            - windows xp
+    - regexps:
+        header:
+            - 'native os : windows 5.1'

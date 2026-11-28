@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.title = \"GXV3140\"")
+- name: Grandstream-GXV3140
+  rule:
+    - regexps:
+        body:
+            - document.title = "gxv3140"

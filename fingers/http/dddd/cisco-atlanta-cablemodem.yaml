@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Scientific-Atlanta Cable Modem")
+- name: Cisco-Atlanta-CableModem
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Scientific-Atlanta Cable Modem

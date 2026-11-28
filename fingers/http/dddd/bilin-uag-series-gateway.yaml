@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="智慧网关配置平台")
+- name: Bilin-UAG series gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*智慧网关配置平台

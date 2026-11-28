@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Power By Linksoon - VideoSoon" || body="href=\"/skin/AnySoonDefault/ANYstyles.css")
+- name: Linksoon-VideoOSoon Podcast Video Sharing System
+  rule:
+    - regexps:
+        body:
+            - power by linksoon - videosoon
+    - regexps:
+        body:
+            - href="/skin/anysoondefault/anystyles.css

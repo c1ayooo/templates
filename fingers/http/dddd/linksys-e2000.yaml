@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Linksys E2000" || header="LinksysE2000" || header="Linksys_E2000" || header="Linsys E2000" || banner="Linksys E2000")
+- name: LINKSYS-E2000
+  rule:
+    - regexps:
+        header:
+            - linksys e2000
+    - regexps:
+        header:
+            - linksyse2000
+    - regexps:
+        header:
+            - linksys_e2000
+    - regexps:
+        header:
+            - linsys e2000

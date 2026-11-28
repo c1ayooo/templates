@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"Camera Server\"" || banner="Basic realm=\"Camera Server\"")
+- name: IP-Video-embedded-camera
+  rule:
+    - regexps:
+        header:
+            - basic realm="camera server"

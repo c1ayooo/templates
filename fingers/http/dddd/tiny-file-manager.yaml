@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Tiny File Manager")
+- name: Tiny-File-Manager
+  rule:
+    - regexps:
+        body:
+            - tiny file manager

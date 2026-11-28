@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/nsfocus_bvs.css" || title="NSFOCUS BVS")
+- name: NSFOCUS-BVS
+  rule:
+    - regexps:
+        body:
+            - /nsfocus_bvs.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NSFOCUS BVS

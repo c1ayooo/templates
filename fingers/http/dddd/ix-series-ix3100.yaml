@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="IX Series IX3100" || header="Server: IX Series IX3100")
+- name: IX-Series-IX3100
+  rule:
+    - regexps:
+        regexp:
+            - ix series ix3100
+    - regexps:
+        regexp:
+            - 'server: ix series ix3100'

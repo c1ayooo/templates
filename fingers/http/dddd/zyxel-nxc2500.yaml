@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"model\">NXC2500<" || banner="NXC2500" || title="NXC2500")
+- name: ZyXEL-NXC2500
+  rule:
+    - regexps:
+        body:
+            - name="model">nxc2500<
+    - regexps:
+        header:
+            - nxc2500
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NXC2500

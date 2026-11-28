@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="color=\"#008080\">Live-Webcam" || body="<small>NetSnap is a registered Trademark")
+- name: Netsnap-Web-Camera
+  rule:
+    - regexps:
+        body:
+            - color="#008080">live-webcam
+    - regexps:
+        body:
+            - <small>netsnap is a registered trademark

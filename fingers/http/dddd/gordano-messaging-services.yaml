@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Gordano Messaging Services POP3 server" || banner="Gordano Messaging Suite POP3 server" || banner="Server: Gordano Messaging Services Web Server" || header="Server: Gordano Messaging Suite Web Server")
+- name: Gordano-Messaging-Services
+  rule:
+    - regexps:
+        regexp:
+            - gordano messaging services pop3 server
+    - regexps:
+        regexp:
+            - gordano messaging suite pop3 server
+    - regexps:
+        regexp:
+            - 'server: gordano messaging services web server'
+    - regexps:
+        regexp:
+            - 'server: gordano messaging suite web server'

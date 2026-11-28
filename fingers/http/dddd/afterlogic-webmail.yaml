@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AfterLogic WebMail Pro" || header="PHPWEBMAILSESSID" || banner="PHPWEBMAILSESSID")
+- name: AfterLogic-WebMail
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AfterLogic WebMail Pro
+    - regexps:
+        header:
+            - phpwebmailsessid

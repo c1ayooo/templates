@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(updateloginpswd.php|passroedele|下一代防火墙|classid=\"clsid:81be1f16-9d88-48cc-8d3e-cb8e37b71fee)"
+- name: WHOLETON-Employee-Internet-Management
+  rule:
+    - regexps:
+        regexp:
+            - (updateloginpswd.php|passroedele|下一代防火墙|classid="clsid:81be1f16-9d88-48cc-8d3e-cb8e37b71fee)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="抄表器驱动TP1100M")
+- name: M & W-centralized payment system
+  rule:
+    - regexps:
+        body:
+            - 抄表器驱动tp1100m

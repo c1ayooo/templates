@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Maygion" || banner="Maygion") && (header="IPCamera" || banner="IPCamera")) || (body="Product:ipcamera" && body="Author:xwpcom@gmail.com") || banner="PCamera FtpServer(www.maygion.com)")
+- name: Maygion-IPCamera
+  rule:
+    - regexps:
+        header:
+            - pcamera ftpserver(www.maygion.com)

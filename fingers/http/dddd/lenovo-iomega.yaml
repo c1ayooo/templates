@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="iomega-ix2" || body="href=\"foldercontent.html?folder=Pictures" || body="var defaultpageprefix = \"page\";" || header="Set-Cookie: iomega") && body!="Server: couchdb") || banner="Set-Cookie: iomega")
+- name: Lenovo-iomega
+  rule:
+    - regexps:
+        header:
+            - 'set-cookie: iomega'

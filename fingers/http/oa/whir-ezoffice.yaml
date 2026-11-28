@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(ezofficeusername|whirrootpath|/defaultroot/js/cookie.js)"
+- name: Whir-ezOFFICE
+  rule:
+    - regexps:
+        regexp:
+            - (ezofficeusername|whirrootpath|/defaultroot/js/cookie.js)

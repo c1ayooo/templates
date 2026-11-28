@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="D-Link Wireless Voice Gateway")
+- name: DLink-Wireless-Gateway
+  rule:
+    - regexps:
+        header:
+            - d-link wireless voice gateway

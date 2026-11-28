@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"Siemens ADSL" || (banner="Siemens " && banner="Router" && banner!="couchdb" && banner!="Apache,Tomcat,Jboss"))
+- name: Siemens-Router
+  rule:
+    - regexps:
+        header:
+            - basic realm="siemens adsl

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP Data Protector")
+- name: HP-Data-Protector
+  rule:
+    - regexps:
+        header:
+            - hp data protector

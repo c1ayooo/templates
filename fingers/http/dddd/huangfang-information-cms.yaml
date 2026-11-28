@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="session.infoCss.infoCssUrl")
+- name: Huangfang Information-CMS
+  rule:
+    - regexps:
+        body:
+            - session.infocss.infocssurl

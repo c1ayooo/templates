@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/jhclj/Images/logo_top.png\"")
+- name: Corpled information platform system
+  rule:
+    - regexps:
+        body:
+            - src="/jhclj/images/logo_top.png"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Digi One" || banner="Digi One IAP")
+- name: Digi-One
+  rule:
+    - regexps:
+        header:
+            - realm="digi one
+    - regexps:
+        header:
+            - digi one iap

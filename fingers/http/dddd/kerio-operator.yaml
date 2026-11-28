@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Kerio Operator" || banner="Server: Kerio Operator")
+- name: Kerio-Operator
+  rule:
+    - regexps:
+        header:
+            - kerio operator
+    - regexps:
+        regexp:
+            - 'server: kerio operator'

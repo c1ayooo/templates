@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ATP100")
+- name: Zyxel-ATP100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ATP100

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MSG1200-FE")
+- name: Raisecom-MSG1200
+  rule:
+    - regexps:
+        header:
+            - msg1200-fe

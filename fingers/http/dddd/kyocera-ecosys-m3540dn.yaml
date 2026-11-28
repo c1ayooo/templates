@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ECOSYS M3540dn")
+- name: KYOCERA-ECOSYS-M3540dn
+  rule:
+    - regexps:
+        regexp:
+            - ecosys m3540dn

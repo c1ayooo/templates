@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ZXDSL" || banner="ZXDSL")
+- name: ZTE-ZXDSL
+  rule:
+    - regexps:
+        regexp:
+            - realm="zxdsl
+    - regexps:
+        header:
+            - zxdsl

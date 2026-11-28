@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="net263.wm.custom_login.homepage_init" || title="263企业邮箱" || cert="Subject: c=CN, st=Beijing, l=Beijing, o=Beijing 263 Enterprise Correspondence CO.,Ltd" || body="src=\"/custom_login/js/net263_wm_util.js")
+- name: 263 Cloud Communication - Enterprise Mailbox
+  rule:
+    - regexps:
+        body:
+            - net263.wm.custom_login.homepage_init
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*263企业邮箱
+    - regexps:
+        body:
+            - src="/custom_login/js/net263_wm_util.js

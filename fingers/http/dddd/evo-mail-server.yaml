@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EVO Mail Server")
+- name: EVO-Mail-Server
+  rule:
+    - regexps:
+        header:
+            - evo mail server

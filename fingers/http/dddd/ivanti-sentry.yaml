@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Note: Requires a local Sentry administrative user")
+- name: Ivanti-Sentry
+  rule:
+    - regexps:
+        body:
+            - 'note: requires a local sentry administrative user'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="DI-LB604" || banner="DI-LB604")
+- name: DLink-DI-LB604
+  rule:
+    - regexps:
+        header:
+            - di-lb604

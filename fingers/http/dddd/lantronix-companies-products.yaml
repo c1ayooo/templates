@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Lantronix ThinWeb Manager" || body="alt=\"Lantronix ThinWeb Manager" || header="Gordian Embedded" || banner="Lantronix ") || (title=="Lantronix WEB-Manager")
+- name: Lantronix companies products
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Lantronix ThinWeb Manager
+    - regexps:
+        body:
+            - alt="lantronix thinweb manager
+    - regexps:
+        header:
+            - gordian embedded
+    - regexps:
+        header:
+            - lantronix

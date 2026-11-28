@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EG4000/SMTP Ready" || banner="EG4500/SMTP Ready" || banner="EG5000/SMTP Ready" || banner="EG5500/SMTP Ready" || banner="McAfee Email Gateway ")
+- name: McAfee-Email_Gateway
+  rule:
+    - regexps:
+        header:
+            - eg4000/smtp ready
+    - regexps:
+        regexp:
+            - eg4500/smtp ready
+    - regexps:
+        header:
+            - eg5000/smtp ready
+    - regexps:
+        header:
+            - eg5500/smtp ready
+    - regexps:
+        header:
+            - mcafee email gateway

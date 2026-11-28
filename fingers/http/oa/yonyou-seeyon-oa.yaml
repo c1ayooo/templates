@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/seeyon/user-data/images/login/login.gif|a6-v5企业版|seeyon|seeyonproductid|/seeyon/common/|var _ctxpath = '/seeyon'|a8-v5企业版|/seeyon/)" || header ~= "(path=/yyoa)"
+- name: Yonyou-Seeyon-OA
+  rule:
+    - regexps:
+        regexp:
+            - (/seeyon/user-data/images/login/login.gif|a6-v5企业版|seeyon|seeyonproductid|/seeyon/common/|var _ctxpath = '/seeyon'|a8-v5企业版|/seeyon/)
+    - regexps:
+        regexp:
+            - (path=/yyoa)

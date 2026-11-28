@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="nGenius Redirect" || body="var newpath = \"/common/nGeniusDirect.jsp")
+- name: NetScout-nGeniusONE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*nGenius Redirect
+    - regexps:
+        body:
+            - var newpath = "/common/ngeniusdirect.jsp

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="CopyRight &copy; 2012 CERIO. All Rights Reserved" || title="DT-300N")
+- name: Cerio-DT300N
+  rule:
+    - regexps:
+        body:
+            - copyright &copy; 2012 cerio. all rights reserved
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*DT-300N

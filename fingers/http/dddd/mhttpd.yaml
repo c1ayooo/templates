@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: mhttpd" || (banner="server: mhttpd" && banner!="couchdb"))
+- name: MHttpd
+  rule:
+    - regexps:
+        header:
+            - 'server: mhttpd'

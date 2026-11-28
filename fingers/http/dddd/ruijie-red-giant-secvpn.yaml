@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Red-Giant SecVPN series")
+- name: Ruijie-Red-Giant-SecVPN
+  rule:
+    - regexps:
+        header:
+            - red-giant secvpn series

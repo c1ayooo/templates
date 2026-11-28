@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AContent : Home") || (body="AContent - Copyright 2010 by IDRC/IDI http://inclusivedesign.ca/")
+- name: AContent
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*AContent : Home'
+    - regexps:
+        body:
+            - acontent - copyright 2010 by idrc/idi http://inclusivedesign.ca/

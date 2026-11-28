@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var contextpath='/dmb'")
+- name: Star_net- Digital Signage System
+  rule:
+    - regexps:
+        body:
+            - var contextpath='/dmb'

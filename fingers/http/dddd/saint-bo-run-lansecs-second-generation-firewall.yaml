@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LanSecS第二代防火墙")
+- name: Saint Bo Run -lansecs second generation firewall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LanSecS第二代防火墙

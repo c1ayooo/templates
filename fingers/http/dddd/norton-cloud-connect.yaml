@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- Norton Cloud Connect" || body="<h2 style=\"margin-left: 0px;\">Norton Cloud Connect</h2>")
+- name: Norton-Cloud-Connect
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- Norton Cloud Connect
+    - regexps:
+        body:
+            - '<h2 style="margin-left: 0px;">norton cloud connect</h2>'

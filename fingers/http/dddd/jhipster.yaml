@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="JHipster") || (body="Welcome, Java Hipster!") || (body="jhipster-error")
+- name: JHipster
+  rule:
+    - regexps:
+        body:
+            - jhipster
+    - regexps:
+        body:
+            - welcome, java hipster!
+    - regexps:
+        regexp:
+            - jhipster-error

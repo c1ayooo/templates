@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/17rec.html\"")
+- name: Cloud EC
+  rule:
+    - regexps:
+        body:
+            - href="/17rec.html"

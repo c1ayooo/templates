@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ALCATEL VoIP terminal")
+- name: Alcatel_Lucent-VoIP-terminal
+  rule:
+    - regexps:
+        header:
+            - alcatel voip terminal

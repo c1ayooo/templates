@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Lotus-Domino/" || header="Server: Lotus-Domino/")
+- name: IBM-Lotus-Domino
+  rule:
+    - regexps:
+        regexp:
+            - 'server: lotus-domino/'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="NETGEAR" && banner="100NAS" && banner!="Cable Modem") || (header="NETGEAR" && header="100NAS") || title="Netgear-NAS")
+- name: Netgear-NAS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Netgear-NAS

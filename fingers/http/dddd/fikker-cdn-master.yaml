@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Fikker CDN 主控系统")
+- name: FIKKER-CDN-Master
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Fikker CDN 主控系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="images/lgline.gif" && body="LB_Hint") || body="onclick=\"SafeCodeClick\" src=\"SafeCode.aspx")
+- name: Middle Daddy East - Education Management Information Platform
+  rule:
+    - regexps:
+        body:
+            - onclick="safecodeclick" src="safecode.aspx

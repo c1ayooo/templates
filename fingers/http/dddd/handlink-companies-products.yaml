@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Handlink Technologies Inc. All Rights Reserved.")
+- name: Handlink companies products
+  rule:
+    - regexps:
+        body:
+            - handlink technologies inc. all rights reserved.

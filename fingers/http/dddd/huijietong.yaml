@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/him/api/rest/v1.0/node/role")
+- name: Huijietong
+  rule:
+    - regexps:
+        body:
+            - /him/api/rest/v1.0/node/role

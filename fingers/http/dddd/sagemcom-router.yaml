@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Sagem" || header="realm=Sagem" || banner="realm=\"Sagem" || banner="realm=Sagem")
+- name: Sagemcom-Router
+  rule:
+    - regexps:
+        header:
+            - realm="sagem
+    - regexps:
+        header:
+            - realm=sagem

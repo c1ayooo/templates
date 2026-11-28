@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"PHP Code Snippet" || body="title=\"PHP-CSL\">PHP-CSL")
+- name: PHP-CSL
+  rule:
+    - regexps:
+        body:
+            - content="php code snippet
+    - regexps:
+        body:
+            - title="php-csl">php-csl

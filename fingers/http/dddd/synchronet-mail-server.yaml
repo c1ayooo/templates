@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Synchronet SMTP Server" || banner="Synchronet POP3 Server")
+- name: Synchronet-Mail-Server
+  rule:
+    - regexps:
+        header:
+            - synchronet smtp server
+    - regexps:
+        header:
+            - synchronet pop3 server

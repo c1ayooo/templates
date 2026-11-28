@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!-- loginPanel_shell_table -->" || title=="MailEnable - Webmail" || body="class=\"loginPanel_botLeft_div" || (protocol="smtp" && banner="MailEnable") || banner="MailEnable POP3 Server")
+- name: MailEnable
+  rule:
+    - regexps:
+        body:
+            - <!-- loginpanel_shell_table -->
+    - regexps:
+        body:
+            - class="loginpanel_botleft_div
+    - regexps:
+        header:
+            - mailenable pop3 server

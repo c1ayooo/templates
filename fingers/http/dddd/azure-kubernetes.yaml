@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kubernetes dashboard" || body="href=\"assets/images/kubernetes-logo.png" || body="<article class=\"post kubernetes" || body="<b>KUBERNETES</b> listening" || body="value=\"kubernetes" || header="realm=\"kubernetes" || banner="realm=\"kubernetes" || title="Kubernetes CI" || ((body="/healthz" || body="/metrics") && body="paths" && header="application/json")) || (title=="Welcome to Azure Kuber…
+- name: Azure-Kubernetes
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kubernetes dashboard
+    - regexps:
+        regexp:
+            - href="assets/images/kubernetes-logo\.png
+    - regexps:
+        body:
+            - <article class="post kubernetes
+    - regexps:
+        body:
+            - <b>kubernetes</b> listening
+    - regexps:
+        body:
+            - value="kubernetes
+    - regexps:
+        regexp:
+            - realm="kubernetes
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kubernetes CI

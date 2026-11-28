@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="易维平台</h1>")
+- name: Yi Wei Help Station-Yiwei Platform
+  rule:
+    - regexps:
+        body:
+            - 易维平台</h1>

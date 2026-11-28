@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Asterisk PBX")
+- name: Asterisk-PBX
+  rule:
+    - regexps:
+        regexp:
+            - asterisk pbx

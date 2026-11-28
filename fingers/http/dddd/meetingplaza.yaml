@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="MeetingPlaza HTTP Tunneling" || header="InterSpace HTTP Tunneling" || banner="InterSpace HTTP Tunneling")
+- name: MeetingPlaza
+  rule:
+    - regexps:
+        body:
+            - meetingplaza http tunneling
+    - regexps:
+        header:
+            - interspace http tunneling

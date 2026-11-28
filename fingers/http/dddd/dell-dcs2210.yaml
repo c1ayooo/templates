@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"serverinfo\"> DCS2210")
+- name: DELL-DCS2210
+  rule:
+    - regexps:
+        body:
+            - id="serverinfo"> dcs2210

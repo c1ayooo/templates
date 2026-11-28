@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: InterNiche Technologies WebServer" || banner="server: InterNiche Technologies WebServer" || banner="InterNiche embFtp" || banner="InternicheSSHServer" || banner="InterNiche Telnet Server")
+- name: InterNiche-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: interniche technologies webserver'
+    - regexps:
+        header:
+            - interniche embftp
+    - regexps:
+        header:
+            - internichesshserver
+    - regexps:
+        header:
+            - interniche telnet server

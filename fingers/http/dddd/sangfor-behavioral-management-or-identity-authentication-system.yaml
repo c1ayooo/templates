@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="isHighPerformance : !!SFIsHighPerformance,") || (((title=="上网认证系统" || header="SinforHttpd") && body="<a href=\"/webAuth/\">") || (body="身份认证系统" && body="class=\"info-inner\""))
+- name: SangFor- Behavioral Management or Identity Authentication System
+  rule:
+    - regexps:
+        body:
+            - 'ishighperformance : !!sfishighperformance,'

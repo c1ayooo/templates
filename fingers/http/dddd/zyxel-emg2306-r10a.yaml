@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"modelname\">EMG2306-R10A")
+- name: ZyXEL-EMG2306-R10A
+  rule:
+    - regexps:
+        body:
+            - class="modelname">emg2306-r10a

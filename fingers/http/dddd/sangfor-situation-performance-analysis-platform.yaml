@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.sessionStorage.removeItem('serialCheckObj')" || body="src=\"/apps/secvisual/static/js/runtime.js?" || body="url: '../auth_manage/Auth_manage/on_login'")
+- name: SangFor - Situation Performance Analysis Platform
+  rule:
+    - regexps:
+        body:
+            - window.sessionstorage.removeitem('serialcheckobj')
+    - regexps:
+        body:
+            - src="/apps/secvisual/static/js/runtime.js?
+    - regexps:
+        body:
+            - 'url: ''../auth_manage/auth_manage/on_login'''

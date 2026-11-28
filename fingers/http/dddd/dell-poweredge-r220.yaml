@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="POWEREDGE-R220" || cert="POWEREDGE-R220" || header="POWEREDGE-R220")
+- name: DELL-POWEREDGE-R220
+  rule:
+    - regexps:
+        header:
+            - poweredge-r220

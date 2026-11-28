@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="i3geo")
+- name: Portal-do-Software-Publico-Brasileiro-i3geo
+  rule:
+    - regexps:
+        body:
+            - i3geo

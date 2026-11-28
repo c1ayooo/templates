@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="TEW-740APBO</div>" || title="TEW-740APBO" || banner="Etag: \"2009-6\"")
+- name: TRENDnet-TEW-740APBO
+  rule:
+    - regexps:
+        body:
+            - tew-740apbo</div>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TEW-740APBO
+    - regexps:
+        header:
+            - 'etag: "2009-6"'

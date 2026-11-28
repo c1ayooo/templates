@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body=">CenturyLink&reg; Modem Configuration Zyxel PK5001Z<" && body!="CenturyLink.com</a>") || banner="PK5001Z login")
+- name: ZyXEL-PK5001Z
+  rule:
+    - regexps:
+        header:
+            - pk5001z login

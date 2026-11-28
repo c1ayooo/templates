@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="网络攻击阻断系统")
+- name: One - Net Shield K01
+  rule:
+    - regexps:
+        body:
+            - 网络攻击阻断系统

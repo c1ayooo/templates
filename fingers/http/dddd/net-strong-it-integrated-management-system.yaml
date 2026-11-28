@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网强it综合管理系统" || (body="var base_path = '/StormWeb';" && body="NetStrong"))
+- name: Net strong-IT integrated management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网强it综合管理系统

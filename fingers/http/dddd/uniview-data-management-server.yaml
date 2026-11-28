@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="数据管理服务器" || body="/webui/switch.php" || body="cur_type=\"DEVTYPE_MS8500\";" || body="value=DEVTYPE_DM8500 selected>DM8500" || body="cur_type=\"DEVTYPE_DM8500")
+- name: UNIVIEW-Data Management Server
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*数据管理服务器
+    - regexps:
+        body:
+            - /webui/switch.php
+    - regexps:
+        body:
+            - cur_type="devtype_ms8500";
+    - regexps:
+        body:
+            - value=devtype_dm8500 selected>dm8500
+    - regexps:
+        body:
+            - cur_type="devtype_dm8500

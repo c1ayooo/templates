@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SVR2816客户端下载" || body="<a href=\"download/SVR2816 Quick Start Guide.pdf")
+- name: Kedacom-SVR2816
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SVR2816客户端下载
+    - regexps:
+        body:
+            - <a href="download/svr2816 quick start guide.pdf

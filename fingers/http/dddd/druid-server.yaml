@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"Druid server" || header="realm=\"Druid server")
+- name: druid-server
+  rule:
+    - regexps:
+        header:
+            - realm="druid server

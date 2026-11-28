@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var modelname=\"Archer MR400\"")
+- name: TP_LINK-Archer-MR400
+  rule:
+    - regexps:
+        body:
+            - var modelname="archer mr400"

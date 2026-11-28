@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="SSLVPNLANG" || banner="SSLVPNLANG"  || body="_FJ_SSLVPN_login")
+- name: Fujitsu-VPN
+  rule:
+    - regexps:
+        header:
+            - sslvpnlang
+    - regexps:
+        body:
+            - _fj_sslvpn_login

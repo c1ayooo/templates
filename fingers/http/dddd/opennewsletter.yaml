@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"http://netmeans.net\">NetMeans.Net" || body="This software is based on the OpenNewsletter project")
+- name: OpenNewsletter
+  rule:
+    - regexps:
+        body:
+            - href="http://netmeans.net">netmeans.net
+    - regexps:
+        body:
+            - this software is based on the opennewsletter project

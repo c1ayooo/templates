@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="js/base/fastjson" || body="var json = JSON.parse")
+- name: Fastjson
+  rule:
+    - regexps:
+        body:
+            - js/base/fastjson
+    - regexps:
+        body:
+            - var json = json.parse

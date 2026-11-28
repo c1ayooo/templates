@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="D-Link 802.11b+ AP" || banner="D-Link Access Point" || banner="D-link Corp. Access Point")
+- name: DLink-Access-Point
+  rule:
+    - regexps:
+        header:
+            - d-link 802.11b+ ap
+    - regexps:
+        header:
+            - d-link access point
+    - regexps:
+        header:
+            - d-link corp. access point

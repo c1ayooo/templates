@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="ERPNext") || (body="/erpnext")
+- name: ERPNext
+  rule:
+    - regexps:
+        header:
+            - erpnext
+    - regexps:
+        body:
+            - /erpnext

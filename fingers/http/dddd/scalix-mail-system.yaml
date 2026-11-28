@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Scalix IMAP" || banner="Scalix POP3" || banner="Scalix SMTP")
+- name: Scalix-mail system
+  rule:
+    - regexps:
+        header:
+            - scalix imap
+    - regexps:
+        header:
+            - scalix pop3
+    - regexps:
+        header:
+            - scalix smtp

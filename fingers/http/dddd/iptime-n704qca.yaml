@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"/images2/login_title.n704qc.gif\"" || title="ipTIME N704QCA")
+- name: ipTIME-N704QCA
+  rule:
+    - regexps:
+        body:
+            - '"/images2/login_title.n704qc.gif"'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ipTIME N704QCA

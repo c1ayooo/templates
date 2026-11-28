@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Cable/DSL Router" || banner="realm=\"Cable/DSL Router")
+- name: Cable/DSL-Router
+  rule:
+    - regexps:
+        header:
+            - realm="cable/dsl router

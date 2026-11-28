@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="silex SX-3000GB" || title="SX-3000GB")
+- name: Silex-SX-3000GB
+  rule:
+    - regexps:
+        header:
+            - silex sx-3000gb
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SX-3000GB

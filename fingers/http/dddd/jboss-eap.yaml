@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<h3>Your JBoss Enterprise Application Platform is running.</h3>" || title=="EAP 6" || body="href=\"eap.css")
+- name: JBoss-EAP
+  rule:
+    - regexps:
+        body:
+            - <h3>your jboss enterprise application platform is running.</h3>
+    - regexps:
+        body:
+            - href="eap.css

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(net263.wm.custom_login.homepage_init|/custom_login/js/net263_wm_util.js)"
+- name: 263-Enterprise-Mailbox
+  rule:
+    - regexps:
+        regexp:
+            - (net263.wm.custom_login.homepage_init|/custom_login/js/net263_wm_util.js)

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="RemObjects" && header!="couchdb" && header!="drupal") || title="ERLib - RemObjects" || body="content=\"RemObjects SDK" || body="RemObjects Software, LLC." || (banner="RemObjects" && banner!="couchdb" && banner!="drupal"))
+- name: RemObjects-DXSock
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ERLib - RemObjects
+    - regexps:
+        body:
+            - content="remobjects sdk
+    - regexps:
+        body:
+            - remobjects software, llc.

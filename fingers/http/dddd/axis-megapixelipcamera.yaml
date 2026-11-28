@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MegapixelIPCamera" || (header="realm=\"Megapixel IP Camera") || header="realm=\"Megapixel_IP_Camera" || banner="Mega-Pixel Network Camera")
+- name: AXIS-MegapixelIPCamera
+  rule:
+    - regexps:
+        header:
+            - realm="megapixelipcamera
+    - regexps:
+        header:
+            - realm="megapixel ip camera
+    - regexps:
+        header:
+            - realm="megapixel_ip_camera
+    - regexps:
+        header:
+            - mega-pixel network camera

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SuperSalon POS" || banner="realm=\"SuperSalon POS")
+- name: SuperSalon-POS
+  rule:
+    - regexps:
+        header:
+            - realm="supersalon pos

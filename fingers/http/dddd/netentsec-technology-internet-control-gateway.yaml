@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网康互联网控制网关" || title="网康科技·互联网控制网关" || (title="互联网控制网关" && body="北京网康科技有限公司") || (title="互联网控制网关" && body="function getSlotSerialNumber(slotID)"))
+- name: netentsec Technology - Internet Control Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网康互联网控制网关
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网康科技·互联网控制网关

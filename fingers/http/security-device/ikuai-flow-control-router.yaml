@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/resources/images/land_prompt_ico01.gif|<li><a href=\"http://www.ikuai8.com\" target=\"_blank\">官网</a></li>|src=/static/js/manifest.6513b08df486af67396b.js>)"
+- name: ikuai-flow-control-router
+  rule:
+    - regexps:
+        regexp:
+            - (/resources/images/land_prompt_ico01.gif|<li><a href="http://www.ikuai8.com" target="_blank">官网</a></li>|src=/static/js/manifest.6513b08df486af67396b.js>)

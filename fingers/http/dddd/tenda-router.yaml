@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="Tenda | LOGIN" || title="Tenda|登录" || title=="Tenda" || (title="Tenda " && title="Router") || (body="('TENDA '+sys_target+' Router');" && body!="href=\"http://www.nexxtsolutions.com/") || server="access to tenda " || body="background:url(tenda-logo-big.png)" || body="/css/tenda.css" || title="TENDA 11N无线路由器登录界面" || (title="Tenda Web Master" && (body="router to restor…
+- name: TENDA-router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tenda Web Master

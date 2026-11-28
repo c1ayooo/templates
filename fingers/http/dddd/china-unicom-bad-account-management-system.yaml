@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通坏账管理系统" || body="登录密码错误次数超过5次，帐号被锁定。请联系省坏账系统管理员，或发邮件解锁")
+- name: China Unicom - Bad Account Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通坏账管理系统
+    - regexps:
+        body:
+            - 登录密码错误次数超过5次，帐号被锁定。请联系省坏账系统管理员，或发邮件解锁

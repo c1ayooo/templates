@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/meiqia.js")
+- name: Containe - online customer service
+  rule:
+    - regexps:
+        body:
+            - /meiqia.js

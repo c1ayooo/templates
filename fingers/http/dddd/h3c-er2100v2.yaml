@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ER2100V2系统管理" || banner="H3C ER2100V2")
+- name: H3C-ER2100V2
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ER2100V2系统管理
+    - regexps:
+        regexp:
+            - h3c er2100v2

@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OpenAM（登录）" || body="action=\"/openam/UI/Login\"" || header="OpenAM Web Agent" || banner="/OpenAM/UI/Login.jsp" || banner="/openam/XUI/" || banner="OpenAM Web Agent" || banner="openam/SSORedirect" || banner="OpenAM-11.0.0")
+- name: OpenAM
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OpenAM（登录）
+    - regexps:
+        regexp:
+            - action="/openam/ui/login"
+    - regexps:
+        header:
+            - openam web agent
+    - regexps:
+        regexp:
+            - /openam/ui/login\.jsp
+    - regexps:
+        regexp:
+            - /openam/xui/
+    - regexps:
+        header:
+            - openam/ssoredirect
+    - regexps:
+        header:
+            - openam-11.0.0

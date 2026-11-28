@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="JavaMelody" && banner="X-Application-Context") || (header="JavaMelody" && header="X-Application-Context") || body="<a href=\"monitoring\" target=\"_new\">JavaMelody监控</a>" || body="<a href=\"/internal/javamelody\">java melody monitoring</a>")
+- name: JavaMelody
+  rule:
+    - regexps:
+        body:
+            - <a href="monitoring" target="_new">javamelody监控</a>
+    - regexps:
+        body:
+            - <a href="/internal/javamelody">java melody monitoring</a>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="D401</font></div>")
+- name: ZTE-D401
+  rule:
+    - regexps:
+        body:
+            - d401</font></div>

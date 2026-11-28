@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: header ~= "(x-mas-server)"
+- name: TRS-MAS
+  rule:
+    - regexps:
+        regexp:
+            - (x-mas-server)

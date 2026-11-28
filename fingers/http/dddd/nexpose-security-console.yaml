@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="/nexpose-dark.min.css" && (body="siloSelect" || body="setStatusMessageTimer")) || body="<label for=\"nexposeccpassword\">Password</label>")
+- name: NeXpose-Security-Console
+  rule:
+    - regexps:
+        body:
+            - <label for="nexposeccpassword">password</label>

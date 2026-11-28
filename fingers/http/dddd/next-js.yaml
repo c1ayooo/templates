@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By: Next.js") || (body="<a href=\"https://nextjs.org/") || (body="/_next/static")
+- name: Next.js
+  rule:
+    - regexps:
+        header:
+            - 'x-powered-by: next.js'
+    - regexps:
+        body:
+            - <a href="https://nextjs.org/
+    - regexps:
+        body:
+            - /_next/static

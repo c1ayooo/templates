@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="tq.cn/floatcard?" || title="TQ云呼叫中心")
+- name: Cloud call center - customer service products
+  rule:
+    - regexps:
+        regexp:
+            - tq\.cn/floatcard\?
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TQ云呼叫中心

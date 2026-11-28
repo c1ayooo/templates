@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AC-Sunnada-Access " || body="三元达通讯 - 集中无线控制器'")
+- name: Sunnada-centralized wireless controller
+  rule:
+    - regexps:
+        header:
+            - ac-sunnada-access
+    - regexps:
+        body:
+            - 三元达通讯 - 集中无线控制器'

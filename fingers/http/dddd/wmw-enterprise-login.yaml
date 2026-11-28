@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="WMW Enterprise login") || (body="Welcome to the WMW dashboard")
+- name: WMW-Enterprise-Login
+  rule:
+    - regexps:
+        body:
+            - wmw enterprise login
+    - regexps:
+        body:
+            - welcome to the wmw dashboard

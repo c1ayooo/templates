@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelName>LG Smart TV</modelName>" || body="<friendlyName>LG Smart TV</friendlyName>" || body="<friendlyName>[LG] SMART TV")
+- name: LG-Smart-TV
+  rule:
+    - regexps:
+        body:
+            - <modelname>lg smart tv</modelname>
+    - regexps:
+        body:
+            - <friendlyname>lg smart tv</friendlyname>
+    - regexps:
+        body:
+            - <friendlyname>[lg] smart tv

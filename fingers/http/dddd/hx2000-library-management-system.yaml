@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HX2000图书馆管理系统")
+- name: HX2000-library management system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HX2000图书馆管理系统

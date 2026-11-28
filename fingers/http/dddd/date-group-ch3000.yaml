@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Aurora Networks CH3000")
+- name: Date Group-CH3000
+  rule:
+    - regexps:
+        header:
+            - aurora networks ch3000

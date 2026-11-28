@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="iAUS/media/js/login/login.js")
+- name: Zhongke Henglun - Identification Self-Service System
+  rule:
+    - regexps:
+        body:
+            - iaus/media/js/login/login.js

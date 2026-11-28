@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Cobbler Web Interface") || (body="/cobbler_webui_content/") || (body="/cobbler_web/do_login")
+- name: Cobbler-Web-Interface
+  rule:
+    - regexps:
+        body:
+            - /cobbler_webui_content/
+    - regexps:
+        body:
+            - /cobbler_web/do_login

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NEC Color MultiWriter" || banner="NEC MultiWriter ")
+- name: NEC-MultiWriter
+  rule:
+    - regexps:
+        header:
+            - nec color multiwriter
+    - regexps:
+        header:
+            - nec multiwriter

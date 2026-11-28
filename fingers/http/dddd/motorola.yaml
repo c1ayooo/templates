@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Motorola" || banner="realm=\"Motorola")
+- name: MOTOROLA-公司产品
+  rule:
+    - regexps:
+        header:
+            - realm="motorola

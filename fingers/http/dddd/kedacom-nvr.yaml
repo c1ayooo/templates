@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NVR Station Web" || (body="location=\"index_cn.htm\";" && body="if(syslan == \"zh-cn") || title="WMS browse NVR")
+- name: Kedacom-NVR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NVR Station Web
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*WMS browse NVR

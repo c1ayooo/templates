@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="htmlJavascript/multibox/multibox.css" || title="Logger home - Datataker" || body="htmlJavascript/mootools.js" || body="htmlImages/mainBackground.png")
+- name: Thermo_Fisher-datataker
+  rule:
+    - regexps:
+        body:
+            - htmljavascript/multibox/multibox.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Logger home - Datataker
+    - regexps:
+        body:
+            - htmljavascript/mootools.js
+    - regexps:
+        body:
+            - htmlimages/mainbackground.png

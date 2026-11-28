@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天阗入侵检测" || (title="CyberSensor" && header="VSAppSrv1") || body="<div class=\"login_name\">天阗入侵检测与管理系统V7.0</div>")
+- name: Queen Stars - Tianzhu IDS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天阗入侵检测
+    - regexps:
+        body:
+            - <div class="login_name">天阗入侵检测与管理系统v7.0</div>

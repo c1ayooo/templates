@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Aria2 WebUI")
+- name: Aria2-WebUI
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Aria2 WebUI

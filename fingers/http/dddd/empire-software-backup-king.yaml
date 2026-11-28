@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by <a href=\"http://www.phome.net\" target=\"_blank\"><strong>EmpireBak</strong>" || body="<div align=\"center\">(<a href=\"doc.html\" target=\"_blank\">查看帝国备份王说明文档</a>)</div>" || title="帝国备份王后台登录")
+- name: Empire Software - Backup King
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.phome.net" target="_blank"><strong>empirebak</strong>
+    - regexps:
+        body:
+            - <div align="center">(<a href="doc.html" target="_blank">查看帝国备份王说明文档</a>)</div>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*帝国备份王后台登录

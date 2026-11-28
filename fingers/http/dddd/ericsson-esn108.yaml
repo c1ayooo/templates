@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ericsson ESN108")
+- name: Ericsson-ESN108
+  rule:
+    - regexps:
+        header:
+            - ericsson esn108

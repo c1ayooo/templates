@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/cgi-bin/login.cgi?requestname=|var msg = '对不起，集中管理平台暂不支持您当前使用的浏览器|var msg = '对不起, '+str+'暂不支持您当前使用的浏览器)"
+- name: SANGFOR-ManagementSystem
+  rule:
+    - regexps:
+        regexp:
+            - (/cgi-bin/login.cgi?requestname=|var msg = '对不起，集中管理平台暂不支持您当前使用的浏览器|var msg = '对不起, '+str+'暂不支持您当前使用的浏览器)

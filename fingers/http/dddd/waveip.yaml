@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<td><b>MAC</td><td id=\"unitMac")
+- name: WaveIP
+  rule:
+    - regexps:
+        body:
+            - <td><b>mac</td><td id="unitmac

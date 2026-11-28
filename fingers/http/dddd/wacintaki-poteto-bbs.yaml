@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.NineChime.com/products/\" title=\"Get your own free BBS!\">Wacintaki" || body="by <a href=\"http://suteki.nu\">RanmaGuy</a> and <a href=\"http://www.cellosoft.com\">Marcello</a>")
+- name: Wacintaki-Poteto-BBS
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.ninechime.com/products/" title="get your own free bbs!">wacintaki
+    - regexps:
+        body:
+            - by <a href="http://suteki.nu">ranmaguy</a> and <a href="http://www.cellosoft.com">marcello</a>

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="cplogin.model = \"AER1600LP4\"" || banner="AER1600LP4" || banner="Cradlepoint AER1600LP4")
+- name: cradlepoint-AER1600LP4
+  rule:
+    - regexps:
+        body:
+            - cplogin.model = "aer1600lp4"
+    - regexps:
+        header:
+            - aer1600lp4
+    - regexps:
+        regexp:
+            - cradlepoint aer1600lp4

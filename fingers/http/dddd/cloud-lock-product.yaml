@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="yunsuo_session_verify" || banner="yunsuo_session_verify" || (body="href=\"http://bbs.yunsuo.com.cn" &&  body="<img class=\"yunsuologo\""))
+- name: Cloud lock - product
+  rule:
+    - regexps:
+        regexp:
+            - yunsuo_session_verify

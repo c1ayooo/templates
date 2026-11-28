@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, ME360x Software")
+- name: Cisco-ME360x
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, me360x software

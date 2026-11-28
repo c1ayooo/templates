@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Mercury IP-Camera" || header="Mercury IP-Camera")
+- name: MERCURY-IP-Camera
+  rule:
+    - regexps:
+        header:
+            - mercury ip-camera

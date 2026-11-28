@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Cisco-WSA" || banner="Cisco-WSA")
+- name: Cisco-WSA
+  rule:
+    - regexps:
+        header:
+            - cisco-wsa

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CPPLUS NVR –Web View")
+- name: CP_PLUS-NVR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CPPLUS NVR –Web View

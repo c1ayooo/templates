@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url=ssobpm/SSOLogin.aspx")
+- name: Enterprise Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - url=ssobpm/ssologin.aspx

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Congratulations | Cloud Run") || (body="alt=\"A group celebrating" && body="Congratulations | Cloud Run")
+- name: Google-Cloud-Run-Default-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Congratulations \| Cloud Run

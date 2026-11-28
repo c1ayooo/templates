@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CradlePoint CBA250 Gateway")
+- name: cradlepoint-CBA250
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CradlePoint CBA250 Gateway

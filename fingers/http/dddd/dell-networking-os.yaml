@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Dell Networking OS")
+- name: Dell-Networking-OS
+  rule:
+    - regexps:
+        header:
+            - dell networking os

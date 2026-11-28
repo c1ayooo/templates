@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alert(\"欢迎使用 【管家婆分销ERP")
+- name: Let's take the software - Handhara Distribution ERP
+  rule:
+    - regexps:
+        body:
+            - alert("欢迎使用 【管家婆分销erp

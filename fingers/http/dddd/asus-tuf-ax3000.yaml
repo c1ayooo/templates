@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementsByClassName(\"model-name\")[0].innerhtml = \"TUF-AX3000\"" || body="class=\"prod_madelName\">TUF-AX3000</div>")
+- name: ASUS-TUF-AX3000
+  rule:
+    - regexps:
+        body:
+            - document.getelementsbyclassname("model-name")[0].innerhtml = "tuf-ax3000"
+    - regexps:
+        body:
+            - class="prod_madelname">tuf-ax3000</div>

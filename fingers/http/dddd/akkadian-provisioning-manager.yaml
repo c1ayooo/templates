@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Akkadian Provisioning Manager")
+- name: Akkadian-Provisioning-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Akkadian Provisioning Manager

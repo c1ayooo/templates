@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"extpb_host\"")
+- name: MIS
+  rule:
+    - regexps:
+        body:
+            - id="extpb_host"

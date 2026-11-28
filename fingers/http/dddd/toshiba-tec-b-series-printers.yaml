@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TOSHIBA TEC B-")
+- name: TOSHIBA-TEC-B series printers
+  rule:
+    - regexps:
+        header:
+            - toshiba tec b-

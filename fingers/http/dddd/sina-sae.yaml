@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="lib.sinaapp.com" || body="lib.sinaapp.com")
+- name: Sina-SAE
+  rule:
+    - regexps:
+        header:
+            - lib.sinaapp.com
+    - regexps:
+        body:
+            - lib.sinaapp.com

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通集团客户经理展业系统" || body="action=\"/system/login/login.shtml")
+- name: China Unicom - Group Customer Manager Exhibition System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通集团客户经理展业系统
+    - regexps:
+        body:
+            - action="/system/login/login.shtml

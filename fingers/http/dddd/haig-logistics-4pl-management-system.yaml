@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.cookie=\"4pl07username=\"+ArrayStr")
+- name: Haig Logistics-4PL Management System
+  rule:
+    - regexps:
+        body:
+            - document.cookie="4pl07username="+arraystr

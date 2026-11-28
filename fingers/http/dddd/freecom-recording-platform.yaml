@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="'FreeSet通信系统集中网管系统')" || title="FreeCom录音平台" || body="FreeCom录音平台---登录")
+- name: Freecom-recording platform
+  rule:
+    - regexps:
+        body:
+            - '''freeset通信系统集中网管系统'')'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FreeCom录音平台
+    - regexps:
+        body:
+            - freecom录音平台---登录

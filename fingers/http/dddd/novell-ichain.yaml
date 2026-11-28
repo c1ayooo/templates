@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"ICHAINErrors/alertbar.gif" || title=="Novell iChain" || title=="Novell Proxy" || header="Host name received is not for this web site" || banner="Host name received is not for this web site")
+- name: Novell-iChain
+  rule:
+    - regexps:
+        body:
+            - src="ichainerrors/alertbar.gif
+    - regexps:
+        header:
+            - host name received is not for this web site

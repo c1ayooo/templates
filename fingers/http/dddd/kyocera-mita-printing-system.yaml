@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KYOCERA MITA Printing System")
+- name: KYOCERA-MITA-Printing-System
+  rule:
+    - regexps:
+        header:
+            - kyocera mita printing system

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="This website is powered by Neos")
+- name: Neos-CMS
+  rule:
+    - regexps:
+        body:
+            - this website is powered by neos

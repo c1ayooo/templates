@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: GCDWebServer" || banner="server: GCDWebServer")
+- name: GCDWebServer
+  rule:
+    - regexps:
+        header:
+            - 'server: gcdwebserver'

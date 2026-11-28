@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="AutobahnPython") || (body="<h1>AutobahnPython" && body="</h1>")
+- name: Autobahn-Python-Webserver
+  rule:
+    - regexps:
+        regexp:
+            - 'server: autobahnpython'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Quickserve" || banner="Server: Quickserve")
+- name: Quickserve
+  rule:
+    - regexps:
+        header:
+            - 'server: quickserve'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(var apmainpage = 'ap/main.htm)"
+- name: Ruijie-WiFi
+  rule:
+    - regexps:
+        regexp:
+            - (var apmainpage = 'ap/main.htm)

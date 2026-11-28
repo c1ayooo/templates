@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="DSL-2888A")
+- name: D-Link-DSL-28881A
+  rule:
+    - regexps:
+        body:
+            - dsl-2888a

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"MW-6300AP" || banner="MW-6300AP")
+- name: NAVER-MW-6300AP
+  rule:
+    - regexps:
+        regexp:
+            - realm="mw-6300ap
+    - regexps:
+        header:
+            - mw-6300ap

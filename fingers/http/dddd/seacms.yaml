@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="seacms_path")
+- name: SeaCMS
+  rule:
+    - regexps:
+        regexp:
+            - seacms_path

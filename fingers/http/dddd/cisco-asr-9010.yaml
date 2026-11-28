@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ASR9010")
+- name: CISCO-ASR-9010
+  rule:
+    - regexps:
+        header:
+            - asr9010

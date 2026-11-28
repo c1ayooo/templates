@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="maxView Storage Manager" || body="action=\"/maxview/manager/login.xhtml")
+- name: Adaptec-maxView
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*maxView Storage Manager
+    - regexps:
+        body:
+            - action="/maxview/manager/login.xhtml

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天清异常流量检测")
+- name: Qi Ming Stars - Tiandong Abnormal Traffic Detection
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天清异常流量检测

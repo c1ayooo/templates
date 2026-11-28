@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="Jetty") || (server="jetty9") || (body="<h1>Jetty9 worked</h1>") || (body="<h1>Welcome to Jetty 9</h1>") || (title="Welcome to Jetty") || (body="<a href=\"http://www.eclipse.org/jetty/\">http://www.eclipse.org/jetty</a>")
+- name: Eclipse-Jetty
+  rule:
+    - regexps:
+        regexp:
+            - 'server: jetty'
+    - regexps:
+        regexp:
+            - 'server: jetty9'
+    - regexps:
+        body:
+            - <h1>jetty9 worked</h1>
+    - regexps:
+        body:
+            - <h1>welcome to jetty 9</h1>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Welcome to Jetty
+    - regexps:
+        body:
+            - <a href="http://www.eclipse.org/jetty/">http://www.eclipse.org/jetty</a>

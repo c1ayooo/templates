@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="eureka/css/wro.css" || (header="eureka-server" && header="X-Application-Context") || (banner="eureka-server" && banner="X-Application-Context") || title=="Eureka" || (body="<td><b>APOLLO-ADMINSERVICE</b></td>"))
+- name: Eureka-Server
+  rule:
+    - regexps:
+        regexp:
+            - eureka/css/wro\.css
+    - regexps:
+        regexp:
+            - <td><b>apollo-adminservice</b></td>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: OpenTV" || banner="Server: OpenTV")
+- name: NAGRA-OpenTV
+  rule:
+    - regexps:
+        header:
+            - 'server: opentv'

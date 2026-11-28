@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="modusGate ESMTP Receiver")
+- name: Vircom-modusGate
+  rule:
+    - regexps:
+        header:
+            - modusgate esmtp receiver

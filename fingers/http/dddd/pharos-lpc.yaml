@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Pharos LPC" || header="realm=\"PharosLPC" || banner="realm=\"PharosLPC")
+- name: Pharos-LPC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Pharos LPC
+    - regexps:
+        header:
+            - realm="pharoslpc

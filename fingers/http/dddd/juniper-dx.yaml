@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Juniper DX" || body="<img alt=\"\" src=\"i/dx02.gif" || ( server="DX " && server="WebUI"))
+- name: Juniper-DX
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Juniper DX
+    - regexps:
+        body:
+            - <img alt="" src="i/dx02.gif

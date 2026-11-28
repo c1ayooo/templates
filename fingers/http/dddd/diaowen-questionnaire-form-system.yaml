@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="调问-专业且开源的问卷表单系统" || body="Powered by <a href=\"http://www.dwsurvey.net\" style=")
+- name: DIAOWEN-questionnaire form system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*调问-专业且开源的问卷表单系统
+    - regexps:
+        body:
+            - powered by <a href="http://www.dwsurvey.net" style=

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: WowzaStreamingEngine" || banner="Server: WowzaStreamingEngine")
+- name: WOWZA-WowzaStreamingEngine
+  rule:
+    - regexps:
+        header:
+            - 'server: wowzastreamingengine'

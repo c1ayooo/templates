@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Scr|pta" || body="Baikal</b>Miner")
+- name: BAIKAL-Miner
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Scr\|pta
+    - regexps:
+        body:
+            - baikal</b>miner

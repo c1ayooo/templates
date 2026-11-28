@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/WebApi/encrypt/js-sha1/build/sha1.min.js")
+- name: 绿盟BAS日志数据安全性分析系统
+  rule:
+    - regexps:
+        body:
+            - src="/webapi/encrypt/js-sha1/build/sha1.min.js

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Packet Power Ethernet Gateway" || banner="Packet Power EG4 Ethernet Gateway")
+- name: Packet-Power-Ethernet-Gateway
+  rule:
+    - regexps:
+        header:
+            - packet power ethernet gateway
+    - regexps:
+        header:
+            - packet power eg4 ethernet gateway

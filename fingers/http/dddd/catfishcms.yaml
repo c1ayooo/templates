@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<img alt=\"Catfish(鲶鱼)\"")
+- name: catfishcms
+  rule:
+    - regexps:
+        body:
+            - <img alt="catfish(鲶鱼)"

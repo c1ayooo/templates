@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(gzsa. all rights reserved</span>)"
+- name: Gzsa-Intranet-security
+  rule:
+    - regexps:
+        regexp:
+            - (gzsa. all rights reserved</span>)

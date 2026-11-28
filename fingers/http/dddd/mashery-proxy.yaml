@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Mashery Proxy" || header="x-mashery-" || banner="Server: Mashery Proxy" || banner="x-mashery-")
+- name: Mashery-Proxy
+  rule:
+    - regexps:
+        header:
+            - 'server: mashery proxy'
+    - regexps:
+        header:
+            - x-mashery-

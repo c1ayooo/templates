@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<span>SAMSUNG AP MANAGER</span>" || title="Samsung AP")
+- name: SAMSUNG-AP
+  rule:
+    - regexps:
+        body:
+            - <span>samsung ap manager</span>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Samsung AP

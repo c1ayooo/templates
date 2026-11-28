@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"ver_title\">S5100")
+- name: SANGFOR-S5100
+  rule:
+    - regexps:
+        body:
+            - id="ver_title">s5100

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Linksys E2500" || header="LinksysE2500" || header="Linksys_E2500" || banner="Linksys E2500" || banner="Linksys-E2500" || (body="var mmc = {" && body="Linksys E2500"))
+- name: LINKSYS-E2500
+  rule:
+    - regexps:
+        header:
+            - linksys e2500
+    - regexps:
+        header:
+            - linksyse2500
+    - regexps:
+        header:
+            - linksys_e2500
+    - regexps:
+        header:
+            - linksys-e2500

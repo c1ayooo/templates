@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<br>欢迎使用E-Cash系统")
+- name: ECash-System
+  rule:
+    - regexps:
+        body:
+            - <br>欢迎使用e-cash系统

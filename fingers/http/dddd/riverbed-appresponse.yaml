@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="UiWebInsights/WebInsights.html")
+- name: Riverbed-AppResponse
+  rule:
+    - regexps:
+        body:
+            - uiwebinsights/webinsights.html

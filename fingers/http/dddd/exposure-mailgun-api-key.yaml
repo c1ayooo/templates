@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(?i)(?:mailgun|mg).{0,20}key-([a-z0-9]{32})\\b")
+- name: Exposure-Mailgun-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - (?i)(?:mailgun|mg).{0,20}key-([a-z0-9]{32})\b

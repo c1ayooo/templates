@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR R8000" || banner="NETGEAR R8000" || banner="Netgear R8000" || banner="Netgear-R8000")
+- name: NETGEAR-R8000
+  rule:
+    - regexps:
+        regexp:
+            - netgear r8000
+    - regexps:
+        regexp:
+            - netgear-r8000

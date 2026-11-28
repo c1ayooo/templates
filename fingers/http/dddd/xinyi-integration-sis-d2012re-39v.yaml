@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SIS-D2012RE-39V" || banner="realm=\"SIS-D2012RE-39V")
+- name: Xinyi Integration -SIS-D2012RE-39V
+  rule:
+    - regexps:
+        header:
+            - realm="sis-d2012re-39v

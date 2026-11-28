@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="title=\"请使用系统账号或域账号登录\" class=\"inputText\"")
+- name: Maintenance and transformation information platform
+  rule:
+    - regexps:
+        body:
+            - title="请使用系统账号或域账号登录" class="inputtext"

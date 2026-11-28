@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="DL_MONITOR" || banner="DL_MONITOR")
+- name: IBM-DL_MONITOR
+  rule:
+    - regexps:
+        header:
+            - dl_monitor

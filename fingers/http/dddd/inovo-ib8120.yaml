@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="iNovo IB-8120-W21")
+- name: iNovo-IB8120
+  rule:
+    - regexps:
+        header:
+            - inovo ib-8120-w21

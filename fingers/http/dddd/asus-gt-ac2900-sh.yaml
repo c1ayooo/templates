@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="document.getElementsByClassName(\"model-name\")[0].innerhtml = \"GT-AC2900_SH\"")
+- name: ASUS-GT-AC2900_SH
+  rule:
+    - regexps:
+        body:
+            - document.getelementsbyclassname("model-name")[0].innerhtml = "gt-ac2900_sh"

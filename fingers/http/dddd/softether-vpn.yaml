@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="SoftEther VPN Server" || body="<li>Manage this VPN Server or VPN Bridge<ul>" || (banner="Content-Length: 1999" && cert="softether.net"))
+- name: SoftEther-VPN
+  rule:
+    - regexps:
+        body:
+            - <li>manage this vpn server or vpn bridge<ul>

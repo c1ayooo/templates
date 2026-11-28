@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: AkamaiGHost" || banner="Server: AkamaiGHost" || header="X-Akamai-Transformed" || header="Akamai-Ip: " || banner="X-Akamai-Transformed" || banner="Akamai-Ip: ") || (header="akamai-x-cache-on")
+- name: Akamai-CDN
+  rule:
+    - regexps:
+        header:
+            - 'server: akamaighost'
+    - regexps:
+        header:
+            - x-akamai-transformed
+    - regexps:
+        header:
+            - 'akamai-ip:'
+    - regexps:
+        header:
+            - akamai-x-cache-on

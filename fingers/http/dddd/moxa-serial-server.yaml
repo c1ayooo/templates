@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="ssh" && banner="moxa_1.0") || header="Server: MoxaHttp" || banner="Server: moxahttp")
+- name: MOXA-serial server
+  rule:
+    - regexps:
+        regexp:
+            - 'server: moxahttp'

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="TongWeb Server" || banner="Server: TongWeb Server")
+- name: Dongfang - Application Server Tongweb
+  rule:
+    - regexps:
+        regexp:
+            - tongweb server
+    - regexps:
+        regexp:
+            - 'server: tongweb server'

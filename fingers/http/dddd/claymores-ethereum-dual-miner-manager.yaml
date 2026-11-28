@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Claymore's Ethereum Dual Miner Manager" || banner="Claymore's Ethereum Dual Miner Manager")
+- name: Claymores-Ethereum-Dual-Miner-Manager
+  rule:
+    - regexps:
+        header:
+            - claymore's ethereum dual miner manager

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Net2Phone Init Page" || body="Net2Phone, Inc. All Rights")
+- name: Net2Phone
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Net2Phone Init Page
+    - regexps:
+        body:
+            - net2phone, inc. all rights

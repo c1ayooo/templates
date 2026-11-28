@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="Veritas NetBackup OpsCenter" && body="href=\"/opscenter/features/common/images/favicon.ico\"") || title="Veritas NetBackup Web Management Console")
+- name: Veritas-NetBackup
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Veritas NetBackup Web Management Console

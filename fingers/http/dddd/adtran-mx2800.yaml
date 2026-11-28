@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ADTRAN MX2800 DS3")
+- name: ADTRAN-MX2800
+  rule:
+    - regexps:
+        header:
+            - adtran mx2800 ds3

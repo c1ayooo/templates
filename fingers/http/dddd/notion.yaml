@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Notion – One workspace. Every team.") || (body="Notion Labs, Inc.")
+- name: Notion
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Notion – One workspace\. Every team\.
+    - regexps:
+        body:
+            - notion labs, inc.

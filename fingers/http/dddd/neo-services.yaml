@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Neo Services" || banner="realm=\"Neo Services")
+- name: Neo-Services
+  rule:
+    - regexps:
+        header:
+            - realm="neo services

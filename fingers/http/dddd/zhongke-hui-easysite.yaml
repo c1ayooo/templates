@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="GENERATOR\" content=\"EasySite" || body="Copyright 2009 by Huilan" || body="_DesktopModules_PictureNews" || header="EasySite-Compression" || banner="EasySite-Compression")
+- name: Zhongke Hui - Easysite
+  rule:
+    - regexps:
+        regexp:
+            - generator" content="easysite
+    - regexps:
+        regexp:
+            - copyright 2009 by huilan
+    - regexps:
+        body:
+            - _desktopmodules_picturenews
+    - regexps:
+        regexp:
+            - easysite-compression

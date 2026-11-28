@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="\\b(\\d+:AA[a-zA-Z0-9_-]{32,33})")
+- name: Exposure-Telegram-Bot-Token
+  rule:
+    - regexps:
+        regexp:
+            - \b(\d+:AA[a-zA-Z0-9_-]{32,33})

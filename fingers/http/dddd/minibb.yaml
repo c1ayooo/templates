@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<!--miniBB Copyright link" || body="Powered by <a href=\"http://www.minibb.")
+- name: MiniBB
+  rule:
+    - regexps:
+        body:
+            - <!--minibb copyright link
+    - regexps:
+        body:
+            - powered by <a href="http://www.minibb.

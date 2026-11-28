@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"/svnmedia/images/logo.svg\" alt=\"doit VR®\"")
+- name: DOITVR-Company Products
+  rule:
+    - regexps:
+        body:
+            - src="/svnmedia/images/logo.svg" alt="doit vr®"

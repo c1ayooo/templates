@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZyXEL NBG4104")
+- name: ZyXEL-NBG4104
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL NBG4104

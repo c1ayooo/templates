@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="{\"message\":\"page not found\"}" && port="2375") || (port="2375" && server="docker") || (header="X-Docker-Registry-Version" || header="X-Docker: PRODUCTION" || header="X-Docker-Container: nginx" || banner="X-Docker-Registry-Version" || banner="X-Docker: PRODUCTION" || banner="X-Docker-Container: nginx" || (banner="Server: Docker/" && banner!="couchdb" && banner!="drupal") || (header="Serve…
+- name: Docker-product
+  rule:
+    - regexps:
+        header:
+            - x-docker-registry-version
+    - regexps:
+        header:
+            - 'x-docker: production'
+    - regexps:
+        regexp:
+            - 'x-docker-container: nginx'

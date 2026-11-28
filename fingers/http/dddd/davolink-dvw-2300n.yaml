@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DVW-2300N")
+- name: DAVOLINK-DVW-2300N
+  rule:
+    - regexps:
+        header:
+            - dvw-2300n

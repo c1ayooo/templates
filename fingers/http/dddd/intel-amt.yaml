@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Intel(R) Standard Manageability " || banner="Server: Intel(R) Standard Manageability " || header="Server: Intel(R) Active Management Technology" || banner="Server: Intel(R) Active Management Technology")
+- name: Intel-AMT
+  rule:
+    - regexps:
+        header:
+            - 'server: intel(r) standard manageability'
+    - regexps:
+        header:
+            - 'server: intel(r) active management technology'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Campbell Scientific, Inc.")
+- name: Campbell_Scientific companies products
+  rule:
+    - regexps:
+        header:
+            - campbell scientific, inc.

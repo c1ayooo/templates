@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="vxTarget FTP server")
+- name: vxTarget-FTP
+  rule:
+    - regexps:
+        header:
+            - vxtarget ftp server

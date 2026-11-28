@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: MacHTTP" || banner="Server: MacHTTP")
+- name: MacHTTP
+  rule:
+    - regexps:
+        header:
+            - 'server: machttp'

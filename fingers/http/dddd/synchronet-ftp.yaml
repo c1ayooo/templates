@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Synchronet FTP Server")
+- name: Synchronet-FTP
+  rule:
+    - regexps:
+        header:
+            - synchronet ftp server

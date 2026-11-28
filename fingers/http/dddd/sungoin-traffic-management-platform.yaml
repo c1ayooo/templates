@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="尚景流量管理平台")
+- name: Sungoin-Traffic Management Platform
+  rule:
+    - regexps:
+        body:
+            - 尚景流量管理平台

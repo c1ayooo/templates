@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"spring-security-redirect\" value=\"/loginByCert\"" || title=="证书管理服务器")
+- name: Digital certification - certificate management server
+  rule:
+    - regexps:
+        regexp:
+            - name="spring-security-redirect" value="/loginbycert"

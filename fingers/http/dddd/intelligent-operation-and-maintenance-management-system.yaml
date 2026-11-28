@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"vimsPage/images/favicon.ico\"")
+- name: Intelligent operation and maintenance management system
+  rule:
+    - regexps:
+        body:
+            - href="vimspage/images/favicon.ico"

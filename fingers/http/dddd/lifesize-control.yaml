@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/LifeSizeControl/ASP/index.html" || header="LifeSizeControl" || banner="Liferay Portal")
+- name: LifeSize-Control
+  rule:
+    - regexps:
+        body:
+            - /lifesizecontrol/asp/index.html
+    - regexps:
+        header:
+            - lifesizecontrol
+    - regexps:
+        header:
+            - liferay portal

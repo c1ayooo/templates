@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="ProcessMaker Ver" || body="href=\"http://www.processmaker.com\" alt=\"ProcessMaker" || body="alt=\"Powered by ProcessMaker")
+- name: ProcessMaker
+  rule:
+    - regexps:
+        body:
+            - processmaker ver
+    - regexps:
+        body:
+            - href="http://www.processmaker.com" alt="processmaker
+    - regexps:
+        body:
+            - alt="powered by processmaker

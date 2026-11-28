@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ADTRAN MX408e" || header="realm=\"ADTRAN MX408e")
+- name: ADTRAN-MX408e
+  rule:
+    - regexps:
+        header:
+            - adtran mx408e
+    - regexps:
+        regexp:
+            - realm="adtran mx408e

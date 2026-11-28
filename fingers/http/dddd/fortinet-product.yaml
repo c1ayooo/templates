@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="console.error('Failed to parse language JSON')" || body="placeholder=\"Next FortiToken Code\"" || (body="href=\"/15248/css/jquery.ui.css\"" && cert="Fortinet") || (body="top.location=\"/login\"" && server="xxxxxxxx-xxxxx"))
+- name: Fortinet-product
+  rule:
+    - regexps:
+        body:
+            - console.error('failed to parse language json')
+    - regexps:
+        body:
+            - placeholder="next fortitoken code"

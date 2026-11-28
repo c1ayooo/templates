@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Citrix Login") || (title="Citrix ADC")
+- name: Citrix-ADC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Citrix Login
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Citrix ADC

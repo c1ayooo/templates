@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"H150N TR-069 Admin" || banner="realm=\"H150N TR-069 Admin")
+- name: DASAN-H150N
+  rule:
+    - regexps:
+        header:
+            - realm="h150n tr-069 admin

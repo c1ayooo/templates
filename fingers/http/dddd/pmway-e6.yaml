@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="鹏为软件 E6")
+- name: PMWAY-E6
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*鹏为软件 E6

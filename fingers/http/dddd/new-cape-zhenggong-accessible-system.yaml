@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"正普门禁系统" || banner="realm=\"正普门禁系统")
+- name: New Cape-Zhenggong Accessible System
+  rule:
+    - regexps:
+        header:
+            - realm="正普门禁系统

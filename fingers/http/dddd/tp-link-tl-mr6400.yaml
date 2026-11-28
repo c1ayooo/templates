@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TL-MR6400" || body="var modelname=\"TL-MR6400\"" || header="realm=\"TP-LINK LTE Wireless N Router MR6400" || header="TP-LINK MR6400" || banner="realm=\"TL-MR6400" || banner="realm=\"TP-LINK LTE Wireless N Router MR6400")
+- name: TP-LINK-TL-MR6400
+  rule:
+    - regexps:
+        header:
+            - realm="tl-mr6400
+    - regexps:
+        body:
+            - var modelname="tl-mr6400"
+    - regexps:
+        regexp:
+            - realm="tp-link lte wireless n router mr6400
+    - regexps:
+        regexp:
+            - tp-link mr6400

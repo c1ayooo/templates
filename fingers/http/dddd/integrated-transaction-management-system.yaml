@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location='/app/plus3c.do/login'")
+- name: Integrated transaction management system
+  rule:
+    - regexps:
+        body:
+            - window.location='/app/plus3c.do/login'

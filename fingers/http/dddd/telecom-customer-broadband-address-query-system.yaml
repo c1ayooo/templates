@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<strong>客户宽带地址查询")
+- name: Telecom customer broadband address query system
+  rule:
+    - regexps:
+        body:
+            - <strong>客户宽带地址查询

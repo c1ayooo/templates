@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="AmpGuard wifi setup")
+- name: AmpGuard-WIFI-Setup
+  rule:
+    - regexps:
+        body:
+            - ampguard wifi setup

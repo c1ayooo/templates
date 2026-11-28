@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="DomainMOD") || (body="<!-- Custom DomainMOD styles -->")
+- name: DomainMOD
+  rule:
+    - regexps:
+        body:
+            - <!-- custom domainmod styles -->

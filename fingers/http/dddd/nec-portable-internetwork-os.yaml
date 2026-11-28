@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NEC Portable Internetwork Core Operating System")
+- name: NEC-Portable-Internetwork-OS
+  rule:
+    - regexps:
+        header:
+            - nec portable internetwork core operating system

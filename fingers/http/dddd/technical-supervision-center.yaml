@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="background=\"img/ykyk/zuobian.gif")
+- name: Technical Supervision Center
+  rule:
+    - regexps:
+        body:
+            - background="img/ykyk/zuobian.gif

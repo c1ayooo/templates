@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Opzoon Technology Co., Ltd. Internetwork Operating System")
+- name: Opzoon-OS
+  rule:
+    - regexps:
+        header:
+            - opzoon technology co., ltd. internetwork operating system

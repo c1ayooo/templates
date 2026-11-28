@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered By ClientExec" || header="clientexec=" || banner="clientexec=")
+- name: ClientExec-corporate products
+  rule:
+    - regexps:
+        body:
+            - powered by clientexec
+    - regexps:
+        header:
+            - clientexec=

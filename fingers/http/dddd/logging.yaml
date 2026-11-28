@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/static/assets/yottaweb-elements/index.css" || title="日志易管理系统")
+- name: Logging
+  rule:
+    - regexps:
+        regexp:
+            - href="/static/assets/yottaweb-elements/index\.css
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*日志易管理系统

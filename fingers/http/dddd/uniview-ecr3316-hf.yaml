@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ECR3316-HF")
+- name: uniview-ECR3316-HF
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ECR3316-HF

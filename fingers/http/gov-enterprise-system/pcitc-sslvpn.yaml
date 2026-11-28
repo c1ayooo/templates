@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(src=\"new_style/placeholderfriend.js\")"
+- name: pcitc-SSLVPN
+  rule:
+    - regexps:
+        regexp:
+            - (src="new_style/placeholderfriend.js")

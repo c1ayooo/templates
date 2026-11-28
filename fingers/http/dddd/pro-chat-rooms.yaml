@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Pro Chat Rooms" || body="border=\"0\" alt=\"Pro Chat Rooms" || body="href='http://prochatrooms.com'>Pro Chat Rooms</a>")
+- name: Pro-Chat-Rooms
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Pro Chat Rooms
+    - regexps:
+        body:
+            - border="0" alt="pro chat rooms
+    - regexps:
+        body:
+            - href='http://prochatrooms.com'>pro chat rooms</a>

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SDT-CS3B1" || banner="SDT-CS3B1")
+- name: TELESQUARE-SDT-CS3B1
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SDT-CS3B1
+    - regexps:
+        header:
+            - sdt-cs3b1

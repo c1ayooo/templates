@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((title="吉大正元身份认证网关" || body="/jit_pnx_portal/" || header="Server: JIT_PNXCore1 web service") && body!="Server: couchdb") || banner="Server: JIT_PNXCore1 web service")
+- name: Ji Dagongyuan - Identification Gateway
+  rule:
+    - regexps:
+        regexp:
+            - 'server: jit_pnxcore1 web service'

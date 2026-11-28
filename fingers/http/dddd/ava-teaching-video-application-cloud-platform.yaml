@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"searchChoiceList\" class=\"searchChoiceList")
+- name: AVA-Teaching Video Application Cloud Platform
+  rule:
+    - regexps:
+        body:
+            - <div id="searchchoicelist" class="searchchoicelist

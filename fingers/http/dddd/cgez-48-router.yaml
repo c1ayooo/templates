@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="48 FE Ports Routing Switch(CGEZ-48)")
+- name: CGEZ-48-Router
+  rule:
+    - regexps:
+        header:
+            - 48 fe ports routing switch(cgez-48)

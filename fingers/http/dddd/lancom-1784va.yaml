@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="LANCOM 1784VA")
+- name: LANCOM-1784VA
+  rule:
+    - regexps:
+        header:
+            - lancom 1784va

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ProxyChain" || banner="Server: ProxyChain")
+- name: ProxyChains_NG
+  rule:
+    - regexps:
+        header:
+            - 'server: proxychain'

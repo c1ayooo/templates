@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="highcharts.js" || body="highcharts.min.js" || body="highcharts({" || body="highcharts()")
+- name: HIGHCHARTS
+  rule:
+    - regexps:
+        body:
+            - highcharts.js
+    - regexps:
+        body:
+            - highcharts.min.js
+    - regexps:
+        body:
+            - highcharts({
+    - regexps:
+        body:
+            - highcharts()

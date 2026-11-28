@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Netscape-Enterprise" || banner="Server: Netscape-Enterprise")
+- name: Oracle-Netscape-Enterprise
+  rule:
+    - regexps:
+        header:
+            - netscape-enterprise
+    - regexps:
+        regexp:
+            - 'server: netscape-enterprise'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Pax-Runner Remote Console")
+- name: PaxRunner-Remote-Console
+  rule:
+    - regexps:
+        header:
+            - pax-runner remote console

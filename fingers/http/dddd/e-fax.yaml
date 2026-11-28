@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- E-Fax - Login" || body="content=\"E-FAX ")
+- name: E-FAX
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- E-Fax - Login
+    - regexps:
+        body:
+            - content="e-fax

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"Cisco M690\"" || title="Cisco Content Security Management Appliance M690")
+- name: CISCO-M690
+  rule:
+    - regexps:
+        regexp:
+            - alt="cisco m690"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco Content Security Management Appliance M690

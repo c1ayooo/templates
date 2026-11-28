@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="www.smartlogic.com" || body="alt=\"Powered by Semaphore\"")
+- name: Semaphore
+  rule:
+    - regexps:
+        body:
+            - www.smartlogic.com
+    - regexps:
+        body:
+            - alt="powered by semaphore"

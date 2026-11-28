@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="InTouch Access Anywhere")
+- name: AVEVA-InTouch-Access-Anywhere-Secure-Gateway
+  rule:
+    - regexps:
+        body:
+            - intouch access anywhere

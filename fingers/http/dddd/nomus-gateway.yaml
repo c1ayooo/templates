@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NOMUS Gateway" || banner="Nomus GW" || banner="Nomus RB")
+- name: NOMUS-Gateway
+  rule:
+    - regexps:
+        header:
+            - nomus gateway
+    - regexps:
+        header:
+            - nomus gw
+    - regexps:
+        header:
+            - nomus rb

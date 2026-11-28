@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="\"Welcome to \" + \"SBG3500\" + \" Web" || banner="ZyXEL SBG3500")
+- name: ZyXEL-SBG3500
+  rule:
+    - regexps:
+        body:
+            - '"welcome to " + "sbg3500" + " web'
+    - regexps:
+        header:
+            - zyxel sbg3500

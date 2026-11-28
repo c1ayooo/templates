@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (protocol="snmp" && (banner="VRP (R) software" || banner="Huawei Technologies") || body="Copyright &copy; Huawei Technologies Co." || banner="Huawei Technologies Co., Ltd." || banner="Vendor: rndby/huawei" || (banner="Warning: Telnet is not a secure protocol, and it is recommended to use Stelnet" && ( banner="a private communication system" || banner="Huawei Technologies")) || cert="Huawei")
+- name: Huawei companies
+  rule:
+    - regexps:
+        regexp:
+            - copyright &copy; huawei technologies co\.
+    - regexps:
+        header:
+            - huawei technologies co., ltd.
+    - regexps:
+        header:
+            - 'vendor: rndby/huawei'

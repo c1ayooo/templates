@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="webcamXP" || header="Server: webcamXP 5" || banner="Server: webcamXP 5")
+- name: Webcamxp-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*webcamXP
+    - regexps:
+        header:
+            - 'server: webcamxp 5'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"t1\">安全、稳定、安全</div>")
+- name: Faripi-Internet of Things platform
+  rule:
+    - regexps:
+        body:
+            - id="t1">安全、稳定、安全</div>

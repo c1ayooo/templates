@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="TR-701NW")
+- name: TR-701NW
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*TR-701NW

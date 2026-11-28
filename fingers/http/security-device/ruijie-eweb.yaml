@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(<span class=\"resource\" mark=\"login.copyright\">锐捷网络</span>|login.getdeviceinfo)"
+- name: Ruijie--EWEB
+  rule:
+    - regexps:
+        regexp:
+            - (<span class="resource" mark="login.copyright">锐捷网络</span>|login.getdeviceinfo)

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Server: MobilityGuard" || body="Click here for more information about MobilityGuard") && body!="Server: couchdb") || banner="Server: MobilityGuard")
+- name: MobilityGuard companies
+  rule:
+    - regexps:
+        header:
+            - 'server: mobilityguard'

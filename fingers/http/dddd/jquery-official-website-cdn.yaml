@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="code.jquery.com" || body="code.jquery.com" || banner="code.jquery.com")
+- name: jQuery-official website CDN
+  rule:
+    - regexps:
+        header:
+            - code.jquery.com
+    - regexps:
+        regexp:
+            - code\.jquery\.com

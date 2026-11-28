@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中国联通会业核对系统")
+- name: China Unicom - Conference Catheter
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国联通会业核对系统

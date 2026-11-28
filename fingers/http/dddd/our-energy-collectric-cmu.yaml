@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Inloggning Collectric CMU")
+- name: OUR_ENERGY-Collectric-CMU
+  rule:
+    - regexps:
+        body:
+            - inloggning collectric cmu

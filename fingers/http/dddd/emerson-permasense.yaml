@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/permasense/app/webroot/flot/css/layout.print.ie.css")
+- name: Emerson-permasense
+  rule:
+    - regexps:
+        body:
+            - href="/permasense/app/webroot/flot/css/layout.print.ie.css

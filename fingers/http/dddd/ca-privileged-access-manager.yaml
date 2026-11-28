@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="CA Privileged Access Manager")
+- name: CA-Privileged-Access-Manager
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CA Privileged Access Manager

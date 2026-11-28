@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="rx_sesskey1") || (body="<meta name=\"generator\" content=\"Rhymix\" />")
+- name: Rhymix-CMS
+  rule:
+    - regexps:
+        header:
+            - rx_sesskey1
+    - regexps:
+        body:
+            - <meta name="generator" content="rhymix" />

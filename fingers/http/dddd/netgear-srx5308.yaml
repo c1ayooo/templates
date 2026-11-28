@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SRX5308 login: " || body="Gigabit Quad WAN SSL VPN Firewall SRX5308")
+- name: NETGEAR-SRX5308
+  rule:
+    - regexps:
+        header:
+            - 'srx5308 login:'
+    - regexps:
+        body:
+            - gigabit quad wan ssl vpn firewall srx5308

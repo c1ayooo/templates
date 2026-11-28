@@ -1,0 +1,22 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (icon_hash="-1827521324") || (path="defaultroot/evo/ipad/login.jsp" && title="Error提示") || (title="ezOFFICE" || body="EZOFFICEUSERNAME" || title="万户OA" || body="whirRootPath" || body="/defaultroot/js/cookie.js" || header="LocLan")
+- name: 万户网络-ezOFFICE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ezOFFICE
+    - regexps:
+        regexp:
+            - ezofficeusername
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*万户OA
+    - regexps:
+        body:
+            - whirrootpath
+    - regexps:
+        regexp:
+            - /defaultroot/js/cookie\.js
+    - regexps:
+        header:
+            - loclan

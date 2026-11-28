@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Marathon-Leader" || banner="X-Marathon-Leader" || title=="Marathon" || body="<div id=\"marathon\"></div>" || body="href=\"img/marathon-favicon.ico")
+- name: marathon
+  rule:
+    - regexps:
+        header:
+            - x-marathon-leader
+    - regexps:
+        body:
+            - <div id="marathon"></div>
+    - regexps:
+        body:
+            - href="img/marathon-favicon.ico

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: cisco-IOS" && body!="Server: couchdb") || (banner="Server: cisco-IOS" && banner!="couchdb" && banner!="drupal") || banner="Cisco Internetwork Operating System" || (protocol="snmp" && banner="Cisco IOS Software"))
+- name: Cisco-IOS
+  rule:
+    - regexps:
+        header:
+            - cisco internetwork operating system

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="db2 FTP server")
+- name: DB2-FTP
+  rule:
+    - regexps:
+        header:
+            - db2 ftp server

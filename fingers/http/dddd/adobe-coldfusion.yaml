@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cfajax/" || header="CFTOKEN" || banner="CFTOKEN" || body="ColdFusion.Ajax" || body="<cfscript>") || (body="ColdFusion documentation")
+- name: Adobe-ColdFusion
+  rule:
+    - regexps:
+        body:
+            - /cfajax/
+    - regexps:
+        header:
+            - cftoken
+    - regexps:
+        body:
+            - coldfusion.ajax
+    - regexps:
+        body:
+            - <cfscript>
+    - regexps:
+        body:
+            - coldfusion documentation

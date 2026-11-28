@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="ou=Enterprise UC&C ProductLine Video Surveillance PDU" || cert="Huawei, ou=Enterprise UC&C ProductLine, ou=Collaborative Applicantion PDU" || title="Huawei IPC" || (cert="Huawei" && cert="cn=HUAWEI IPC") || title=="HUAWEI SDC" || body="HoloSens <span class=\"logo-holoSens\">SDC</span>")
+- name: Huawei-camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Huawei IPC
+    - regexps:
+        body:
+            - holosens <span class="logo-holosens">sdc</span>

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="安拓.榕基网络隐患扫描系统" || header="Server: RJ-iTop" || banner="Server: RJ-iTop")
+- name: Software - Network hidden danger scanning system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*安拓\.榕基网络隐患扫描系统
+    - regexps:
+        regexp:
+            - 'server: rj-itop'

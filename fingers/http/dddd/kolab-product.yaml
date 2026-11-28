@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Kolab Groupware login" || body="content=\"Kolab")
+- name: Kolab-product
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Kolab Groupware login
+    - regexps:
+        body:
+            - content="kolab

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=" href=\"XBSJ/css/login.css\"")
+- name: Office platform
+  rule:
+    - regexps:
+        body:
+            - href="xbsj/css/login.css"

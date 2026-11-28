@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="//xfpverifyExec.jsp")
+- name: 齐治科技-堡垒机
+  rule:
+    - regexps:
+        body:
+            - //xfpverifyexec.jsp

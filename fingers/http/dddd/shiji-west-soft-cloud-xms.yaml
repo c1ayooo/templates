@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"xmsenv.exe\">系统运行环境" || title="西软云XMS")
+- name: Shiji - West Soft Cloud XMS
+  rule:
+    - regexps:
+        body:
+            - href="xmsenv.exe">系统运行环境
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*西软云XMS

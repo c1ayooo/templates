@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="PLANET IP Surveillance")
+- name: PLANET-webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*PLANET IP Surveillance

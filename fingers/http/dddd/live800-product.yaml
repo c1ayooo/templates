@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="live800" || header="Server: live800" || banner="Server: live800")
+- name: Live800- Product
+  rule:
+    - regexps:
+        header:
+            - live800
+    - regexps:
+        regexp:
+            - 'server: live800'

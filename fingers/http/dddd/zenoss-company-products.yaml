@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/zport/dmd/")
+- name: Zenoss-Company Products
+  rule:
+    - regexps:
+        body:
+            - /zport/dmd/

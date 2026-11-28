@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(style/base/jw.css|content=\"站点介绍\")"
+- name: Zfsoft-Educational-management-system
+  rule:
+    - regexps:
+        regexp:
+            - (style/base/jw.css|content="站点介绍")

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="中科新业网络安全审计系统")
+- name: Seentech-Network Sports
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中科新业网络安全审计系统

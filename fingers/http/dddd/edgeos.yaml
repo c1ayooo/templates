@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="EdgeOS") || banner="Welcome to EdgeOS")
+- name: EdgeOS
+  rule:
+    - regexps:
+        header:
+            - welcome to edgeos

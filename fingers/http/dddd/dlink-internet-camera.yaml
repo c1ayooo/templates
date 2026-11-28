@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: D-Link Internet Camera" || banner="Server: D-Link Internet Camera" || title="D-Link Internet Camera")
+- name: DLink-Internet-Camera
+  rule:
+    - regexps:
+        header:
+            - 'server: d-link internet camera'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*D-Link Internet Camera

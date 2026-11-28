@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="文网卫士安全路由器")
+- name: Wen Net Yilian - Wen Wang Guardian Safety Router
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*文网卫士安全路由器

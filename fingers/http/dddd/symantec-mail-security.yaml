@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Symantec Mail Security")
+- name: Symantec-Mail-Security
+  rule:
+    - regexps:
+        header:
+            - symantec mail security

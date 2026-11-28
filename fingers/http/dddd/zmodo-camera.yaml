@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="top.frames.frmResource.location = getXMLUrl" || body="name=\"mainFrame\" frameborder=\"0\"  src=\"play.html\"")
+- name: zmodo-camera
+  rule:
+    - regexps:
+        body:
+            - top.frames.frmresource.location = getxmlurl
+    - regexps:
+        body:
+            - name="mainframe" frameborder="0"  src="play.html"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/studentSign/toLogin.di" || body="/user/toUpdatePasswordPage.di")
+- name: Riicy-Rui Dr. Cloud Office System
+  rule:
+    - regexps:
+        body:
+            - /studentsign/tologin.di
+    - regexps:
+        body:
+            - /user/toupdatepasswordpage.di

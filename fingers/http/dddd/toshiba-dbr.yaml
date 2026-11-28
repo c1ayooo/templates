@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DBR-" || banner="DBR-")
+- name: Toshiba-DBR
+  rule:
+    - regexps:
+        regexp:
+            - realm="dbr-
+    - regexps:
+        header:
+            - dbr-

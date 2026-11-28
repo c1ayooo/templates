@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Total.js") || (header="Total.js")
+- name: Total.js
+  rule:
+    - regexps:
+        body:
+            - total.js
+    - regexps:
+        header:
+            - total.js

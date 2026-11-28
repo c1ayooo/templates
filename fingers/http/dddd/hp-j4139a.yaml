@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hewlett-Packard Company J4139A")
+- name: HP-J4139A
+  rule:
+    - regexps:
+        header:
+            - hewlett-packard company j4139a

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Express") || (body="Welcome to Express")
+- name: Express-Default-Page
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Express
+    - regexps:
+        body:
+            - welcome to express

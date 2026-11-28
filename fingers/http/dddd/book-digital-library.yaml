@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="UReader Digital Library" || body="content=\"UReader" || body="class=\"login-show-title\">DynoMedia Inc.</p>")
+- name: Book-Digital Library
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*UReader Digital Library
+    - regexps:
+        body:
+            - content="ureader
+    - regexps:
+        body:
+            - class="login-show-title">dynomedia inc.</p>

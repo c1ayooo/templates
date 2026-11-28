@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AirGate-3G")
+- name: AirGate-3G
+  rule:
+    - regexps:
+        header:
+            - airgate-3g

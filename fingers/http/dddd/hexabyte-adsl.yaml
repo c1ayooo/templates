@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Hexabyte ADSL" || banner="realm=\"Hexabyte ADSL")
+- name: Hexabyte-ADSL
+  rule:
+    - regexps:
+        header:
+            - realm="hexabyte adsl

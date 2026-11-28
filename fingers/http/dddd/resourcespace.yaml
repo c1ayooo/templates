@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="ResourceSpace") || (body="For copyright and license information see documentation/licenses/resourcespace.txt") || (body="var applicationname=\"ResourceSpace\";")
+- name: ResourceSpace
+  rule:
+    - regexps:
+        body:
+            - for copyright and license information see documentation/licenses/resourcespace.txt
+    - regexps:
+        body:
+            - var applicationname="resourcespace";

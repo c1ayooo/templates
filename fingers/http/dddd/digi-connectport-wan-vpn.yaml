@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ConnectPort WAN VPN" || header="realm=\"ConnectPort WAN VPN")
+- name: Digi-ConnectPort-WAN-VPN
+  rule:
+    - regexps:
+        header:
+            - connectport wan vpn
+    - regexps:
+        regexp:
+            - realm="connectport wan vpn

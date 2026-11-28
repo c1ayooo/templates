@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var productname = 'HG8240'" || body="var productname='HG8240'")
+- name: HUAWEI-HG8240
+  rule:
+    - regexps:
+        body:
+            - var productname = 'hg8240'
+    - regexps:
+        body:
+            - var productname='hg8240'

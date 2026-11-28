@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Vigil-DVR" || banner="Server: Vigil-DVR")
+- name: Vigil-DVR
+  rule:
+    - regexps:
+        header:
+            - 'server: vigil-dvr'

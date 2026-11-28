@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Hik-C10s login:")
+- name: HikVision-C10S video controller
+  rule:
+    - regexps:
+        header:
+            - 'hik-c10s login:'

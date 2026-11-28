@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FatPipe WARP")
+- name: FatPipe-WARP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FatPipe WARP

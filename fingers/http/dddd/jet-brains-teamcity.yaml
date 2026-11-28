@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Log in to TeamCity" || body="content=\"TeamCity (Log in to TeamCity" || header="Teamcity-Node-Id: MAIN_SERVER" || banner="Teamcity-Node-Id: MAIN_SERVER")
+- name: JET_BRAINS-TeamCity
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Log in to TeamCity
+    - regexps:
+        body:
+            - content="teamcity (log in to teamcity
+    - regexps:
+        header:
+            - 'teamcity-node-id: main_server'

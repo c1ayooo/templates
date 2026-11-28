@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="cplogin.model = \"CR4250-PoE\";" || body="cplogin.model = \"CR4250\";")
+- name: cradlepoint-CR4250
+  rule:
+    - regexps:
+        body:
+            - cplogin.model = "cr4250-poe";
+    - regexps:
+        body:
+            - cplogin.model = "cr4250";

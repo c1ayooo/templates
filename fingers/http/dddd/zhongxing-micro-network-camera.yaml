@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Boa/0.94.14rc18-ipcam" && header!="couchdb" && header!="drupal") || title="vilar IPCamera Login" || (body="classid='CLSID:67F77F18-5272-4875-B983-C7E8AF5517E4' codebase='/OCXCtrlSVAC.CAB" && body="#max{background:url(svac.png);width:121px;float:right}" && body!="Server: couchdb") || (protocol="rtsp" && banner="VISIONDIGI RTSP Server") || (body="value=\"ClientBin/Vimicro.Silverlight.Video…
+- name: Zhongxing Micro - Network Camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*vilar IPCamera Login

@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/static/templates/2013_01/index.css/" || body="javascript:document.form1.UNAME.focus()" || body="href=\"/static/images/tongda.ico\"" || body="<link rel=\"shortcut icon\" href=\"/images/tongda.ico\" />" || (body="OA提示：不能登录OA" && body="紧急通知：今日10点停电") || title="Office Anywhere 2013" || title="Office Anywhere 2015" || (body="tongda.ico" && (title="OA" || title=…
+- name: TDXK-通达OA
+  rule:
+    - regexps:
+        body:
+            - /static/templates/2013_01/index.css/
+    - regexps:
+        body:
+            - javascript:document.form1.uname.focus()
+    - regexps:
+        regexp:
+            - href="/static/images/tongda\.ico"
+    - regexps:
+        body:
+            - <link rel="shortcut icon" href="/images/tongda.ico" />
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Office Anywhere 2013
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Office Anywhere 2015
+    - regexps:
+        body:
+            - class="style1">新oa办公系统

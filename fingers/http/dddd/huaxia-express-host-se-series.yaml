@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location = \"login_simple.jsp\"")
+- name: Huaxia Express - Host SE Series
+  rule:
+    - regexps:
+        body:
+            - window.location = "login_simple.jsp"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ralink ADSL Modem")
+- name: Ralink-ADSL-Modem
+  rule:
+    - regexps:
+        header:
+            - ralink adsl modem

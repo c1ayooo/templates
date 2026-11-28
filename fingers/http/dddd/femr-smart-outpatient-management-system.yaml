@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/res/vendor/bootstrap-3.3.5/css/bootstrap.min.css" || body="/res/images/login-bg-1.png")
+- name: FEMR-Smart Outpatient Management System
+  rule:
+    - regexps:
+        regexp:
+            - /res/vendor/bootstrap-3\.3\.5/css/bootstrap\.min\.css
+    - regexps:
+        body:
+            - /res/images/login-bg-1.png

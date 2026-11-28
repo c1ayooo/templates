@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"alert alert-success hideme zoom-newmessage\"")
+- name: ZOOM-video conference
+  rule:
+    - regexps:
+        body:
+            - class="alert alert-success hideme zoom-newmessage"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="BTI Systems.;BTI 7000")
+- name: Juniper-BTI-7000
+  rule:
+    - regexps:
+        header:
+            - bti systems.;bti 7000

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科达磁盘阵列系统" || body="href=\"kstormon.exe")
+- name: Kedacom-disk array system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科达磁盘阵列系统
+    - regexps:
+        body:
+            - href="kstormon.exe

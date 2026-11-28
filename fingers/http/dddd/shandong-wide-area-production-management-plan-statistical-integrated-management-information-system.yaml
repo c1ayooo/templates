@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="生产经营计划统计一体化管理信息系统安装程序")
+- name: Shandong Wide Area - Production Management Plan Statistical Integrated Management Information System
+  rule:
+    - regexps:
+        body:
+            - 生产经营计划统计一体化管理信息系统安装程序

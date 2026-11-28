@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="url(Content/themes/default/images/mes/login.JPG)" || body="window.location=\"MES3X/WebUI/IPWeb\";")
+- name: MES-System
+  rule:
+    - regexps:
+        body:
+            - url(content/themes/default/images/mes/login.jpg)
+    - regexps:
+        body:
+            - window.location="mes3x/webui/ipweb";

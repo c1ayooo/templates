@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="/plc/webvisu.htm" || body="<param name=\"STARTVISU\" value=\"PLC_VISU\">" || title=="CoDeSys WebVisualization" || body="<APPLET codebase=. code=webvisu/WebVisu.class name=\"WebVisu" || header="Server: WAGO_Webs" || banner="/plc/webvisu.htm" || banner="Server: WAGO_Webs")
+- name: CODESYS-WebVisu
+  rule:
+    - regexps:
+        header:
+            - /plc/webvisu.htm
+    - regexps:
+        body:
+            - <param name="startvisu" value="plc_visu">
+    - regexps:
+        body:
+            - <applet codebase=. code=webvisu/webvisu.class name="webvisu
+    - regexps:
+        regexp:
+            - 'server: wago_webs'

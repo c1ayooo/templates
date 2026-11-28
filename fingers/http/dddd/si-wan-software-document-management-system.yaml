@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="$.cookie('sianglng' , null)")
+- name: Si Wan Software - Document Management System
+  rule:
+    - regexps:
+        body:
+            - $.cookie('sianglng' , null)

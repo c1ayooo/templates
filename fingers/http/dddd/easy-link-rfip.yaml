@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Easy-Link RFIP" || banner="realm=\"Easy-Link RFIP")
+- name: Easy-Link-RFIP
+  rule:
+    - regexps:
+        header:
+            - realm="easy-link rfip

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"chaxunBt white\" onclick=\"login()\"")
+- name: Unified identity integrated system
+  rule:
+    - regexps:
+        body:
+            - class="chaxunbt white" onclick="login()"

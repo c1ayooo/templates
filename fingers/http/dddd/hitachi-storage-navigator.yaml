@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Hitachi Device Manager - Storage Navigator" || (title=="Jumping..." && body="<form method=\"post\" action=\"./index.do\" name=\"frm\" />") || title="Jump to StorageNavigator2")
+- name: Hitachi-Storage-Navigator
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Hitachi Device Manager - Storage Navigator
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Jump to StorageNavigator2

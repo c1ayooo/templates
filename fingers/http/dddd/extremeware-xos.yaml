@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ExtremeWare XOS" || banner="ExtremeXOS")
+- name: ExtremeWare-XOS
+  rule:
+    - regexps:
+        regexp:
+            - extremeware xos
+    - regexps:
+        header:
+            - extremexos

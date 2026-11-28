@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: (body="model_names")
+- name: fastchat
+  rule:
+    - regexps:
+        body:
+            - model_names

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR R6300" || (body="var mmc = {" && body="Netgear R6300") || banner="Netgear R6300")
+- name: NETGEAR-R6300
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear r6300
+    - regexps:
+        regexp:
+            - netgear r6300

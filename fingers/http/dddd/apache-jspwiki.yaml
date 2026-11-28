@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="section-Main-WelcomeToApacheJSPWiki" || (body="/scripts/jspwiki-common.js" && body="jspwiki_print.css"))
+- name: APACHE-JSPWiki
+  rule:
+    - regexps:
+        body:
+            - section-main-welcometoapachejspwiki

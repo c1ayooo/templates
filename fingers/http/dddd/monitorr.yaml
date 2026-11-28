@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Monitorr | Monitorr")
+- name: Monitorr
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Monitorr \| Monitorr

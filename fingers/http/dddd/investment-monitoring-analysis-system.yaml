@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="function detectUserOnline()")
+- name: Investment monitoring analysis system
+  rule:
+    - regexps:
+        body:
+            - function detectuseronline()

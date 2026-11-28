@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Prestige 652H/HW" || banner="realm=\"Prestige 652H/HW")
+- name: ZyXEL-Prestige-652H/HW
+  rule:
+    - regexps:
+        header:
+            - realm="prestige 652h/hw

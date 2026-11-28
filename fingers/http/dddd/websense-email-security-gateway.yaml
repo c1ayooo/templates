@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Websense Email" || title="Websense Email Security Gateway" || banner="Websense Content Gateway Proxy")
+- name: Websense-Email-Security-Gateway
+  rule:
+    - regexps:
+        header:
+            - websense email
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Websense Email Security Gateway
+    - regexps:
+        header:
+            - websense content gateway proxy

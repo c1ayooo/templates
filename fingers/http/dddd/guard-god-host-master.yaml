@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"护卫神·主机大师 前台管理登录\"")
+- name: Guard God - Host Master
+  rule:
+    - regexps:
+        regexp:
+            - content="护卫神·主机大师 前台管理登录"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="LR77") || header="LR77-V2" || title="LR77-v2L")
+- name: Advantech-LR77
+  rule:
+    - regexps:
+        header:
+            - lr77-v2
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LR77-v2L

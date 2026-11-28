@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ZyXEL VSG1435" || banner="ZyXEL VSG1435")
+- name: ZyXEL-VSG1435
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZyXEL VSG1435
+    - regexps:
+        header:
+            - zyxel vsg1435

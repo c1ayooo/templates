@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Highfive_device_hand")
+- name: Highfive
+  rule:
+    - regexps:
+        body:
+            - highfive_device_hand

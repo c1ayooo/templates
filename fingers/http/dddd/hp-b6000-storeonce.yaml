@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"./theme/default/css/HP_fusion_management.css\"")
+- name: HP-B6000-StoreOnce
+  rule:
+    - regexps:
+        body:
+            - href="./theme/default/css/hp_fusion_management.css"

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Alcatel-EG692HW" || banner="Alcatel-EG682HW" || banner="Alcatel-EG662HW")
+- name: Alcatel_lucent-eg gateway
+  rule:
+    - regexps:
+        header:
+            - alcatel-eg692hw
+    - regexps:
+        header:
+            - alcatel-eg682hw
+    - regexps:
+        header:
+            - alcatel-eg662hw

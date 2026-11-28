@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"images/logo_cotsr.png\"" || title="中国人体器官分配与共享计算机系统")
+- name: Chinese body organ allocation and sharing computer system
+  rule:
+    - regexps:
+        body:
+            - src="images/logo_cotsr.png"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*中国人体器官分配与共享计算机系统

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="IMG src=\"IMAGES/blank.gif" && body="href=\"TCPIP.HTM\"") || header="realm=\"TL-PS110U" || banner="realm=\"TL-PS110U")
+- name: TP_LINK-TL-PS110U
+  rule:
+    - regexps:
+        header:
+            - realm="tl-ps110u

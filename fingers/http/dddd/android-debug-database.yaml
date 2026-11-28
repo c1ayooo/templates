@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Android Debug Database")
+- name: Android-Debug-Database
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Android Debug Database

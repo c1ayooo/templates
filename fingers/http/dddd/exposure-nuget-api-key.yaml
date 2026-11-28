@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(oy2[a-z0-9]{43})")
+- name: Exposure-NuGet-API-Key
+  rule:
+    - regexps:
+        regexp:
+            - (oy2[a-z0-9]{43})

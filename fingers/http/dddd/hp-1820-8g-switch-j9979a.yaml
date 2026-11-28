@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HP 1820-8G Switch J9979A")
+- name: HP-1820-8G-Switch-J9979A
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HP 1820-8G Switch J9979A

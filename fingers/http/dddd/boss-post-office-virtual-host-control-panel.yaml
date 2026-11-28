@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/public/js/util/xg_oyang.js")
+- name: Boss Post Office - Virtual Host Control Panel
+  rule:
+    - regexps:
+        body:
+            - /public/js/util/xg_oyang.js

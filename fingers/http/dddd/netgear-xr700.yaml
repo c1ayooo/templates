@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR XR700" || banner="Netgear XR700" || banner="NETGEAR-XR700")
+- name: NETGEAR-XR700
+  rule:
+    - regexps:
+        regexp:
+            - netgear xr700
+    - regexps:
+        regexp:
+            - netgear-xr700

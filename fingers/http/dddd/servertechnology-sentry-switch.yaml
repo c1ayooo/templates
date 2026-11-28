@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Sentry Switched " || banner="Sentry Smart ")
+- name: ServerTechnology-Sentry-Switch
+  rule:
+    - regexps:
+        header:
+            - sentry switched
+    - regexps:
+        header:
+            - sentry smart

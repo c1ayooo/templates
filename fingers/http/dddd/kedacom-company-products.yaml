@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="KEDACOM. All rights reserved." || header="realm=\"kedacom" || banner="realm=\"kedacom")
+- name: Kedacom-Company products
+  rule:
+    - regexps:
+        regexp:
+            - kedacom\. all rights reserved\.
+    - regexps:
+        regexp:
+            - realm="kedacom

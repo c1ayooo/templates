@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="armv4tl")
+- name: armv4tl
+  rule:
+    - regexps:
+        header:
+            - armv4tl

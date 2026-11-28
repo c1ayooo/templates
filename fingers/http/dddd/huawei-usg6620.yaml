@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Huawei USG6620" || banner="USG6620")
+- name: HUAWEI-USG6620
+  rule:
+    - regexps:
+        regexp:
+            - huawei usg6620
+    - regexps:
+        header:
+            - usg6620

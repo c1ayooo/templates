@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="GLPI_DB_OK") || (body="GLPI_SESSION_DIR_OK") || (body="GLPI_OK")
+- name: GLPI-Status-Page
+  rule:
+    - regexps:
+        body:
+            - glpi_db_ok
+    - regexps:
+        body:
+            - glpi_session_dir_ok
+    - regexps:
+        body:
+            - glpi_ok

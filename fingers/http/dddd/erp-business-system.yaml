@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="initFavoriteDevices(\"Login - ERP")
+- name: ERP business system
+  rule:
+    - regexps:
+        body:
+            - initfavoritedevices("login - erp

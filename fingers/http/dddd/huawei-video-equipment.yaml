@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="<html><body><script language=JavaScript>window.open('/CN/LOGIN.HTM','_top', null, true);</script></body></html>" || header="Host: huaweiVP") && body!="Server: couchdb") || banner="Host: huaweiVP")
+- name: Huawei-video equipment
+  rule:
+    - regexps:
+        header:
+            - 'host: huaweivp'

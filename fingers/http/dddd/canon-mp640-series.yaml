@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="nowrap>Canon MP640 series</td>")
+- name: Canon-MP640-series
+  rule:
+    - regexps:
+        body:
+            - nowrap>canon mp640 series</td>

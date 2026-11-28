@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/cgi-bin/webctrl.cgi?action=index_page")
+- name: 5VTechnologies-BlueAngelSoftwareSuite
+  rule:
+    - regexps:
+        body:
+            - /cgi-bin/webctrl.cgi?action=index_page

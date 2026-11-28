@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"ImageButton1\" src=\"images/yk.gif")
+- name: Equipment operation dynamic management system
+  rule:
+    - regexps:
+        body:
+            - id="imagebutton1" src="images/yk.gif

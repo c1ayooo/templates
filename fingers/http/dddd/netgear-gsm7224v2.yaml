@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://kbserver.netgear.com/products/GSM7224R.asp" || banner="GSM7224V2" || title="NetGear GSM7224V2")
+- name: NETGEAR-GSM7224V2
+  rule:
+    - regexps:
+        body:
+            - http://kbserver.netgear.com/products/gsm7224r.asp
+    - regexps:
+        header:
+            - gsm7224v2
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NetGear GSM7224V2

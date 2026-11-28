@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Tecal E6000 MM Center-" || (body="The standby MM can not view other board informations." && body="<td class='td' id='pssystemstate'></td>"))
+- name: HUAWEI-Tecal-E6000
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tecal E6000 MM Center-

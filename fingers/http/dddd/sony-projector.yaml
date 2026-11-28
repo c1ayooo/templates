@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"Projector" || header="realm=\"Projector" || ((body="<BODY onload=\"setWindowTitle();showIndex();\">" || body="<script type=\"text/javascript\" src=\"sonylogoJS.js\"></script>") && body!="server: couchdb"))
+- name: SONY-Projector
+  rule:
+    - regexps:
+        header:
+            - realm="projector

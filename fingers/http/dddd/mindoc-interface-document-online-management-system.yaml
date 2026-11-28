@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Mindoc-Version" || banner="Mindoc-Version" || (body="Powered by MinDoc" && header!="couchdb" && header!="boa") || title="MinDoc 接口文档在线管理系统")
+- name: Mindoc-Interface Document Online Management System
+  rule:
+    - regexps:
+        header:
+            - mindoc-version
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*MinDoc 接口文档在线管理系统

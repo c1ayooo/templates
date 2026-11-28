@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZXR10 3928E" || banner="ZXR10_3928E")
+- name: ZTE-ZXR10-3928E
+  rule:
+    - regexps:
+        header:
+            - zxr10 3928e
+    - regexps:
+        header:
+            - zxr10_3928e

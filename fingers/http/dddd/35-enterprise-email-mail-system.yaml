@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="switchingServerPopup" && body="35") || body="images/mail/35pushmail.app.png" || body="class=\"user_define_img_btn6\" href=\"http://help.mail.35.com/mailman/81.html")
+- name: 35 Enterprise Email - Mail System
+  rule:
+    - regexps:
+        body:
+            - images/mail/35pushmail.app.png
+    - regexps:
+        regexp:
+            - class="user_define_img_btn6" href="http://help\.mail\.35\.com/mailman/81\.html

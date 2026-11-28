@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: RGOS HTTP-Server" || header="Server: RGOS HTTP-Server")
+- name: Ruijie-RGOS
+  rule:
+    - regexps:
+        header:
+            - 'server: rgos http-server'

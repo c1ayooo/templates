@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="USG FLEX 100w")
+- name: Zyxel-USG-FLEX-100w
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*USG FLEX 100w

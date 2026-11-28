@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"TrueConf Server Guest Page\"")
+- name: TrueConf-Video Conference
+  rule:
+    - regexps:
+        body:
+            - content="trueconf server guest page"

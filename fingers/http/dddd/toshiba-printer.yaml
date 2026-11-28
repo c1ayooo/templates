@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<TITLE class=\"clsTitle1\">TopAccess</title>" || (body="<frameset name=\"TATopLevelFrameSet\" rows=\"*\"" && body="<frame name=\"TopLevelFrame\" src='FrameIndex.html?v= ") || body="if(location.href.indexOf(\"?main=EFILING\") == -1){" || banner="TOSHIBA e-")
+- name: Toshiba-Printer
+  rule:
+    - regexps:
+        body:
+            - <title class="clstitle1">topaccess</title>
+    - regexps:
+        body:
+            - if(location.href.indexof("?main=efiling") == -1){
+    - regexps:
+        header:
+            - toshiba e-

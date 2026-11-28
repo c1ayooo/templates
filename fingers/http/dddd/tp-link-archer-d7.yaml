@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="0.9.1 0.5 v002d.0 Build 140225 Rel.37189n" || banner="0.9.1 0.9 v002d.0 Build 141014 Rel.51158n" || banner="0.9.1 1.1 v002d.0 Build 150824 Rel.40904n" || banner="0.9.1 1.3 v002d.0 Build 150911 Rel.30949n" || banner="1.6.0 0.9.1 v002d.0 Build 160216 Rel.57110n")
+- name: TP-LINK-Archer-D7
+  rule:
+    - regexps:
+        header:
+            - 0.9.1 0.5 v002d.0 build 140225 rel.37189n
+    - regexps:
+        header:
+            - 0.9.1 0.9 v002d.0 build 141014 rel.51158n
+    - regexps:
+        header:
+            - 0.9.1 1.1 v002d.0 build 150824 rel.40904n
+    - regexps:
+        header:
+            - 0.9.1 1.3 v002d.0 build 150911 rel.30949n
+    - regexps:
+        header:
+            - 1.6.0 0.9.1 v002d.0 build 160216 rel.57110n

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="- OpenNeMaS administration" || body="content=\"OpenNemas ")
+- name: OpenNemas
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*- OpenNeMaS administration
+    - regexps:
+        body:
+            - content="opennemas

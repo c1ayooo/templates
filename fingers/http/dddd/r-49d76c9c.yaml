@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: IocpServer" || title="360企业安全部署" || (banner="Server: IocpServer" && banner!="couchdb" && banner!="drupal"))
+- name: 奇安信-企业安全部署
+  rule:
+    - regexps:
+        header:
+            - 'server: iocpserver'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*360企业安全部署

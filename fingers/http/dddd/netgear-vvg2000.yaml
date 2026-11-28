@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR VVG2000")
+- name: NETGEAR-VVG2000
+  rule:
+    - regexps:
+        regexp:
+            - netgear vvg2000

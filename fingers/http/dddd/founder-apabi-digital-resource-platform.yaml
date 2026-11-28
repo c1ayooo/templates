@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Default/apabi.css" || body="<link href=\"HTTP://apabi" || title="数字资源平台")
+- name: Founder-APABI Digital Resource Platform
+  rule:
+    - regexps:
+        body:
+            - default/apabi.css
+    - regexps:
+        body:
+            - <link href="http://apabi
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*数字资源平台

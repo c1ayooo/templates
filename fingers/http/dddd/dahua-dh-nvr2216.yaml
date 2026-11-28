@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NVR2216")
+- name: dahua-DH-NVR2216
+  rule:
+    - regexps:
+        header:
+            - nvr2216

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="碧海威高性能智能应用安全网关")
+- name: Bihewei High Performance Intelligent Application Safety Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*碧海威高性能智能应用安全网关

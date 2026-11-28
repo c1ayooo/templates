@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Brocade NetIron ")
+- name: Broadcom-Netiron router
+  rule:
+    - regexps:
+        header:
+            - brocade netiron

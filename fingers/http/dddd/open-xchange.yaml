@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="You need to enable JavaScript to access the Open-Xchange Server" || body="id=\"browserchecktext_id" || header="/ox6/ox.html" || banner="/ox6/ox.html")
+- name: Open-Xchange
+  rule:
+    - regexps:
+        body:
+            - you need to enable javascript to access the open-xchange server
+    - regexps:
+        body:
+            - id="browserchecktext_id
+    - regexps:
+        header:
+            - /ox6/ox.html

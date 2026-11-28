@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="March Networks Command Client")
+- name: March-video surveillance
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*March Networks Command Client

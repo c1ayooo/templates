@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to the Artica Web Administration Interface") || (icon_hash="-27821316")
+- name: Artica-Web-Proxy
+  rule:
+    - regexps:
+        body:
+            - welcome to the artica web administration interface

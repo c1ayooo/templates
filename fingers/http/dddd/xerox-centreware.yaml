@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"CentreWare_IS_Admin" || header="realm=\"CentreWare Internet Services" || banner="realm=\"CentreWare_IS_Admin" || banner="realm=\"CentreWare Internet Services")
+- name: Xerox-CentreWare
+  rule:
+    - regexps:
+        header:
+            - realm="centreware_is_admin
+    - regexps:
+        header:
+            - realm="centreware internet services

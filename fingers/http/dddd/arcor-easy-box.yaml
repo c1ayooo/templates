@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Arcor-Easy Box")
+- name: Arcor-Easy-Box
+  rule:
+    - regexps:
+        header:
+            - arcor-easy box

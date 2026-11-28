@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="powered by hdwiki!" || body="content=\"HDWiki" || body="http://kaiyuan.hudong.com?hf=hdwiki_copyright_kaiyuan" || header="hd_sid=" || banner="hd_sid=")
+- name: Headline Encyclopedia - HDWIKI
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*powered by hdwiki!
+    - regexps:
+        body:
+            - content="hdwiki
+    - regexps:
+        body:
+            - http://kaiyuan.hudong.com?hf=hdwiki_copyright_kaiyuan
+    - regexps:
+        header:
+            - hd_sid=

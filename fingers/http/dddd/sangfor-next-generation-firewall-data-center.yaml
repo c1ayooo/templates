@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.open(\"/LogInOut.php\", \"_top\"")
+- name: SangFor - Next Generation Firewall Data Center
+  rule:
+    - regexps:
+        regexp:
+            - window\.open\("/loginout\.php", "_top"

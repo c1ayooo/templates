@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="USG210" && banner!="USG2100") || title="USG210")
+- name: ZyXEL-USG210
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*USG210

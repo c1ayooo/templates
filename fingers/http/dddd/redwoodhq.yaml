@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="stylesheets/redwoodtheme/resources/js/azzurra.js")
+- name: redwoodhq
+  rule:
+    - regexps:
+        body:
+            - stylesheets/redwoodtheme/resources/js/azzurra.js

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((header="Canon Http Server" || title="iR-ADV" || body="<span id=\"deviceName\">iR-ADV" || header="Server: Catwalk") && body!="Server: couchdb") || banner="Server: Catwalk" || (protocol="snmp" && banner="Canon"))
+- name: Canon-print or copier
+  rule:
+    - regexps:
+        header:
+            - 'server: catwalk'

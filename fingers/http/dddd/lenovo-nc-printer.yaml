@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Lenovo NC-")
+- name: Lenovo-NC printer
+  rule:
+    - regexps:
+        header:
+            - lenovo nc-

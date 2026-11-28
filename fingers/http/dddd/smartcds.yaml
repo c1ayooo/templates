@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="smartcds Version" || header="Server: smartcds" || header="X-SmartCDS-Error" || banner="smartcds Version" || banner="Server: smartcds" || banner="X-SmartCDS-Error")
+- name: SmartCDS
+  rule:
+    - regexps:
+        header:
+            - smartcds version
+    - regexps:
+        header:
+            - 'server: smartcds'
+    - regexps:
+        header:
+            - x-smartcds-error

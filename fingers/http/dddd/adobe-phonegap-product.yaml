@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="phonegap.js" || body="cordova.js")
+- name: Adobe-PhoneGAP-product
+  rule:
+    - regexps:
+        body:
+            - phonegap.js
+    - regexps:
+        body:
+            - cordova.js

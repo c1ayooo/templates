@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"RemoveIEToolbar\" CLASSid=\"CLSID:2646205B-878C-11d1-B07C-0000C040BCDB\" codebase=\"dll/nskey.dll")
+- name: JWM-patrol products
+  rule:
+    - regexps:
+        body:
+            - id="removeietoolbar" classid="clsid:2646205b-878c-11d1-b07c-0000c040bcdb" codebase="dll/nskey.dll

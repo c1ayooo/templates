@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta http-equiv=\"Refresh\" content=\"0;url=/userCertLoginAction.action\" />" || title="天行视频图像安全监控接入系统")
+- name: Tianxing Netan - Video Image Security Monitoring Access System
+  rule:
+    - regexps:
+        regexp:
+            - <meta http-equiv="refresh" content="0;url=/usercertloginaction\.action" />
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天行视频图像安全监控接入系统

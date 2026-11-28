@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP P2000" || banner="HP P2000G3" || banner="HP StorageWorks P2000")
+- name: HP-P2000
+  rule:
+    - regexps:
+        header:
+            - hp p2000
+    - regexps:
+        regexp:
+            - hp p2000g3
+    - regexps:
+        header:
+            - hp storageworks p2000

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Leadsec Power V Firewall" || banner="Leadsec Smart V Firewall" || banner="Lenovo Power V Firewall" || banner="Lenovo Smart V Firewall" || title="网御 防火墙")
+- name: Wangyu Nebula-Firewall
+  rule:
+    - regexps:
+        header:
+            - leadsec power v firewall
+    - regexps:
+        header:
+            - leadsec smart v firewall
+    - regexps:
+        header:
+            - lenovo power v firewall
+    - regexps:
+        header:
+            - lenovo smart v firewall
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网御 防火墙

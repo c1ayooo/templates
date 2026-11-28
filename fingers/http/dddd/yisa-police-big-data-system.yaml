@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="以萨警务大数据系统")
+- name: Yisa-Police big data system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*以萨警务大数据系统

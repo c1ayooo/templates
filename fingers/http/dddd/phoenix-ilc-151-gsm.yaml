@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ILC 151 GSM")
+- name: Phoenix-ILC-151-GSM
+  rule:
+    - regexps:
+        header:
+            - ilc 151 gsm

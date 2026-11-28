@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="CMX TCP/IP" || header="CMX TCP/IP" || banner="Server: CMX TCP/IP")
+- name: CMX-TCP/IP
+  rule:
+    - regexps:
+        header:
+            - cmx tcp/ip
+    - regexps:
+        regexp:
+            - 'server: cmx tcp/ip'

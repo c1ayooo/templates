@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="j_spring_security_check" && body="MobileIron") || (body="MobileIron" && body="获得即时访问企业邮箱、日历和联系人") || (body="MobileIron Admin Portal") || (body="MobileIron User Portal") || (body="MobileIron Registration") || (body="Mobilizing enterprise applications")
+- name: mobileiron-security-platform
+  rule:
+    - regexps:
+        body:
+            - mobileiron admin portal
+    - regexps:
+        regexp:
+            - mobileiron user portal
+    - regexps:
+        body:
+            - mobileiron registration
+    - regexps:
+        body:
+            - mobilizing enterprise applications

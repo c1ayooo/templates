@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Acano Server")
+- name: Acano-Server
+  rule:
+    - regexps:
+        header:
+            - acano server

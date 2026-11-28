@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Apple Base Station")
+- name: Apple-Base-Station
+  rule:
+    - regexps:
+        header:
+            - apple base station

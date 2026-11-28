@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="科来网络回溯" || ((body="科来软件 版权所有" || body="i18ninit.min.js") && body!="nfr=\"true\""))
+- name: Kozi-ARAS
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*科来网络回溯

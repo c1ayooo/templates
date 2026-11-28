@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"DI-624" || banner="DI-624")
+- name: DLink-DI-624
+  rule:
+    - regexps:
+        regexp:
+            - realm="di-624
+    - regexps:
+        header:
+            - di-624

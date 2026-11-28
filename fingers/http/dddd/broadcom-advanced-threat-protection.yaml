@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Symantec Advanced Threat Protection")
+- name: BROADCOM-Advanced-Threat-Protection
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Symantec Advanced Threat Protection

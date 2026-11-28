@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="1766-L32BXB ")
+- name: Rockwell-1766-L32BXB
+  rule:
+    - regexps:
+        header:
+            - 1766-l32bxb

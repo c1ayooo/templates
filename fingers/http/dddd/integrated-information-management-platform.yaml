@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.location.href=\"/开发综合信息管理/default/default.aspx\"")
+- name: Integrated Information Management Platform
+  rule:
+    - regexps:
+        body:
+            - window.location.href="/开发综合信息管理/default/default.aspx"

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"OMNI ADSL" || banner="OMNI ADSL " || header="realm=\"ZyXEL Keenetic Omni")
+- name: ZyXEL-OMNI-ADSL
+  rule:
+    - regexps:
+        regexp:
+            - realm="omni adsl
+    - regexps:
+        header:
+            - omni adsl
+    - regexps:
+        regexp:
+            - realm="zyxel keenetic omni

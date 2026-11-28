@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="AbaSioux" || (banner="AbaSioux" && banner="Server: "))
+- name: ABACUS-Company Products
+  rule:
+    - regexps:
+        header:
+            - 'server: abasioux'

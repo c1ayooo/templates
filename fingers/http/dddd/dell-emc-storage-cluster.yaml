@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login - isilon" || body="Isilon Systems LLC. All rights reserved" || body="id=\"dialog_title\">Isilon Administration</div>")
+- name: Dell-EMC-Storage Cluster
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - isilon
+    - regexps:
+        body:
+            - isilon systems llc. all rights reserved
+    - regexps:
+        body:
+            - id="dialog_title">isilon administration</div>

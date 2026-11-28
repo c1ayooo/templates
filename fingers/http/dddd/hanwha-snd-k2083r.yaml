@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var defaultfilename = \"SND-K2083R\"")
+- name: Hanwha-SND-K2083R
+  rule:
+    - regexps:
+        body:
+            - var defaultfilename = "snd-k2083r"

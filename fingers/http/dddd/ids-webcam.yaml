@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="action=\"webcam_login\"" && body="IDS_WEB_CHANGE_PWD") || body="IDS_WEB_" || (body="<form name=\"form1\" method=\"POST\" action=\"webcam_login\">" && body!="IDS_WEB_PASSWORD"))
+- name: IDS-WEBCAM
+  rule:
+    - regexps:
+        body:
+            - ids_web_

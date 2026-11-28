@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="东方网力PVG视频系统" || body="<span id=\"sysname\">Power Video Gateway" || (protocol="snmp" && banner="PVG-IPSAN") || title="东方网力PVG_OCX_Demo")
+- name: NETPOSA-PVG video system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*东方网力PVG视频系统
+    - regexps:
+        body:
+            - <span id="sysname">power video gateway
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*东方网力PVG_OCX_Demo

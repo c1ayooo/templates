@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="数字城管大数据平台")
+- name: Truwill-Digital City Management Big Data Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*数字城管大数据平台

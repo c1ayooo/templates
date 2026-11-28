@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"TM-G5240" || banner="realm=\"TM-G5240")
+- name: D_Link-TM-G5240
+  rule:
+    - regexps:
+        header:
+            - realm="tm-g5240

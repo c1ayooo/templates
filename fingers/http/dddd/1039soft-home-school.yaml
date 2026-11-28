@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="name=\"Hid_Qu_Type\" id=\"Hid_Qu_Type\"" || title="登录_1039家校通" || (body="/Handler/ValidateCode.ashx?id=" && body="txtyzm"))
+- name: 1039SOFT - Home School
+  rule:
+    - regexps:
+        body:
+            - name="hid_qu_type" id="hid_qu_type"
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*登录_1039家校通

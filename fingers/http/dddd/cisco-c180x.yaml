@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco IOS Software, C180X Software" || banner="Cisco C180X")
+- name: CISCO-C180X
+  rule:
+    - regexps:
+        header:
+            - cisco ios software, c180x software
+    - regexps:
+        header:
+            - cisco c180x

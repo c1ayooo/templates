@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="HiveServer - Hive Control")
+- name: HiveServer
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*HiveServer - Hive Control

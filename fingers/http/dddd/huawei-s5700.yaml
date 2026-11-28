@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((server="S5700" || header="Server: Huawei_S5700")) || ((banner="S5700" || banner="Server: Huawei_S5700") && banner!="couchdb"))
+- name: HUAWEI-S5700
+  rule:
+    - regexps:
+        header:
+            - 'server: s5700'
+    - regexps:
+        header:
+            - 'server: huawei_s5700'

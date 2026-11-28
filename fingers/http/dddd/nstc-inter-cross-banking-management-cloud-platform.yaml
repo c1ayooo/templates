@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="skysz.fw.index.validatecodenew = \"/loginAction/validateCodeNew.html")
+- name: NSTC-Inter-cross-banking management cloud platform
+  rule:
+    - regexps:
+        body:
+            - skysz.fw.index.validatecodenew = "/loginaction/validatecodenew.html

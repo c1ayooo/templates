@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: ActiveGrid" || banner="Server: ActiveGrid")
+- name: ActiveGrid
+  rule:
+    - regexps:
+        header:
+            - 'server: activegrid'

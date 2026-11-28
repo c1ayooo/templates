@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="x-goog-component-count") || (header="x-goog-expiration") || (header="x-goog-generation") || (header="x-goog-metageneration") || (header="x-goog-stored-content-encoding") || (header="x-goog-stored-content-length") || (header="x-guploader-uploadid")
+- name: Google-Bucket
+  rule:
+    - regexps:
+        header:
+            - x-goog-component-count
+    - regexps:
+        header:
+            - x-goog-expiration
+    - regexps:
+        header:
+            - x-goog-generation
+    - regexps:
+        header:
+            - x-goog-metageneration
+    - regexps:
+        header:
+            - x-goog-stored-content-encoding
+    - regexps:
+        header:
+            - x-goog-stored-content-length
+    - regexps:
+        header:
+            - x-guploader-uploadid

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"模板系统Xinnet" || body="href=\"msnim:chat?contact=Xinnet@hotmail.com")
+- name: XINNET-Template Building System
+  rule:
+    - regexps:
+        body:
+            - content="模板系统xinnet
+    - regexps:
+        body:
+            - href="msnim:chat?contact=xinnet@hotmail.com

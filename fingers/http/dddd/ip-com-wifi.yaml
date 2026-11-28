@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"IP-COM LOGO\"")
+- name: IP_COM-wifi
+  rule:
+    - regexps:
+        body:
+            - alt="ip-com logo"

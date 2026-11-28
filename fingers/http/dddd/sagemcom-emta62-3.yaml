@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="EMTA62-3 Wireless Voice Gateway")
+- name: Sagemcom-EMTA62-3
+  rule:
+    - regexps:
+        header:
+            - emta62-3 wireless voice gateway

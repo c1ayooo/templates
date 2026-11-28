@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://minnow.cc.gatech.edu/swiki\" title=\"ComSwiki: powered by Squeak\"><img src=\"/defaultScheme/comSwiki.gif\" border=0 width=277 height=88 alt=\"ComSwiki: powered by Squeak\"></a><br>")
+- name: Swiki
+  rule:
+    - regexps:
+        body:
+            - '<a href="http://minnow.cc.gatech.edu/swiki" title="comswiki: powered by squeak"><img src="/defaultscheme/comswiki.gif" border=0 width=277 height=88 alt="comswiki: powered by squeak"></a><br>'

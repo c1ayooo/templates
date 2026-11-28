@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(var __permission = \"360防火墙\"|<span class=\"fwtitle_big\">360)"
+- name: 360-NGFW
+  rule:
+    - regexps:
+        regexp:
+            - (var __permission = "360防火墙"|<span class="fwtitle_big">360)

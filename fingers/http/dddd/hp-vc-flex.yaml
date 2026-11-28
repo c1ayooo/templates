@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="HP VC Flex")
+- name: HP-VC-Flex
+  rule:
+    - regexps:
+        header:
+            - hp vc flex

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"STYLE1\">EM9260 Web Server" || title="EM9260 Web Server")
+- name: Emtronix-EM9260
+  rule:
+    - regexps:
+        body:
+            - class="style1">em9260 web server
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EM9260 Web Server

@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="miner = new CryptoNoter" || title="CryptoNoter - In-Browser Javascript Web Miner" || body="miner.getHashesPerSecond" || body="new CryptoNoter.User")
+- name: CryptoNoter-Web-Miner
+  rule:
+    - regexps:
+        body:
+            - miner = new cryptonoter
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*CryptoNoter - In-Browser Javascript Web Miner
+    - regexps:
+        body:
+            - miner.gethashespersecond
+    - regexps:
+        body:
+            - new cryptonoter.user

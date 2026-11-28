@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by MShift&reg" || header="dcttype=1;" || banner="dcttype=1;")
+- name: MShift
+  rule:
+    - regexps:
+        body:
+            - powered by mshift&reg
+    - regexps:
+        header:
+            - dcttype=1;

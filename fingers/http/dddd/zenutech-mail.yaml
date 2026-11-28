@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"Enter your Zenutech Account ID and Password:" || banner="realm=\"Enter your Zenutech Account ID and Password:")
+- name: Zenutech-mail
+  rule:
+    - regexps:
+        header:
+            - 'realm="enter your zenutech account id and password:'

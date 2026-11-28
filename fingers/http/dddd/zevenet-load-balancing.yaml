@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="realm=\"Zen Load Balancer" || header="realm=\"Zen Load Balancer")
+- name: Zevenet - load balancing
+  rule:
+    - regexps:
+        header:
+            - realm="zen load balancer

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WPN824" || header="realm=\"WPN824v2" || header="NETGEAR_WPN824v3" || banner="realm=\"WPN824" || banner="realm=\"WPN824v2" || banner="NETGEAR_WPN824v3")
+- name: NETGEAR-WPN824
+  rule:
+    - regexps:
+        header:
+            - realm="wpn824
+    - regexps:
+        regexp:
+            - realm="wpn824v2
+    - regexps:
+        regexp:
+            - netgear_wpn824v3

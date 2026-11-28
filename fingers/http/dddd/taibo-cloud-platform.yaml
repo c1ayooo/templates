@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="泰博云平台")
+- name: Taibo Cloud Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*泰博云平台

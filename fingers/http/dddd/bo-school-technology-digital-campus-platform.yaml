@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var bxnstaticresroot='/bxn-static-resource/resources'")
+- name: Bo School Technology - Digital Campus Platform
+  rule:
+    - regexps:
+        body:
+            - var bxnstaticresroot='/bxn-static-resource/resources'

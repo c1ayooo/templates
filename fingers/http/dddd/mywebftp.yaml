@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="MyWebFTP" && body!="<h2>Blog Comments</h2>") || body="href='mwftp/common/mwftp.css" || body="mwftp/common/mwftp.js" || body=">MyWebFTP</A>")
+- name: MyWebFTP
+  rule:
+    - regexps:
+        body:
+            - href='mwftp/common/mwftp.css
+    - regexps:
+        body:
+            - mwftp/common/mwftp.js
+    - regexps:
+        body:
+            - '>mywebftp</a>'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(background: url(images/loginbg.jpg) #e5f1fc)"
+- name: Bluedon-WebGuard-Tamper-Resistance
+  rule:
+    - regexps:
+        regexp:
+            - '(background: url(images/loginbg.jpg) #e5f1fc)'

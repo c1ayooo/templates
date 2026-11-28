@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NEO-HomeAP" || banner="NIS-HAP11N")
+- name: NEO-HomeAP
+  rule:
+    - regexps:
+        header:
+            - neo-homeap
+    - regexps:
+        header:
+            - nis-hap11n

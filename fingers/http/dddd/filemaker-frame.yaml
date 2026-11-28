@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="fmi-cookie" || banner="fmi-cookie" || body="/fmi/iwp/cgi?-noscript")
+- name: Filemaker-frame
+  rule:
+    - regexps:
+        regexp:
+            - fmi-cookie
+    - regexps:
+        body:
+            - /fmi/iwp/cgi?-noscript

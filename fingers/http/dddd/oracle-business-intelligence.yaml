@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Oracle Business Intelligence")
+- name: Oracle-Business-Intelligence
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Oracle Business Intelligence

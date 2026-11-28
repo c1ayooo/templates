@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="安全电子邮件系统" || body="30San.All Rights Reserved.</div>" || cert="Subject: c=CN, st=Sichuan, l=Chengdu, o=30SAN Information System Ltd., ou=Dragon Mail 2")
+- name: San Zero Shengan - Safe Mail System
+  rule:
+    - regexps:
+        regexp:
+            - 30san\.all rights reserved\.</div>

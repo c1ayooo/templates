@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Login :: MBR1400" || banner="MBR1400")
+- name: cradlepoint-MBR1400
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*Login :: MBR1400'
+    - regexps:
+        header:
+            - mbr1400

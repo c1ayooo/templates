@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AXIS 754648")
+- name: AXIS-754648-Camera
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AXIS 754648

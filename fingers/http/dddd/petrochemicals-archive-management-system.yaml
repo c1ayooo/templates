@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="js/Scripts/Common/easyui/jquery.easyui.min.js")
+- name: Petrochemicals - Archive Management System
+  rule:
+    - regexps:
+        regexp:
+            - js/scripts/common/easyui/jquery\.easyui\.min\.js

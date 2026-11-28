@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Vendor: Allworx Server VPN")
+- name: Allworx-Corp-VPN
+  rule:
+    - regexps:
+        header:
+            - 'vendor: allworx server vpn'

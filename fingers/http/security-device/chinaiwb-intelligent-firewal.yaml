@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "( <body bgcolor=#ddeeff onload=\"document.all.user.focus()\">|style=\"background:url(images/login.gif) no-repeat center\")"
+- name: Chinaiwb-Intelligent-Firewal
+  rule:
+    - regexps:
+        regexp:
+            - ( <body bgcolor=#ddeeff onload="document.all.user.focus()">|style="background:url(images/login.gif) no-repeat center")

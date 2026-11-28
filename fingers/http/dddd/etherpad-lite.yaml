@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="Etherpad-Lite") || (header="(http://etherpad.org)") || (title="Etherpad")
+- name: Etherpad-Lite
+  rule:
+    - regexps:
+        regexp:
+            - 'server: etherpad-lite'
+    - regexps:
+        regexp:
+            - \(http://etherpad\.org\)
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Etherpad

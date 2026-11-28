@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="X-Lucee-Version") || (body="X-CB-Server: LUCEE") || (body="X-IDG-Appserver: Lucee") || (title="Login - Lucee Web Administrator") || (title="Login - Lucee Server Administrator")
+- name: Lucee-Server
+  rule:
+    - regexps:
+        body:
+            - x-lucee-version
+    - regexps:
+        body:
+            - 'x-cb-server: lucee'
+    - regexps:
+        body:
+            - 'x-idg-appserver: lucee'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - Lucee Web Administrator
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Login - Lucee Server Administrator

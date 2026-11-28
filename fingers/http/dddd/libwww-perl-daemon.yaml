@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: libwww-perl-daemon" || banner="Server: libwww-perl-daemon")
+- name: libwww-perl-daemon
+  rule:
+    - regexps:
+        regexp:
+            - 'server: libwww-perl-daemon'

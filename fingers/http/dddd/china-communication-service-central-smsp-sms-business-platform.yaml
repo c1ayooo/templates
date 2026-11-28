@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/SMRC/resources/default/")
+- name: China Communication Service - Central SMSP SMS Business Platform
+  rule:
+    - regexps:
+        body:
+            - /smrc/resources/default/

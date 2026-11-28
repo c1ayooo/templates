@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var port = \"9528")
+- name: Vertiv - Dimensional Power and Environmental Monitoring System
+  rule:
+    - regexps:
+        body:
+            - var port = "9528

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="if(window.__MYSCADAVERSION)"  || (banner="220 Browser Ftp Server." && port="2121") || title="mySCADA HMI")
+- name: mySCADA-HMI
+  rule:
+    - regexps:
+        body:
+            - if(window.__myscadaversion)
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*mySCADA HMI

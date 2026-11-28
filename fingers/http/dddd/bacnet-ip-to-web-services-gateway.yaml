@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Cimetrics Eplus Web Server " || banner="Server: Cimetrics Eplus Web Server ")
+- name: BACnet/IP-to-Web-Services-Gateway
+  rule:
+    - regexps:
+        header:
+            - 'server: cimetrics eplus web server'

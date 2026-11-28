@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelName>OLED55C8FNA</modelName>")
+- name: LG-OLED55C8FNA
+  rule:
+    - regexps:
+        body:
+            - <modelname>oled55c8fna</modelname>

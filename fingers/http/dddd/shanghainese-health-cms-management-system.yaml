@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="尚医健康CMS管理系统")
+- name: Shanghainese Health-CMS Management System
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*尚医健康CMS管理系统

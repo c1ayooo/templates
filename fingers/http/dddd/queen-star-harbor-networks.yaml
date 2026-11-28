@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="::Harbour Networks::")
+- name: Queen Star-Harbor-Networks
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*::Harbour Networks::'

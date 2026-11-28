@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="网御防病毒网关系统")
+- name: leadsec- anti-virus gateway system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网御防病毒网关系统

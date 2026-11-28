@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="XTM505")
+- name: WatchGuard-XTM505
+  rule:
+    - regexps:
+        header:
+            - xtm505

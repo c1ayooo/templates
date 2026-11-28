@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="NetScout Model ")
+- name: NetScout-Model-9300L
+  rule:
+    - regexps:
+        header:
+            - netscout model

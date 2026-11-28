@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src =\"/images/login_back_n500rdg.gif\"")
+- name: TOTO_LINK-N500RDG
+  rule:
+    - regexps:
+        body:
+            - src ="/images/login_back_n500rdg.gif"

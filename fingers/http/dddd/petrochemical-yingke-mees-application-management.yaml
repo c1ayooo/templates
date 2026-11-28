@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/Home/ExitMes" || body="MES30/WebUI/ip/page/Common/mainframe.aspx")
+- name: Petrochemical Yingke-Mees Application Management
+  rule:
+    - regexps:
+        body:
+            - href="/home/exitmes
+    - regexps:
+        body:
+            - mes30/webui/ip/page/common/mainframe.aspx

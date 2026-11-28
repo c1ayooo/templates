@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(content: \"获取一证通信息异常。请检查数字证书是否正常运行|<li class=\"in\" id=\"cert_li\">)"
+- name: SHECA-CERT
+  rule:
+    - regexps:
+        regexp:
+            - '(content: "获取一证通信息异常。请检查数字证书是否正常运行|<li class="in" id="cert_li">)'

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Arcvideo Live" || banner="Arcvideo" || header="Server: ArcVideo")
+- name: Dangpo Technology --arcvideo-Live
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Arcvideo Live
+    - regexps:
+        header:
+            - arcvideo
+    - regexps:
+        regexp:
+            - 'server: arcvideo'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="axis2-web/css/axis-style.css") || (title=="Axis 2 - Home") || (status="200" && body="Validate" && body="Welcome" && body="Axis" && body="deployed" && body="installation" && body="Admin")
+- name: APACHE-Axis2
+  rule:
+    - regexps:
+        body:
+            - axis2-web/css/axis-style.css

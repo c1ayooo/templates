@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div id=\"codeVersion\">QCubed Development Framework" || body="<b>QCubed Version:</b>")
+- name: QCubed-Development-Framework
+  rule:
+    - regexps:
+        body:
+            - <div id="codeversion">qcubed development framework
+    - regexps:
+        body:
+            - <b>qcubed version:</b>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Modicon M340")
+- name: Schneider-Modicon-M340
+  rule:
+    - regexps:
+        header:
+            - modicon m340

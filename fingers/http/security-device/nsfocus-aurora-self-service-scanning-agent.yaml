@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/aurora_nsfocus.png)"
+- name: NSFOCUS-Aurora-self-service-scanning-Agent
+  rule:
+    - regexps:
+        regexp:
+            - (/aurora_nsfocus.png)

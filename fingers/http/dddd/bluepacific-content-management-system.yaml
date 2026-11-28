@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/visadmin/viscms/index.do")
+- name: BluePacific-Content Management System
+  rule:
+    - regexps:
+        body:
+            - /visadmin/viscms/index.do

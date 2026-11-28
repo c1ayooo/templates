@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="www.mcafeesecure.com/RatingVerify?ref=")
+- name: McAfee-Secure
+  rule:
+    - regexps:
+        body:
+            - www.mcafeesecure.com/ratingverify?ref=

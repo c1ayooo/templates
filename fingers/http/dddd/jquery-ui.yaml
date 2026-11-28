@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jquery-ui")
+- name: jQuery-ui
+  rule:
+    - regexps:
+        regexp:
+            - jquery-ui

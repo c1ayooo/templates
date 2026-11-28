@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var pagefunc968535468893538dasdaweqwertion = \"timeout\";" || (body="src=\"loadoem?path=login-logo.png" && (title="网站安全检测平台" || title="网站安全监测平台") ))
+- name: Anheng Information - Mingjian Website Security Monitoring Platform
+  rule:
+    - regexps:
+        body:
+            - var pagefunc968535468893538dasdaweqwertion = "timeout";

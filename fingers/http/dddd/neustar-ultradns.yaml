@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: UltraDNS Client Redirection Server" || banner="Server: UltraDNS Client Redirection Server" || (protocol="dns" && banner="UltraDNS"))
+- name: neustar-UltraDNS
+  rule:
+    - regexps:
+        header:
+            - 'server: ultradns client redirection server'

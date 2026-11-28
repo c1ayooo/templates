@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Axigen-Webadmin" || header="Server: Axigen-Webadmin" || (body="<div class=\"name\">Axigen&nbsp;WebAdmin</div>" && title="WebAdmin"))
+- name: axigen-Webadmin
+  rule:
+    - regexps:
+        header:
+            - 'server: axigen-webadmin'

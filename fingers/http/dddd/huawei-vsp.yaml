@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Huawei Storage & Network Security Versatile Security Platform")
+- name: HuaWei-VSP
+  rule:
+    - regexps:
+        header:
+            - huawei storage & network security versatile security platform

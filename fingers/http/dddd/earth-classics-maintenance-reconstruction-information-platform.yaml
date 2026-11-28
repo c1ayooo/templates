@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"/gqjx/loginMgr.do?method=doLogin")
+- name: Earth Classics - Maintenance Reconstruction Information Platform
+  rule:
+    - regexps:
+        body:
+            - action="/gqjx/loginmgr.do?method=dologin

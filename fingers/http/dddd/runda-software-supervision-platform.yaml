@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"log_rbox\"")
+- name: Runda Software - Supervision Platform
+  rule:
+    - regexps:
+        body:
+            - class="log_rbox"

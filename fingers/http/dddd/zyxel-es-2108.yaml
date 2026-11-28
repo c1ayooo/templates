@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"ES-2108" || banner="ES-2108")
+- name: ZyXEL-ES-2108
+  rule:
+    - regexps:
+        regexp:
+            - realm="es-2108
+    - regexps:
+        header:
+            - es-2108

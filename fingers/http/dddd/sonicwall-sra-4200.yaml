@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SonicWALL SRA 4200 ")
+- name: SONICWALL-SRA-4200
+  rule:
+    - regexps:
+        regexp:
+            - sonicwall sra 4200

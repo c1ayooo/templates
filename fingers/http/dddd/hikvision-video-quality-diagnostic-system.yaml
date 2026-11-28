@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="视频质量诊断系统" && title="HIKVISION") || body="id =\"helpDoc\" class=\"help\" href=\"common/helpDoc/VQD System User Manual(V2.4).pdf" || body="<meta http-equiv=\"refresh\" content=\"0;url=VQD.Workbench.aspx\" /> ")
+- name: HikVision-Video Quality Diagnostic System
+  rule:
+    - regexps:
+        body:
+            - id ="helpdoc" class="help" href="common/helpdoc/vqd system user manual(v2.4).pdf
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0;url=vqd.workbench.aspx" />

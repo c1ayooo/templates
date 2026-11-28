@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="zeta producer Desktop")
+- name: Zeta Producer Desktop CMS
+  rule:
+    - regexps:
+        body:
+            - zeta producer desktop

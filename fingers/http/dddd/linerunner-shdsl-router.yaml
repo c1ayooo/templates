@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DEVICE: LineRunner SHDSL Router; ")
+- name: LineRunner-SHDSL-Router
+  rule:
+    - regexps:
+        header:
+            - 'device: linerunner shdsl router;'

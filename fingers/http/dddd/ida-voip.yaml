@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"IDA 20-28 VOIP" || header="realm=\"IDA VoIP" || banner="realm=\"IDA 20-28 VOIP" || banner="IDA VoIP")
+- name: IDA-VOIP
+  rule:
+    - regexps:
+        header:
+            - realm="ida 20-28 voip
+    - regexps:
+        regexp:
+            - realm="ida voip
+    - regexps:
+        header:
+            - ida voip

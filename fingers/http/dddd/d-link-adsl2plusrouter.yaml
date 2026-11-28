@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ADSL2PlusRouter")
+- name: D_Link-ADSL2PlusRouter
+  rule:
+    - regexps:
+        header:
+            - adsl2plusrouter

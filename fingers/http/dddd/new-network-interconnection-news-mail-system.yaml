@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"cgijson/getloginimg.php?img=logo" || body="/webmail//cssV2/Tamail.css")
+- name: New network interconnection - News Mail System
+  rule:
+    - regexps:
+        body:
+            - src="cgijson/getloginimg.php?img=logo
+    - regexps:
+        body:
+            - /webmail//cssv2/tamail.css

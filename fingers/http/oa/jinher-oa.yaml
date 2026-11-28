@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(Jinher Software|<title>金和|js/passwordcommon.js|js/passwordnew.js|jinher network|c6/jhsoft.web.login|closewindownoask)"
+- name: Jinher-OA
+  rule:
+    - regexps:
+        regexp:
+            - (Jinher Software|<title>金和|js/passwordcommon.js|js/passwordnew.js|jinher network|c6/jhsoft.web.login|closewindownoask)

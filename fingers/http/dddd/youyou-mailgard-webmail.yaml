@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="window.open('http://www.hechen.com')" || title="Mailgard WebMail")
+- name: Youyou -mailgard-webmail
+  rule:
+    - regexps:
+        body:
+            - window.open('http://www.hechen.com')
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Mailgard WebMail

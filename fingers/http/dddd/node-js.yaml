@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-Powered-By: Express" || header="pump.io" || header="node.js" || banner="X-Powered-By: Express" || banner="pump.io" || banner="node.js")
+- name: Node.js
+  rule:
+    - regexps:
+        regexp:
+            - 'x-powered-by: express'
+    - regexps:
+        header:
+            - pump.io
+    - regexps:
+        header:
+            - node.js

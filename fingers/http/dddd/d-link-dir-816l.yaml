@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"modelname\">DIR-816L" || body=">Product Page : DIR-816L<a href=\"javascript:check_is_modified('http://support.dlink.com/')\">")
+- name: D-LINK-DIR-816L
+  rule:
+    - regexps:
+        body:
+            - <div class="modelname">dir-816l
+    - regexps:
+        body:
+            - '>product page : dir-816l<a href="javascript:check_is_modified(''http://support.dlink.com/'')">'

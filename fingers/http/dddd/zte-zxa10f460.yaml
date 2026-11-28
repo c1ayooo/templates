@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<modelNumber>F460</modelNumber>" || title="F460" || title="ZXA10F460" || (banner="F460" && protocol="telnet"))
+- name: ZTE-ZXA10F460
+  rule:
+    - regexps:
+        body:
+            - <modelnumber>f460</modelnumber>
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*F460
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ZXA10F460

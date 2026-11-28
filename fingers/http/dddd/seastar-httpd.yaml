@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Seastar httpd" || banner="Server: Seastar httpd")
+- name: Seastar-httpd
+  rule:
+    - regexps:
+        header:
+            - 'server: seastar httpd'

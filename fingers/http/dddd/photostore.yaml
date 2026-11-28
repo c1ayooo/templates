@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered By <a href=\"http://www.ktools.net/photostore/index.php")
+- name: PhotoStore
+  rule:
+    - regexps:
+        body:
+            - powered by <a href="http://www.ktools.net/photostore/index.php

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var model=\"WN579X3\"")
+- name: wavlink-WN579X3
+  rule:
+    - regexps:
+        body:
+            - var model="wn579x3"

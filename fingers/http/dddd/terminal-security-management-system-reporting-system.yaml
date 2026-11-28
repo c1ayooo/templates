@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"loadprogress.gif\" alt=\"loading\"")
+- name: Terminal Security Management System Reporting System
+  rule:
+    - regexps:
+        body:
+            - src="loadprogress.gif" alt="loading"

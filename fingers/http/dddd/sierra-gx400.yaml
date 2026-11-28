@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="snmp" && banner="GX400") || banner="GX400 login")
+- name: SIERRA-GX400
+  rule:
+    - regexps:
+        header:
+            - gx400 login

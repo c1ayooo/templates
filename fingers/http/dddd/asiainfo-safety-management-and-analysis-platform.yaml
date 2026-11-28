@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="/sso/index.do?appid=ssa" || header="/sso/index.do?appid=ssa")
+- name: AsiaInfo - Safety Management and Analysis Platform
+  rule:
+    - regexps:
+        header:
+            - /sso/index.do?appid=ssa

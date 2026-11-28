@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Titan FTP Server" || banner="Titan FTP Server")
+- name: Titan-FTP
+  rule:
+    - regexps:
+        regexp:
+            - 'server: titan ftp server'
+    - regexps:
+        header:
+            - titan ftp server

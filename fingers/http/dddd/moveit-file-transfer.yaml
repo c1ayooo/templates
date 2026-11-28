@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="stylesheet_MOVEit") || (body="moveit.transfer") || (body="MOVEitPopUp")
+- name: Moveit-File-Transfer
+  rule:
+    - regexps:
+        body:
+            - stylesheet_moveit
+    - regexps:
+        body:
+            - moveit.transfer
+    - regexps:
+        body:
+            - moveitpopup

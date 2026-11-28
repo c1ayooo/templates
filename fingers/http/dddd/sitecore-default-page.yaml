@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome to Sitecore")
+- name: Sitecore-Default-Page
+  rule:
+    - regexps:
+        body:
+            - welcome to sitecore

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco TelePresence MCU 4510")
+- name: CISCO-TelePresence-MCU-4510
+  rule:
+    - regexps:
+        regexp:
+            - cisco telepresence mcu 4510

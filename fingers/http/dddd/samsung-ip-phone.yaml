@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SASMSUNG IP-Phone ")
+- name: Samsung-IP-Phone
+  rule:
+    - regexps:
+        header:
+            - sasmsung ip-phone

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="SecuritySpy Web Server")
+- name: Ben_Software-SecuritySpy-webcam
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SecuritySpy Web Server

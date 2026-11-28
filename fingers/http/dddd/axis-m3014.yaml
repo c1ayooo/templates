@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AXIS M3014")
+- name: AXIS-M3014
+  rule:
+    - regexps:
+        header:
+            - axis m3014

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DH-NVR4216" || cert="dhi-nvr4216" || banner="dhi-nvr4216")
+- name: 大华-DH-NVR4216
+  rule:
+    - regexps:
+        header:
+            - dh-nvr4216
+    - regexps:
+        header:
+            - dhi-nvr4216

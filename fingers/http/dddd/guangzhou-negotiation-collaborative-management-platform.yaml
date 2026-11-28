@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="广州协商科技有限公司协同管理平台" || (body="广州协商科技有限公司" && body="/web/SubmitLogon2.do") || (body="css/hitalklogin.css" && body="/activex/SINOCCSHELL.CAB") || body="/web/SubmitLogon2.do ")
+- name: Guangzhou Negotiation - Collaborative Management Platform
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*广州协商科技有限公司协同管理平台
+    - regexps:
+        body:
+            - /web/submitlogon2.do

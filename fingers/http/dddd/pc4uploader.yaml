@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by Pc4Uploader" || body="Pc4Uploader <font color")
+- name: Pc4Uploader
+  rule:
+    - regexps:
+        body:
+            - powered by pc4uploader
+    - regexps:
+        body:
+            - pc4uploader <font color

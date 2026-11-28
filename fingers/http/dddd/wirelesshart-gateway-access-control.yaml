@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"WirelessHART Gateway Access Control" || banner="realm=\"WirelessHART Gateway Access Control")
+- name: WirelessHART-Gateway-Access-Control
+  rule:
+    - regexps:
+        header:
+            - realm="wirelesshart gateway access control

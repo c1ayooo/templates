@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OmniPCX for Enterprise" || body="href=\"nmc/index.php\">Configuration / save - restore" || body="Changed by: Daniel Kaiber")
+- name: Alcatel_lucent- programmatic phone switch
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OmniPCX for Enterprise
+    - regexps:
+        body:
+            - href="nmc/index.php">configuration / save - restore
+    - regexps:
+        body:
+            - 'changed by: daniel kaiber'

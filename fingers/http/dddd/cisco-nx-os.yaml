@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco NX-OS")
+- name: Cisco-NX-OS
+  rule:
+    - regexps:
+        header:
+            - cisco nx-os

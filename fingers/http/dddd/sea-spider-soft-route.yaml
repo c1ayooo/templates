@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="action=\"login.pl\" method=\"POST\"  onsubmit=\"encryptPasswd()")
+- name: Sea spider - soft route
+  rule:
+    - regexps:
+        body:
+            - action="login.pl" method="post"  onsubmit="encryptpasswd()

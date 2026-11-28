@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="hostname\" : \"SynologyRouter\"" || body="content=\"SynologyRouter")
+- name: Synology-Router-Manager
+  rule:
+    - regexps:
+        regexp:
+            - 'hostname" : "synologyrouter"'
+    - regexps:
+        regexp:
+            - content="synologyrouter

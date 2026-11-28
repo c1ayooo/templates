@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="cplogin.model = \"IBR900L\";")
+- name: cradlepoint-IBR900L
+  rule:
+    - regexps:
+        body:
+            - cplogin.model = "ibr900l";

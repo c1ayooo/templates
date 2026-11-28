@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="dreambox" || banner="Welcome to DreamBox")
+- name: Dreambox-product
+  rule:
+    - regexps:
+        regexp:
+            - dreambox
+    - regexps:
+        regexp:
+            - welcome to dreambox

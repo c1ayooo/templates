@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="见证者采集工作站" || (body="/User/GetDefaultPage" && body="/Record/Index") || body="href=\"/Html/Download.html\">工具下载</a></li>")
+- name: Changxin Taikang - Witness Law Enforcement Recorder
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*见证者采集工作站
+    - regexps:
+        body:
+            - href="/html/download.html">工具下载</a></li>

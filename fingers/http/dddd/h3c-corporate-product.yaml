@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="service@h3c.com" || (body="Copyright" && body="H3C Corporation") || body="icg_helpScript.js" || header="h3c tech" || header="h3c") && header!="couchdb" && header!="drupal") || (banner="Hangzhou H3C" || banner="H3C login:" || banner="Hangzhou  H3C " || banner="New H3C Technologies Co., Ltd. ")) || (cert="www.h3c.com")
+- name: H3C-corporate product
+  rule:
+    - regexps:
+        header:
+            - hangzhou h3c
+    - regexps:
+        header:
+            - 'h3c login:'
+    - regexps:
+        header:
+            - hangzhou  h3c
+    - regexps:
+        header:
+            - new h3c technologies co., ltd.

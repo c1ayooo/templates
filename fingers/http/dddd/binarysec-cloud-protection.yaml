@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((header="Server: BinarySEC" && header!="X-BinarySEC") || (banner="Server: BinarySEC" && banner!="X-BinarySEC") || header="x-binarysec-nocache" || banner="x-binarysec-nocache")
+- name: Binarysec - Cloud Protection
+  rule:
+    - regexps:
+        regexp:
+            - x-binarysec-nocache

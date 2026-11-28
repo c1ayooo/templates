@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="<META HTTP-equiv=\"Content-Type\"contet=\"text/html; cahrset=ks_c_5601-1987\">" || title="TRENDnet" || body="<link rel=\"stylesheet\" rev=\"stylesheet\" href=\"ubicom_style.css\" type=\"text/css\" />" || header="Router-Trendnet") && body!="Server: couchdb") || banner="TrendNet Router" || (body="TRENDNET" && (body="var model= dev_info.model" || body="modleName: misc.misc[0].model")))
+- name: TRENDnet-Router
+  rule:
+    - regexps:
+        header:
+            - trendnet router

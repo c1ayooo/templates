@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Lexmark ") || (title="Lexmark") || (server="Lexmark_Web_Server")
+- name: Lexmark companies products
+  rule:
+    - regexps:
+        header:
+            - lexmark
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Lexmark
+    - regexps:
+        regexp:
+            - 'server: lexmark_web_server'

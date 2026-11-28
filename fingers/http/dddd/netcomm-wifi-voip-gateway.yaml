@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NetComm WiFi Data and VoIP Gateway" || banner="realm=\"NetComm WiFi Data and VoIP Gateway")
+- name: NetComm-WiFi-VoIP-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="netcomm wifi data and voip gateway

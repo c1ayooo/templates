@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="SkaLinks_include/check.js")
+- name: SkaLinks
+  rule:
+    - regexps:
+        body:
+            - skalinks_include/check.js

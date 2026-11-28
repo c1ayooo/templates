@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="(pypi-AgEIcHlwaS5vcmc[a-zA-Z0-9_-]{50,})")
+- name: Exposure-PyPI-Upload-Token
+  rule:
+    - regexps:
+        regexp:
+            - (pypi-AgEIcHlwaS5vcmc[a-zA-Z0-9_-]{50,})

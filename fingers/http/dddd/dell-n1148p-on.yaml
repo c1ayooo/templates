@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N1148P-ON" || banner="Dell EMC Networking N1148P-ON")
+- name: DELL-N1148P-ON
+  rule:
+    - regexps:
+        body:
+            - class="login_server_default">n1148p-on
+    - regexps:
+        header:
+            - dell emc networking n1148p-on

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="NETGEAR DG834Gv5" || banner="NETGEAR DG834Gv5")
+- name: NETGEAR-DG834Gv5
+  rule:
+    - regexps:
+        regexp:
+            - netgear dg834gv5

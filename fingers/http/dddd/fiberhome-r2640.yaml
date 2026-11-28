@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((banner="FiberHome Networks " && banner="R2640") || header="FH_R2640" || banner="R2640-AC ")
+- name: FiberHome-R2640
+  rule:
+    - regexps:
+        header:
+            - fh_r2640
+    - regexps:
+        header:
+            - r2640-ac

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Ethernet Routing Switch ")
+- name: Ethernet-Routing-Switch
+  rule:
+    - regexps:
+        header:
+            - ethernet routing switch

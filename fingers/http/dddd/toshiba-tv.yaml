@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ro.product.model=TOSHIBA-TV")
+- name: TOSHIBA-TV
+  rule:
+    - regexps:
+        header:
+            - ro.product.model=toshiba-tv

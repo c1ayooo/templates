@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="LISTSERV Maestro") || (body="LISTSERV Maestro ")
+- name: ListSERV Maestro
+  rule:
+    - regexps:
+        header:
+            - 'server: listserv maestro'
+    - regexps:
+        body:
+            - listserv maestro

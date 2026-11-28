@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="iTEST3.0登录界面" || body="src=\"/itest/static/its/lib/")
+- name: iTEST3.0
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*iTEST3\.0登录界面
+    - regexps:
+        body:
+            - src="/itest/static/its/lib/

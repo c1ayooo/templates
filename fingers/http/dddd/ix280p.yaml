@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=".:: Welcome to IX280P Configuration ::.")
+- name: IX280P
+  rule:
+    - regexps:
+        regexp:
+            - '<title[^>]*>[^<]*\.:: Welcome to IX280P Configuration ::\.'

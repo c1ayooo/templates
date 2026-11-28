@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="js/variable_6.js")
+- name: AirLive-POE-HDwebcam
+  rule:
+    - regexps:
+        body:
+            - js/variable_6.js

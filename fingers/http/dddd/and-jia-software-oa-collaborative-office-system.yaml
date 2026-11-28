@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/templates/everythingisok/index.css\"")
+- name: And Jia Software-OA Collaborative Office System
+  rule:
+    - regexps:
+        body:
+            - href="/templates/everythingisok/index.css"

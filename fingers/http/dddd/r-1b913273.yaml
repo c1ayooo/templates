@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="天玥网络安全审计" || title=="天玥" || title="天玥网络安全审计系统V6.0" || body="<a href=\"../client/Site-downloadRunTimeDetector" || title="网御网络审计系统")
+- name: 启明星辰-天玥网络安全审计
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天玥网络安全审计
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*天玥网络安全审计系统V6\.0
+    - regexps:
+        body:
+            - <a href="../client/site-downloadruntimedetector
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*网御网络审计系统

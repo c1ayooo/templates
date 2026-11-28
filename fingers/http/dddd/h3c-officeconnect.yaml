@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Router 3031")
+- name: H3C-OfficeConnect
+  rule:
+    - regexps:
+        regexp:
+            - 3com router 3031

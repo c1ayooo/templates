@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(webscan.360.cn/status/pai/hash)"
+- name: 360-Webscan
+  rule:
+    - regexps:
+        regexp:
+            - (webscan.360.cn/status/pai/hash)

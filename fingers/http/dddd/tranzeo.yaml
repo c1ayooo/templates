@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Tranzeo ")
+- name: TRANZEO-公司产品
+  rule:
+    - regexps:
+        header:
+            - tranzeo

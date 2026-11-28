@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="ZTE 5952D Software")
+- name: ZTE-ZXR10-5952D
+  rule:
+    - regexps:
+        header:
+            - zte 5952d software

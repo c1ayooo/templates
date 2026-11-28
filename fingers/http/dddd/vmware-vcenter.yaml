@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ID_Converter_Welcome" || body="/converter/VMware-Converter-Client.exe" || body="content=\"VMware vCenter")
+- name: VMware-vCenter
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ID_Converter_Welcome
+    - regexps:
+        body:
+            - /converter/vmware-converter-client.exe
+    - regexps:
+        body:
+            - content="vmware vcenter

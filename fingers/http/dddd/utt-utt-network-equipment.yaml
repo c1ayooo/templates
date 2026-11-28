@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"utt" || banner="realm=\"utt")
+- name: UTT-UTT network equipment
+  rule:
+    - regexps:
+        header:
+            - realm="utt

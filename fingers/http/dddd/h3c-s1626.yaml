@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"H3C S1626\"" || body="var devicename =  \"H3C S1626\"" || banner="Basic realm=\"H3C S1626\"" || banner="S1626")
+- name: H3C-S1626
+  rule:
+    - regexps:
+        regexp:
+            - basic realm="h3c s1626"
+    - regexps:
+        body:
+            - var devicename =  "h3c s1626"
+    - regexps:
+        header:
+            - s1626

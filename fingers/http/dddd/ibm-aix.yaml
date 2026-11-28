@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Base Operating System Runtime AIX version")
+- name: IBM-AIX
+  rule:
+    - regexps:
+        header:
+            - base operating system runtime aix version

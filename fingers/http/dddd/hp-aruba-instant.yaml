@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jscripts/third_party/raphael-treemap.min.js") || (body="jscripts/third_party/highcharts.src.js")
+- name: HP-Aruba-Instant
+  rule:
+    - regexps:
+        body:
+            - jscripts/third_party/raphael-treemap.min.js
+    - regexps:
+        body:
+            - jscripts/third_party/highcharts.src.js

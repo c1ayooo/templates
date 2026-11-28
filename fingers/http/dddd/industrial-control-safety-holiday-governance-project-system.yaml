@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"qyxt.html\"" || body="href=\"/QYxt.html\"")
+- name: Industrial Control Safety Holiday Governance Project System
+  rule:
+    - regexps:
+        body:
+            - href="qyxt.html"
+    - regexps:
+        body:
+            - href="/qyxt.html"

@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Powered by Atmail" || header="atmail6" || banner="atmail6" || body="FixShowMail" || body="/index.php/mail/auth/processlogin" || body="<input id=\"Mailserverinput" || banner="Atmail POP3 server" || banner="Atmail IMAP/POP3 server")
+- name: Atmail- mail system
+  rule:
+    - regexps:
+        body:
+            - powered by atmail
+    - regexps:
+        header:
+            - atmail6
+    - regexps:
+        body:
+            - fixshowmail
+    - regexps:
+        body:
+            - /index.php/mail/auth/processlogin
+    - regexps:
+        body:
+            - <input id="mailserverinput
+    - regexps:
+        header:
+            - atmail pop3 server
+    - regexps:
+        header:
+            - atmail imap/pop3 server

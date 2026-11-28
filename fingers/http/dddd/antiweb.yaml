@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Anti-Web" || header="Server: Antiweb" || banner="Server: Anti-Web" || banner="Server: Antiweb")
+- name: Antiweb
+  rule:
+    - regexps:
+        header:
+            - 'server: anti-web'
+    - regexps:
+        header:
+            - 'server: antiweb'

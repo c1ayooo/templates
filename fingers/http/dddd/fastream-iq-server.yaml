@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Server: Fastream IQ Web" || header="Server: Fastream IQ Web")
+- name: Fastream-IQ-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: fastream iq web'

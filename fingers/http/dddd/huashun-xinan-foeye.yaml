@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="class=\"DLbrowsertext\"" && body="北京白帽汇科技有限公司") || title="FOEYE" || body="/assets/foeye/logo")
+- name: Huashun Xinan -Foeye
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FOEYE
+    - regexps:
+        body:
+            - /assets/foeye/logo

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/wcm/app/js" || body="0;url=/wcm" || body="window.location.href = \"/wcm\";" || (body="forum.trs.com.cn" && body="wcm") || body="/wcm\" target=\"_blank\">网站管理" || body="/wcm\" target=\"_blank\">管理")
+- name: Tutore -WCM
+  rule:
+    - regexps:
+        body:
+            - /wcm/app/js
+    - regexps:
+        body:
+            - 0;url=/wcm
+    - regexps:
+        body:
+            - window.location.href = "/wcm";
+    - regexps:
+        body:
+            - /wcm" target="_blank">网站管理
+    - regexps:
+        body:
+            - /wcm" target="_blank">管理

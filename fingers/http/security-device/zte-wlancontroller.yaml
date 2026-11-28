@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(background:transparent;border:0px;color=#de0108;font-weight:|中兴通讯|var url=\"resetwebsvr.php?act=reset\";|中兴通讯 - wlan无线接入控制器)"
+- name: ZTE-WLANController
+  rule:
+    - regexps:
+        regexp:
+            - (background:transparent;border:0px;color=#de0108;font-weight:|中兴通讯|var url="resetwebsvr.php?act=reset";|中兴通讯 - wlan无线接入控制器)

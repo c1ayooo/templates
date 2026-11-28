@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="OfflineService/ShowDownloadMessage.aspx" || body="add by sll")
+- name: Oriental Thinking - High Speed ??Traffic Management System
+  rule:
+    - regexps:
+        body:
+            - offlineservice/showdownloadmessage.aspx
+    - regexps:
+        body:
+            - add by sll

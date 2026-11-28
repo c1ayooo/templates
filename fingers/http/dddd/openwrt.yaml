@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="OpenWrt Administrative" || header="realm=\"OpenWrt" || banner="realm=\"OpenWrt" || cert="OpenWrt" || title="OpenWrt")
+- name: OpenWrt
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OpenWrt Administrative
+    - regexps:
+        header:
+            - realm="openwrt
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*OpenWrt

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Airspan - WipLL SPR")
+- name: AirSpan-SPR
+  rule:
+    - regexps:
+        header:
+            - airspan - wipll spr

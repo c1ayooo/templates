@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<td><div class=\"minicalmonth" || body="src=\"pem-includes/xajax/xajax_js/xajax_core.js" || body="Powered by phxEventManager")
+- name: phxEventManager
+  rule:
+    - regexps:
+        body:
+            - <td><div class="minicalmonth
+    - regexps:
+        body:
+            - src="pem-includes/xajax/xajax_js/xajax_core.js
+    - regexps:
+        body:
+            - powered by phxeventmanager

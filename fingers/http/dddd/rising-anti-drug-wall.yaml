@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((cert="Rising" && cert="Antivirus Gateway") || title="瑞星防毒墙" || body="action=\"/index.php\" onsubmit=\"return checkfrm(this);")
+- name: Rising-anti-drug wall
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*瑞星防毒墙
+    - regexps:
+        body:
+            - action="/index.php" onsubmit="return checkfrm(this);

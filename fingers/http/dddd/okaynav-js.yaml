@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="jquery.okayNav.min.js" || body="jquery.okayNav.js")
+- name: okayNav.js
+  rule:
+    - regexps:
+        regexp:
+            - jquery\.okaynav\.min\.js
+    - regexps:
+        regexp:
+            - jquery\.okaynav\.js

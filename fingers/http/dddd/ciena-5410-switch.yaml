@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="5410 Service Aggregation Switch")
+- name: Ciena-5410-Switch
+  rule:
+    - regexps:
+        header:
+            - 5410 service aggregation switch

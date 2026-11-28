@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="N12&nbsp设备登录")
+- name: H3C-N12
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*N12&nbsp设备登录

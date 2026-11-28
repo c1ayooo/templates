@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Datataker")
+- name: DataTaker
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Datataker

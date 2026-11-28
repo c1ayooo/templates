@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="alt=\"npe 网络出口控制设备\"")
+- name: Ruijie-NPE product
+  rule:
+    - regexps:
+        body:
+            - alt="npe 网络出口控制设备"

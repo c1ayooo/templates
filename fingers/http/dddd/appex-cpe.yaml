@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AppEx CPE")
+- name: APPEX-CPE
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AppEx CPE

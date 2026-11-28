@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="YMail's 智能反垃圾邮件系统" || body="/ymail/default/js/menu.js")
+- name: Email - Intelligent anti-spam system
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*YMail's 智能反垃圾邮件系统
+    - regexps:
+        body:
+            - /ymail/default/js/menu.js

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Gigabit 8 Port VPN Firewall FVS318Gv2" || banner="FVS318Gv2")
+- name: NETGEAR-FVS318Gv2
+  rule:
+    - regexps:
+        body:
+            - gigabit 8 port vpn firewall fvs318gv2
+    - regexps:
+        regexp:
+            - fvs318gv2

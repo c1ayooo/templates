@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Open Manage&trade;" || body="<img title=\"Open Manage\" alt=\"Open Manage")
+- name: Dell-Open-Manage
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Open Manage&trade;
+    - regexps:
+        body:
+            - <img title="open manage" alt="open manage

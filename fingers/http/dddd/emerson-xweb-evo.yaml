@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"img/xweb-logo.png\"" || body="src=\"/css/images/Logo_XWEB_alpha.png\"")
+- name: EMERSON-XWEB-EVO
+  rule:
+    - regexps:
+        body:
+            - src="img/xweb-logo.png"
+    - regexps:
+        body:
+            - src="/css/images/logo_xweb_alpha.png"

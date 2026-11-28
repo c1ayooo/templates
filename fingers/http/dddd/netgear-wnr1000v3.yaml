@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR WNR1000v3" || title="NETGEAR Router WNR1000v3" || header="realm=\"NETGEAR WNR1000v3")
+- name: NETGEAR-WNR1000v3
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear wnr1000v3
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NETGEAR Router WNR1000v3

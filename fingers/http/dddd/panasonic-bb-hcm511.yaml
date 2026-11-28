@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"GeneralUser/Administrator\"" || banner="Basic realm=\"GeneralUser/Administrator\"")
+- name: Panasonic-BB-HCM511
+  rule:
+    - regexps:
+        header:
+            - basic realm="generaluser/administrator"

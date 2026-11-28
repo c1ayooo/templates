@@ -1,0 +1,34 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="sap-usercontext" || banner="sap-usercontext" || body="name=\"sap-login-XSRF" || title="SAP Web Application Server" || header="Server: SAP Web Application Server" || banner="Server: SAP Web Application Server" || header="Server: SAP NetWeaver Application Server" || banner="Server: SAP NetWeaver Application Server" || header="Server: SAP J2EE Engine" || banner="Server: SAP J2EE Engine") || …
+- name: SAP-Web-App-Server
+  rule:
+    - regexps:
+        header:
+            - sap-usercontext
+    - regexps:
+        body:
+            - name="sap-login-xsrf
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*SAP Web Application Server
+    - regexps:
+        header:
+            - 'server: sap web application server'
+    - regexps:
+        header:
+            - 'server: sap netweaver application server'
+    - regexps:
+        header:
+            - 'server: sap j2ee engine'
+    - regexps:
+        header:
+            - as java 7.30
+    - regexps:
+        header:
+            - as java 7.31
+    - regexps:
+        header:
+            - as java 7.40
+    - regexps:
+        header:
+            - as java 7.50

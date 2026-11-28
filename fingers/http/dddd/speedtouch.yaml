@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"SpeedTouch" || banner="SpeedTouch")
+- name: SpeedTouch
+  rule:
+    - regexps:
+        regexp:
+            - realm="speedtouch
+    - regexps:
+        header:
+            - speedtouch

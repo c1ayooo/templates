@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="FAUST-iServer")
+- name: FAUST-iServer
+  rule:
+    - regexps:
+        header:
+            - 'server: faust-iserver'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=">Digital Anywhere Platform</h2>")
+- name: New Morning Sunshine - Academic Office Management Platform
+  rule:
+    - regexps:
+        body:
+            - '>digital anywhere platform</h2>'

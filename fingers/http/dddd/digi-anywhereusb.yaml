@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AnywhereUSB/" || header="realm=\"AnywhereUSB")
+- name: Digi-AnywhereUSB
+  rule:
+    - regexps:
+        header:
+            - anywhereusb/
+    - regexps:
+        header:
+            - realm="anywhereusb

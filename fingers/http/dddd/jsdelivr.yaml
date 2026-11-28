@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="cdn.jsdelivr.net" || banner="cdn.jsdelivr.net" || body="cdn.jsdelivr.net")
+- name: jsdelivr
+  rule:
+    - regexps:
+        header:
+            - cdn.jsdelivr.net
+    - regexps:
+        body:
+            - cdn.jsdelivr.net

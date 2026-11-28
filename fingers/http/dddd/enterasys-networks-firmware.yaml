@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Enterasys Networks Firmware")
+- name: Enterasys-Networks-Firmware
+  rule:
+    - regexps:
+        header:
+            - enterasys networks firmware

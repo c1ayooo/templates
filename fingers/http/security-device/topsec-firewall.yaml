@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(web user interface)"
+- name: TOPSEC-Firewall
+  rule:
+    - regexps:
+        regexp:
+            - (web user interface)

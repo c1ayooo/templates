@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="MODEL: DDW2600")
+- name: AmbitWireless-DDW2600
+  rule:
+    - regexps:
+        header:
+            - 'model: ddw2600'

@@ -1,0 +1,25 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"VMware VirtualCenter" || body="content=\"VMware vSphere" || title="vSphere Web Client" || banner="vSphere Management " || cert="vsphere" || body="url=vcops-vsphere/" || body="The vShield Manager requires" || title="ID_VC_Welcome")
+- name: VMware-VirtualCenter
+  rule:
+    - regexps:
+        body:
+            - content="vmware virtualcenter
+    - regexps:
+        body:
+            - content="vmware vsphere
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*vSphere Web Client
+    - regexps:
+        header:
+            - vsphere management
+    - regexps:
+        body:
+            - url=vcops-vsphere/
+    - regexps:
+        body:
+            - the vshield manager requires
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ID_VC_Welcome

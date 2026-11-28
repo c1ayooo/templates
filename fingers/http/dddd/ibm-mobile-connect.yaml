@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="IBM Mobile Connect" || banner="IBM Mobile Connect")
+- name: IBM-Mobile-Connect
+  rule:
+    - regexps:
+        header:
+            - ibm mobile connect

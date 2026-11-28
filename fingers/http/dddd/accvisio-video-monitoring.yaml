@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="src=\"cgictl.htm" || header="Server: wweb") && body!="Server: couchdb") || banner="Server: wweb")
+- name: Accvisio- Video Monitoring
+  rule:
+    - regexps:
+        header:
+            - 'server: wweb'

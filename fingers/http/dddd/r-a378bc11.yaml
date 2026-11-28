@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="https://www.bjycxf.com")
+- name: 原创先锋后台管理系统
+  rule:
+    - regexps:
+        body:
+            - https://www.bjycxf.com

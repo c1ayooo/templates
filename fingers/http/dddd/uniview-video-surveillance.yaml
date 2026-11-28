@@ -1,0 +1,61 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="to=\"href_version_div\">版本<" || body="gjs_oemtype = \"Uniview") || (server="Unisvr " && body="H3CMPP.Lang.DevManage") || body="<!-- <embed src=\"null.wav\" loop=" || body="var GJS_" || banner="Zhejiang Uniview Technologies Co." || title="ISC2500" || title="公安图像应用平台" || body="<iframe name=\"banner\" id=\"banner\" hidefocus=\"hideFocus\" marginwidth=\"0\" marginheight=\"0…
+- name: UniView-video surveillance
+  rule:
+    - regexps:
+        body:
+            - to="href_version_div">版本<
+    - regexps:
+        body:
+            - gjs_oemtype = "uniview
+    - regexps:
+        body:
+            - <!-- <embed src="null.wav" loop=
+    - regexps:
+        body:
+            - var gjs_
+    - regexps:
+        header:
+            - zhejiang uniview technologies co.
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ISC2500
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*公安图像应用平台
+    - regexps:
+        body:
+            - <iframe name="banner" id="banner" hidefocus="hidefocus" marginwidth="0" marginheight="0" src=" ../index.htm?clientipaddr=
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0; url=cgi-bin/main.cgi?webid=1" />
+    - regexps:
+        header:
+            - 'server: uniser'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*国标配置系统
+    - regexps:
+        header:
+            - 'uniview login:'
+    - regexps:
+        header:
+            - 'isc2500-e login:'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ISC3500-
+    - regexps:
+        header:
+            - 'dvr102-16 login:'
+    - regexps:
+        header:
+            - hic6622x22-5cir
+    - regexps:
+        header:
+            - hic2221e-cf60ir
+    - regexps:
+        header:
+            - 'nvr208-32 login:'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ISC3616

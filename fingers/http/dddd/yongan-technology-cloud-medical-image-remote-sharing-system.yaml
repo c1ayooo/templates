@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="www.yapacs.net")
+- name: Yongan Technology - Cloud Medical Image Remote Sharing System
+  rule:
+    - regexps:
+        body:
+            - www.yapacs.net

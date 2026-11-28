@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="SMTP Server SLmail" || banner="slmail ESMTP")
+- name: SEATTLELAB-SLmail
+  rule:
+    - regexps:
+        header:
+            - smtp server slmail
+    - regexps:
+        header:
+            - slmail esmtp

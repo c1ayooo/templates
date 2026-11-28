@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="Microsoft-IIS/6.0")
+- name: Microsoft-IIS6.0
+  rule:
+    - regexps:
+        header:
+            - 'server: microsoft-iis/6.0'

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: RaidenHTTPD" || (banner="Server: RaidenHTTPD" && banner!="couchdb"))
+- name: RaidenHTTPD
+  rule:
+    - regexps:
+        header:
+            - 'server: raidenhttpd'

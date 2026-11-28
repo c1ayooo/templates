@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"login_server_default\">N3048ET-ON")
+- name: DELL-N3048ET-ON
+  rule:
+    - regexps:
+        regexp:
+            - class="login_server_default">n3048et-on

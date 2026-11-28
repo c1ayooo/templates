@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="server: CoralWebPrx" || banner="server: CoralWebPrx")
+- name: CoralCDN
+  rule:
+    - regexps:
+        header:
+            - 'server: coralwebprx'

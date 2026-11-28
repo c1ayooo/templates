@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="3Com Router ")
+- name: 3Com-Router
+  rule:
+    - regexps:
+        header:
+            - 3com router

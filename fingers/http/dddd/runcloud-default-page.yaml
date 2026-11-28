@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="Welcome To RunCloud")
+- name: RunCloud-Default-Page
+  rule:
+    - regexps:
+        body:
+            - welcome to runcloud

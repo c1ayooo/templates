@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="objLvrForNoIE" || title=="NetDvrV3" || body="document.write(\"<a href='../NetDvrV3.exe'>web client plugin</a>.\")")
+- name: NetDvrV3
+  rule:
+    - regexps:
+        body:
+            - objlvrfornoie
+    - regexps:
+        body:
+            - document.write("<a href='../netdvrv3.exe'>web client plugin</a>.")

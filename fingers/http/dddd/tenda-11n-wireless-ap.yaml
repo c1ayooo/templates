@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Tenda 11N Wireless AP" || title="Tenda 11N")
+- name: Tenda-11N-Wireless-AP
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tenda 11N Wireless AP
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Tenda 11N

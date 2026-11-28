@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="net2ftp - a web based FTP client" || body="<!-- net2ftp version" || body="<!-- End of net2ftp login form" || body="href=\"http://www.net2ftp.com\">net2ftp</a>" || body="content=\"net2ftp")
+- name: net2ftp
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*net2ftp - a web based FTP client
+    - regexps:
+        body:
+            - <!-- net2ftp version
+    - regexps:
+        body:
+            - <!-- end of net2ftp login form
+    - regexps:
+        body:
+            - href="http://www.net2ftp.com">net2ftp</a>
+    - regexps:
+        body:
+            - content="net2ftp

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="HTTP-equiv=\"REFRESH\" content=\"0; url=/main_login.htm\"")
+- name: IBM-TS3310
+  rule:
+    - regexps:
+        body:
+            - http-equiv="refresh" content="0; url=/main_login.htm"

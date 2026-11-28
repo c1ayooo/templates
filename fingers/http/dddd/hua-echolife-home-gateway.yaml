@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"EchoLife Home Gateway" || header="realm=\"EchoLife Portal de Inicio" || header="realm=\"EchoLife HG520s" || banner="EchoLife HG520s" || banner="EchoLife Home Ga")
+- name: Hua-EchoLife-Home-Gateway
+  rule:
+    - regexps:
+        regexp:
+            - realm="echolife home gateway
+    - regexps:
+        header:
+            - realm="echolife portal de inicio
+    - regexps:
+        regexp:
+            - realm="echolife hg520s
+    - regexps:
+        header:
+            - echolife hg520s
+    - regexps:
+        header:
+            - echolife home ga

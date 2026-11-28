@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(北京超图软件股份有限公司)"
+- name: SuperMap-GIS
+  rule:
+    - regexps:
+        regexp:
+            - (北京超图软件股份有限公司)

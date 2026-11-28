@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="AnyProxy") || (header="AnyProxy")
+- name: AnyProxy
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*AnyProxy
+    - regexps:
+        header:
+            - anyproxy

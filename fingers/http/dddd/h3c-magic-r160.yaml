@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Magic R160&nbsp路由器登录")
+- name: H3C-Magic-R160
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Magic R160&nbsp路由器登录

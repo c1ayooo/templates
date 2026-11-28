@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FUXA")
+- name: FUXA
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FUXA

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<div class=\"xwtProductName\" >Cisco Prime Infrastructure" || body="/webacs/lib/xwt/themes/prime/prime-xwt.css" || body="webacs/welcomeAction.do" || cert="Prime Infra" || header="Server: Prime" || banner="Server: Prime" || title="Cisco  Prime Infrastructure")
+- name: Cisco-Prime-Infrastructure
+  rule:
+    - regexps:
+        regexp:
+            - <div class="xwtproductname" >cisco prime infrastructure
+    - regexps:
+        body:
+            - /webacs/lib/xwt/themes/prime/prime-xwt.css
+    - regexps:
+        body:
+            - webacs/welcomeaction.do
+    - regexps:
+        header:
+            - 'server: prime'
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Cisco  Prime Infrastructure

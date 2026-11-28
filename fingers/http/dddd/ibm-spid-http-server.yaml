@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="SPID HTTP Server" || banner="SPID HTTP Server")
+- name: IBM-SPID-HTTP-Server
+  rule:
+    - regexps:
+        header:
+            - spid http server

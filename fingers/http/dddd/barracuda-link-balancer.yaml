@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Barracuda Link Balancer" || title="Barracuda Link Balancer")
+- name: Barracuda-Link-Balancer
+  rule:
+    - regexps:
+        header:
+            - barracuda link balancer
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Barracuda Link Balancer

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"爱施德移动渠道管理系统" || (body="<option value=\"age_sys\">代理商内部员工</option>" && body="爱施德 AISIDI.COM"))
+- name: Aisidi-mobile channel management system
+  rule:
+    - regexps:
+        body:
+            - content="爱施德移动渠道管理系统

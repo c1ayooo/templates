@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="src=\"Resource/JavaScript/jKPM6.DateTime.js")
+- name: Philip-M6
+  rule:
+    - regexps:
+        body:
+            - src="resource/javascript/jkpm6.datetime.js

@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"AAM1212-" || header="realm=\"IES-612" || header="realm=\"IES-1000" || banner="AAM1212-" || banner="realm=\"IES-612" || banner="realm=\"IES-1000" || banner="realm=IES-1000")
+- name: ZyXEL-DSLAM
+  rule:
+    - regexps:
+        regexp:
+            - realm="aam1212-
+    - regexps:
+        header:
+            - realm="ies-612
+    - regexps:
+        header:
+            - realm="ies-1000
+    - regexps:
+        header:
+            - aam1212-
+    - regexps:
+        header:
+            - realm=ies-1000

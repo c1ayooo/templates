@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="ChinaMDM终端管理系统" || body="innerhtml=\"ChinaMDM移动终端管理系统" || body="justsy/user/searchMenusByUsername/")
+- name: JUSTSAFE-CHINAMDM mobile device management
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*ChinaMDM终端管理系统
+    - regexps:
+        body:
+            - innerhtml="chinamdm移动终端管理系统
+    - regexps:
+        body:
+            - justsy/user/searchmenusbyusername/

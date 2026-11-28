@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DRG600" || header="realm=\"drg600.wifi")
+- name: SERCOMM-DRG600
+  rule:
+    - regexps:
+        header:
+            - drg600
+    - regexps:
+        regexp:
+            - realm="drg600\.wifi

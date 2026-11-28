@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Juniper Networks, Inc. srx550m" || body="var modelphpstr = \"srx550m\"" || body="class=\"jweb-title uppercase\"> - srx550m")
+- name: JUNIPer-srx550m
+  rule:
+    - regexps:
+        regexp:
+            - juniper networks, inc\. srx550m
+    - regexps:
+        body:
+            - var modelphpstr = "srx550m"
+    - regexps:
+        regexp:
+            - class="jweb-title uppercase"> - srx550m

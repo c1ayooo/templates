@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Netzone" || title="流控大师")
+- name: Network Direction - Flow Control Master
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Netzone
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*流控大师

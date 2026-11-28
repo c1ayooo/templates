@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"pro-model\">QUANTUM E3")
+- name: HUMAX-QUANTUM-E3
+  rule:
+    - regexps:
+        body:
+            - class="pro-model">quantum e3

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"NETGEAR NETGEAR R6850" || header="realm=\"NETGEAR R6850" || banner="NETGEAR R6850")
+- name: NETGEAR-R6850
+  rule:
+    - regexps:
+        regexp:
+            - realm="netgear netgear r6850
+    - regexps:
+        regexp:
+            - realm="netgear r6850
+    - regexps:
+        regexp:
+            - netgear r6850

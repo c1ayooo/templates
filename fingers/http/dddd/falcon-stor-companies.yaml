@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="FalconStor Console" || body="content=\"FalconStor")
+- name: Falcon_stor companies
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*FalconStor Console
+    - regexps:
+        body:
+            - content="falconstor

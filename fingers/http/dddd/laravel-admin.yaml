@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="vendor/laravel-admin/" || body="欢迎登录laravel-admin</p>")
+- name: laravel-admin
+  rule:
+    - regexps:
+        body:
+            - vendor/laravel-admin/
+    - regexps:
+        body:
+            - 欢迎登录laravel-admin</p>

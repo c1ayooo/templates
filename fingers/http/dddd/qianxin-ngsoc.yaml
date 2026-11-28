@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="NGSOC关联规则引擎" || title="NGSOC日志采集探针")
+- name: Qianxin -NGSOC
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NGSOC关联规则引擎
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*NGSOC日志采集探针

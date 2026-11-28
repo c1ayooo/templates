@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Spammark邮件信息安全网关" || body="/cgi-bin/spammark?empty=1" || banner="smtp server (Spammark")
+- name: Sports Technology --SPammark Email Information Security Gateway
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Spammark邮件信息安全网关
+    - regexps:
+        body:
+            - /cgi-bin/spammark?empty=1
+    - regexps:
+        header:
+            - smtp server (spammark

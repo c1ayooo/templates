@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="和嘉科技-机房动力环境监控系统" || body="content=\"www.hejia-tech.com")
+- name: HEJIA-machine room monitoring
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*和嘉科技-机房动力环境监控系统
+    - regexps:
+        body:
+            - content="www.hejia-tech.com

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="content=\"先锋易讯" || title="先锋嵌入式电话录音系统")
+- name: VAA-embedded telephone recording system
+  rule:
+    - regexps:
+        body:
+            - content="先锋易讯
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*先锋嵌入式电话录音系统

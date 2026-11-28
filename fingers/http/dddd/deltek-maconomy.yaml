@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Deltek Maconomy")
+- name: Deltek Maconomy
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Deltek Maconomy

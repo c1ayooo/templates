@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="Bitnami Redmine Stack" || body="alt=\"Bitnami Redmine Stack")
+- name: Bitnami-Redmine-Stack
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Bitnami Redmine Stack
+    - regexps:
+        regexp:
+            - alt="bitnami redmine stack

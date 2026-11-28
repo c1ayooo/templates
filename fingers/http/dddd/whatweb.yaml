@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="file-created Wed, 14 Jul 1999 04:00:00 GMT" || header="XCD Web Admin" || banner="Server: XCD Web Admin" || body="<BODY><CENTER><TABLE border=0><TR align=CENTER><TD><FONT color=RED size=5>TROY Serial Server</FONT></TD></TR>" || body="Network Card Access Password&#058; </B><INPUT type=PASSWORD size=16 maxlength=16 name=access_psw>")
+- name: WhatWeb
+  rule:
+    - regexps:
+        header:
+            - file-created wed, 14 jul 1999 04:00:00 gmt
+    - regexps:
+        header:
+            - xcd web admin
+    - regexps:
+        regexp:
+            - 'server: xcd web admin'
+    - regexps:
+        body:
+            - <body><center><table border=0><tr align=center><td><font color=red size=5>troy serial server</font></td></tr>
+    - regexps:
+        body:
+            - network card access password&#058; </b><input type=password size=16 maxlength=16 name=access_psw>

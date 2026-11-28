@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<b>网络资源综合支撑辅助平台</b>")
+- name: Network Resource Integrated Support Assist Platform
+  rule:
+    - regexps:
+        body:
+            - <b>网络资源综合支撑辅助平台</b>

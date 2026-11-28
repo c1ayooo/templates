@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (cert="ou=Storage, o=Inspur" || title="浪潮海量存储系统" || body="<td align=\"left\">浪潮存储 您身边的存储专家</td>")
+- name: INSPUR-storage
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*浪潮海量存储系统
+    - regexps:
+        regexp:
+            - <td align="left">浪潮存储 您身边的存储专家</td>

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AX Series Advanced Traffic Manager")
+- name: AX-Traffic-Manager
+  rule:
+    - regexps:
+        header:
+            - ax series advanced traffic manager

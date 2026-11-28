@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (((body="/cs8941ddbf/" || body="class=\"titleciscouser" || body="id=\"lblDevName\" class=\"titleciscolog" || header="realm=\"Cisco CSS" || (body="Cisco Systems" && (body="frmwrkResource.htm" || body="<frame src=\"dashboard.shtml"))) && body!="Server: couchdb") || banner="realm=\"Cisco CSS")
+- name: Cisco-switch
+  rule:
+    - regexps:
+        header:
+            - realm="cisco css

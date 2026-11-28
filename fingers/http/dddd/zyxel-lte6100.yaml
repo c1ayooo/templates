@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="LTE6100")
+- name: ZyXEL-LTE6100
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*LTE6100

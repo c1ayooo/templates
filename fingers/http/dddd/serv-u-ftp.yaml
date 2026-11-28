@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((protocol="ftp" && banner="Serv-U FTP") || body="alt=\"Serv-U FTP Server")
+- name: Serv-U-FTP
+  rule:
+    - regexps:
+        body:
+            - alt="serv-u ftp server

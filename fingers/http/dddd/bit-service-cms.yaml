@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="bit-xxzs" || body="xmlpzs/webissue.asp")
+- name: BIT_SERVICE-CMS
+  rule:
+    - regexps:
+        body:
+            - bit-xxzs
+    - regexps:
+        body:
+            - xmlpzs/webissue.asp

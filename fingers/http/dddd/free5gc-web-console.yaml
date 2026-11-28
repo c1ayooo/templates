@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="free5GC Web Console")
+- name: Free5GC-Web-Console
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*free5GC Web Console

@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"Licence.asp\"><b style='color:#FF9900'>" || body="href=http://www.team5.cn\"><b>TEAM " || body="TEAM5.cn By DayMoon")
+- name: Team_Board- Products
+  rule:
+    - regexps:
+        body:
+            - <a href="licence.asp"><b style='color:#ff9900'>
+    - regexps:
+        body:
+            - href=http://www.team5.cn"><b>team
+    - regexps:
+        body:
+            - team5.cn by daymoon

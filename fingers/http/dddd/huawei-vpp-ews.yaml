@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: Huawei VPP EWS" || banner="Server: Huawei VPP EWS")
+- name: HuaWei-VPP-EWS
+  rule:
+    - regexps:
+        header:
+            - 'server: huawei vpp ews'

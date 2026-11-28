@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/mobile_portal/")
+- name: 致远OA-M3-Server
+  rule:
+    - regexps:
+        body:
+            - /mobile_portal/

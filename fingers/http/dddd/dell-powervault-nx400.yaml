@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="id=\"serverinfo\"> PowerVault NX400")
+- name: DELL-PowerVault-NX400
+  rule:
+    - regexps:
+        body:
+            - id="serverinfo"> powervault nx400

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<meta http-equiv=\"refresh\" content=\"0; url=/cgi-bin/mcfi\" />")
+- name: Ruijie- commercial cloud router
+  rule:
+    - regexps:
+        body:
+            - <meta http-equiv="refresh" content="0; url=/cgi-bin/mcfi" />

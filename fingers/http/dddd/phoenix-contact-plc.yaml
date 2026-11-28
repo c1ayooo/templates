@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="PLC Type: ILC ")
+- name: Phoenix-Contact-PLC
+  rule:
+    - regexps:
+        header:
+            - 'plc type: ilc'

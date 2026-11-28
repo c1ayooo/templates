@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body~="jdbc:[a-z:]+://[A-Za-z0-9\\.\\-_:;=/@?,&]+")
+- name: Exposure-JDBC-Connection-String
+  rule:
+    - regexps:
+        regexp:
+            - jdbc:[a-z:]+://[A-Za-z0-9\.\-_:;=/@?,&]+

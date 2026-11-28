@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((title="TEW-828DRU" && body="var wanport") || body="Capture(status_router.sys_model)</script></div>Trendnet TEW828DRU" || header="realm=\"tew-828dru" || banner="realm=\"tew-828dru")
+- name: TRENDnet-TEW-828DRU
+  rule:
+    - regexps:
+        body:
+            - capture(status_router.sys_model)</script></div>trendnet tew828dru
+    - regexps:
+        header:
+            - realm="tew-828dru

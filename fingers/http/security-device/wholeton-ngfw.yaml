@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(/base/img/login_logo_ngaf.jpg)"
+- name: WHOLETON-NGFW
+  rule:
+    - regexps:
+        regexp:
+            - (/base/img/login_logo_ngaf.jpg)

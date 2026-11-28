@@ -1,0 +1,19 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="AURORA AD" || banner="ADC223" || banner="Aurora ADC " || banner="Aurora ADC286" || banner="Aurora ADC366")
+- name: Shusha Group - Printer
+  rule:
+    - regexps:
+        header:
+            - aurora ad
+    - regexps:
+        header:
+            - adc223
+    - regexps:
+        regexp:
+            - aurora adc
+    - regexps:
+        regexp:
+            - aurora adc286
+    - regexps:
+        regexp:
+            - aurora adc366

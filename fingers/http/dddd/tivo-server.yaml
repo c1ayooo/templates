@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Server: TiVo Server" || header="Server: tivo-httpd" || banner="Server: TiVo Server" || banner="Server: tivo-httpd")
+- name: TiVo-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: tivo server'
+    - regexps:
+        header:
+            - 'server: tivo-httpd'

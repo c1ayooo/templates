@@ -1,0 +1,16 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/enableq.css" || body="JS/CheckQuestion.js.php" || title="EnableQ在线问卷调查引擎" || body="/Images/enableq.ico")
+- name: Coewelene - NenableQ
+  rule:
+    - regexps:
+        body:
+            - /enableq.css
+    - regexps:
+        body:
+            - js/checkquestion.js.php
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*EnableQ在线问卷调查引擎
+    - regexps:
+        regexp:
+            - /images/enableq\.ico

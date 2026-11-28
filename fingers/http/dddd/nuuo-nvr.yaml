@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: ((body="nuuo" && title="Network Video Recorder Login" && body!="NVRmini") || title="Network Video Recorder Login" || body="background=\"imgs/login_all.jpg\"")
+- name: NUUO-NVR
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*Network Video Recorder Login
+    - regexps:
+        body:
+            - background="imgs/login_all.jpg"

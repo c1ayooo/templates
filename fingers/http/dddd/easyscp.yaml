@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="easyscp=" || banner="easyscp=" || body="content='EasySCP" || body="/css/easyscp.login.css")
+- name: EasySCP
+  rule:
+    - regexps:
+        header:
+            - easyscp=
+    - regexps:
+        body:
+            - content='easyscp
+    - regexps:
+        body:
+            - /css/easyscp.login.css

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/CasaOS-UI/public/index.html")
+- name: CasaOS
+  rule:
+    - regexps:
+        body:
+            - /casaos-ui/public/index.html

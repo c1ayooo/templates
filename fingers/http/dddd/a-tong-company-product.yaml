@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/custom/GroupNewsList.aspx?groupid=")
+- name: A Tong-Company product
+  rule:
+    - regexps:
+        regexp:
+            - /custom/groupnewslist\.aspx\?groupid=

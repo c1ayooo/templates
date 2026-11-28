@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"/eproc/assets/application.css" || header="/eproc/app" || banner="/eproc/app")
+- name: LPSE
+  rule:
+    - regexps:
+        body:
+            - href="/eproc/assets/application.css
+    - regexps:
+        header:
+            - /eproc/app

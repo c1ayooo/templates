@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="/js/diyou.js" || body="src=\"/dyweb/dythemes")
+- name: Emperor-P2P
+  rule:
+    - regexps:
+        regexp:
+            - /js/diyou\.js
+    - regexps:
+        body:
+            - src="/dyweb/dythemes

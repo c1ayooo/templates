@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="DSR-500AC" || body="Unified Services Router - DSR-500AC </div>")
+- name: D_Link-DSR-500AC
+  rule:
+    - regexps:
+        regexp:
+            - dsr-500ac
+    - regexps:
+        body:
+            - unified services router - dsr-500ac </div>

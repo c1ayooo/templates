@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(window.location=\"/portal_default/index.html\";</script>|window.location.href=\"/vone/pub/pda.html\";)"
+- name: TOPSEC-VPN
+  rule:
+    - regexps:
+        regexp:
+            - (window.location="/portal_default/index.html";</script>|window.location.href="/vone/pub/pda.html";)

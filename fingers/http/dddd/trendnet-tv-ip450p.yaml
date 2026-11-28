@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="TV-IP450P" || header="realm=\"TV-IP450P")
+- name: TRENDnet-TV-IP450P
+  rule:
+    - regexps:
+        header:
+            - tv-ip450p
+    - regexps:
+        regexp:
+            - realm="tv-ip450p

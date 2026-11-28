@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="X-SL-CompState" || body="<H1>Unauthorized Activity Has Been Detected")
+- name: Radware-AppWall
+  rule:
+    - regexps:
+        header:
+            - x-sl-compstate
+    - regexps:
+        body:
+            - <h1>unauthorized activity has been detected

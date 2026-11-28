@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="Cisco Configuration Professional")
+- name: Cisco-CP
+  rule:
+    - regexps:
+        header:
+            - cisco configuration professional

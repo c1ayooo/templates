@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="netsweepersmbtextatbottomofloginscreen" || body="href=\"http://www.poweredbynetsweeper.com\"><img " || header="Set-Cookie: webadmin=")
+- name: Netsweeper- product
+  rule:
+    - regexps:
+        body:
+            - netsweepersmbtextatbottomofloginscreen
+    - regexps:
+        body:
+            - href="http://www.poweredbynetsweeper.com"><img
+    - regexps:
+        header:
+            - 'set-cookie: webadmin='

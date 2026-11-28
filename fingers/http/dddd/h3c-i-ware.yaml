@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="H3C i-Ware Platform Software")
+- name: H3C-i-Ware
+  rule:
+    - regexps:
+        header:
+            - h3c i-ware platform software

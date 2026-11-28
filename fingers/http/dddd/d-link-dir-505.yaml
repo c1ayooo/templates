@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"javascript:check_is_modified('http://support.dlink.com/')\"><script>lang_obj.write('LNG038')")
+- name: D-Link-DIR-505
+  rule:
+    - regexps:
+        body:
+            - <a href="javascript:check_is_modified('http://support.dlink.com/')"><script>lang_obj.write('lng038')

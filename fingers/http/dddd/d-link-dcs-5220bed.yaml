@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="Basic realm=\"DCS-5220bed\"" || banner="Basic realm=\"DCS-5220bed\"")
+- name: D_Link-DCS-5220bed
+  rule:
+    - regexps:
+        header:
+            - basic realm="dcs-5220bed"

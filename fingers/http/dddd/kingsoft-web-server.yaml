@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title=="Welcome to Kingsoft Web Server!") || (server="Kingsoft Web Server")
+- name: Kingsoft-Web-Server
+  rule:
+    - regexps:
+        header:
+            - 'server: kingsoft web server'

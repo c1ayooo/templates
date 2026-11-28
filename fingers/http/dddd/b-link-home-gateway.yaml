@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"B-LINK Home Gateway" || banner="realm=\"B-LINK Home Gateway")
+- name: B_LINK-Home-Gateway
+  rule:
+    - regexps:
+        header:
+            - realm="b-link home gateway

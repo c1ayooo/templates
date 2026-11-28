@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (title="IPython Notebook")
+- name: IPython-Notebook
+  rule:
+    - regexps:
+        regexp:
+            - <title[^>]*>[^<]*IPython Notebook

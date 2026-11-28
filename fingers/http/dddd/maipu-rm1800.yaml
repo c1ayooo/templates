@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (header="realm=\"RM1800" || banner="RM1800")
+- name: Maipu-RM1800
+  rule:
+    - regexps:
+        regexp:
+            - realm="rm1800
+    - regexps:
+        header:
+            - rm1800

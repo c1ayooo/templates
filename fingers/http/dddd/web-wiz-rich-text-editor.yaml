@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="<a href=\"http://www.richtexteditor.org\"")
+- name: Web-Wiz-Rich-Text-Editor
+  rule:
+    - regexps:
+        body:
+            - <a href="http://www.richtexteditor.org"

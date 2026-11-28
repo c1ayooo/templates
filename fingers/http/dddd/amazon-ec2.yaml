@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (server="EC2ws")
+- name: Amazon-EC2
+  rule:
+    - regexps:
+        header:
+            - 'server: ec2ws'

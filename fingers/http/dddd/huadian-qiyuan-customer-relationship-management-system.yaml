@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="class=\"hidden-xs ewHeaderRow\"><img src=\"aspximages/htqy.png\"")
+- name: Huadian Qiyuan - Customer Relationship Management System
+  rule:
+    - regexps:
+        body:
+            - class="hidden-xs ewheaderrow"><img src="aspximages/htqy.png"

@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="交互式虚拟船舶展示系统</a>")
+- name: Interactive virtual ship display system
+  rule:
+    - regexps:
+        body:
+            - 交互式虚拟船舶展示系统</a>

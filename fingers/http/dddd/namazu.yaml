@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="http://www.namazu.org/\">Namazu")
+- name: Namazu
+  rule:
+    - regexps:
+        body:
+            - http://www.namazu.org/">namazu

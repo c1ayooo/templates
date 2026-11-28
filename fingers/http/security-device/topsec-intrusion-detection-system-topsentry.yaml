@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(天融信入侵检测系统topsentry)"
+- name: Topsec-Intrusion-detection-system-TopSentry
+  rule:
+    - regexps:
+        regexp:
+            - (天融信入侵检测系统topsentry)

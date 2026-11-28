@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="var productname = 'HS8545M'" || (body="window.location=\"https://\" + SSLHostIp + \":\" + SSLPort" && body="var sslhostip ='170\\x2e79\\x2e114\\x2e90'"))
+- name: HUAWEI-HS8545M
+  rule:
+    - regexps:
+        body:
+            - var productname = 'hs8545m'

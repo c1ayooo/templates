@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (banner="6511-A1 xDSL Router")
+- name: DZS-6511-A1-xDSL-Router
+  rule:
+    - regexps:
+        header:
+            - 6511-a1 xdsl router

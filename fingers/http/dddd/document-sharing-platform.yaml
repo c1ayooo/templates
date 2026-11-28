@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="rel=\"shortcut icon\" href=\"/static/css/cursor.css\"")
+- name: Document sharing platform
+  rule:
+    - regexps:
+        body:
+            - rel="shortcut icon" href="/static/css/cursor.css"

@@ -1,0 +1,10 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="NITC Web Marketing Service" || body="/images/nitc1.png")
+- name: NITC-CMS
+  rule:
+    - regexps:
+        body:
+            - nitc web marketing service
+    - regexps:
+        body:
+            - /images/nitc1.png

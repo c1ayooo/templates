@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body="href=\"IpxWeb/login.html")
+- name: You Shikang - gateway
+  rule:
+    - regexps:
+        body:
+            - href="ipxweb/login.html

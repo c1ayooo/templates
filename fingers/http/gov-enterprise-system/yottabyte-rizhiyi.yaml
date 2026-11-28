@@ -1,0 +1,7 @@
+# 来源: 4zreark rulesexport（custom 批）
+# 原表达式: body ~= "(href=\"/static/assets/yottaweb-elements/index.css\")"
+- name: Yottabyte-Rizhiyi
+  rule:
+    - regexps:
+        regexp:
+            - (href="/static/assets/yottaweb-elements/index.css")

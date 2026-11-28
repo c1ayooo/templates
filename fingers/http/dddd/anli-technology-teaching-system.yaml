@@ -1,0 +1,13 @@
+# 来源: 4zreark rulesexport（dddd 批）
+# 原表达式: (body=" id=\"lblname\">版权所有：上海安脉计算机科技有限公司" || body="id=\"lblname1\">版权所有：上海安脉计算机科技有限公司" || body="<font color=\"#000000\">上海安脉计算机科技有限公司</font>")
+- name: Anli Technology - Teaching System
+  rule:
+    - regexps:
+        body:
+            - id="lblname">版权所有：上海安脉计算机科技有限公司
+    - regexps:
+        body:
+            - id="lblname1">版权所有：上海安脉计算机科技有限公司
+    - regexps:
+        body:
+            - <font color="#000000">上海安脉计算机科技有限公司</font>
