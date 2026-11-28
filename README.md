@@ -1,3 +1,5 @@
+> **这是 4zrcin 的一部分。** 本仓是 [chainreactors/templates](https://github.com/chainreactors/templates) 的 fork，维护分支是 `4z/rules`：4zrcin 的内置规则（指纹与 POC）从这里出，由引擎在编译期生成、编进 `cyber-scan`。七个仓怎么分工见 [4zrcin 的仓库地图](https://github.com/c1ayooo/4zrcin#仓库地图)。以下为上游的 README。
+
 # templates
 
 chainreactors 工具链的通用模板仓库，为 [gogo](https://github.com/chainreactors/gogo)、[spray](https://github.com/chainreactors/spray)、[zombie](https://github.com/chainreactors/zombie)、[found](https://github.com/chainreactors/found) 提供统一的配置与规则。
