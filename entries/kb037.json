@@ -1,0 +1,18 @@
+{
+  "id": "kb037",
+  "title": "ASP.NET 编译管线注入（NemesIIS，CVE-2026-142748）判据与检测特征",
+  "description": "需要判断 IIS 目标是否为 classic ASP.NET、是否落在受影响版本区间，或复核某次请求是否为该类利用时查这条",
+  "detail": "受影响栈：IIS + .NET Framework 的 System.Web 编译管线（WebForms/MVC5/WebAPI2/.asmx/.svc/.ashx），ASP.NET Core 与 .NET 5+ 不受影响。版本判据取 System.Web.dll 的 build：4.8.1 低于 4.8.9366.0、4.8 低于 4.8.4813.0、4.6.2–4.7.2 低于 4.7.4152.0、3.5 低于 2.0.50727.9192；Server 2012/2012R2 无官方补丁。前置条件：存在可预测的 .aspx 文件（默认站点、WSUS 常见），且知道应用目录深度（默认站 2 层、WSUS 4 层）。成因是 #ExternalSource 的文件名未转义，路径里的引号与 U+2028 可跳出字符串注入 VB/C#。流量特征：URL 含 %E2%80%A8，或 150+ 字符超长路径后接 ..%20/ 变体。同一路径重复触发会命中编译缓存而不执行，故有效利用的 URL 尾部每次不同。远程读不到补丁级，只能打一下看反应，或本地查 dll 版本；修完必须重启 IIS。",
+  "commands": [
+    "curl -sSI https://TARGET/ | grep -iE 'x-aspnet-version|x-powered-by|server'",
+    "powershell -c \"(Get-Item $env:windir\\Microsoft.NET\\Framework64\\v4.0.30319\\System.Web.dll).VersionInfo.FileVersion\""
+  ],
+  "tags": ["iis", "aspnet", "dotnet", "cve", "rce", "web"],
+  "source": "NVD / MSRC / VulnCheck RCA",
+  "source_refs": [
+    "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+    "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+    "https://vulncheck.com/blog/cve-2026-142748-nemesiis"
+  ],
+  "applicability": "判目标是否为 classic ASP.NET 栈、是否落在受影响 build 区间，或复核某次请求是否为该类利用；对 ASP.NET Core、非 IIS 目标不适用"
+}
