@@ -1,4 +1,4 @@
-> **这是 4zrcin 的一部分。** 本仓是 [chainreactors/templates](https://github.com/chainreactors/templates) 的 fork，维护分支是 `4z/rules`：4zrcin 的内置规则（指纹与 POC）从这里出，由引擎在编译期生成、编进 `cyber-scan`。七个仓怎么分工见 [4zrcin 的仓库地图](https://github.com/c1ayooo/4zrcin#仓库地图)。以下为上游的 README。
+> **这是 4zrcin 的一部分。** 本仓是 [chainreactors/templates](https://github.com/chainreactors/templates) 的 fork，`master` 同时是 4zrcin 的两类远程源：内置规则（指纹与 POC，引擎在编译期读取、生成资源包、编进 `cyber-scan`）与世界知识（`entries/`）。4zrcin 在构建期从 `master` 拉取，运行期按提交热更新，都不需要再选分支。七个仓怎么分工见 [4zrcin 的仓库地图](https://github.com/c1ayooo/4zrcin#仓库地图)。以下为上游的 README。
 
 # templates
 
@@ -118,3 +118,29 @@ func main() {
 ```go
 //go:generate go run templates/templates_gen.go -t templates -o pkg/templates.go -need spray -embed
 ```
+
+## 世界知识（4zrcin）
+
+`entries/` 是 4zrcin 的世界知识条目，每个条目一个 JSON：
+
+```
+entries/
+  kb001.json
+  kb002.json
+  ...
+```
+
+只有扁平的 `entries/<id>.json` 会被同步进知识库，其它目录与它无关。文件名必须与正文的 `id` 一致。
+
+必填字段：`id`（稳定标识，只允许字母、数字、点、下划线和短横线）、`title`（一句话标题）、`description`（检索用摘要）、`detail`：事实正文，写判据、适用版本、默认端点、限制和常见坑）。
+
+建议字段：`commands`（只用于验证事实的命令）、`tags`、`source` 与 `source_refs`（来源与可核对的链接）、`applicability`、`created_at` / `updated_at`。
+
+这里收事实特征，不收攻击步骤、工具教程、客户材料、凭据或私有地址。执行流程由模型和 Skill 决定。
+
+## 修改流程
+
+1. 在 `master` 上改：规则按上面的目录放置，知识条目在 `entries/`。
+2. 规则在引擎那边重跑生成与扫描回归；条目用 `jq -e . entries/*.json` 检查可解析并人工核对来源。
+3. 提交并推送；提交信息写清改了什么、为什么。
+4. 需要进入下个二进制时，在 4zrcin 仓执行 `make kb-fetch KB_COMMIT=1` 后重新构建；需要运行期生效时，在 4zrcin 控制台对知识源或规则源点「立即同步」（也会按间隔自动检查）。
