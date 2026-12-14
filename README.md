@@ -119,28 +119,92 @@ func main() {
 //go:generate go run templates/templates_gen.go -t templates -o pkg/templates.go -need spray -embed
 ```
 
-## 世界知识（4zrcin）
+## 给 4zrcin 新增 POC、指纹或知识
 
-`entries/` 是 4zrcin 的世界知识条目，每个条目一个 JSON：
+三类内容都在这个 `master` 分支上，直接改、直接推，不需要开分支：
 
+| 内容 | 放在哪 | 文件格式 |
+| --- | --- | --- |
+| POC | `neutron/<分类>/<名字>.yml` | nuclei 风格的单个模板，带 `id` |
+| 指纹 | `fingers/<分类>/<文件>.yaml` | YAML 列表，每条有 `name` 和 `rule` |
+| 知识条目 | `entries/<id>.json` | 一个条目一个 JSON |
+
+4zrcin 在构建时从这个分支取内置数据，运行时按提交同步同一个分支，所以只推这里就够。
+
+### 新增 POC
+
+1. 在 `neutron/` 下按分类放一个 `.yml`，分类目录用已有的（`login`、`spring`、`vmware`、`component`……），或者新建一个；子目录层级不限。
+2. 模板必须有 `id`，只用字母、数字和 `. _ -`。同步后文件名就是 `pocs/<id>.yaml`，所以 `id` 在整个仓里要唯一。
+3. 在 `finger:` 里写出这条 POC 要打的指纹名，名字来自 `fingers/`。扫描是先识别指纹、再按指纹挑 POC：模板只会在命中的指纹出现在它的 `finger:` 里时被选中（每个指纹默认最多 20 条）。不写 `finger:` 的模板，只有在目标一个指纹都没识别出来、又开了全量 POC 的情况下才会跑。
+
+```yaml
+id: example-spring-cloud-lfi
+finger:
+  - spring-cloud-hystrix
+info:
+  name: Spring Cloud Directory Traversal
+  author: harshbothra_
+  severity: medium
+  tags: spring-cloud
+
+http:
+  - method: GET
+    path:
+      - '{{BaseURL}}/a/b/%252f..%252fetc/passwd'
+    matchers-condition: and
+    matchers:
+      - type: status
+        status:
+          - 200
+      - type: regex
+        regex:
+          - "root:.*:0:0:"
 ```
-entries/
-  kb001.json
-  kb002.json
-  ...
+
+### 新增指纹
+
+1. 在 `fingers/<分类>/` 下新建或追加一个 `.yaml`，分类只有一层，用已有的（`http/cms.yaml`、`http/component.yaml`、`http/waf.yaml`……）或新建。
+2. 文件是 YAML 列表，每条有 `name` 和 `rule`。不写 `protocol` 的按 HTTP 处理，放在 `fingers/socket/` 下的按 TCP。
+3. 指纹的 `name` 就是 POC 里 `finger:` 要引用的名字。
+
+```yaml
+- name: example-cdn
+  rule:
+    - regexps:
+        body:
+          - fastcdn.org
 ```
 
-只有扁平的 `entries/<id>.json` 会被同步进知识库，其它目录与它无关。文件名必须与正文的 `id` 一致。
+### 新增知识条目
 
-必填字段：`id`（稳定标识，只允许字母、数字、点、下划线和短横线）、`title`（一句话标题）、`description`（检索用摘要）、`detail`：事实正文，写判据、适用版本、默认端点、限制和常见坑）。
+1. 新建 `entries/<id>.json`，文件名和正文里的 `id` 必须一致（下面的例子对应 `entries/example-sqli.json`）。`id` 只能用小写字母、数字、短横线和下划线，最长 120 个字符。
+2. 必填：`id`、`title`（一句话标题）、`description`（检索用的摘要）、`detail`（事实正文），以及 `source` 或 `source_refs` 至少一个。
+3. 建议写上：`commands`（只用于验证事实的命令）、`tags`、`applicability`、`created_at` / `updated_at`。
 
-建议字段：`commands`（只用于验证事实的命令）、`tags`、`source` 与 `source_refs`（来源与可核对的链接）、`applicability`、`created_at` / `updated_at`。
+```json
+{
+  "id": "example-sqli",
+  "title": "SQL 注入判据与数据库方言差异",
+  "description": "关系型数据库注入点的确认判据、方言特征与读写前置条件",
+  "detail": "判据：单引号使响应报错或长度、状态码变化；1=1 与 1=2 返回行数不同；……",
+  "commands": [
+    "curl -s 'http://T/item?id=1%27' -o /dev/null -w '%{http_code} %{size_download}'"
+  ],
+  "tags": ["sqli", "web"],
+  "source": "经验/sqlmap",
+  "created_at": "2026-10-15T13:44:05Z"
+}
+```
 
-这里收事实特征，不收攻击步骤、工具教程、客户材料、凭据或私有地址。执行流程由模型和 Skill 决定。
+这里收的是事实特征：适用版本、默认端点、协议行为、判据和限制。不收攻击步骤、工具教程、客户材料、凭据或私有地址，执行流程由模型决定。
 
-## 修改流程
+### 推送前检查
 
-1. 在 `master` 上改：规则按上面的目录放置，知识条目在 `entries/`。
-2. 规则在引擎那边重跑生成与扫描回归；条目用 `jq -e . entries/*.json` 检查可解析并人工核对来源。
-3. 提交并推送；提交信息写清改了什么、为什么。
-4. 需要进入下个二进制时，在 4zrcin 仓执行 `make kb-fetch KB_COMMIT=1` 后重新构建；需要运行期生效时，在 4zrcin 控制台对知识源或规则源点「立即同步」（也会按间隔自动检查）。
+- `neutron/` 和 `fingers/` 里只放对应的规则文件。同步会逐个文件校验，有一个文件不合格，这一趟同步整批失败，上一版内容保持不动。
+- 条目用 `jq -e . entries/*.json` 确认能解析，并核对来源写得对不对。
+- 指纹和 POC 的 `id`、`name` 不要和已有的重复。
+
+### 推送之后
+
+- **运行中的实例**：4zrcin 每 6 小时自动检查这个分支，也可以在控制台「知识」页对知识源或规则源点「立即同步」。知识条目同步后马上能检索到；POC 和指纹进的是规则库，扫描节点在下次启动时加载，要立刻用上就在没有任务运行时重启一次实例。
+- **下一个二进制**：4zrcin 仓执行 `make kb-fetch KB_COMMIT=1` 后重新构建，内置知识条目随之更新；引擎仓把 `tools/templates` 子模块指到新提交并执行 `go generate ./tools/resources ./tools/proton/resources`，POC 和指纹随之编进 `cyber-scan`。

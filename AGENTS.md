@@ -6,7 +6,7 @@
 
 ## 动手前必读
 
-`README.md`（上游写的目录结构）；这些规则怎么被用：[4zrcin 的规则文档](https://github.com/c1ayooo/4zrcin/blob/main/docs/rules.md)。
+`README.md`（上游的目录结构，以及给 4zrcin 新增 POC、指纹和知识的做法）；这些规则怎么被用：[4zrcin 的规则文档](https://github.com/c1ayooo/4zrcin/blob/main/docs/rules.md)。
 
 ## 硬规则
 
